@@ -76,7 +76,7 @@ Elle n’impose aucune conclusion politique ou juridique générale. Elle renvoi
 
 ## En trente secondes
 
-**Jean Hugues Noël Robert**, qui se présente publiquement et électoralement sous le nom **Baron Mariani**, a déposé le **11 septembre 2026** une déclaration de candidature aux élections sénatoriales de Haute-Corse, avec **Laurence Marie Vernerey**, présentée électoralement sous le nom **Marie-Louise d’Angelis**, comme remplaçante.
+**Jean Hugues Noël Robert, baron Mariani**, a déposé le **11 septembre 2026** une déclaration de candidature aux élections sénatoriales de Haute-Corse, avec **Laurence Marie Vernerey**, présentée électoralement sous le nom **Marie-Louise d’Angelis**, comme remplaçante.
 
 À la suite d’une saisine de la préfecture de la Haute-Corse, le Tribunal administratif de Bastia a rendu le **14 septembre 2026** un jugement refusant l’enregistrement de cette déclaration.
 
@@ -84,7 +84,7 @@ Elle n’impose aucune conclusion politique ou juridique générale. Elle renvoi
 
 Formulation courte recommandée :
 
-> **Jean Hugues Noël Robert, qui se présente publiquement et électoralement sous le nom de Baron Mariani, a déposé le 11 septembre 2026 une déclaration de candidature aux sénatoriales de Haute-Corse. Son enregistrement a été refusé à la suite du jugement du Tribunal administratif de Bastia du 14 septembre. Aucun retrait volontaire n’est documenté.**
+> **Jean Hugues Noël Robert, baron Mariani, a déposé le 11 septembre 2026 une déclaration de candidature aux sénatoriales de Haute-Corse. Son enregistrement a été refusé à la suite du jugement du Tribunal administratif de Bastia du 14 septembre. Aucun retrait volontaire n’est documenté.**
 
 
 ## État au dimanche 27 septembre — scrutin terminé
@@ -358,9 +358,9 @@ Alta Frequenza a par exemple utilisé à plusieurs reprises des formulations de 
 
 Ces formulations doivent être conservées comme **formes médiatiques exactes**. Le fait qu’elles soient éditoriales ne permet pas, à lui seul, de leur attribuer une intention.
 
-La formulation factuellement la plus neutre est :
+La formulation éditoriale de référence, confirmée par l'intéressé le 28 novembre 2026, est :
 
-> **Jean Hugues Noël Robert, qui se présente publiquement et électoralement sous le nom de Baron Mariani.**
+> **Jean Hugues Noël Robert, baron Mariani.**
 
 Lorsque le contexte justifie de préciser la qualification institutionnelle :
 
@@ -384,7 +384,7 @@ qualification éditoriale
 
 Pour l’identité, une demande peut donc être très étroite :
 
-> Merci de remplacer ou préciser « pseudonyme de Baron Mariani » par une formulation reflétant l’usage public et électoral documenté, par exemple : « Jean Hugues Noël Robert, qui se présente publiquement et électoralement sous le nom de Baron Mariani ». Le ministère de l’Intérieur utilisait déjà « M. Le BARON MARIANI » en 2017 et le Conseil constitutionnel a qualifié en 2024 « baronne et baron MARIANI » de noms d’usage.
+> Merci de remplacer ou préciser « pseudonyme de Baron Mariani » par une formulation reflétant l’usage public et électoral documenté, par exemple : « Jean Hugues Noël Robert, baron Mariani ». Le ministère de l’Intérieur utilisait déjà « M. Le BARON MARIANI » en 2017 et le Conseil constitutionnel a qualifié en 2024 « baronne et baron MARIANI » de noms d’usage.
 
 Pour le statut électoral :
 
@@ -1005,7 +1005,7 @@ Le présent dossier reste la **source historique et probatoire de la déclaratio
 
 **Actualité distincte :** le Sénat a rejeté en première lecture le **26 octobre 2026** le projet constitutionnel « pour une Corse autonome au sein de la République » (**181 contre, 134 pour, 25 abstentions**). L'article 72-5 projeté n'est pas entré en vigueur ; le statut parlementaire doit être vérifié à chaque nouvelle étape. [Note factuelle, votes et réactions](../autonomia/veille_senat_rejet_2026-10-26.md).
 
-**Évolution des projets de l'auteur :** Jean Hugues Noël Robert, dit Baron Mariani, maintient son objectif de lancement du mouvement **Capable** le **1er novembre 2026**. Il envisage une annonce de candidature à la présidentielle de **2027**, avec une démarche de recherche et de suivi des présentations d'élus dénommée « Marche du Soleil ». Il propose d'étendre la recherche sur l'Autonomie de Capacité à l'ensemble des territoires et mentionne des projets de listes pour les élections territoriales corses de **2028** et européennes de **2029**, autour notamment d'une réflexion sur l'Europe confédérale et ses relations avec la rive sud de la Méditerranée. Il s'agit **d'intentions déclarées**, sans présumer de dépôt, de qualification ou de soutien de tiers. [Projet source Capable](../../projects/capable/README.md).
+**Évolution des projets de l'auteur :** Jean Hugues Noël Robert, baron Mariani, maintient son objectif de lancement du mouvement **Capable** le **1er novembre 2026**. Il envisage une annonce de candidature à la présidentielle de **2027**, avec une démarche de recherche et de suivi des présentations d'élus dénommée « Marche du Soleil ». Il propose d'étendre la recherche sur l'Autonomie de Capacité à l'ensemble des territoires et mentionne des projets de listes pour les élections territoriales corses de **2028** et européennes de **2029**, autour notamment d'une réflexion sur l'Europe confédérale et ses relations avec la rive sud de la Méditerranée. Il s'agit **d'intentions déclarées**, sans présumer de dépôt, de qualification ou de soutien de tiers. [Projet source Capable](../../projects/capable/README.md).
 
 **Entrée recommandée pour les médias :** [notice personnelle actualisée](../notice_baron_mariani_medias.md) ; pour l'analyse institutionnelle, [Autonomia](../autonomia.md) et [l'amendement d'effectivité](../autonomia/amendement_effectivite_article_72-5.md). Cette actualisation n'efface ni les actes du dossier sénatorial ni les incertitudes restant documentées.
 
