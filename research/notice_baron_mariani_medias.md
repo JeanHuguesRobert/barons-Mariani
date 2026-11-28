@@ -3,8 +3,8 @@ title: Baron Mariani — fiche de vérification pour les médias
 subtitle: Sources publiques permettant de vérifier l’histoire et l’usage de l’appellation Baron Mariani
 author: Jean Hugues Noël Robert, baron Mariani
 date: '2026-09-12'
-last_modified_at: '2026-09-18'
-version: '0.3'
+last_modified_at: '2026-11-28'
+version: '0.4'
 status: published — public reference notice
 language: fr
 license: CC BY-SA 4.0
@@ -176,9 +176,13 @@ Le projet est d’apporter à terme ce patrimoine au **Fonds de dotation Barons 
 Présentation publique du dépôt :  
 https://github.com/JeanHuguesRobert/barons-Mariani
 
+## Convention de désignation — 28 novembre 2026
+
+La formulation de référence retenue par l'intéressé est **Jean Hugues Noël Robert, baron Mariani**, ou **le Baron Mariani**. Il récuse les formulations « dit Baron Mariani », « alias », « surnommé » et « pseudonyme » lorsqu'elles présentent son identité comme un surnom sans continuité historique. Ces termes ne sont pas repris dans la rédaction propre du Corpus ; ils demeurent conservés et attribués dans les citations documentaires. Voir le [registre des identités publiques](../identity/public-identity-registry.md#jhr-001--jean-hugues-noël-robert--baron-mariani).
+
 ## Ce qu’un média peut écrire sans déformer les faits
 
-> **Jean Hugues Noël Robert se présente publiquement et électoralement sous le nom de Baron Mariani, appellation issue d’une histoire familiale documentée. L’expression « Les Barons Mariani » fait l’objet d’un texte historique de Jacques Meurgey daté de 1933 et conservé dans le Fonds corse de l’Università di Corsica. L’usage électoral contemporain est lui aussi ancien : le ministère de l’Intérieur l’enregistrait déjà ainsi lors des législatives de 2017 et le Conseil constitutionnel a désigné en 2024 Jean Hugues Robert et Marie-Louise Robert comme candidats sous les noms d’usage de « baronne et baron MARIANI » dans une décision publiée au Journal officiel.**
+> **Jean Hugues Noël Robert, baron Mariani, appartient à une histoire familiale documentée. L’expression « Les Barons Mariani » fait l’objet d’un texte historique de Jacques Meurgey daté de 1933 et conservé dans le Fonds corse de l’Università di Corsica. L’usage électoral contemporain est lui aussi ancien : le ministère de l’Intérieur l’enregistrait déjà ainsi lors des législatives de 2017 et le Conseil constitutionnel a désigné en 2024 Jean Hugues Robert et Marie-Louise Robert comme candidats sous les noms d’usage de « baronne et baron MARIANI » dans une décision publiée au Journal officiel.**
 
 Il est exact de préciser que `Baron Mariani` n’est pas le patronyme d’état civil de Jean Hugues Noël Robert. Il est également légitime d’examiner séparément la chaîne généalogique et le régime juridique contemporain du port du titre.
 
@@ -186,7 +190,7 @@ Il est en revanche trompeur de présenter **Baron Mariani** comme une appellatio
 
 Une formulation courte et factuellement plus complète est par exemple :
 
-> **Jean Hugues Noël Robert, candidat sous le nom de Baron Mariani, titre familial historique documenté.**
+> **Jean Hugues Noël Robert, baron Mariani.**
 
 ## Vérification minimale recommandée aux journalistes
 
@@ -211,7 +215,7 @@ https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/notice_bar
 
 La présente fiche demeure une **notice d'identité et de vérification historique**. Les éléments qui suivent documentent des engagements déclarés, sans les confondre avec leur validation par des autorités électorales.
 
-- Jean Hugues Noël Robert, dont le nom public est **Baron Mariani**, préside l'association **C.O.R.S.I.C.A.** et contribue aux travaux de l'**Institut Mariani**, notamment sur l'effectivité des politiques publiques, l'autonomie territoriale et les capacités concrètes des habitants. [Source de doctrine Autonomia](autonomia.md).
+- Jean Hugues Noël Robert, **baron Mariani**, préside l'association **C.O.R.S.I.C.A.** et contribue aux travaux de l'**Institut Mariani**, notamment sur l'effectivité des politiques publiques, l'autonomie territoriale et les capacités concrètes des habitants. [Source de doctrine Autonomia](autonomia.md).
 - En septembre 2026, il a déposé une déclaration de candidature aux élections sénatoriales de Haute-Corse ; l'enregistrement en a été refusé à la suite du jugement du Tribunal administratif de Bastia du **14 septembre 2026**. Cette situation est distincte d'un retrait volontaire. [Dossier de presse sénatorial](senatoriales-2026/dossier_presse_2026-09.md).
 - À la date du **27 octobre 2026**, il déclare vouloir lancer publiquement le mouvement **Capable** le **1er novembre 2026** et annoncer une démarche de candidature à l'élection présidentielle de **2027**, liée à la **Marche du Soleil** et à la recherche des **500 présentations** d'élus. Une déclaration d'intention ne vaut ni candidature admise ni parrainage validé. [Journal des orientations de Capable](../projects/capable/README.md).
 - Il indique vouloir élargir la doctrine de l'**Autonomie de Capacité** de la Corse vers l'ensemble des territoires, examiner un modèle d'**Europe confédérale** et le dialogue avec la rive sud de la Méditerranée, ainsi que préparer des projets de listes pour les élections territoriales corses de **2028** et européennes de **2029**. Aucune liste déposée n'est attestée dans cette notice.
