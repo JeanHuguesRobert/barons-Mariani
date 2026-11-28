@@ -2,7 +2,7 @@
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/AGENTS.md
 shared_instructions: https://github.com/JeanHuguesRobert/cogentia/blob/main/instructions/AGENTS.shared.md
 last_stamped_at: 2026-07-13T00:00:00.000Z
-last_modified_at: '2026-11-27'
+last_modified_at: '2026-11-28'
 document_role: operational
 document_kind: agent-mandate
 visibility: public
@@ -179,6 +179,8 @@ Stop and require explicit scoped authorization before changing or publishing mat
 Do not intensify a claim without evidence.
 
 ## Public writing rule
+
+**Identity designation (Principal decision, 28 November 2026):** follow the [canonical public identity registry, JHR-001](identity/public-identity-registry.md#jhr-001--jean-hugues-noël-robert--baron-mariani) for the Principal's designation in original prose: `Jean Hugues Noël Robert, baron Mariani` or `le Baron Mariani`. Preserve attributed third-party wording verbatim in evidence. This editorial rule is also recorded in the [personal STYLE.md](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/STYLE.md).
 
 For texts intended for Facebook, do not use markdown syntax. Use plain text. Unicode bold may be used sparingly when useful.
 
