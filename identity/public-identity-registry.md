@@ -3,8 +3,8 @@ title: Registre des identités publiques — Barons Mariani
 description: Référentiel factuel évolutif des identités, dénominations et signes publics liés aux Barons Mariani.
 author: Jean Hugues Noël Robert, baron Mariani
 date: '2026-09-18'
-last_modified_at: '2026-09-27'
-version: '0.3'
+last_modified_at: '2026-11-28'
+version: '0.4'
 status: working
 language: fr
 license: CC BY-SA 4.0
@@ -54,6 +54,12 @@ les documents.
 **État civil de référence :** `Jean Hugues Noël Robert`.
 
 **Identité publique documentée :** `Baron Mariani` / `baron Mariani`.
+
+### Convention éditoriale — décision du 28 novembre 2026
+
+Jean Hugues Noël Robert demande que son identité soit désignée directement : **Jean Hugues Noël Robert, baron Mariani**, ou **le Baron Mariani** lorsque le contexte suffit. Dans les textes propres au Corpus et les productions des agents qui le représentent, ne pas employer « dit », « alias », « surnommé », « qui se fait appeler » ou « pseudonyme » pour introduire cette identité. Selon l'intéressé, ces qualifications suggèrent à tort un surnom de circonstance et méconnaissent la continuité historique documentée de la famille.
+
+Conserver les formulations exactes des tiers dans les citations, registres de représentations et pièces probatoires, en les attribuant. La convention éditoriale ne modifie ni les documents d'état civil ni les conclusions de la recherche sur la dévolution juridique du titre. Voir la [notice destinée aux médias](../research/notice_baron_mariani_medias.md).
 
 ### Usages institutionnels établis
 
