@@ -2,7 +2,7 @@
 title: Barons Mariani
 author: unknown
 date: '2026-07-12'
-last_modified_at: '2026-11-15'
+last_modified_at: '2026-11-29'
 document_role: source
 document_kind: documentation
 visibility: public
@@ -78,6 +78,8 @@ vit dans ce dépôt :
 
 Publié en continu selon le principe du *design in the open*.
 Journal de bord : [Les Carnets du Baron Mariani](https://jeanhugues.substack.com).
+
+**Presse :** [Dossier de presse permanent du Baron Mariani](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/PRESS.md) — identité, parcours, actualité et dossiers spécialisés.
 
 ## Orientation rapide
 
