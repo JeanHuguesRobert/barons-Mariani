@@ -3,7 +3,7 @@ title: Baron Mariani — fiche de vérification pour les médias
 subtitle: Sources publiques permettant de vérifier l’histoire et l’usage de l’appellation Baron Mariani
 author: Jean Hugues Noël Robert, baron Mariani
 date: '2026-09-12'
-last_modified_at: '2026-11-28'
+last_modified_at: '2026-11-29'
 version: '0.4'
 status: published — public reference notice
 language: fr
@@ -45,6 +45,8 @@ provenance:
 
 **Lien canonique :**  
 https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/notice_baron_mariani_medias.md
+
+**Actualité et autres domaines :** [dossier de presse permanent du Baron Mariani](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/PRESS.md).
 
 ## Objet
 
