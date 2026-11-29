@@ -1,7 +1,7 @@
 ---
 title: "Baron Mariani — Dossier de presse : présidentielle 2027 et Marche du Soleil"
 date: "2026-11-29"
-last_modified_at: "2026-11-29"
+last_modified_at: '2026-11-29'
 version: "0.1-draft"
 author: "Jean Hugues Noël Robert, baron Mariani"
 language: fr
@@ -32,6 +32,8 @@ review:
 ## Présidentielle 2027, mouvement Capable et Marche du Soleil
 
 **Situation au 29 novembre 2026 — version de travail**
+
+**Dossier général :** [Dossier de presse permanent du Baron Mariani](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/PRESS.md).
 
 ### L'essentiel
 
