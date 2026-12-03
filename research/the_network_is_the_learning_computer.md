@@ -8,6 +8,7 @@ ai_assisted_by:
 author: Jean Hugues Noël Robert, baron Mariani
 canonical_url: "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/the_network_is_the_learning_computer.md"
 changelog:
+- v0.13 (2026-12-04) — distinguishes Judgment and Compute Fabrics, identifies provider surfaces and portable deployment placement.
 - v0.12 (2026-12-03) — clarifies the Principal’s two-phase programmability and cognitive economy principle; relates MultiMCP, COP and CPS.
 - v0.11 (2026-11-26) — records the Principal's retrospective testimony and organizational mimesis hypothesis; connects network programmability, human augmentation and DHITL.
 - v0.1 (2026-08-15) — initial formulation under the title The Network is
@@ -70,7 +71,7 @@ description: An independent-research working paper proposing Cognitive
 document_kind: research-paper
 document_role: source
 language: en
-last_modified_at: '2026-12-03'
+last_modified_at: '2026-12-04'
 last_stamped_at: unknown
 license: CC BY-SA 4.0
 lifecycle_state: working
@@ -139,7 +140,7 @@ tags:
 - independent-research
 title: The Network is the Learning Computer
 update_policy: UP-ARCHAEOLOGY-LIVING
-version: "0.12"
+version: "0.13"
 visibility: public
 ---
 
@@ -268,6 +269,16 @@ The stronger candidate is:
 The Principal's current formulation is **The Programmable Network is the Learning Computer**. Programmability concerns the network itself: procedural control can move towards local capabilities, rather than requiring every operation to be orchestrated remotely. Learning includes the acquisition and transmission of new programs, adapters, coordination methods and organizational capacities.
 
 **Programmability as cognitive economy (Principal clarification, 2026-12-03).** Prefer two phases to an agentic loop that mobilizes a cognitive capability for each deterministic operation: first produce a program once, then execute it once to invoke as many deterministic capabilities as the work requires. Reuse that program when subsequent circumstances warrant it. A program is a transmissible crystallization of prior Judgment, not an exemption from present authority or verification. The program is the unit of composition; the Act remains the unit of responsibility and effect accounting; Judgment is the unit of cognitive mobilization. Suspend only when an actual missing input or Judgment requires it, not merely because the next deterministic operation is reached. The intended implementation is [MultiMCP programmable composition](https://github.com/JeanHuguesRobert/cogentia/blob/main/docs/multimcp-program-composition.md), in the Magistral capability ecosystem, with COP accounting and CPS resumability. Measure cognitive invocations, tokens, elapsed time, deterministic calls, cost and successful effects separately against an equivalent step-by-step agent baseline. A program with N deterministic calls need not require N model invocations. This is a design objective, not a claim that the production integration is complete.
+
+**Two fabrics and portable placement (Principal clarification, 2026-12-04).** Fractanet federates capabilities; Magistral mobilizes them; COP governs their use and accounts for Acts; CPS preserves the continuity of work; the Corpus assimilates acquired knowledge. The Judgment Fabric supplies cognitive capabilities that produce, assess and revise programs; the Compute Fabric executes those programs and their deterministic operations. These are complementary functional roles, not disjoint physical infrastructures or new protocol primitives. A provider can implement either or both, and a composite agent can itself use tools and execution capabilities.
+
+The Judgment Fabric includes model APIs (OpenAI, Anthropic, Gemini and other providers), Cloudflare Workers AI, local inference, assistants such as ChatGPT and Claude reached through authorized hosted browsers (BYX / Browser Workers), coding agents via CLI/ACP/MCP, cooperating digital twins, and human expertise or arbitration. Distinguish the model, agent, session, access surface and actual execution locality. A hosted browser is a mediation surface, not proof of API-equivalent semantics or available quota; use only authorized access and provider-supported workflows. Neither a model output nor a browser-mediated result supplies authority to act.
+
+For the Compute Fabric, the preferred Super Agile laboratory is Fracta2 (resident development and rapid Reality Tests); GitHub Actions supplies intermittent validation capacity; Cloudflare is the preferred distributed infrastructure to investigate (Workers, Durable Objects, Workflows, Queues, R2 and Tunnel); Netlify remains a substitutable deployment target. This is a placement direction, not a decision to migrate production or a claim that Cloudflare implements every Netlify or Linux capability. Preserve portable programs, typed results and storage identities across providers. Separate source publication, candidate validation and activation of production; retain documentary publication as a distinct effect.
+
+Select Judgment and Compute providers by actual competence, availability, marginal cost and quotas, data locality and confidentiality, independence of judgments, resumability and effective mandate. Prefer available authorized resources and avoid unnecessary cognitive mobilizations; do not treat free quotas or subscriptions as interchangeable, unlimited or permission to bypass provider controls. Evaluate the net value of cooperation, including human attention and verified outcomes. A returned result is evidence for assimilation and, when needed, renewed Judgment, not automatic acceptance.
+
+Operational counterparts: [Packet/Continuation Machine](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/packet_continuation_machine.md), [Magistral](https://github.com/JeanHuguesRobert/inseme/blob/main/packages/magistral/README.md), [MultiMCP](https://github.com/JeanHuguesRobert/cogentia/blob/main/docs/multimcp-program-composition.md). The existing provider adapters and experiments are implementation evidence; end-to-end portable placement remains a research and engineering objective.
 
 The proposed method is *organizational mimesis*, an extension of biomimicry. Start with the most sophisticated formal human organizations whose mechanisms we understand; identify the organizational patterns that make them work, and trace their antecedents in earlier social and biological systems where useful. Extract the substrate-independent mechanism before implementing it with the smallest sufficient computational primitives. Existing human cooperation is evidence of organizational possibility, not proof of a particular software implementation.
 
