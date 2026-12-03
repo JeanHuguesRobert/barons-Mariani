@@ -8,6 +8,7 @@ ai_assisted_by:
 author: Jean Hugues Noël Robert, baron Mariani
 canonical_url: "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/the_network_is_the_learning_computer.md"
 changelog:
+- v0.12 (2026-12-03) — clarifies the Principal’s two-phase programmability and cognitive economy principle; relates MultiMCP, COP and CPS.
 - v0.11 (2026-11-26) — records the Principal's retrospective testimony and organizational mimesis hypothesis; connects network programmability, human augmentation and DHITL.
 - v0.1 (2026-08-15) — initial formulation under the title The Network is
   the Computer, Revisited.
@@ -69,7 +70,7 @@ description: An independent-research working paper proposing Cognitive
 document_kind: research-paper
 document_role: source
 language: en
-last_modified_at: '2026-11-26'
+last_modified_at: '2026-12-03'
 last_stamped_at: unknown
 license: CC BY-SA 4.0
 lifecycle_state: working
@@ -138,7 +139,7 @@ tags:
 - independent-research
 title: The Network is the Learning Computer
 update_policy: UP-ARCHAEOLOGY-LIVING
-version: "0.11"
+version: "0.12"
 visibility: public
 ---
 
@@ -265,6 +266,8 @@ The stronger candidate is:
 **Principal's retrospective testimony:** Jean Hugues Noël Robert studied the JVM, Jini and related distributed-computing approaches around 1999. He recalls expecting the JVM to enable Sun's vision. His present hypothesis is that the decisive limitation was imagination rather than the fundamental availability of technology: a successful organizational model might have been realizable thirty years earlier, or even before computers existed. This is testimony and a research hypothesis, not a demonstrated explanation of Jini's historical trajectory.
 
 The Principal's current formulation is **The Programmable Network is the Learning Computer**. Programmability concerns the network itself: procedural control can move towards local capabilities, rather than requiring every operation to be orchestrated remotely. Learning includes the acquisition and transmission of new programs, adapters, coordination methods and organizational capacities.
+
+**Programmability as cognitive economy (Principal clarification, 2026-12-03).** Prefer two phases to an agentic loop that mobilizes a cognitive capability for each deterministic operation: first produce a program once, then execute it once to invoke as many deterministic capabilities as the work requires. Reuse that program when subsequent circumstances warrant it. A program is a transmissible crystallization of prior Judgment, not an exemption from present authority or verification. The program is the unit of composition; the Act remains the unit of responsibility and effect accounting; Judgment is the unit of cognitive mobilization. Suspend only when an actual missing input or Judgment requires it, not merely because the next deterministic operation is reached. The intended implementation is [MultiMCP programmable composition](https://github.com/JeanHuguesRobert/cogentia/blob/main/docs/multimcp-program-composition.md), in the Magistral capability ecosystem, with COP accounting and CPS resumability. Measure cognitive invocations, tokens, elapsed time, deterministic calls, cost and successful effects separately against an equivalent step-by-step agent baseline. A program with N deterministic calls need not require N model invocations. This is a design objective, not a claim that the production integration is complete.
 
 The proposed method is *organizational mimesis*, an extension of biomimicry. Start with the most sophisticated formal human organizations whose mechanisms we understand; identify the organizational patterns that make them work, and trace their antecedents in earlier social and biological systems where useful. Extract the substrate-independent mechanism before implementing it with the smallest sufficient computational primitives. Existing human cooperation is evidence of organizational possibility, not proof of a particular software implementation.
 
