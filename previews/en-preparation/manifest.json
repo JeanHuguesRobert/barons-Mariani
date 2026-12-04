@@ -190,8 +190,22 @@
         {
           "path": "projects/capable/editions/2026-10-28-projection-candidate-n1.md",
           "sha256": "a7e31e3e5c0b9ed92481ffbc68f55d7bbca9e2c22518d29f694270e8d1c8515e"
+        },
+        {
+          "path": "projects/capable/projections/edition-identity.json",
+          "sha256": "b26b07729e159d916ddb8ca01c30202e3556659a2337491866330c02c55da506"
         }
-      ]
+      ],
+      "edition_identity": {
+        "schema": "living-book.edition-identity/v1",
+        "book_id": "capable",
+        "edition": "n1",
+        "edition_id": "92561acb-114c-4afa-9b43-f62247d58e01",
+        "code": "3D9-8AJ-AYZ",
+        "state": "preparing",
+        "registry_revision": 1,
+        "canonical_url": "https://capable.acorsica.org"
+      }
     },
     {
       "id": "suicide-corse",
