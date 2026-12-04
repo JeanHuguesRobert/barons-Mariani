@@ -5,7 +5,7 @@
     {
       "id": "capable",
       "page": "capable.html",
-      "source_sha256": "7fa72629550fd72379f1c666b686ce0a70f6169d2d78cfe12f1699e88e735f5d",
+      "source_sha256": "dabf5b35c1fff263ded09cf29c82c5a73216bf21b675fe6a8f475e025ed80410",
       "inputs": [
         {
           "path": "projects/capable/manuscript/00-ouverture.md",
@@ -169,7 +169,7 @@
         },
         {
           "path": "research/autonomia/grammaire_autonomie_de_capacite.md",
-          "sha256": "36adcf5e263c984b06777eee95c4a706977e0952ff8e4291f16a03f0882d3f27"
+          "sha256": "f04a7cd41357c53e5cf1e7125c6c2cb19965c125a8518267c3894bee861e3c77"
         },
         {
           "path": "projects/capable/annexes/2026-11-13-recherches-decisions-et-objections.md",
@@ -284,11 +284,11 @@
     },
     {
       "path": "research/autonomia.md",
-      "sha256": "5f306b3061b57472fd634fccc66116d1c356943bd793668c03a1ca7967b209ab"
+      "sha256": "05bcfb1d212657673816cc88556229fff0fa4135a20f178a907a41d132833fb0"
     },
     {
       "path": "research/methode_terrains_feconds.md",
-      "sha256": "18997365e949493b8f695d1f639c543a2ff601d72a8578ad403e0d589fb0f2c4"
+      "sha256": "966ffa90cc2e1a01716da5a86997b1f09131a9cb14ec7ef0d2495d18e7f34c43"
     },
     {
       "path": "research/noyau_doctrinal_rendre_capable.md",
