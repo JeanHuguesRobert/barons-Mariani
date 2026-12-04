@@ -1,0 +1,10 @@
+{
+  "schema": "living-book.edition-identity/v1",
+  "book_id": "capable",
+  "edition": "n1",
+  "edition_id": "92561acb-114c-4afa-9b43-f62247d58e01",
+  "code": "3D9-8AJ-AYZ",
+  "state": "preparing",
+  "registry_revision": 1,
+  "canonical_url": "https://capable.acorsica.org"
+}

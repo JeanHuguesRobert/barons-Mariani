@@ -8,6 +8,7 @@ from html import escape
 import hashlib
 import json
 import re
+import uuid
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "previews" / "en-preparation"
@@ -345,6 +346,21 @@ code{overflow-wrap:anywhere}@media(max-width:600px){body{font-size:16px;margin:0
     return result, inputs, book_digest
 
 
+def edition_identity(name):
+    path = ROOT / "projects" / name / "projections" / "edition-identity.json"
+    if not path.exists():
+        return None
+    data = json.loads(path.read_text(encoding="utf-8"))
+    fields = ("schema", "book_id", "edition", "edition_id", "code", "state", "registry_revision", "canonical_url")
+    if set(data) != set(fields) or data["schema"] != "living-book.edition-identity/v1" or data["book_id"] != name or data["state"] != "preparing":
+        raise ValueError(f"{name}: invalid working edition identity")
+    if not re.fullmatch(r"3[0-9A-HJKMNP-TV-Z]{2}-[0-9A-HJKMNP-TV-Z]{3}-[0-9A-HJKMNP-TV-Z]{3}", data["code"]):
+        raise ValueError(f"{name}: invalid 3Code")
+    if str(uuid.UUID(data["edition_id"])) != data["edition_id"]:
+        raise ValueError(f"{name}: invalid edition UUID")
+    return data
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     manifest = {"schema": "living-books.public-working/v1",
@@ -379,6 +395,13 @@ def main():
             body += "<p>Cette page rend le travail éditorial consultable. Elle ne constitue pas une édition définitive. Les sources liées font foi ; les inconnues demeurent ouvertes.</p>"
             body += "\n".join(sections)
             out = "<!doctype html><html lang='fr'><meta charset='utf-8'><meta name='viewport' content='width=device-width'><title>"+escape(name)+" — en préparation</title>"+css+"<body>"+body+"</body></html>"
+        identity = edition_identity(name)
+        if identity:
+            identity_path = f"projects/{name}/projections/edition-identity.json"
+            inputs.append({"path": identity_path, "sha256": digest((ROOT / identity_path).read_bytes())})
+            # Keep source content digest separate from the registry projection.
+            label = "<p class='meta'>3Code de cette édition : <strong>" + escape(identity["code"]) + "</strong></p>"
+            out = out.replace("<body>", "<body>" + label, 1)
         # Fail the build if a generated local anchor is absent or duplicated.
         ids = re.findall(r"""\bid=['"]([^'"]+)['"]""", out)
         anchors = re.findall(r"""href=['"]#([^'"]+)['"]""", out)
@@ -388,7 +411,7 @@ def main():
         if missing:
             raise ValueError(f"{name}: unresolved local anchors: {missing}")
         (OUT / (name + ".html")).write_text(out, encoding="utf-8")
-        manifest["books"].append({"id": name, "page": name + ".html", "source_sha256": book_digest, "inputs": inputs})
+        manifest["books"].append({"id": name, "page": name + ".html", "source_sha256": book_digest, "inputs": inputs, **({"edition_identity": identity} if identity else {})})
         index.append(f"<p><a href='{escape(name)}.html'>{escape(name)} — en préparation</a></p>")
     manifest["related_sources"] = [{"path": p, "sha256": digest((ROOT / p).read_bytes())} for p in COMMON]
     (OUT / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

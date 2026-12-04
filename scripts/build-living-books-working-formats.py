@@ -49,7 +49,7 @@ def xhtml_from_preview(html):
     return ('<?xml version="1.0" encoding="UTF-8"?>\n' + doc).encode("utf-8")
 
 
-def produce_epub(html, source_digest, date):
+def produce_epub(html, source_digest, date, identity=None):
     xhtml = xhtml_from_preview(html)
     nav = """<?xml version="1.0" encoding="utf-8"?>
 <html xmlns="http://www.w3.org/1999/xhtml"
@@ -60,10 +60,11 @@ def produce_epub(html, source_digest, date):
 <ol><li><a href="content.xhtml">Capable — édition de travail</a></li></ol>
 </nav></body></html>""".encode("utf-8")
     modified = date + "T00:00:00Z"
+    publication_id = "urn:uuid:" + identity["edition_id"] if identity else "urn:sha256:" + source_digest
     opf = f"""<?xml version="1.0" encoding="UTF-8"?>
 <package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="pub-id" xml:lang="fr">
  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
-  <dc:identifier id="pub-id">urn:sha256:{source_digest}</dc:identifier>
+  <dc:identifier id="pub-id">{publication_id}</dc:identifier>
   <dc:title>Capable — premier numéro en préparation (non gelé)</dc:title>
   <dc:language>fr</dc:language>
   <dc:creator>Jean Hugues Noël Robert</dc:creator>
@@ -182,13 +183,14 @@ def main():
     if not match:
         raise ValueError("Working candidate must have last_modified_at")
     date = match.group(1)
-    epub = produce_epub(html, item["source_sha256"], date)
+    epub = produce_epub(html, item["source_sha256"], date, item.get("edition_identity"))
     pdf = produce_pdf()
     receipt = {
         "schema": "living-books.working-formats/v1",
         "status": "en-preparation-non-gele",
         "source_sha256": item["source_sha256"],
         "inputs": len(item["inputs"]),
+        **({"edition_identity": item["edition_identity"]} if item.get("edition_identity") else {}),
         "html_sha256": digest(html.encode("utf-8")),
         "renderer_sha256": digest(Path(__file__).read_bytes()),
         "pdf": {"path": pdf.name, "sha256": digest(pdf.read_bytes()), "bytes": pdf.stat().st_size},
