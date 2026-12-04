@@ -9,6 +9,7 @@ import hashlib
 import json
 import re
 import uuid
+import base64
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "previews" / "en-preparation"
@@ -370,16 +371,25 @@ def back_cover(name, identity):
     cfg = json.loads(path.read_text(encoding="utf-8"))
     if cfg.get("schema") != "living-book.back-cover/v1" or cfg.get("book_id") != name:
         raise ValueError(f"{name}: invalid back cover profile")
-    # The model names the edition; it is not an issued singular copy.
+    # Generic QR is a model/contribution link, never a singular copy claim.
     url = escape(cfg["contribution_url"], quote=True)
     if not cfg["contribution_url"].startswith(identity["canonical_url"].rstrip("/") + "/"):
         raise ValueError(f"{name}: contribution URL must use the canonical host")
+    qr_path = path.with_name("back-cover-qr.svg")
+    qr = base64.b64encode(qr_path.read_bytes()).decode("ascii")
+    cartouche = (
+        "<div class='tract-cartouche' style='box-sizing:border-box;width:100mm;max-width:100%;height:45mm;border:1px dashed #555;padding:2mm;display:flex;align-items:center;gap:3mm;background:white;color:black'>"
+        "<div style='width:32mm;text-align:center'><img alt='QR générique du modèle' style='width:30mm;height:30mm' src='data:image/svg+xml;base64," + qr + "' /><div style='font-size:8pt'>QR du modèle</div></div>"
+        "<div style='flex:1;font-family:monospace;font-size:12pt'><div>3Code d’origine</div>"
+        "<div style='border:1px solid #444;height:9mm;background:white'>___-___-___</div>"
+        "<div>3Code manuscrit</div><div style='border:1px solid #444;height:9mm;background:white'>___-___-___</div></div></div>")
     html = ("<section class='living-back-cover' id='living-back-cover' style='break-before:page;border-top:2px solid #333;padding:2rem 0'>"
             "<h2>" + escape(cfg["title"]) + "</h2><p>" + escape(cfg["description"]) + "</p>"
-            "<p>3Code de cette édition : <strong>" + escape(identity["code"]) + "</strong></p>"
+            "<p>Faites vivre ce livre : découvrez son contenu, proposez une correction ou contribuez à la suite.</p>"
             "<p><a href='" + url + "'>Contributions et corrections</a></p><p>" + url + "</p>"
-            "<p>Modèle de tract — exemplaire non singularisé.</p></section>")
-    return html, path
+            + cartouche + "<p>Modèle non singularisé. Les deux champs sont vierges ; le code manuscrit prévaut lorsqu’il est renseigné. Le QR générique mène à la page de contribution, pas à un exemplaire enregistré.</p>"
+            "<p class='meta'>3Code de l’édition (distinct du cartouche) : " + escape(identity["code"]) + "</p></section>")
+    return html, path, qr_path
 
 
 def main():
@@ -425,8 +435,9 @@ def main():
             out = out.replace("<body>", "<body>" + label, 1)
         cover = back_cover(name, identity)
         if cover:
-            cover_html, cover_path = cover
+            cover_html, cover_path, qr_path = cover
             inputs.append({"path": cover_path.relative_to(ROOT).as_posix(), "sha256": digest(cover_path.read_bytes())})
+            inputs.append({"path": qr_path.relative_to(ROOT).as_posix(), "sha256": digest(qr_path.read_bytes())})
             out = out.replace("</body></html>", cover_html + "</body></html>", 1)
         # Fail the build if a generated local anchor is absent or duplicated.
         ids = re.findall(r"""\bid=['"]([^'"]+)['"]""", out)
