@@ -194,6 +194,14 @@
         {
           "path": "projects/capable/projections/edition-identity.json",
           "sha256": "b26b07729e159d916ddb8ca01c30202e3556659a2337491866330c02c55da506"
+        },
+        {
+          "path": "projects/capable/projections/back-cover.json",
+          "sha256": "0e70e808ed2dac864980f8bc392adf0a3e75617abab018d035fbabe3e0b0f705"
+        },
+        {
+          "path": "projects/capable/projections/back-cover-qr.svg",
+          "sha256": "714029cedd5cf34f8a8b460a4ea901b51667a80e6bc933805277e564130484d3"
         }
       ],
       "edition_identity": {
