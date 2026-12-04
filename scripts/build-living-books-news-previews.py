@@ -361,6 +361,27 @@ def edition_identity(name):
     return data
 
 
+def back_cover(name, identity):
+    path = ROOT / "projects" / name / "projections" / "back-cover.json"
+    if not path.exists():
+        return None
+    if not identity:
+        raise ValueError(f"{name}: back cover requires a registered edition identity")
+    cfg = json.loads(path.read_text(encoding="utf-8"))
+    if cfg.get("schema") != "living-book.back-cover/v1" or cfg.get("book_id") != name:
+        raise ValueError(f"{name}: invalid back cover profile")
+    # The model names the edition; it is not an issued singular copy.
+    url = escape(cfg["contribution_url"], quote=True)
+    if not cfg["contribution_url"].startswith(identity["canonical_url"].rstrip("/") + "/"):
+        raise ValueError(f"{name}: contribution URL must use the canonical host")
+    html = ("<section class='living-back-cover' id='living-back-cover' style='break-before:page;border-top:2px solid #333;padding:2rem 0'>"
+            "<h2>" + escape(cfg["title"]) + "</h2><p>" + escape(cfg["description"]) + "</p>"
+            "<p>3Code de cette édition : <strong>" + escape(identity["code"]) + "</strong></p>"
+            "<p><a href='" + url + "'>Contributions et corrections</a></p><p>" + url + "</p>"
+            "<p>Modèle de tract — exemplaire non singularisé.</p></section>")
+    return html, path
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     manifest = {"schema": "living-books.public-working/v1",
@@ -402,6 +423,11 @@ def main():
             # Keep source content digest separate from the registry projection.
             label = "<p class='meta'>3Code de cette édition : <strong>" + escape(identity["code"]) + "</strong></p>"
             out = out.replace("<body>", "<body>" + label, 1)
+        cover = back_cover(name, identity)
+        if cover:
+            cover_html, cover_path = cover
+            inputs.append({"path": cover_path.relative_to(ROOT).as_posix(), "sha256": digest(cover_path.read_bytes())})
+            out = out.replace("</body></html>", cover_html + "</body></html>", 1)
         # Fail the build if a generated local anchor is absent or duplicated.
         ids = re.findall(r"""\bid=['"]([^'"]+)['"]""", out)
         anchors = re.findall(r"""href=['"]#([^'"]+)['"]""", out)
