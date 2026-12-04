@@ -1,5 +1,5 @@
 ---
-title: 1755 — Épilogue : Ponte Novu 1769 et la réactualisation démocratique contemporaine
+title: "1755 — Épilogue : Ponte Novu 1769 et la réactualisation démocratique contemporaine"
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-10-04'

@@ -1,5 +1,5 @@
 ---
-title: 1755 — Chapitre 2 : Le moment 1755, Corte et la Dieta Generale
+title: "1755 — Chapitre 2 : Le moment 1755, Corte et la Dieta Generale"
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-10-04'

@@ -163,7 +163,7 @@ def initial_sitemap(base, host, home_page="index.html", entry_route="/"):
             + "</urlset>\n").encode()
 
 
-def project_working_links(data, route_map, previous_map):
+def project_working_links(data, route_map, previous_map, source_page=None):
     """Rewrite exact anchor hrefs only; preserve all unrelated bytes.
 
     Restore the canonical source link if an earlier managed route is removed.
@@ -174,6 +174,10 @@ def project_working_links(data, route_map, previous_map):
         original = reverse.get(href, href)
         if original.startswith(SOURCE_URL):
             original = route_map.get(original[len(SOURCE_URL):], original)
+        elif source_page and original.startswith(("../", "./")):
+            import posixpath
+            source = posixpath.normpath(posixpath.join(posixpath.dirname(source_page), original))
+            original = route_map.get(source, original)
         return match[1] + original + '"'
     return re.sub(r'(<a\b[^>]*?\bhref=")([^"]*)"', replace, data.decode(), flags=re.I).encode()
 
@@ -213,7 +217,7 @@ def resource_overlay_plan(base, book, host, receipt, resource_files, previous=No
     for name in working_link_pages:
         if not re.fullmatch(r"(?:[a-z0-9-]+/)*[a-z0-9-]+\.html", name) or name not in inherited:
             raise ValueError("Invalid explicitly managed working link page")
-        changes[name] = project_working_links(changes.get(name, (base / name).read_bytes()), route_map, previous_map)
+        changes[name] = project_working_links(changes.get(name, (base / name).read_bytes()), route_map, previous_map, f"projects/{book}/site/{name}")
     for name, content in changes.items():
         expected[name] = {"sha256": digest(content), "size": len(content)}
     return inherited, old_resources, expected, changes, route_map

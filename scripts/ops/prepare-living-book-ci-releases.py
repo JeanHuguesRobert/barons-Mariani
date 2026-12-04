@@ -38,6 +38,7 @@ SITES = {"1755": ("1755", "1755.acorsica.org"),
          "orta": ("orta", "orta.acorsica.org"),
          "capable": ("capable", "capable.acorsica.org")}
 WORKING_LINK_PAGES = {
+    "1755": ("annexes.html", "magazine.html", "manuscrit.html"),
     "musee": ("annexes.html", "magazine.html"),
     "commons": ("annexes.html", "sources.html", "magazine.html"),
     "institut": ("magazine.html",),

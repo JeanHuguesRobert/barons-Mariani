@@ -121,6 +121,10 @@ with tempfile.TemporaryDirectory(prefix="resource-release-test-") as tmp:
         {"source.md": "/ressources/a.html"}).decode()
     assert release.SOURCE_URL + 'source.md' in release.project_working_links(
         annexes.encode(), {}, {"source.md": "/ressources/a.html"}).decode()
+    assert 'href="/ressources/article.html"' in release.project_working_links(
+        b'<a href="../magazine/article.md">Article</a>',
+        {"projects/1755/magazine/article.md": "/ressources/article.html"}, {},
+        "projects/1755/site/magazine.html").decode()
     # Nested entrypoint; root-relative resources remain at the served root.
     nested = root / "nested"
     (nested / "web").mkdir(parents=True)

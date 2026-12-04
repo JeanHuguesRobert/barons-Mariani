@@ -1,5 +1,5 @@
 ---
-title: 1755 — Chapitre 4 : La réception transnationale, Boswell, Rousseau et l'Amérique
+title: "1755 — Chapitre 4 : La réception transnationale, Boswell, Rousseau et l'Amérique"
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-10-04'

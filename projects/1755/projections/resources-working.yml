@@ -10,6 +10,42 @@ resources:
   - id: gaffori-enquete-2026-11-18
     route: /ressources/gaffori-enquete-2026-11-18.html
     source: projects/1755/sources/gaffori-descendance-enquete-2026-11-18.md
+  - id: annexes-01-nobles-douze-et-faillite-corporatiste
+    route: /ressources/annexes-01-nobles-douze-et-faillite-corporatiste.html
+    source: projects/1755/annexes/01-nobles-douze-et-faillite-corporatiste.md
+  - id: annexes-02-texte-et-traduction-constitution-1755
+    route: /ressources/annexes-02-texte-et-traduction-constitution-1755.html
+    source: projects/1755/annexes/02-texte-et-traduction-constitution-1755.md
+  - id: annexes-03-inventaire-archivistique-manuscrit
+    route: /ressources/annexes-03-inventaire-archivistique-manuscrit.html
+    source: projects/1755/annexes/03-inventaire-archivistique-manuscrit.md
+  - id: annexes-04-voies-de-reconnaissance-unesco-europe
+    route: /ressources/annexes-04-voies-de-reconnaissance-unesco-europe.html
+    source: projects/1755/annexes/04-voies-de-reconnaissance-unesco-europe.md
+  - id: magazine-2026-10-04-de-corte-a-philadelphie-paoli-dans-la-presse-anglo-saxonne
+    route: /ressources/magazine-2026-10-04-de-corte-a-philadelphie-paoli-dans-la-presse-anglo-saxonne.html
+    source: projects/1755/magazine/2026-10-04-de-corte-a-philadelphie-paoli-dans-la-presse-anglo-saxonne.md
+  - id: magazine-2026-10-04-le-suffrage-des-femmes-en-1755-mythe-ou-realite
+    route: /ressources/magazine-2026-10-04-le-suffrage-des-femmes-en-1755-mythe-ou-realite.html
+    source: projects/1755/magazine/2026-10-04-le-suffrage-des-femmes-en-1755-mythe-ou-realite.md
+  - id: n1-00-introduction
+    route: /ressources/n1-00-introduction.html
+    source: projects/1755/manuscript/n1/00-introduction.md
+  - id: n1-01-la-rupture-de-1729-et-le-refus-du-despotisme
+    route: /ressources/n1-01-la-rupture-de-1729-et-le-refus-du-despotisme.html
+    source: projects/1755/manuscript/n1/01-la-rupture-de-1729-et-le-refus-du-despotisme.md
+  - id: n1-02-le-moment-1755-corte-et-la-dieta-generale
+    route: /ressources/n1-02-le-moment-1755-corte-et-la-dieta-generale.html
+    source: projects/1755/manuscript/n1/02-le-moment-1755-corte-et-la-dieta-generale.md
+  - id: n1-03-le-droit-ecrit-transformateur-et-la-separation-des-pouvoirs
+    route: /ressources/n1-03-le-droit-ecrit-transformateur-et-la-separation-des-pouvoirs.html
+    source: projects/1755/manuscript/n1/03-le-droit-ecrit-transformateur-et-la-separation-des-pouvoirs.md
+  - id: n1-04-la-reception-transnationale-boswell-rousseau-et-lamerique
+    route: /ressources/n1-04-la-reception-transnationale-boswell-rousseau-et-lamerique.html
+    source: projects/1755/manuscript/n1/04-la-reception-transnationale-boswell-rousseau-et-lamerique.md
+  - id: n1-05-epilogue-lheritage-et-les-possibles-contemporains
+    route: /ressources/n1-05-epilogue-lheritage-et-les-possibles-contemporains.html
+    source: projects/1755/manuscript/n1/05-epilogue-lheritage-et-les-possibles-contemporains.md
 # Explicit dispositions for the first bounded text pilot, not exhaustive
 # Corpus reconciliation or an authorization to publish.
 dispositions:

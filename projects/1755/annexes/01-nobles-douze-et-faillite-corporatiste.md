@@ -1,5 +1,5 @@
 ---
-title: 1755 — Annexe 01 : L'institution des Nobles Douze et la faillite corporatiste génoise
+title: "1755 — Annexe 01 : L'institution des Nobles Douze et la faillite corporatiste génoise"
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-10-04'
