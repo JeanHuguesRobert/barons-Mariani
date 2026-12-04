@@ -101,7 +101,7 @@ La contribution associative du 28 mai 2026 à l'Assemblée nationale demeure une
 
 Une page d'accueil dédiée est désormais définie dans [le site source Capable](../site/en-preparation.html). Elle relie l'état éditorial présent, la projection HTML issue de la chaîne générique et les canaux de contribution, sans confondre édition en préparation et numéro gelé.
 
-La [chaîne d'aperçus](../../../.github/workflows/living-books-news-previews.yml) est déclenchée par les changements dans `projects/capable/editions/**` et écrit les aperçus publics versionnés dans `previews/en-preparation/`, accompagnés du manifeste et d'un reçu de calcul. Ce déclenchement ne prouve ni succès de la tâche, ni déploiement sur `capable.lepp.fr` ; contrôler séparément le reçu, le fichier généré et sa disponibilité HTTP.
+La [chaîne d'aperçus](../../../.github/workflows/living-books-news-previews.yml) est déclenchée par les changements dans `projects/capable/editions/**` et écrit les aperçus publics versionnés dans `previews/en-preparation/`, accompagnés du manifeste et d'un reçu de calcul. Ce déclenchement ne prouve ni succès de la tâche, ni déploiement sur le site canonique `capable.acorsica.org` ; contrôler séparément le reçu, le fichier généré et sa disponibilité HTTP.
 
 Trace de coordination : [Umbrella #152](https://github.com/JeanHuguesRobert/barons-Mariani/issues/152).
 
@@ -142,7 +142,7 @@ Le **Stabilisateur** proposé par la doctrine consiste à rendre observables les
 
 La présente édition reste **publique comme document de travail, non gelée**. Le Livre durable garde les développements de fond ; le Magazine peut enregistrer les événements datés ; les Annexes doivent relier les sources et leurs versions. Le numéro 1 est une projection historique distincte dont le contenu ne doit pas être remplacé silencieusement par l'état du 27 octobre.
 
-La page [« En préparation »](https://capable.lepp.fr/en-preparation.html) a été rendue accessible par une release sur Fracta2 le 27 octobre ; ce déploiement n'implique **pas** que le Livre HTML/PDF/EPUB, le Guide et les autres surfaces aient été régénérés. Leur état fait l'objet de l'[audit de fraîcheur](../site/freshness-audit-2026-10-27.md).
+La page « En préparation » (ancienne adresse `https://capable.lepp.fr/en-preparation.html`, désormais obsolète) a été rendue accessible par une release sur Fracta2 le 27 octobre ; ce déploiement n'implique **pas** que le Livre HTML/PDF/EPUB, le Guide et les autres surfaces aient été régénérés. Leur état fait l'objet de l'[audit de fraîcheur](../site/freshness-audit-2026-10-27.md).
 
 ### 5. Suites probatoires ouvertes
 
