@@ -218,6 +218,9 @@ def resource_overlay_plan(base, book, host, receipt, resource_files, previous=No
         if not re.fullmatch(r"(?:[a-z0-9-]+/)*[a-z0-9-]+\.html", name) or name not in inherited:
             raise ValueError("Invalid explicitly managed working link page")
         changes[name] = project_working_links(changes.get(name, (base / name).read_bytes()), route_map, previous_map, f"projects/{book}/site/{name}")
+    if book == "1755":
+        changes[home_page] = changes[home_page].replace(
+            b'href="../../commons/README.md"', b'href="https://commons.acorsica.org/"')
     for name, content in changes.items():
         expected[name] = {"sha256": digest(content), "size": len(content)}
     return inherited, old_resources, expected, changes, route_map
