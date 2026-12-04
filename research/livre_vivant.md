@@ -6,7 +6,7 @@ author: "Jean Hugues Noël Robert, baron Mariani"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-10-02"
 last_modified_at: "2026-12-04"
-version: "0.5"
+version: "0.6"
 status: "working-paper"
 license: "CC BY-SA 4.0"
 language: "fr"
@@ -623,6 +623,10 @@ La première de couverture présente l'édition ; la quatrième invite à contri
 - Proposer quatre modes matériels : PDF complet individualisé ; photocopie avec nouveau cartouche QR + 3Code à découper et coller ; photocopie avec nouveau 3Code inscrit au stylo ; matrice vierge ou revirginisée (blanco, ruban correcteur, étiquette, masque avant photocopie). Les deux champs 3Code doivent être facilement revirginisables ; neutraliser aussi le QR individuel si nécessaire. Un QR générique de modèle peut subsister sur une matrice. Si les deux champs sont vierges, l'objet reste à singulariser. Le masquage n'efface aucun historique numérique.
 - Générer en batch les PDF complets, planches A4 de cartouches avec pointillés et listes de codes manuscrits. L'enregistrement par email accepte les lots ; distinguer réservation, génération, impression et mise en circulation déclarée. Conserver la filiation parent quand connue ; ne pas assimiler scan à participation ni publier les identités des porteurs.
 - Réutiliser le [prototype Capable](../projects/capable/campaign/tracts-a-voce/README.md) et le [registrar 3Code](https://github.com/JeanHuguesRobert/cogentia/issues/323). Recette : vérifier les QR réellement résolubles, l'unicité concurrente dans le régime initial, la duplication/filiation, le lot email, la priorité manuscrite, la revirginisation physique et le maintien du retour vers la prochaine édition. Ces exigences sont une cible, non une attestation de disponibilité.
+
+### Identité et cycle de vie des éditions — décision du 4 décembre 2026
+
+Une édition reçoit son identité permanente et son 3Code dès sa naissance en état « en préparation ». Les révisions successives de cette édition et sa version gelée partagent cette identité et ce 3Code ; le gel change son état, non son identité. À l'occasion du gel, créer l'édition suivante en préparation avec une nouvelle identité et un nouveau 3Code. La transition doit être atomique et idempotente dans le registre pérenne : un retry du gel ne doit pas créer plusieurs successeurs. Conserver les références des révisions et du contenu gelé, la filiation des éditions et la distinction entre 3Code d'édition et 3Codes des exemplaires singuliers. Les liens vers une édition précise continuent à la désigner après son gel ; l'appel à contribuer à la prochaine édition est une destination dynamique distincte.
 
 ### Persistance opérationnelle — décision du 4 décembre 2026
 
