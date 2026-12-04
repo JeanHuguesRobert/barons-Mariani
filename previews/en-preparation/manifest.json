@@ -5,7 +5,7 @@
     {
       "id": "capable",
       "page": "capable.html",
-      "source_sha256": "2a1884f8593b422c3006e8551b90cb259faba35beb36639f059fd30d660c9b2d",
+      "source_sha256": "7fa72629550fd72379f1c666b686ce0a70f6169d2d78cfe12f1699e88e735f5d",
       "inputs": [
         {
           "path": "projects/capable/manuscript/00-ouverture.md",
@@ -157,7 +157,7 @@
         },
         {
           "path": "projects/capable/campaign/marche-du-soleil.md",
-          "sha256": "f119128d25d3d10f6b7cb59c9e5d0c16da76a05a2d440c02a457d80038e5c90b"
+          "sha256": "fecb030d9994500f38e134223bf7c3cb7ba06d8dc541621de0c1aca831a6718e"
         },
         {
           "path": "projects/capable/campaign/observatoire-presentations-2027.md",
@@ -207,7 +207,7 @@
     {
       "id": "1755",
       "page": "1755.html",
-      "source_sha256": "5b965fcb4b6a001d956086dc37bb60bcdfd459fb2f0ebd00df42cb9b70e30943",
+      "source_sha256": "dfc53557f43f9ce76ef421fbc3c21dc6be2dfe82ec2bbe57f754cf3b72c9dcb1",
       "inputs": [
         {
           "path": "projects/1755/editions/2026-10-09-rc1-en-preparation.md",
@@ -215,7 +215,7 @@
         },
         {
           "path": "projects/1755/manuscript/n1/05-epilogue-lheritage-et-les-possibles-contemporains.md",
-          "sha256": "22b170230924fab1b1a254191dcd71b8301f04d3a62be702a37fab46067e728d"
+          "sha256": "c6356fae9599661cb219636be4a1fa55d76e81c65b0be8038d446a433d086fa2"
         },
         {
           "path": "projects/1755/cases/case-01-dieta-generale-1755.md",

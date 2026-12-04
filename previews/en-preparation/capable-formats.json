@@ -1,18 +1,18 @@
 {
   "schema": "living-books.working-formats/v1",
   "status": "en-preparation-non-gele",
-  "source_sha256": "2a1884f8593b422c3006e8551b90cb259faba35beb36639f059fd30d660c9b2d",
+  "source_sha256": "7fa72629550fd72379f1c666b686ce0a70f6169d2d78cfe12f1699e88e735f5d",
   "inputs": 46,
-  "html_sha256": "02654da2193c1bddd148d384691c140dc87c83a9ae67e75e69b843de0a8d739d",
+  "html_sha256": "0b7e4ef7eecf45590f8f6eb6d12788ad0ae9f8596eea9e213b87ac5dbbdcd1a4",
   "renderer_sha256": "717e4589c18645f283c367735325468c3cbc9886ab598ffe4fc2fa2da103934a",
   "pdf": {
     "path": "capable.pdf",
-    "sha256": "33469b8838d204b69e9c9a3b1f6092d8c584e07aa21c7ba6398fd9310cf3e7d1",
-    "bytes": 1523652
+    "sha256": "d2361dfa28b2f6641eb4d66f6939e1a62749a89688cef61ca91fe331d2873551",
+    "bytes": 1533341
   },
   "epub": {
     "path": "capable.epub",
-    "sha256": "b742afe1fa7e0c2c78f1e62c2c7864c0f05b4f2c49e64eac687756986f0d25d2",
-    "bytes": 116663
+    "sha256": "288b37c5b3a8e1dd33debe0d0feecdb1ae85ad1290db5584c1389cba25682043",
+    "bytes": 118085
   }
 }
