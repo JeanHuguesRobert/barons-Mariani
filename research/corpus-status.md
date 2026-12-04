@@ -3,9 +3,9 @@ title: Corpus Status — barons-Mariani
 description: Current state of the barons-Mariani knowledge corpus — what is proved, what is open, what remains possible
 layout: default
 nav_order: 2
-last_modified_at: 2026-10-27
+last_modified_at: 2026-12-04
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/corpus-status.md
-last_stamped_at: 2026-10-27
+last_stamped_at: 2026-12-04
 license: CC BY-SA 4.0
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: 2026-05-27T00:00:00.000Z
@@ -93,60 +93,65 @@ graph LR
   r_github[".github"]
   r_acorsica_org["acorsica.org"]
   r_structenv["StructEnv"]
-  r_cogentia -->|139| r_barons_mariani
-  r_barons_mariani -->|111| r_cogentia
-  r_jeanhuguesrobert -->|96| r_barons_mariani
-  r_inseme -->|56| r_cogentia
-  r_fractavolta -->|54| r_cogentia
-  r_barons_mariani -->|42| r_jeanhuguesrobert
-  r_jeanhuguesrobert -->|39| r_cogentia
-  r_cogentia -->|37| r_inseme
+  r_cogentia -->|202| r_barons_mariani
+  r_barons_mariani -->|170| r_cogentia
+  r_jeanhuguesrobert -->|98| r_barons_mariani
+  r_inseme -->|71| r_cogentia
+  r_inseme -->|69| r_barons_mariani
+  r_cogentia -->|56| r_inseme
+  r_fractavolta -->|56| r_cogentia
+  r_barons_mariani -->|47| r_jeanhuguesrobert
+  r_jeanhuguesrobert -->|40| r_cogentia
   r_fractavolta -->|37| r_marenostrum
-  r_barons_mariani -->|24| r_marenostrum
-  r_barons_mariani -->|23| r_fractavolta
+  r_operium -->|30| r_cogentia
+  r_barons_mariani -->|28| r_fractavolta
+  r_barons_mariani -->|26| r_marenostrum
+  r_fractavolta -->|25| r_barons_mariani
+  r_inox -->|23| r_cogentia
   r_fractavolta -->|22| r_inseme
-  r_fractavolta -->|21| r_barons_mariani
-  r_inseme -->|20| r_barons_mariani
-  r_barons_mariani -->|19| r_inseme
-  r_cogentia -->|19| r_marenostrum
+  r_barons_mariani -->|21| r_inseme
+  r_cogentia -->|20| r_marenostrum
   r_marenostrum -->|19| r_cogentia
-  r_inox -->|16| r_cogentia
+  r_cogentia -->|18| r_fractavolta
   r_jeanhuguesrobert -->|16| r_marenostrum
-  r_operium -->|16| r_cogentia
+  r_cogentia -->|14| r_operium
+  r_inseme -->|13| r_jeanhuguesrobert
+  r_inseme -->|13| r_inox
+  r_marenostrum -->|13| r_barons_mariani
+  r_cogentia -->|12| r_jeanhuguesrobert
+  r_inox -->|12| r_barons_mariani
   r_inseme -->|12| r_fractavolta
-  r_inseme -->|12| r_inox
+  r_kudos -->|12| r_barons_mariani
   r_marenostrum -->|12| r_fractavolta
-  r_inox -->|11| r_barons_mariani
-  r_marenostrum -->|11| r_barons_mariani
-  r_cogentia -->|10| r_fractavolta
-  r_inox -->|10| r_fractavolta
-  r_cogentia -->|9| r_jeanhuguesrobert
-  r_inox -->|9| r_inseme
+  r_cogentia -->|11| r_inox
+  r_inox -->|11| r_inseme
+  r_inox -->|11| r_fractavolta
+  r_barons_mariani -->|9| r_inox
+  r_fractavolta -->|9| r_inox
   r_jeanhuguesrobert -->|9| r_fractavolta
+  r_barons_mariani -->|8| r_operium
   r_barons_mariani -->|8| r_ubikia
-  r_fractavolta -->|8| r_inox
   r_inox -->|8| r_marenostrum
-  r_ubikia -->|8| r_cogentia
-  r_barons_mariani -->|7| r_inox
-  r_inseme -->|7| r_jeanhuguesrobert
+  r_ubikia -->|8| r_barons_mariani
   r_jeanhuguesrobert -->|7| r_inseme
+  r_cogentia -->|6| r_privai
   r_inseme -->|6| r_kudos
   r_jeanhuguesrobert -->|6| r_inox
-  r_cogentia -->|5| r_privai
-  r_ubikia -->|5| r_barons_mariani
-  r_barons_mariani -->|4| r_operium
-  r_cogentia -->|4| r_inox
+  r_ubikia -->|6| r_cogentia
+  r_inseme -->|5| r_operium
+  r_operium -->|5| r_barons_mariani
+  r_barons_mariani -->|4| r_privai
+  r_barons_mariani -->|4| r_kudos
   r_fractavolta -->|4| r_jeanhuguesrobert
+  r_gouvernance -->|4| r_inseme
   r_marianivillage -->|4| r_fractavolta
   r_operium -->|4| r_marenostrum
   r_ubikia -->|4| r_jeanhuguesrobert
   r_github -->|3| r_gouvernance
   r_jeanhuguesrobert -->|3| r_ubikia
-  r_kudos -->|3| r_barons_mariani
-  r_operium -->|3| r_barons_mariani
   r_operium -->|3| r_inseme
-  r_barons_mariani -->|2| r_privai
-  r_cogentia -->|2| r_operium
+  r_ubikia -->|3| r_suicide_corse
+  r_ubikia -->|3| r_operium
   r_gouvernance -->|2| r_barons_mariani
   r_gouvernance -->|2| r_fractavolta
   r_inox -->|2| r_jeanhuguesrobert
@@ -156,17 +161,16 @@ graph LR
   r_marenostrum -->|2| r_jeanhuguesrobert
   r_marenostrum -->|2| r_inseme
   r_marenostrum -->|2| r_inox
+  r_privai -->|2| r_barons_mariani
   r_github -->|1| r_institut_mariani
   r_barons_mariani -->|1| r_institut_mariani
   r_cogentia -->|1| r_kudos
   r_gouvernance -->|1| r_jeanhuguesrobert
   r_gouvernance -->|1| r_cogentia
-  r_gouvernance -->|1| r_inseme
   r_gouvernance -->|1| r_marenostrum
   r_gouvernance -->|1| r_inox
   r_gouvernance -->|1| r_kudos
   r_gouvernance -->|1| r_marianivillage
-  r_inseme -->|1| r_operium
   r_inseme -->|1| r_privai
   r_inseme -->|1| r_ubikia
   r_institut_mariani -->|1| r_privai
@@ -177,9 +181,11 @@ graph LR
   r_institut_mariani -->|1| r_marenostrum
   r_institut_mariani -->|1| r_inox
   r_jeanhuguesrobert -->|1| r_operium
+  r_kudos -->|1| r_cogentia
   r_kudos -->|1| r_institut_mariani
   r_marianivillage -->|1| r_institut_mariani
-  r_privai -->|1| r_barons_mariani
+  r_operium -->|1| r_ubikia
+  r_operium -->|1| r_suicide_corse
   r_privai -->|1| r_institut_mariani
   r_suicide_corse -->|1| r_operium
 ```
@@ -200,6 +206,7 @@ graph LR
 | [Triangle LEF / tensions capacitaires](./concepts.md#triangle-lef-tensions-capacitaires) | Individual → Collective → Institutional | Working | multi-axis evaluative framework |
 | [Fraternité effective](./concepts.md#fraternite-effective) | Interpersonal → Collective → Institutional | Working | relational-capability concept / evaluative dimension |
 | [Égalité effective](./concepts.md#egalite-effective) | Individual → Group → Collective | Working | capability distribution concept / evaluative dimension |
+| [Liberté opérationnelle](./concepts.md#liberte-operationnelle) | Individual → Collective | Working definition | operational concept / action and choice |
 | [Liberté effective](./concepts.md#liberte-effective) | Individual → Collective | Defined | capability concept / evaluative dimension |
 | [#Suvranu](./concepts.md#suvranu) | Individual → Collective → Democratic | Working | civic-capability concept / political horizon |
 | [Capable](./concepts.md#capable) | Individual → Local → Territorial → National → European | Working | civic-political projection / movement |
@@ -290,6 +297,7 @@ graph LR
   c_triangle_lef_tensions_capacitaires["Triangle LEF / tensions capacitaires"]
   c_fraternite_effective["Fraternité effective"]
   c_egalite_effective["Égalité effective"]
+  c_liberte_operationnelle["Liberté opérationnelle"]
   c_liberte_effective["Liberté effective"]
   c_suvranu["#Suvranu"]
   c_capable["Capable"]
@@ -678,6 +686,7 @@ graph LR
   click c_triangle_lef_tensions_capacitaires "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/concepts.md#triangle-lef-tensions-capacitaires" "Open Triangle LEF / tensions capacitaires"
   click c_fraternite_effective "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/concepts.md#fraternite-effective" "Open Fraternité effective"
   click c_egalite_effective "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/concepts.md#egalite-effective" "Open Égalité effective"
+  click c_liberte_operationnelle "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/concepts.md#liberte-operationnelle" "Open Liberté opérationnelle"
   click c_liberte_effective "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/concepts.md#liberte-effective" "Open Liberté effective"
   click c_suvranu "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/concepts.md#suvranu" "Open #Suvranu"
   click c_capable "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/concepts.md#capable" "Open Capable"
@@ -734,7 +743,7 @@ graph LR
   click c_cogentigram "https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/research/concepts.md#cogentigram" "Open Cogentigram"
 ```
 
-*Orphan concepts: `Civilizational Stakes` (cogentia), `Cogentia` (cogentia), `Cogentia Commons` (cogentia), `Sovereign Digital Twin` (cogentia), `Agent-Resumable CLI` (cogentia), `Kernel Extractor` (cogentia), `KYS (Know Your Self) / Psychocognitive Analysis` (cogentia), `Cogentia Workflows` (cogentia), `Packet Capsule` (cogentia), `Human-Routed Handoff` (cogentia), `Recursive Reality Test` (cogentia), `Eventual Reconciliation` (cogentia), `IPN (Inference Packet Network)` (FractaVolta), `EPN (Energy Packet Network)` (FractaVolta), `PGN (Power Generation Node)` (FractaVolta), `Packet Attractors (Fractanet routing)` (FractaVolta), `Packet as evolutionary attractor` (FractaVolta), `The Unconscious Grid` (FractaVolta), `Mariani Village` (FractaVolta), `Value-Shaped Solar` (FractaVolta), `Containerized Compute (Tera)` (FractaVolta), `Traceable Governance` (FractaVolta), `DHITL (Democratic Human In The Loop)` (marenostrum), `CXU (Compute and Exergy Unit)` (marenostrum), `Safe Compute Exergy` (marenostrum), `Constellia` (marenostrum), `Corsica Forest Synergies` (marenostrum), `Sun to Sovereignty` (marenostrum), `Civilizational Stakes` (barons-Mariani), `Cogentia` (barons-Mariani), `Presencology` (barons-Mariani), `Presence` (barons-Mariani), `Projection of The Possible` (barons-Mariani), `Cognitive Waves` (barons-Mariani), `Mimetic Desynchronization` (barons-Mariani), `Invidia` (barons-Mariani), `Transition Markets` (barons-Mariani), `The Uchronian Museum` (barons-Mariani), `Possibilism` (barons-Mariani), `Territoires Possibilistes` (barons-Mariani), `The Second Method` (barons-Mariani), `Discret Holography` (barons-Mariani), `Surface de Chance` (barons-Mariani), `COP (Continuous Operation Protocol)` (inseme), `Briques` (inseme), `Kudocracy` (inseme), `Agora` (inseme), `Ophélia` (inseme), `COP (Cognitive Orchestration Protocol)` (inseme), `Brique Spec / Multi-Instance` (inseme), `Modular System` (inseme), `Reactive sets` (Inox), `Actors` (Inox), `Dialects` (Inox).*
+*Orphan concepts: `Civilizational Stakes` (cogentia), `Cogentia` (cogentia), `Cogentia Commons` (cogentia), `Sovereign Digital Twin` (cogentia), `Agent-Resumable CLI` (cogentia), `Kernel Extractor` (cogentia), `KYS (Know Your Self) / Psychocognitive Analysis` (cogentia), `Cogentia Workflows` (cogentia), `Packet Capsule` (cogentia), `Human-Routed Handoff` (cogentia), `Recursive Reality Test` (cogentia), `Eventual Reconciliation` (cogentia), `IPN (Inference Packet Network)` (FractaVolta), `EPN (Energy Packet Network)` (FractaVolta), `PGN (Power Generation Node)` (FractaVolta), `Packet Attractors (Fractanet routing)` (FractaVolta), `Packet as evolutionary attractor` (FractaVolta), `The Unconscious Grid` (FractaVolta), `Mariani Village` (FractaVolta), `Value-Shaped Solar` (FractaVolta), `Containerized Compute (Tera)` (FractaVolta), `Traceable Governance` (FractaVolta), `DHITL (Democratic Human In The Loop)` (marenostrum), `CXU (Compute and Exergy Unit)` (marenostrum), `Safe Compute Exergy` (marenostrum), `Constellia` (marenostrum), `Corsica Forest Synergies` (marenostrum), `Sun to Sovereignty` (marenostrum), `Civilizational Stakes` (barons-Mariani), `Liberté opérationnelle` (barons-Mariani), `Cogentia` (barons-Mariani), `Presencology` (barons-Mariani), `Presence` (barons-Mariani), `Projection of The Possible` (barons-Mariani), `Cognitive Waves` (barons-Mariani), `Mimetic Desynchronization` (barons-Mariani), `Invidia` (barons-Mariani), `Transition Markets` (barons-Mariani), `The Uchronian Museum` (barons-Mariani), `Possibilism` (barons-Mariani), `Territoires Possibilistes` (barons-Mariani), `The Second Method` (barons-Mariani), `Discret Holography` (barons-Mariani), `Surface de Chance` (barons-Mariani), `COP (Continuous Operation Protocol)` (inseme), `Briques` (inseme), `Kudocracy` (inseme), `Agora` (inseme), `Ophélia` (inseme), `COP (Cognitive Orchestration Protocol)` (inseme), `Brique Spec / Multi-Instance` (inseme), `Modular System` (inseme), `Reactive sets` (Inox), `Actors` (Inox), `Dialects` (Inox).*
 
 *Referenced but undefined: `Democratic AI Safety`, `Cogentia Commons (déclinaison manuelle)`, `Fractanet / COP (déclinaison automatisée)`, `Stabilisateurs (anti-Ubik)`, `DHITL (couches 4/5)`, `Effet Ubik (opposé)`, `Machine à explorer (opposé symétrique)`, `FM-11 (outer optimizer capture)`, `Concentration de compute (85% frontier)`, `Invidia (densité sociale destructrice)`, `DHITL (Compute Exergy comme unité traçable)`, `Map vs territory`, `Operational memory`, `Traceable agency`, `Non-deterministic Cognitive Step`, `Causal Trace Replay`, `COP/HITL Profile`, `Rule 0 (seconde méthode)`, `DHITL Layer 5`, `Engagement levels (E3/E4)`, `Envelope (kind-agnostic metadata layer)`, `Payload (kind-specific content layer)`, `Continuation payload`, `Objection payload`, `Hypothesis payload`, `Decision payload`, `Failure payload`, `Routing payload`, `Source Document`, `DHITL`, `Machine à explorer (contrepartie exploratoire)`, `Machine à Rendre Capable (symétrique constructif)`, `Machine à empêcher (symétrique critique)`, `Machine à explorer (complément exploratoire)`, `Écart capacitaire`, `Situation de handicap comme écart capacitaire situé`, `Capabilities approach / facteurs de conversion`, `Écart d’effectivité`, `Booster Principle`, `Démocratie capable`, `Potentique territoriale`, `Méthode des terrains féconds`, `corrigibilité`, `non-abandon capacitaire`, `assistance non directive`, `contrôle-capacité`, `facteurs de conversion`, `écart d’égalité effective`, `asymétrie capacitaire`, `Potentique`, `liberté de non-usage`, `bifurcation`, `réversibilité`, `sortie`, `Agent Mandaté`, `non-auto-élévation`, `Effectivité`, `Rational Odyssey`, `Rational Exploration of The Possible`, `Potentiality Map`, `Explicit Supermap`, `Rich Stigmergy`, `Flotilla Architecture`, `Cartographer`, `Possibilism (academic framework)`, `COP (stigmergic orchestration)`, `DHITL (democratic human-in-the-loop)`, `Digital twins as cognitive liberation`, `Attractor-based exploration`, `Stateless agents for scalable exploration`, `Joy as method (against grim optimization)`, `Musée Mariani des Possibles (muséological application)`, `Applied Possibilism in agile style`, `Continuations as resumable exploration`, `Capabilities approach (Sen, Nussbaum)`, `Spécificité de phase`, `Flexibilité d'usage (redistributive vs. predatory)`, `Auto-institution démocratique (Castoriadis)`, `Communs (Ostrom)`, `Mauss — gift / counter-gift`, `Democratic AI Safety (thesis kernel)`, `DHITL — Democratic Humans in the Loop`, `Cogentia Commons (auditable knowledge)`, `Traçabilité civique anti-mafieuse`, `Muséologie capacitaire`, `Indice de friction administrative`, `Indice de capacité retrouvée`, `Grille de remise en service`, `Deterministic Replay (protocol layer only)`, `Energy Packet Network (FractaVolta)`, `Cognitive Packet envelope/payload (Cogentia)`, `Auxilia (Inseme brique — human-scale Fractanet exchange)`.*
 <!-- END_AUTO: concept_graph -->
@@ -837,6 +846,9 @@ graph LR
 | [Stabilité extractive — La Corse comme refuge de réalité dans un monde disloqué (FR)](corsica_stability_extraction.md) *(source document v0.1)* | this repo | 2026-05-24 |
 | [Bleu de Chine, denim et indigo — Note préliminaire (FR)](patrimoine/bleu_chine_denim_nimes_corse_v0.1.md) *(preliminary research note v0.1 — premier état du dossier patrimoine ; précurseur de l'article académique)* | this repo | 2026-05-30 |
 | [Bleu de Chine, denim et indigo — Protocole de recherche v0.2 (FR)](patrimoine/bleu_chine_denim_nimes_corse_v0.2.md) *(research protocol working-paper v0.2 — evidence matrix pour l'article académique)* | this repo | 2026-05-30 |
+| [Bleu de Chine en Corse — du vêtement du berger au signe identitaire (FR)](patrimoine/bleu_chine_corse_histoire_identitaire.md) *(Double Lecture, France–Corse–Japon, distinction vestimentaire et état du terrain matériel)* | this repo | 2026-11-13 |
+| [Bleu de Chine — teintures, indigo, commerce et Nîmes (FR)](patrimoine/bleu_chine_teintures_nimes.md) *(enquête critique, normes et plateau documentaire)* | this repo | 2026-11-13 |
+| [Bleus de Chine — inventaire personnel et recettes libres 3Code/QR (FR)](../musee-mariani/methodes/bleu_chine_marquages_libres.md) *(protocole expérimental, trois pièces déclarées et prototype zéro)* | this repo | 2026-11-13 |
 | [Verticalisation de la Chrétienté — Du Dieu-à-côté au Dieu-au-dessus (FR)](christianity_verticalization.md) *(working paper v0.4 — esquisse historique, politique et symbolique)* | this repo | 2026-05-25 |
 | [Dieu au-dessus, Dieu à côté : pourquoi l'âne compte politiquement (FR)](christianity_verticalization_blogpost.md) *(blog derived form v0.1 — dérivé de la Verticalisation de la Chrétienté)* | this repo | 2026-05-25 |
 | [Justice divine, mandat implicite et anti-capture (FR)](justice_divine_mandat_implicite.md) *(release candidate v0.4 — du bras armé sacralisé au mandataire traçable)* | this repo | 2026-06-27 |
@@ -886,6 +898,8 @@ graph LR
 - Generalized Tocqueville Law — formal treatment beyond the aphorism
 - Invidia × Ostrom: commons governance as antidote to mimetic capture
 - [Barons Mariani](../README.md)
+- [Capable — Annexes A1 à A4 du premier numéro candidat](../projects/capable/annexes/2026-10-28-dossiers-a1-a4.md)
+- [Capable — projection éditoriale candidate du premier numéro](../projects/capable/editions/2026-10-28-projection-candidate-n1.md)
 - [Continuation — Constitution minimale des communs : expérimentations et règlements dérivés](../.cogentia/issues/jeanhuguesrobert-barons-mariani/issue-00016.md)
 - [Discours de la seconde méthode](second_method.md)
 - [Research Index — Cogentia](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/index.md)

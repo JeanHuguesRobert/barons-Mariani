@@ -635,6 +635,8 @@ Le document devra être complété par une revue des archives Yahoo Mail, du tab
 ### Backlinks
 
 *These documents link to this file:*
+- [Des réseaux aux capacités : continuités et ruptures dans un parcours technique et civique](continuite_autonomie_reseaux_representation_coordination.md)
+- [Parcours de Jean Hugues Noël Robert — index biographique et documentaire](biographie_index.md)
 - [Personnes — index généalogique du Musée Mariani](../musee-mariani/personnes/README.md)
 - [Research Index — barons-Mariani](index.md)
 <!-- END_AUTO: backlinks -->

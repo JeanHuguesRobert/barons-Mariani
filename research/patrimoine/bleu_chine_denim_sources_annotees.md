@@ -351,6 +351,8 @@ La prochaine version de ce fichier doit intégrer :
 
 *These documents link to this file:*
 - [Barons Mariani](../../README.md)
+- [Bleu de Chine — Indigo, teintures, délavage, normes chinoises et pistes nîmoises](bleu_chine_teintures_nimes.md)
+- [Le Bleu de Chine en Corse — Du vêtement du berger au signe identitaire](bleu_chine_corse_histoire_identitaire.md)
 - [Research Index — barons-Mariani](../index.md)
 - [Jean Hugues Noël Robert, baron Mariani](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/README.md)
 <!-- END_AUTO: backlinks -->

@@ -416,8 +416,11 @@ YouTube (2023). *YouTube Community Guidelines Enforcement: Q4 2022 Report*. San 
 
 *These documents link to this file:*
 - [Barons Mariani](../README.md)
+- [Ouverture — De quoi voulons-nous être capables ?](../projects/capable/manuscript/00-ouverture.md)
+- [Présidentielle 2027 — seconde campagne](../projects/capable/manuscript/08-presidentielle-2027.md)
 - [Research Index — barons-Mariani](index.md)
 - [tocqueville law - moved](../tocqueville_law.md)
+- [Une loi ne vaut que par ses effets](../projects/capable/manuscript/03-effectivite.md)
 - [The Sovereign Digital Twin: Cogentia, Cogentigram, Cogentiscope](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/cogentia-digital-twin.md)
 - [Trail: From Autonomia to DHITL](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/trails/from_autonomia_to_dhitl.md)
 <!-- END_AUTO: backlinks -->

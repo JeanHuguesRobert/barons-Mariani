@@ -396,7 +396,9 @@ Ce document est publié sous licence **CC-BY-SA 4.0** :
 *These documents link to this file:*
 - [Concept Index — barons-Mariani](concepts.md)
 - [Gaffori–Mariani–Capucins de Corte — enquête critique](../musee-mariani/sources/meurgey-1933/apparatus/gaffori-mariani-capucins-enquete-2026-10.md)
+- [Jean-Pierre Gaffori — descendance historique et branches Orenga de Gaffory : enquête généalogique critique](../projects/1755/sources/gaffori-descendance-enquete-2026-11-18.md)
 - [Personnes — index généalogique du Musée Mariani](../musee-mariani/personnes/README.md)
+- [Principauté de Minesteggio — gouvernance constitutionnelle et subsidiarité](principaute_minesteggio_gouvernance.md)
 - [projet minesteggio - moved](../projet_minesteggio.md)
 - [Research Index — barons-Mariani](index.md)
 <!-- END_AUTO: backlinks -->

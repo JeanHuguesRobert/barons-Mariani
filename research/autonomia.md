@@ -46,7 +46,6 @@ L'auteur se réclame de la République et de sa devise, sans considérer l'organ
 Cette hypothèse institutionnelle articule démocratie directe, contrôle des délégations, traçabilité, recours accessibles, correction pacifique des institutions, autonomie individuelle et collective, sécurité proportionnée, égalité d'accès aux droits, fraternité et non-abandon. **La souveraineté populaire ne doit pas supprimer les garanties des personnes et des minorités contre les abus majoritaires.** Les citoyens doivent pouvoir agir ou ne pas agir, comprendre les choix, révoquer des mandats et remettre en question les règles. La révision par les générations futures fait partie des garanties recherchées.
 
 La prétention à mieux garantir les droits que l'organisation actuelle est **une proposition à éprouver**, et non une supériorité démontrée. Les critères incluent les effets concrets, les dépendances arbitraires, les coûts et délais, la résistance aux abus, les possibilités de contestation et de réparation. Cette note ne modifie ni le libellé ni le statut de l'amendement Baron Mariani relatif à l'effectivité de la devise.
-
 <!-- BEGIN_AUTO: trails -->
 > 🧭 **Trail: From Autonomia to DHITL**
 > ➡️ Next: [The Generalized Tocqueville Law: Progress, Rising Expectations, and the Structural Production of Dissatisfaction](tocqueville_law.md)
@@ -1004,7 +1003,9 @@ Le Révélateur observe les empêchements et les erreurs de cadrage ; les Machin
 - [Note juridique — autonomie de capacité et subsidiarité ascendante](../projects/capable/derived/2026-10-21-note-juridique-subsidiarite-ascendante.md)
 - [Observatoire public du processus d’autonomie de la Corse](autonomia/observatoire_processus_autonomie_corse.md)
 - [Paoli et la France révolutionnaire : souveraineté proclamée et effectivité (1755–1807)](autonomia/paoli_france_revolutionnaire_effectivite.md)
+- [Pluralisation cognitive sous mandat](pluralisation_cognitive_sous_mandat.md)
 - [Potentique territoriale](autonomia/potentique_territoriale.md)
+- [Principauté de Minesteggio — gouvernance constitutionnelle et subsidiarité](principaute_minesteggio_gouvernance.md)
 - [Projet #1755](autonomia/projet_1755.md)
 - [Projet #1755 — Audit historiographique international : visibilité, omissions et corrections](autonomia/audit_historiographique_international_1755.md)
 - [Projet #1755 — Tableau de bord public du test de capacité](autonomia/1755.md)
@@ -1025,10 +1026,14 @@ Le Révélateur observe les empêchements et les erreurs de cadrage ; les Machin
 - [Ubuesque, kafkaïen et Machine à Empêcher](autonomia/grille_ubuesque_kafkaien_machine_a_empecher.md)
 - [Verticalisation de la Chrétienté](christianity_verticalization.md)
 - [La constitution minimale des communs](https://github.com/JeanHuguesRobert/cogentia/blob/main/docs/constitution_minimale_des_communs.md)
+- [Mandate — Reasonable Agency, Judgment, and Accountable Delegation](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/mandate_reasonable_agency.md)
 - [Trail: From Autonomia to DHITL](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/trails/from_autonomia_to_dhitl.md)
 - [FractaVolta](https://github.com/JeanHuguesRobert/FractaVolta/blob/main/README.md)
 - [Le Réseau Inconscient](https://github.com/JeanHuguesRobert/FractaVolta/blob/main/research/LE_RESEAU_INCONSCIENT.md)
 - [The Unconscious Grid](https://github.com/JeanHuguesRobert/FractaVolta/blob/main/research/UNCONSCIOUS_GRID.md)
+- Jean Hugues Noël Robert, baron Mariani — Dossier de presse
+- Jean Hugues Noël Robert, baron Mariani — Dossier de presse
+- Jean Hugues Noël Robert, baron Mariani — Dossier de presse
 - [Agent Brief — Representing Jean Hugues Noël Robert](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/research/agent_brief.md)
 - [Corpus Start Here — Carte globale du Corpus](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/research/corpus-map.md)
 - [Jean Hugues Noël Robert, baron Mariani](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/README.md)

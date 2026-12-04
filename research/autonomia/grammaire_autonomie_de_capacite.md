@@ -768,13 +768,16 @@ Le passage du statut territorial particulier au droit commun recherche une **sub
 L'universalité visée porte sur les garanties d'accès, non sur des règles locales identiques. Les particularités comprennent les contraintes et les capacités positives des territoires. La boucle du Stabilisateur comprend demande, contradiction, motivation, observation publique des adaptations et refus, réexamen des obstacles et possibilité de correction. Elle ne crée pas, par elle-même, de pouvoir judiciaire d'imposer une nouvelle loi. Ressources, justiciabilité et statut de la Nouvelle-Calédonie restent des limites explicites.
 
 **Articulation :** la devise fixe les finalités ; la Constitution garantit les règles ; la grammaire produit des alternatives concrètes ; les autorités légitimes décident ; le Stabilisateur permet de vérifier et corriger. Le métaprogramme ne transforme pas toute aspiration latente en volonté populaire présumée.
-
 <!-- BEGIN_AUTO: backlinks -->
 ### Backlinks
 
 *These documents link to this file:*
 - [Atlas du paysage politique et discursif corse — Une Corse capable](atlas_paysage_politique_corse.md)
 - [Autonomia](../autonomia.md)
+- [Capable — Annexes et dossier de preuves du numéro en préparation](../../projects/capable/annexes/README.md)
+- [Capable — Carte doctrinale](../../projects/capable/doctrine.md)
+- [Capable — Métaprogramme politique génératif](../../projects/capable/doctrine/metaprogramme-politique-generatif.md)
+- [Capable — projection éditoriale candidate du premier numéro](../../projects/capable/editions/2026-10-28-projection-candidate-n1.md)
 - [Corsica2038 — De la prospective subie à l’autonomie de capacité](corsica2038_contre_rapport_pruspettiva2050.md)
 - [Genèse probatoire de l’amendement d’effectivité — article 72-5](genese_probatoire_amendement_effectivite_2026.md)
 - [Grammaire générative de l’Autonomie de Capacité](grammaire_autonomie_de_capacite.md)

@@ -494,8 +494,14 @@ Le présent document sur le GR20 ne dépend juridiquement pas de cet amendement 
 ### Backlinks
 
 *These documents link to this file:*
+- [Capable — Annexes A5 à A8 du premier numéro candidat](../projects/capable/annexes/2026-10-28-dossiers-a5-a8.md)
+- [Capable — inventaire raisonné des Notes de Campagne antérieures](../projects/capable/editorial/inventaire-notes-campagne-2026-10-28.md)
+- [Capable — projection éditoriale candidate du premier numéro](../projects/capable/editions/2026-10-28-projection-candidate-n1.md)
+- [Changer d’échelle sans changer de grammaire](../projects/capable/manuscript/06-fractalite-et-echelles.md)
 - [Concept Index — barons-Mariani](concepts.md)
+- [Des Notes de Campagne au Livre : six terrains pour éprouver Capable](../projects/capable/magazine/2026-10-28-retrospective-notes-de-campagne.md)
 - [Research Index — barons-Mariani](index.md)
 - [Trail — Une Corse capable](trails/une_corse_capable.md)
+- [Trois Machines, une boucle de correction](../projects/capable/manuscript/05-machines-et-correction.md)
 - [Trail: From Autonomia to DHITL](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/trails/from_autonomia_to_dhitl.md)
 <!-- END_AUTO: backlinks -->

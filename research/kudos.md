@@ -1229,16 +1229,23 @@ Kudos ne contourne pas la question monétaire.
 
 *These documents link to this file:*
 - [Barons Mariani](../README.md)
+- [Capable — Recherches nouvelles, provenance, objections et décisions de publication (13 novembre 2026)](../projects/capable/annexes/2026-11-13-recherches-decisions-et-objections.md)
+- [Communs ouverts, moyens partagés et coût marginal](../projects/capable/manuscript/09-communs-et-moyens.md)
 - [Concept Index — barons-Mariani](concepts.md)
 - [Rendre capable — noyau doctrinal provisoire](noyau_doctrinal_rendre_capable.md)
 - [Research Index — barons-Mariani](index.md)
 - [Suicide Corse — Architecture éditoriale](../projects/suicide-corse/editorial-architecture.md)
+- [What is Potentics?](potentics.md)
+- [Fractalisation — Une méthode de composition scalable des capacités d'agir](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/fractalisation_method_hypothesis_2026-11-02.md)
 - [Informational Gravity — Contextual Attraction for Cognitive-Packet Routing](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/informational_gravity.md)
 - [FractaVolta](https://github.com/JeanHuguesRobert/FractaVolta/blob/main/README.md)
 - [Le Réseau Inconscient](https://github.com/JeanHuguesRobert/FractaVolta/blob/main/research/LE_RESEAU_INCONSCIENT.md)
 - [The Unconscious Grid](https://github.com/JeanHuguesRobert/FractaVolta/blob/main/research/UNCONSCIOUS_GRID.md)
 - [État du corpus](https://github.com/acorsica/gouvernance/blob/main/etat-du-corpus.md)
 - COP/Accounting — Resource, Budget, Mandate, and Ledger Semantics
+- Jean Hugues Noël Robert, baron Mariani — Dossier de presse
+- Jean Hugues Noël Robert, baron Mariani — Dossier de presse
+- Jean Hugues Noël Robert, baron Mariani — Dossier de presse
 - [Initiatives liées à l’Institut Mariani](https://github.com/acorsica/institut-mariani/blob/main/initiatives.md)
 - [Jean Hugues Noël Robert, baron Mariani](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/README.md)
 - [Kudos - l'argent du troc au don](https://github.com/acorsica/Kudos/blob/main/README.md)

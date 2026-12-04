@@ -1021,7 +1021,6 @@ It is constitutional.
 ## Institutional research application (2026-11-27)
 
 The [New Social Contract](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/doctrine/nouveau-contrat-social.md) applies Democratic AI Safety to a possible universal cognitive infrastructure. The research question is whether independently verifiable accountability, privacy, proportionate restrictions, affordable exit and reciprocal cognitive asylum remain effective under institutional failure. This is an application hypothesis, not proof of existing guarantees.
-
 <!-- BEGIN_AUTO: backlinks -->
 ### Backlinks
 
@@ -1029,6 +1028,7 @@ The [New Social Contract](https://github.com/JeanHuguesRobert/barons-Mariani/blo
 - [Alien, l’IA et les intelligences xénoformes](alien_blogpost.md)
 - [Barons Mariani](../README.md)
 - [Concept Index — barons-Mariani](concepts.md)
+- [Le Nouveau Contrat Social — autonomie cognitive, Nature et patrimoine commun](../projects/capable/doctrine/nouveau-contrat-social.md)
 - [Mauvaise calibration métacognitive face aux intelligences xénoformes](alien_academic.md)
 - [Research Index — barons-Mariani](index.md)
 - [Stigmergie sans limite haute](stigmergie_sans_limite_haute.md)

@@ -1197,6 +1197,7 @@ Robert, J. H. N. (2026). *Cogentia Commons — Method Packets, Continuations, an
 - [Alien, l’IA et les intelligences xénoformes](alien_blogpost.md)
 - [Barons Mariani](../README.md)
 - [Capable — Carte doctrinale](../projects/capable/doctrine.md)
+- [Clarifications doctrinales — Possibilisme, souveraineté et Capable](../projects/capable/doctrine/clarifications-possibilisme-souverainete.md)
 - [Concept Index — barons-Mariani](concepts.md)
 - [De l’ordre juste à la Traçabilité des actes](genealogie_ordre_transparence_traceabilite.md)
 - [Démocratie capable](democratie_capable.md)
@@ -1214,5 +1215,8 @@ Robert, J. H. N. (2026). *Cogentia Commons — Method Packets, Continuations, an
 - [Verticalisation de la Chrétienté](christianity_verticalization.md)
 - [Pipeline](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/pipeline.md)
 - COP/Accounting — Resource, Budget, Mandate, and Ledger Semantics
+- Jean Hugues Noël Robert, baron Mariani — Dossier de presse
+- Jean Hugues Noël Robert, baron Mariani — Dossier de presse
+- Jean Hugues Noël Robert, baron Mariani — Dossier de presse
 - [Jean Hugues Noël Robert, baron Mariani](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/README.md)
 <!-- END_AUTO: backlinks -->

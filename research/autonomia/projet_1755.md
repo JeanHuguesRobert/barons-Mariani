@@ -1695,6 +1695,7 @@ L’amendement est volontairement publiable et appropriable : son but n’est pa
 *These documents link to this file:*
 - [Autonomia](../autonomia.md)
 - [Barons Mariani](../../README.md)
+- [Capable — Métaprogramme politique génératif](../../projects/capable/doctrine/metaprogramme-politique-generatif.md)
 - [Chapitre 3 — 1755 : les mots et leurs effets](../../projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/chapitres/03-paoli-1755.md)
 - [Concept Index — barons-Mariani](../concepts.md)
 - [Corsica2038 — De la prospective subie à l’autonomie de capacité](corsica2038_contre_rapport_pruspettiva2050.md)

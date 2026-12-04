@@ -693,4 +693,7 @@ yes — public doctrine, legal framing, political implications and downstream pr
 - [La personne numérique mandatée](personne_numerique_mandatee.md)
 - [Process note — DAO, imputabilité et DHITL](dao_imputabilite_dhitl_process.md)
 - [Research Index — barons-Mariani](index.md)
+- [Fractalisation — Une méthode de composition scalable des capacités d'agir](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/fractalisation_method_hypothesis_2026-11-02.md)
+- [La constitution minimale des communs](https://github.com/JeanHuguesRobert/cogentia/blob/main/docs/constitution_minimale_des_communs.md)
+- [Mandate — Reasonable Agency, Judgment, and Accountable Delegation](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/mandate_reasonable_agency.md)
 <!-- END_AUTO: backlinks -->

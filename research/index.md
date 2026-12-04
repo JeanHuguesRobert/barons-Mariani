@@ -248,6 +248,8 @@ This repository hosts [`research/second_method.md`](second_method.md) — the **
 
 *These documents link to this file:*
 - [Barons Mariani](../README.md)
+- [Capable — Annexes A1 à A4 du premier numéro candidat](../projects/capable/annexes/2026-10-28-dossiers-a1-a4.md)
+- [Capable — projection éditoriale candidate du premier numéro](../projects/capable/editions/2026-10-28-projection-candidate-n1.md)
 - [Continuation — Constitution minimale des communs : expérimentations et règlements dérivés](../.cogentia/issues/jeanhuguesrobert-barons-mariani/issue-00016.md)
 - [Discours de la seconde méthode](second_method.md)
 - [Research Index — Cogentia](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/index.md)

@@ -409,7 +409,9 @@ The goal is not to maximize anything — it is to explore what's possible, with 
 
 *These documents link to this file:*
 - [Barons Mariani](../README.md)
+- [Clarifications doctrinales — Possibilisme, souveraineté et Capable](../projects/capable/doctrine/clarifications-possibilisme-souverainete.md)
 - [Concept Index — barons-Mariani](concepts.md)
+- [Joie, jeu et accroissement de capacité](joie_jeu_capacite.md)
 - [Lettre à mon ami d’outre-tombe, René Descartes — De la joie d’explorer le Possible](lettre_descartes_joie_explorer_possible.md)
 - [Research Index — barons-Mariani](index.md)
 - COP Core — Cognitive Orchestration Protocol

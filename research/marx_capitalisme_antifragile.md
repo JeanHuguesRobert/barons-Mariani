@@ -622,6 +622,7 @@ Human validation needed: completed for this iteration; required again before sou
 ### Backlinks
 
 *These documents link to this file:*
+- [Clarifications doctrinales — Possibilisme, souveraineté et Capable](../projects/capable/doctrine/clarifications-possibilisme-souverainete.md)
 - [Rendre capable — noyau doctrinal provisoire](noyau_doctrinal_rendre_capable.md)
 - [Research Index — barons-Mariani](index.md)
 <!-- END_AUTO: backlinks -->

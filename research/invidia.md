@@ -187,6 +187,7 @@ La question qui s'ouvre — et qui excède cet article — est celle des conditi
 
 *These documents link to this file:*
 - [Barons Mariani](../README.md)
+- [Capable — Carte doctrinale](../projects/capable/doctrine.md)
 - [Concept Index — barons-Mariani](concepts.md)
 - [invidia - moved](../invidia.md)
 - [Research Index — barons-Mariani](index.md)

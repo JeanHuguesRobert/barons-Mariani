@@ -431,8 +431,10 @@ En complément du présent protocole, consulter l'[enquête sur les teintures, l
 ### Backlinks
 
 *These documents link to this file:*
+- [Bleu de Chine — Indigo, teintures, délavage, normes chinoises et pistes nîmoises](bleu_chine_teintures_nimes.md)
 - [Casa Mariani — Une Maison, un Musée, des Possibles](../../musee-mariani/presentation-publique-casa-mariani.md)
 - [Gabarit de fiche de possible](../../musee-mariani/methodes/template_fiche_possible.md)
+- [Le Bleu de Chine en Corse — Du vêtement du berger au signe identitaire](bleu_chine_corse_histoire_identitaire.md)
 - [Research Index — barons-Mariani](../index.md)
 - [Jean Hugues Noël Robert, baron Mariani](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/README.md)
 <!-- END_AUTO: backlinks -->

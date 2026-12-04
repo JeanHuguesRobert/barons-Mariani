@@ -616,6 +616,9 @@ René, merci. On continue.
 - [Research Index — barons-Mariani](index.md)
 - [Rossignol — l’âne qui interroge le Réel](rossignol.fr.md)
 - [Rossignol — the donkey who questions Reality](rossignol.md)
+- [The Booster Principle](booster_principle.md)
+- [Une loi ne vaut que par ses effets](../projects/capable/manuscript/03-effectivite.md)
+- [What is Potentics?](potentics.md)
 - [Agent-Resumable CLI](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/agent_resumable_cli.md)
 - [Calculette of the Mind — A Fractal Instrument for Cognitive Economy](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/calculette_of_the_mind.md)
 - [Cogentia](https://github.com/JeanHuguesRobert/cogentia/blob/main/COGENTIA.md)
@@ -646,5 +649,4 @@ René, merci. On continue.
 - [MareNostrum](https://github.com/JeanHuguesRobert/marenostrum/blob/main/README.md)
 - [Pacte anti-capture solaire et inférentielle](https://github.com/JeanHuguesRobert/marenostrum/blob/main/research/pacte_anti_capture_solaire_inferentielle.md)
 - [Research Index — MareNostrum](https://github.com/JeanHuguesRobert/marenostrum/blob/main/research/index.md)
-- [On n’est jamais si bien servi que par soi-même ; demain, cela fera beaucoup de monde](https://github.com/JeanHuguesRobert/ubikia/blob/main/artifacts/audible/on-nest-jamais-si-bien-servi/source.md)
 <!-- END_AUTO: backlinks -->

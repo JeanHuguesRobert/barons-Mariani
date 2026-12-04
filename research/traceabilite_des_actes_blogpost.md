@@ -231,4 +231,5 @@ Formule courte :
 
 *These documents link to this file:*
 - [Research Index — barons-Mariani](index.md)
+- [Trajectoire financière de Jean Hugues Robert — attrition, dépossession et reconstruction capacitaire](biographie/attrition_financiere_depossession_reconstruction_capacitaire_2026-11-07.md)
 <!-- END_AUTO: backlinks -->
