@@ -29,6 +29,8 @@ review:
 
 # Bouteille à la mer
 
+**Convergence avec les Tracts vivants — décision du 5 décembre 2026.** La mission joue le rôle du parchemin, et le support matériel celui de la bouteille. Le concept s'étend au tract papier, au Bleu de Chine et à tout objet portant au moins un 3Code. Un QR reste facultatif. C'est la mission associée qui rend le tract vivant, et non le seul marquage ni la seule singularisation. Voir la [généralisation dans la doctrine du Livre vivant](../../research/livre_vivant.md).
+
 ## Protocole de collecte contributive distribuée
 
 ## 1. Objet

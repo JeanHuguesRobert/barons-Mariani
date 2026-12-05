@@ -46,6 +46,8 @@ Il n'existe donc **aucune technique canonique et exclusive d'attachement** des r
 
 La Marche du Soleil est ici un **cas d'usage déclaré**, non la preuve d'une diffusion déjà réalisée. Un vêtement marqué ne constitue pas, par sa seule existence, une adhésion politique, un soutien électoral, une présentation d'élu ou un engagement à contribuer. La nature juridique de l'émetteur ou du vendeur et les coûts doivent être attribués à la structure concernée, distinctement du Musée, de l'association et de tout mouvement politique.
 
+**Décision du 5 décembre 2026 — Tract vivant textile.** Un Bleu de Chine muni d'au moins un 3Code peut porter une mission, comme le parchemin d'une [Bouteille à la Mer](bouteille_a_la_mer.md). Le caractère vivant procède de cette mission, non du marquage seul. Réutiliser le registre de John et les interactions des [Tracts vivants](../../research/livre_vivant.md) ; le QR, le cartouche papier et la photocopie ne sont pas des exigences du vêtement. Dans le régime initial John seul attribue les nouveaux codes, avec le crédit générique de 20 réservations non enregistrées et exceptions manuelles ; la liberté de marquage n'implique pas la génération autonome des codes.
+
 ## Ce qu'il faut distinguer
 
 - **Identité stable de l'exemplaire** : identifiant technique unique dans le dossier d'émission ; il ne se réduit pas au marquage.

@@ -611,9 +611,13 @@ Règle de confidentialité :
 
 ## 8.3. Tracts vivants et quatrième de couverture — décision du 4 décembre 2026
 
-Tout Tract vivant appartient à un Livre vivant ; la Marche du Soleil est une campagne de Capable, non une catégorie parallèle. Le Tract vivant est une projection éditoriale et une incarnation de la collecte, non une sixième face.
+Dans le contexte éditorial, tout Tract vivant de Livre vivant appartient à son Livre vivant ; la Marche du Soleil est une campagne de Capable, non une catégorie parallèle. Ce tract est une projection éditoriale et une incarnation de la collecte, non une sixième face. La généralisation du 5 décembre ci-dessous étend le concept au-delà du papier et des Livres vivants.
 
 La première de couverture présente l'édition ; la quatrième invite à contribuer à la suivante. Le Tract vivant générique est généré automatiquement à partir de la une du magazine et de cet appel. La quatrième de couverture du Livre ou du Magazine peut être ce tract : proposer aussi sa version détachée, imprimable seule (quatrième de couverture). Le produit recto verso est exclu du périmètre (décision du 5 décembre 2026). Les tracts thématiques et leurs forks restent rattachés au Livre vivant. Les anciennes éditions restent figées, tandis que leur destination de contribution évolue vers la prochaine édition en préparation.
+
+### Généralisation : le support matériel porteur de mission — 5 décembre 2026
+
+Le caractère vivant du tract est sa **mission associée**, comme le parchemin dans une [Bouteille à la Mer](../musee-mariani/methodes/bouteille_a_la_mer.md). Le tract n'est pas nécessairement du papier ni une projection de Livre vivant : tout objet sur lequel on peut inscrire au moins un 3Code, notamment un [Bleu de Chine](../musee-mariani/methodes/bleu_chine_marquages_libres.md), peut devenir un support de mission. Le QR est facultatif. Distinguer objet matériel, référence publique, identité de l'enregistrement, mission et événements de sa réalisation ou de sa transmission. Un objet simplement identifié n'est pas pour autant un Tract vivant : c'est la mission qui lui confère ce caractère. Réutiliser le même registre 3Code et les modalités d'interaction de John ; les cartouches et la reproduction par photocopie sont des spécialisations papier, non des obligations génériques. La mission peut inviter à contribuer, agir, transmettre ou reproduire selon la nature du support ; la duplication matérielle n'est pas une condition nécessaire.
 
 ### Contrat technique
 
