@@ -43,6 +43,8 @@ scientifique → produire de nouvelles traces qualifiables
 capacitaire  → permettre au public de contribuer effectivement au Musée
 ```
 
+**Vivification (5 décembre 2026).** Un objet déjà fabriqué peut entrer dans le protocole par simple inscription d'un 3Code ou apposition d'un cartouche, avec attribution d'une mission initiale. Enregistrer `vivified` dans sa biographie, indépendamment de sa fabrication, et préserver sa provenance. La mission est nécessaire pour qualifier le support de Tract vivant, même si le protocole muséal admet par ailleurs des objets identifiés sans mission.
+
 ## 2. Unité expérimentale
 
 Chaque objet engagé dans le protocole reçoit ou possède une identité stable, distincte de son détenteur, de sa mission, de sa localisation, de ses contributions et de leur véracité.
