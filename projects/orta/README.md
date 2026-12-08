@@ -59,6 +59,6 @@ Ce n'est ni un simple livre électronique mis à jour, ni un fil sans mémoire :
 [Atlas en préparation](atlas/README.md) ·
 [Chronologie](chronology/README.md)
 
-Le site projeté pour **orta.acorsica.org** n'est pas déclaré déployé.
+Le [site public **orta.acorsica.org**](https://orta.acorsica.org/) est accessible en HTTPS depuis le 8 décembre 2026. La projection de travail du numéro 1 est publiée ; le numéro reste en préparation. [État du déploiement](deploy/README.md).
 La présence de Rossignol sur certains terrains ou la proximité de l'Orta
 ne créent aucun droit de passage, ni aucune qualification foncière automatique.

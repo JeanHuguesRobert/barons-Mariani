@@ -90,7 +90,7 @@ Journal de bord : [Les Carnets du Baron Mariani](https://jeanhugues.substack.com
 
 ## Livres Vivants — accès public
 
-Les **Livres Vivants** associent un travail documentaire durable, des éditions et un suivi de leurs évolutions. Les liens ci-dessous conduisent aux **pages publiques accessibles** lors du contrôle HTTP du 13 novembre 2026. Leur disponibilité ne constitue pas, à elle seule, la preuve qu'une nouvelle édition a été gelée ou que toutes les fonctions sont opérationnelles.
+Les **Livres Vivants** associent un travail documentaire durable, des éditions et un suivi de leurs évolutions. Les liens ci-dessous conduisent aux **pages publiques accessibles** lors des contrôles HTTP datés (13 novembre 2026 ; L’Orta vérifié le 8 décembre 2026). Leur disponibilité ne constitue pas, à elle seule, la preuve qu'une nouvelle édition a été gelée ou que toutes les fonctions sont opérationnelles.
 
 | Livre Vivant | Lire en ligne | Sources et suivi dans ce dépôt |
 |---|---|---|
@@ -100,13 +100,14 @@ Les **Livres Vivants** associent un travail documentaire durable, des éditions 
 | Diaspora — Corses du monde | [diaspora.acorsica.org](https://diaspora.acorsica.org/) | [Projet Diaspora](projects/diaspora/README.md) |
 | Institut Mariani | [institut.acorsica.org](https://institut.acorsica.org/) | [Projet Institut](projects/institut/README.md) |
 | Napoléon | [napoleon.acorsica.org](https://napoleon.acorsica.org/) | [Projet Napoléon](projects/napoleon/README.md) |
+| L'Orta — Sur les bords de l'Orta | [orta.acorsica.org](https://orta.acorsica.org/) | [Projet Orta](projects/orta/README.md) |
 | PrivAI — souveraineté et IA | [privai.acorsica.org](https://privai.acorsica.org/) | [Projet PrivAI](projects/privai/README.md) |
 | Rise & Fall of the Mariani Family | [riseandfall.baronsmariani.org](https://riseandfall.baronsmariani.org/) | [Projet Rise & Fall](projects/rise-and-fall/README.md) |
 | Mariani School of Autonomy | [school.acorsica.org](https://school.acorsica.org/) | [Projet School](projects/school/README.md) |
 | Suicide Corse | [suicidecorse.baronsmariani.org](https://suicidecorse.baronsmariani.org/) | [Projet Suicide Corse](projects/suicide-corse/README.md) |
 | Mariani Village | [village.acorsica.org](https://village.acorsica.org/) | [Projet Village](projects/village/README.md) |
 
-**Nouveau Livre Vivant en préparation — 16 novembre 2026 :** [L'Orta — Sur les bords de l'Orta](projects/orta/README.md), enquête botanique, patrimoniale et foncière de Minesteggio vers le Tavignanu. Adresse cible : **orta.acorsica.org** (non déclarée déployée). Le projet comprend déjà un manuscrit, un Magazine, des Annexes et un Atlas en préparation.
+**Nouveau Livre Vivant en préparation — 16 novembre 2026 :** [L'Orta — Sur les bords de l'Orta](projects/orta/README.md), enquête botanique, patrimoniale et foncière de Minesteggio vers le Tavignanu. Projection de travail [accessible en ligne](https://orta.acorsica.org/) depuis le 8 décembre 2026. Le projet comprend déjà un manuscrit, un Magazine, des Annexes et un Atlas en préparation.
 
 **Propositions ou enquêtes sans site public accessible au contrôle du 13 novembre 2026 :** [Autonomia](research/autonomia.md), [Rossignol](research/rossignol.fr.md), Rialzu, ainsi que [Paese Capace](https://github.com/JeanHuguesRobert/paese-capace). Leurs domaines envisagés ne sont pas annoncés ici comme des services en ligne.
 
