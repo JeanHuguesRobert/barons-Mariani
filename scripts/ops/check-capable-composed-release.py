@@ -40,6 +40,10 @@ def check(repo, revision, build, base):
         assert public["annexes_page_sha256"] == actual["annexes.html"]["sha256"]
         assert "/ressources/index.html" in (site / "index.html").read_text()
         assert "/ressources/pacte-republicain-effectivite.html" in (site / "annexes.html").read_text()
+        for name in ("index.html", "en-preparation.html"):
+            page = (site / name).read_text()
+            assert 'href="/ressources/pacte-republicain-effectivite.html"' in page, name
+            assert 'href="pacte.html"' not in page, name
         for name in ("book.html", "book.pdf", "book.epub"):
             assert original[name] == actual[name]
         assert all(original[n] == actual[n] for n in original if n.startswith("editions/"))

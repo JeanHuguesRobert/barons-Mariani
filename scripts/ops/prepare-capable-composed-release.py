@@ -100,7 +100,8 @@ def prepare(repo, revision, base, build, out, previous=None):
         # Same resource planner and applicator as the eleven published books.
         _, old_resources, expected, changes, route_map = resource.resource_overlay_plan(
             site, BOOK, HOST, selected, resource_files, previous,
-            ("annexes.html", "magazine.html"))
+            ("index.html", "en-preparation.html", "annexes.html", "magazine.html",
+             "assistants.html", "marche/index.html"))
         resource.apply_resource_overlay(site, build, old_resources, expected, changes)
         for name, meta in original.items():
             if name != PUBLIC_RECEIPT and name not in payload and name not in changes and name not in old_resources:
