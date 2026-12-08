@@ -31,6 +31,8 @@ jobs:
           path: corpus
           fetch-depth: 0
           persist-credentials: false
+      - name: Test generic public link audit without network
+        run: python3 corpus/scripts/ops/check-living-book-link-audit.py
       - name: Checkout pinned Living Book Factory
         uses: actions/checkout@v4
         with:
