@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Deterministic bounded live audit; JSON output for CI and agents."""
 import argparse
-import ast
+import importlib.util
 import concurrent.futures as cf
 import json
 from collections import defaultdict
@@ -123,8 +123,10 @@ def audit(item, depth, limit, fetcher=fetch):
 def main():
     parser=argparse.ArgumentParser(); parser.add_argument('--depth',type=int,default=3); parser.add_argument('--max-pages',type=int,default=100); parser.add_argument('--book',action='append'); parser.add_argument('--fail-on-errors',action='store_true',help='Exit nonzero for observed HTTP or missing-anchor failures'); args=parser.parse_args()
     if args.depth < 1 or args.max_pages < 1: parser.error('depth and max-pages must be positive')
-    tree=ast.parse(Path(__file__).with_name('prepare-living-book-ci-releases.py').read_text())
-    sites=next(ast.literal_eval(n.value) for n in tree.body if isinstance(n,ast.Assign) and any(isinstance(t,ast.Name) and t.id=='SITES' for t in n.targets))
+    spec=importlib.util.spec_from_file_location('publication_profiles',Path(__file__).with_name('living-book-publication-profiles.py'))
+    profiles=importlib.util.module_from_spec(spec); spec.loader.exec_module(profiles)
+    sites=profiles.sites(profiles.load_profiles())
+    if args.book and not set(args.book) <= sites.keys(): parser.error('unknown book: '+', '.join(sorted(set(args.book)-sites.keys())))
     with cf.ThreadPoolExecutor(max_workers=5) as pool:
         result=list(pool.map(lambda item:audit(item,args.depth,args.max_pages),[(k,v) for k,v in sites.items() if not args.book or k in args.book]))
     print(json.dumps(result,ensure_ascii=False,indent=2))

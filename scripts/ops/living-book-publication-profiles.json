@@ -1,0 +1,98 @@
+{
+  "schema": "living-book.publication-profiles/v1",
+  "books": {
+    "1755": {
+      "origin_slug": "1755",
+      "canonical_host": "1755.acorsica.org",
+      "working_link_pages": [
+        "annexes.html",
+        "magazine.html",
+        "manuscrit.html"
+      ]
+    },
+    "rise-and-fall": {
+      "origin_slug": "riseandfall",
+      "canonical_host": "riseandfall.baronsmariani.org"
+    },
+    "musee": {
+      "origin_slug": "musee",
+      "canonical_host": "museum.baronsmariani.org",
+      "working_link_pages": [
+        "annexes.html",
+        "magazine.html"
+      ]
+    },
+    "school": {
+      "origin_slug": "school",
+      "canonical_host": "school.acorsica.org"
+    },
+    "commons": {
+      "origin_slug": "commons",
+      "canonical_host": "commons.acorsica.org",
+      "working_link_pages": [
+        "annexes.html",
+        "sources.html",
+        "magazine.html"
+      ]
+    },
+    "institut": {
+      "origin_slug": "institut",
+      "canonical_host": "institut.acorsica.org",
+      "working_link_pages": [
+        "magazine.html"
+      ]
+    },
+    "privai": {
+      "origin_slug": "privai",
+      "canonical_host": "privai.acorsica.org",
+      "working_link_pages": [
+        "annexes.html",
+        "sources.html",
+        "magazine.html"
+      ]
+    },
+    "napoleon": {
+      "origin_slug": "napoleon",
+      "canonical_host": "napoleon.acorsica.org"
+    },
+    "village": {
+      "origin_slug": "village",
+      "canonical_host": "village.acorsica.org",
+      "working_link_pages": [
+        "magazine.html"
+      ]
+    },
+    "diaspora": {
+      "origin_slug": "diaspora",
+      "canonical_host": "diaspora.acorsica.org",
+      "home_page": "web/index.html",
+      "entry_route": "/web/index.html"
+    },
+    "suicide-corse": {
+      "origin_slug": "suicidecorse",
+      "canonical_host": "suicidecorse.baronsmariani.org",
+      "working_link_pages": [
+        "index.html"
+      ],
+      "navigation_container": "header"
+    },
+    "orta": {
+      "origin_slug": "orta",
+      "canonical_host": "orta.acorsica.org",
+      "bootstrap_site": "projects/orta/site"
+    },
+    "capable": {
+      "origin_slug": "capable",
+      "canonical_host": "capable.acorsica.org",
+      "composition_adapter": "prepare-capable-composed-release",
+      "working_link_pages": [
+        "index.html",
+        "en-preparation.html",
+        "annexes.html",
+        "magazine.html",
+        "assistants.html",
+        "marche/index.html"
+      ]
+    }
+  }
+}

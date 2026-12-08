@@ -24,40 +24,18 @@ spec.loader.exec_module(release)
 
 REPO = "JeanHuguesRobert/barons-Mariani"
 WORKFLOW = ".github/workflows/living-books-resources.yml"
-SITES = {"1755": ("1755", "1755.acorsica.org"),
-         "rise-and-fall": ("riseandfall", "riseandfall.baronsmariani.org"),
-         "musee": ("musee", "museum.baronsmariani.org"),
-         "school": ("school", "school.acorsica.org"),
-         "commons": ("commons", "commons.acorsica.org"),
-         "institut": ("institut", "institut.acorsica.org"),
-         "privai": ("privai", "privai.acorsica.org"),
-         "napoleon": ("napoleon", "napoleon.acorsica.org"),
-         "village": ("village", "village.acorsica.org"),
-         "diaspora": ("diaspora", "diaspora.acorsica.org"),
-         "suicide-corse": ("suicidecorse", "suicidecorse.baronsmariani.org"),
-         "orta": ("orta", "orta.acorsica.org"),
-         "capable": ("capable", "capable.acorsica.org")}
-WORKING_LINK_PAGES = {
-    "1755": ("annexes.html", "magazine.html", "manuscrit.html"),
-    "musee": ("annexes.html", "magazine.html"),
-    "commons": ("annexes.html", "sources.html", "magazine.html"),
-    "institut": ("magazine.html",),
-    "privai": ("annexes.html", "sources.html", "magazine.html"),
-    "village": ("magazine.html",),
-    "suicide-corse": ("index.html",),
-}
-
-
-# Local publication profiles. Rendering and resource URLs stay generic.
-LAYOUTS = {
-    "diaspora": {"home_page": "web/index.html", "entry_route": "/web/index.html"},
-    "suicide-corse": {"navigation_container": "header"},
-}
-BOOTSTRAP = {"orta": "projects/orta/site"}
-# Composition adapters supplement the shared resource layer with other
-# versioned working outputs. They prepare under the existing deployment
-# owner, never install or switch a live site.
-COMPOSERS = {"capable": "prepare-capable-composed-release"}
+# Shared, declarative instance profiles; no book registry in executable code.
+profiles_spec = importlib.util.spec_from_file_location("publication_profiles", Path(__file__).with_name(
+    "living-book-publication-profiles.py"))
+profiles_module = importlib.util.module_from_spec(profiles_spec)
+profiles_spec.loader.exec_module(profiles_module)
+PROFILES = profiles_module.load_profiles()
+SITES = profiles_module.sites(PROFILES)
+WORKING_LINK_PAGES = {book: tuple(p.get("working_link_pages", ())) for book, p in PROFILES.items()}
+LAYOUTS = {book: {k: p[k] for k in ("home_page", "entry_route", "navigation_container") if k in p}
+           for book, p in PROFILES.items()}
+BOOTSTRAP = {book: p["bootstrap_site"] for book, p in PROFILES.items() if "bootstrap_site" in p}
+COMPOSERS = {book: p["composition_adapter"] for book, p in PROFILES.items() if "composition_adapter" in p}
 
 
 def composition_adapter(book):
@@ -67,6 +45,8 @@ def composition_adapter(book):
     spec = importlib.util.spec_from_file_location(name, Path(__file__).with_name(name + ".py"))
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
+    if (getattr(module, "BOOK", None), getattr(module, "HOST", None)) != (book, SITES[book][1]):
+        raise ValueError("Composition adapter identity differs from profile: " + book)
     return module
 
 
