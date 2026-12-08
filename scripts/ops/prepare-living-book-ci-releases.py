@@ -54,7 +54,40 @@ LAYOUTS = {
     "suicide-corse": {"navigation_container": "header"},
 }
 BOOTSTRAP = {"orta": "projects/orta/site"}
-EXTERNAL_OWNER = {"capable": "existing canonical working deployer"}
+# Composition adapters supplement the shared resource layer with other
+# versioned working outputs. They prepare under the existing deployment
+# owner, never install or switch a live site.
+COMPOSERS = {"capable": "prepare-capable-composed-release"}
+
+
+def composition_adapter(book):
+    name = COMPOSERS.get(book)
+    if name is None:
+        return None
+    spec = importlib.util.spec_from_file_location(name, Path(__file__).with_name(name + ".py"))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def previous_receipt(base, book, directory, adapter):
+    if not (base / "ressources").exists():
+        return None
+    previous = directory / base.name / "receipt.json"
+    if not previous.is_file() or previous.is_symlink():
+        raise ValueError("Missing previous resource release receipt: " + book)
+    old = json.loads(previous.read_bytes())
+    # Both ordinary and composed releases must match their complete
+    # inventory. The adapter owns only the release naming convention.
+    expected_name = (adapter.release_name(old) if adapter is not None
+                     else book + "-resources-" + old["tree_sha256"])
+    if (old.get("book_id") != book
+            or old.get("release") != base.name
+            or old.get("tree_sha256") != release.digest(release.canonical(old["files"]))
+            or base.name != expected_name
+            or release.inventory(base) != old["files"]):
+        raise ValueError("Previous immutable release differs from receipt: " + book)
+    return previous
 
 
 def committed_site(repo, revision, prefix, destination):
@@ -294,47 +327,31 @@ def verify_transfer(repo, revision, artifact, run):
                                  "ci_run_attempt": run["run_attempt"]}
 
 
-def consume(repo, revision, artifact, out, previous_dir, run, webroot=Path("/srv/www")):
+def consume(repo, revision, artifact, out, previous_dir, run, webroot=Path("/srv/www"), selected_books=None):
     receipt, projections, delivery = verify_transfer(repo, revision, artifact, run)
     books = receipt["books"]
+    if selected_books:
+        selected = set(selected_books)
+        if not selected <= {item["book_id"] for item in books}:
+            raise ValueError("Requested book missing from verified CI build")
+        books = [item for item in books if item["book_id"] in selected]
     plans, results = [], []
     # Verify the whole transfer before assembling any candidate.
     for item in books:
         book = item["book_id"]
         build = artifact / book
-        pr = projections[book]
         slug, host = SITES[book]
-        if book in EXTERNAL_OWNER:
-            results.append({"book_id": book, "canonical_host": host,
-                "outcome": "BUILD_VERIFIED_EXTERNAL_OWNER",
-                "deployment_owner": EXTERNAL_OWNER[book],
-                "resource_input_sha256": pr["input_sha256"],
-                "resource_files": {x["route"][1:]: {"sha256": x["sha256"], "size": x["size"]}
-                                   for x in pr["artifacts"]}})
-            continue
+        adapter = composition_adapter(book)
         current = webroot / slug / "current"
         if not current.exists() and not current.is_symlink() and book in BOOTSTRAP:
-            plans.append((book, host, current, None, build, None))
+            plans.append((book, host, current, None, build, None, adapter))
             continue
         if not current.is_symlink() or current.resolve().parent != (webroot / slug / "releases").resolve():
             raise ValueError("Unexpected current release layout")
         base = current.resolve(strict=True)
-        previous = previous_dir / base.name / "receipt.json"
-        if (base / "ressources").exists():
-            if not previous.is_file() or previous.is_symlink():
-                raise ValueError("Missing previous resource release receipt: " + book)
-            old = json.loads(previous.read_bytes())
-            # On the initial pilot and later immutable releases, the actual
-            # current release must agree with its recorded complete manifest.
-            if (old.get("release") != base.name
-                    or old.get("tree_sha256") != release.digest(release.canonical(old["files"]))
-                    or base.name != book + "-resources-" + old["tree_sha256"]
-                    or release.inventory(base) != old["files"]):
-                raise ValueError("Previous immutable release differs from receipt: " + book)
-        else:
-            previous = None
-        plans.append((book, host, current, base, build, previous))
-    for book, host, current, base, build, previous in plans:
+        previous = previous_receipt(base, book, previous_dir, adapter)
+        plans.append((book, host, current, base, build, previous, adapter))
+    for book, host, current, base, build, previous, adapter in plans:
         if base is None:
             with tempfile.TemporaryDirectory(prefix="living-book-bootstrap-") as tmp:
                 staged = Path(tmp) / "site"
@@ -346,8 +363,11 @@ def consume(repo, revision, artifact, out, previous_dir, run, webroot=Path("/srv
                 raise ValueError("Current appeared during bootstrap: " + book)
             r = {**r, "outcome": "BOOTSTRAP_PREPARED", "publication": "origin_not_provisioned"}
         else:
-            r = release.prepare(repo, revision, book, host, base, build, out, previous,
-                                WORKING_LINK_PAGES.get(book, ()), **LAYOUTS.get(book, {}))
+            if adapter is not None:
+                r = adapter.prepare(repo, revision, base, build, out, previous)
+            else:
+                r = release.prepare(repo, revision, book, host, base, build, out, previous,
+                                    WORKING_LINK_PAGES.get(book, ()), **LAYOUTS.get(book, {}))
             if current.resolve() != base:
                 raise ValueError("Current changed during assembly: " + book)
         results.append(r)
@@ -363,6 +383,8 @@ def main():
     parser.add_argument("--run", type=int, required=True)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--previous-receipts", type=Path, required=True)
+    parser.add_argument("--book", action="append", choices=sorted(SITES),
+                        help="Prepare selected books after verifying the complete CI artifact")
     args = parser.parse_args()
     repo = args.repo.resolve(strict=True)
     revision = release.git(repo, "rev-parse", "origin/main").decode().strip()
@@ -373,7 +395,7 @@ def main():
         raise ValueError("Unexpected run ID")
     with receive_ci_artifact(run) as (artifact, transport):
         result = consume(repo, revision, artifact, args.out,
-                         args.previous_receipts.resolve(strict=True), run)
+                         args.previous_receipts.resolve(strict=True), run, selected_books=args.book)
         result["delivery"]["transport"] = transport
     result["ci_run_id"] = args.run
     result["ci_run_attempt"] = run["run_attempt"]

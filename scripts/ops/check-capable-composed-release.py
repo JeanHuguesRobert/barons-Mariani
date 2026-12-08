@@ -69,12 +69,77 @@ def check(repo, revision, build, base):
         print("CAPABLE_COMPOSED_REALITY_TEST_PASS", r["release"], r["tree_sha256"])
 
 
+def check_common_consumer(repo, revision, artifact, run, base):
+    """Use the same verified CI entry point as every other Living Book."""
+    transfer = m.sibling("prepare-living-book-ci-releases")
+    original = m.resource.inventory(base)
+    with tempfile.TemporaryDirectory(prefix="capable-common-consumer-") as td:
+        root = Path(td)
+        webroot, out, receipts = root / "www", root / "out", root / "receipts"
+        releases = webroot / "capable" / "releases"
+        releases.mkdir(parents=True)
+        out.mkdir()
+        receipts.mkdir()
+        fixture = releases / "legacy"
+        shutil.copytree(base, fixture)
+        current = releases.parent / "current"
+        current.symlink_to(fixture)
+        def consume():
+            return transfer.consume(repo, revision, artifact, out, receipts, run,
+                                    webroot=webroot, selected_books=["capable"])
+        first = consume()
+        assert len(first["books"]) == 1
+        result = first["books"][0]
+        assert result["outcome"] == "RELEASE_PREPARED", result
+        assert result["publication"] == "not_attempted"
+        assert result["deployment_owner"] == "capable canonical working deployer"
+        assert current.resolve() == fixture
+        assert m.resource.inventory(fixture) == original
+        # Simulate the already verified active release in the fixture only.
+        prepared = out / result["release"]
+        installed = releases / result["release"]
+        shutil.copytree(prepared / "site", installed)
+        receipt_dir = receipts / result["release"]
+        receipt_dir.mkdir()
+        shutil.copyfile(prepared / "receipt.json", receipt_dir / "receipt.json")
+        current.unlink()
+        current.symlink_to(installed)
+        second = consume()["books"][0]
+        assert second["outcome"] == "CURRENT_VERIFIED", second
+        assert second["release"] == result["release"]
+        assert m.resource.inventory(base) == original
+        # The common consumer must refuse drift in a previously verified tree.
+        (installed / "robots.txt").write_bytes(b"fixture drift")
+        try:
+            consume()
+        except ValueError as error:
+            assert "Previous immutable release differs" in str(error), error
+        else:
+            raise AssertionError("Common consumer accepted an altered active release")
+        print("CAPABLE_COMMON_CONSUMER_TEST_PASS", result["release"])
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--repo", type=Path, required=True)
-    p.add_argument("--build", type=Path, required=True)
+    source = p.add_mutually_exclusive_group(required=True)
+    source.add_argument("--build", type=Path)
+    source.add_argument("--run", type=int, help="Test the complete canonical CI transfer and common consumer")
     p.add_argument("--base", type=Path, required=True,
                    help="Uncomposed working site fixture (read only)")
     a = p.parse_args()
     revision = m.resource.git(a.repo, "rev-parse", "origin/main").decode().strip()
-    check(a.repo, revision, a.build, a.base)
+    if a.run is not None:
+        import subprocess
+        transfer = m.sibling("prepare-living-book-ci-releases")
+        run = json.loads(subprocess.check_output(
+            ["gh", "api", f"repos/{transfer.REPO}/actions/runs/{a.run}"]))
+        transfer.verify_run(run, a.repo, revision)
+        if run["id"] != a.run:
+            raise ValueError("Unexpected run ID")
+        with transfer.receive_ci_artifact(run) as (artifact, _):
+            transfer.verify_transfer(a.repo, revision, artifact, run)
+            check(a.repo, revision, artifact / "capable", a.base)
+            check_common_consumer(a.repo, revision, artifact, run, a.base)
+    else:
+        check(a.repo, revision, a.build, a.base)

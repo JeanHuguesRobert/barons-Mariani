@@ -23,10 +23,21 @@ def sibling(name):
 
 resource = sibling("prepare-living-book-resource-release")
 owner = sibling("deploy-capable-working")
-transfer = sibling("prepare-living-book-ci-releases")
 BOOK = "capable"
 HOST = "capable.acorsica.org"
 PUBLIC_RECEIPT = "candidate-deploy.json"
+
+
+def release_name(receipt):
+    payload = receipt["payload_tree_sha256"]
+    files = receipt["files"]
+    if PUBLIC_RECEIPT not in files:
+        raise ValueError("Composed release lacks public receipt")
+    payload_files = {name: meta for name, meta in files.items() if name != PUBLIC_RECEIPT}
+    if (not re.fullmatch(r"[a-f0-9]{64}", payload)
+            or payload != resource.digest(resource.canonical(payload_files))):
+        raise ValueError("Invalid composed release payload identity")
+    return "capable-work-" + payload
 
 
 def working_layer(repo, revision):
@@ -158,6 +169,7 @@ def prepare(repo, revision, base, build, out, previous=None):
 
 
 def from_ci(repo, revision, artifact, run, base, out, previous=None):
+    transfer = sibling("prepare-living-book-ci-releases")
     _, _, delivery = transfer.verify_transfer(repo, revision, artifact, run)
     result = prepare(repo, revision, base, artifact / BOOK, out, previous)
     return {**result, "delivery": delivery}
@@ -171,6 +183,7 @@ def main():
     parser.add_argument("--previous-receipt", type=Path)
     args = parser.parse_args()
     import subprocess
+    transfer = sibling("prepare-living-book-ci-releases")
     repo = args.repo.resolve(strict=True)
     revision = resource.git(repo, "rev-parse", "origin/main").decode().strip()
     run = json.loads(subprocess.check_output(["gh", "api", f"repos/{transfer.REPO}/actions/runs/{args.run}"]))
