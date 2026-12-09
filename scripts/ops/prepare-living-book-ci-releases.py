@@ -329,6 +329,25 @@ def verify_transfer(repo, revision, artifact, run):
                                  "ci_run_attempt": run["run_attempt"]}
 
 
+def activation_request(book, host, current, base, out, result, adapter):
+    """Handoff data only; the request confers no authority to activate."""
+    if result["outcome"] != "RELEASE_PREPARED" or base is None:
+        return None
+    if adapter is not None:
+        return {"schema": "living-book.activation-request/v1", "book_id": book,
+                "status": "EXISTING_OWNER_REQUIRED", "grants_authority": False}
+    candidate = out.resolve(strict=True) / result["release"]
+    raw = (candidate / "receipt.json").read_bytes()
+    stored = json.loads(raw)
+    if stored != result or current.resolve(strict=True) != base:
+        raise ValueError("Activation handoff differs from prepared release or current")
+    return {"schema": "living-book.activation-request/v1", "status": "PREPARED_NOT_AUTHORIZED",
+            "book_id": book, "origin_slug": current.parent.name, "canonical_host": host,
+            "expected_current": base.name, "candidate": str(candidate),
+            "receipt_sha256": release.digest(raw), "tree_sha256": result["tree_sha256"],
+            "site_owner_uid": current.parent.stat().st_uid, "grants_authority": False}
+
+
 def consume(repo, revision, artifact, out, previous_dir, run, webroot=Path("/srv/www"), selected_books=None):
     receipt, projections, delivery = verify_transfer(repo, revision, artifact, run)
     books = receipt["books"]
@@ -372,7 +391,8 @@ def consume(repo, revision, artifact, out, previous_dir, run, webroot=Path("/srv
                                     WORKING_LINK_PAGES.get(book, ()), working_date=working_layer.selection_identity(repo, revision, book)[0] if book in WORKING_BOOKS else None, **LAYOUTS.get(book, {}))
             if current.resolve() != base:
                 raise ValueError("Current changed during assembly: " + book)
-        results.append(r)
+        request = activation_request(book, host, current, base, out, r, adapter)
+        results.append({**r, "activation_request": request} if request else r)
     results.sort(key=lambda r: r["book_id"])
     return {"schema": "living-book.resource-cd-preparation/v1",
             "corpus_revision": revision, "factory_revision": receipt["factory_revision"],

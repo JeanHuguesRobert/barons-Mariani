@@ -40,6 +40,7 @@ jobs:
         run: |
           python3 corpus/scripts/ops/check-living-book-publication-profiles.py
           python3 corpus/scripts/ops/check-living-book-working-selection.py
+          python3 corpus/scripts/ops/check-living-book-activation-request.py
           python3 corpus/scripts/ops/check-living-book-link-audit.py
           python3 corpus/scripts/ops/check-living-book-ci-transport.py
           python3 corpus/scripts/ops/check-living-book-ci-freshness.py
