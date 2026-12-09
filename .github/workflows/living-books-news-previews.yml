@@ -34,7 +34,8 @@ on:
       - "projects/capable/site/homepage.css"
       - "projects/capable/site/assistants.html"
       - "projects/capable/site/marche/**"
-      - "scripts/lib/living-book-homepage.css"
+      - "scripts/ops/factory-site.py"
+      - ".github/workflows/living-books-resources.yml"
       - "scripts/ops/render-living-book-homepage.py"
       - "scripts/ops/check-living-book-homepage.py"
       - "projects/capable/site/guide.js"
@@ -260,13 +261,23 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Read canonical Factory pin
+        id: factory-pin
+        run: echo "revision=$(python3 scripts/ops/factory-site.py --print-pin)" >> "$GITHUB_OUTPUT"
+      - name: Checkout the same pinned Factory
+        uses: actions/checkout@v4
+        with:
+          repository: JeanHuguesRobert/cogentia
+          ref: ${{ steps.factory-pin.outputs.revision }}
+          path: .factory
+          persist-credentials: false
       - name: Install canonical manifest parser
         run: python3 -m pip install --disable-pip-version-check PyYAML==6.0.2
       - name: Nonprivileged atomic-release and frozen-book preservation test
         run: |
           set -euo pipefail
           git fetch --no-tags origin main
-          python3 scripts/ops/render-living-book-homepage.py projects/capable/site/homepage.json --check
+          python3 scripts/ops/factory-site.py projects/capable --check
           python3 scripts/ops/check-living-book-homepage.py
           python3 scripts/ops/check-living-book-participation.py
           node scripts/ops/check-living-book-contribution.mjs

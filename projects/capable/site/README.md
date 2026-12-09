@@ -199,3 +199,30 @@ navigateur dans la CI. Le déployeur v1 actuellement installé publie seulement
 son sous-ensemble historique ; le compositeur commun inclut désormais les
 autres pages déclarées. Leur présence dans Git ne signifie pas activation sur
 le site public. Suivi de la migration #158 et Cogentia #285.
+
+## 9 décembre 2026 — consommation de la Factory inter-dépôts
+
+L'implémentation commune des surfaces se trouve maintenant dans Cogentia,
+`scripts/lib/living-book-factory/site/`. Barons-Mariani conserve les
+configurations éditoriales et projections statiques, mais plus de copie
+du moteur ni de sa feuille CSS source.
+
+Depuis la racine du dépôt, avec un checkout de Cogentia disposant de la
+révision épinglée, exécuter :
+
+```sh
+python3 scripts/ops/factory-site.py projects/capable --check
+```
+
+Omettre `--check` pour régénérer. Si le checkout frère n'est pas résolu,
+indiquer son chemin avec `LIVING_BOOK_FACTORY_REPO`. Python 3 et PyYAML
+sont nécessaires. L'adaptateur lit les blobs Git immuables de la révision
+déjà épinglée dans le workflow des ressources, jamais le contenu modifié
+du checkout. Le workflow des éditions utilise cette même révision. Les
+anciens points d'entrée Python ne sont plus que des adaptateurs de
+compatibilité. Aucun téléchargement implicite ni installation de
+dépendance n'est effectué par l'adaptateur.
+
+La migration du moteur a été contrôlée octet pour octet sur les pages
+Capable existantes. Cogentia est un deuxième consommateur réel, avec un
+accueil de lancement préservé et ses propres sections de participation.
