@@ -51,16 +51,32 @@ def links(items, page="index.html"):
     return " · ".join(anchor(item, page=page) for item in items)
 
 
+def navigation(cfg,page):
+    nav = list(cfg["navigation"])
+    community = cfg.get("community", {})
+    if community.get("enabled"):
+        nav.append({"label": community.get("label", "Communauté"), "href": community["url"]})
+    return "".join(anchor(item, page=page, current=is_current(item["href"],page)) for item in nav)
+
+
+def project_navigation(cfg,page,html):
+    """Replace only the explicitly marked principal menu; preserve all other bytes."""
+    if not re.fullmatch(r"[a-z0-9-]+\.html",page) or page in ("book.html","n1.html","candidate.html","index.html"):
+        raise ValueError("Not a managed working page: "+page)
+    pattern=r'(<nav aria-label="Navigation principale">)[\s\S]*?(</nav>)'
+    result,n=re.subn(pattern,lambda m:m[1]+navigation(cfg,page)+m[2],html)
+    if n!=1:
+        raise ValueError("Expected exactly one primary navigation: "+page)
+    return result
+
+
 def layout(cfg, title, description, content, page="index.html"):
     base = cfg["canonical_base"]
     canonical_path = page.removesuffix("index.html") if page.endswith("index.html") else page
     canonical = base + "/" + canonical_path
     prefix = "../" * (len(PurePosixPath(page).parts)-1)
-    nav = list(cfg["navigation"])
+    nav_html = navigation(cfg,page)
     community = cfg.get("community", {})
-    if community.get("enabled"):
-        nav.append({"label": community.get("label", "Communauté"), "href": community["url"]})
-    nav_html = "".join(anchor(item, page=page, current=is_current(item["href"],page)) for item in nav)
     footer = cfg.get("footer", {})
     footer_links = list(footer.get("links", []))
     if community.get("enabled"):
@@ -242,6 +258,10 @@ def render(config_path):
         if not re.fullmatch(r"[a-z0-9-]+/index\.html",page) or page.split("/")[0] in ("editions","ressources") or page in outputs:
             raise ValueError("Invalid or duplicate detail page path")
         outputs[page]=detail(cfg,data)
+    for page in cfg.get("managed_navigation_pages",[]):
+        if page in outputs or not re.fullmatch(r"[a-z0-9-]+\.html",page) or page in ("book.html","n1.html","candidate.html"):
+            raise ValueError("Invalid managed page: "+page)
+        outputs[page]=project_navigation(cfg,page,(site/page).read_text(encoding="utf-8"))
     return {site/name:content for name,content in outputs.items()}
 
 

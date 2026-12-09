@@ -132,8 +132,16 @@
       "href": "candidate.html"
     },
     {
+      "label": "En préparation",
+      "href": "en-preparation.html"
+    },
+    {
       "label": "Magazine",
       "href": "magazine.html"
+    },
+    {
+      "label": "Cas du Réel",
+      "href": "cases.html"
     },
     {
       "label": "Sources",
@@ -142,6 +150,10 @@
     {
       "label": "Contribuer",
       "href": "contribuer.html"
+    },
+    {
+      "label": "Mentions",
+      "href": "mentions.html"
     }
   ],
   "footer": {
@@ -290,5 +302,18 @@
         }
       ]
     }
+  ],
+  "managed_navigation_pages": [
+    "en-preparation.html",
+    "magazine.html",
+    "annexes.html",
+    "cases.html",
+    "guide.html",
+    "contribuer.html",
+    "mentions.html",
+    "matrix.html",
+    "acteurs.html",
+    "chronologie.html",
+    "sources.html"
   ]
 }

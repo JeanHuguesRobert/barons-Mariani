@@ -171,3 +171,31 @@ du dépôt. Il contrôle Capable et un profil de L'Orta sur une origine
 temporaire, sans modifier le site de L'Orta. La généralisation de cette
 navigation aux autres pages de travail et aux autres livres reste une
 tranche distincte (#274/#112).
+
+## 9 décembre 2026 — navigation des surfaces de travail et participation
+
+`homepage.json` déclare les pages de travail dont le menu principal est
+projeté par le moteur commun. Les anciennes projections `book.html` et
+`n1.html` restent intactes et accessibles depuis En préparation. Les
+dossiers historiques restent accessibles depuis Cas du Réel. Le lecteur
+portable renvoie à l'accueil canonique sans dépendre de l'origine de lecture.
+
+`participation.json` décrit les compléments institutionnels et les cibles
+facultatives de contribution. Le moteur
+`scripts/ops/render-living-book-participation.py` tire l'identité de l'éditeur,
+de la direction et de la licence du manifeste Living Book canonique.
+Le cadre Capable est réconcilié avec le README éditorial existant : l'Institut
+Mariani est l'unité de recherche, LePP relève d'un chantier distinct. Le
+formulaire commun prépare localement une correction, contradiction, source,
+proposition, question ou droit de réponse. Les anciens identifiants de
+matrice restent disponibles ; aucun envoi automatique ni adresse de
+messagerie supposée. La destination historique contact@lepp.fr n'est plus
+proposée faute de confirmation pour le périmètre actuel. Le canal GitHub
+existant reste accessible.
+
+Régénération : exécuter le moteur de participation, puis le moteur d'accueil,
+avec les deux configurations du site. Tests de projection et contrat
+navigateur dans la CI. Le déployeur v1 actuellement installé publie seulement
+son sous-ensemble historique ; le compositeur commun inclut désormais les
+autres pages déclarées. Leur présence dans Git ne signifie pas activation sur
+le site public. Suivi de la migration #158 et Cogentia #285.

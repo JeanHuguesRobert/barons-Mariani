@@ -78,6 +78,16 @@ def main():
             assert dest.is_file(), (name, link)
             if parts.fragment and dest == file:
                 assert parts.fragment in parser.ids, (name, link)
+    for name in config["managed_navigation_pages"]:
+        data=(SITE/name).read_text(encoding="utf-8")
+        parser=Links(); parser.feed(data)
+        base=config["canonical_base"]+"/"+name
+        assert [urljoin(base,h) for h in parser.navigation]==nav_expected, name
+        expected_current=[h for h in parser.navigation if urljoin(base,h)==base]
+        assert parser.current==expected_current, name
+    # Historic research routes remain reachable without crowding the common menu.
+    cases=Links(); cases.feed((SITE/"cases.html").read_text())
+    assert {"matrix.html","acteurs.html","chronologie.html","sources.html"}<=set(cases.hrefs)
     assert 'href="assistants.html"' in (SITE / "index.html").read_text()
     assert 'href="marche/"' in (SITE / "index.html").read_text()
     assert 'href="guide.html"' in (SITE / "index.html").read_text()

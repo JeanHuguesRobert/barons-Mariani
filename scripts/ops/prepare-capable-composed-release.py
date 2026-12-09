@@ -49,6 +49,12 @@ def working_layer(repo, revision):
         "en-preparation.html": owner.localize_site_page(page).encode(),
         "cases.html": cases.encode(), "magazine.html": magazine.encode(),
         "annexes.html": annexes.encode(), **guide, **homepage}
+    config=json.loads(owner.git_blob(repo,revision,"projects/capable/site/homepage.json"))
+    for name in config.get("managed_navigation_pages",[]):
+        if not re.fullmatch(r"[a-z0-9-]+\.html",name) or name in ("book.html","n1.html","candidate.html","index.html"):
+            raise ValueError("Unsafe managed working page: "+name)
+        if name not in payload:
+            payload[name]=owner.git_blob(repo,revision,"projects/capable/site/"+name)
     return payload, item, files
 
 

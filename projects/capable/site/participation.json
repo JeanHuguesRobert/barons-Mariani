@@ -1,0 +1,100 @@
+{
+  "schema": "living-book.participation/v1",
+  "source_repository": "https://github.com/JeanHuguesRobert/barons-Mariani",
+  "source_path": "projects/capable",
+  "source_manifest": "manifest.yml",
+  "source_issue": 98,
+  "institutional_notes": [
+    {
+      "text": "Capable est un référentiel ouvert de doctrine, méthodes et outils d’Autonomie de Capacité. C.O.R.S.I.C.A. peut en être un contributeur et un éditeur ; la candidature présidentielle personnelle reste juridiquement, financièrement et éditorialement distincte. LePP / U Pertitellu relève d’un chantier patrimonial distinct.",
+      "source": "README.md"
+    }
+  ],
+  "publisher_details": "Association déclarée régie par la loi du 1er juillet 1901, fondée à Noël 1995. Siège statutaire : 1 cours Paoli, F-20250 Corte, Corsica.",
+  "hosting": "Site servi en HTTPS par Caddy sur Fracta2, architecture opérée et documentée par Operium.",
+  "guide_privacy": "Le Guide peut conserver l’historique dans le navigateur si vous le choisissez. Les questions et le contexte sont transmis à un service distant pour produire une réponse ; la politique effective de conservation côté serveur n’est pas établie.",
+  "contribution_source": "contribuer.md",
+  "groups": [
+    {
+      "label": "Tribunal administratif (D1–D10)",
+      "options": [
+        {
+          "value": "D1",
+          "label": "D1 — Sagace : nature et heure de l'entrée du 14/09"
+        },
+        {
+          "value": "D2",
+          "label": "D2 — Productions préfectorales avant jugement"
+        },
+        {
+          "value": "D3a",
+          "label": "D3a — Présence du courriel de 17:57:55"
+        },
+        {
+          "value": "D3b",
+          "label": "D3b — Présence du lien vidéo"
+        },
+        {
+          "value": "D3c",
+          "label": "D3c — Matérialisation de la vidéo"
+        },
+        {
+          "value": "D4",
+          "label": "D4 — Trace de transmission complémentaire"
+        },
+        {
+          "value": "D5",
+          "label": "D5 — Trace ou plumitif d'audience"
+        },
+        {
+          "value": "D6",
+          "label": "D6 — Identité du greffier d'audience"
+        },
+        {
+          "value": "D7",
+          "label": "D7 — Consultabilité de la minute originale"
+        },
+        {
+          "value": "D8",
+          "label": "D8 — Horodatages prononcé et mise à disposition"
+        },
+        {
+          "value": "D9",
+          "label": "D9 — État chronologique complet du dossier"
+        },
+        {
+          "value": "D10",
+          "label": "D10 — Disponibilité effective avant délibéré"
+        }
+      ]
+    },
+    {
+      "label": "Préfecture de Haute-Corse (P1–P18)",
+      "options": [
+        {
+          "value": "P1-P4",
+          "label": "P1–P4 — Modalités et heure limite de dépôt CC"
+        },
+        {
+          "value": "P5-P8",
+          "label": "P5–P8 — Traçabilité et accusé vidéo du 11/09 17:57:55"
+        },
+        {
+          "value": "P9-P12",
+          "label": "P9–P12 — Télérecours : fichiers natifs et PVN"
+        },
+        {
+          "value": "P13-P16",
+          "label": "P13–P16 — Chaîne décisionnelle et arrêté de refus"
+        },
+        {
+          "value": "P17-P18",
+          "label": "P17–P18 — Compétence, délégations et routage"
+        }
+      ]
+    }
+  ],
+  "privacy_notes": [
+    "Les pages de lecture et le formulaire statique ne prévoient aucun service publicitaire ni dispositif de pistage comportemental tiers. Les services externes consultés via un lien relèvent de leurs propres conditions."
+  ]
+}

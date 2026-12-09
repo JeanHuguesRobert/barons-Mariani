@@ -38,6 +38,11 @@ def check(repo, revision, build, base):
         assert public["resource_files"] == r["resource_files"]
         assert public["homepage_assets_sha256"]["index.html"] == actual["index.html"]["sha256"]
         assert public["annexes_page_sha256"] == actual["annexes.html"]["sha256"]
+        config=json.loads(m.owner.git_blob(repo,revision,"projects/capable/site/homepage.json"))
+        for name in config.get("managed_navigation_pages",[]):
+            assert name in actual
+            if name in ("contribuer.html","mentions.html","matrix.html","acteurs.html","chronologie.html","sources.html"):
+                assert (site/name).read_bytes()==m.owner.git_blob(repo,revision,"projects/capable/site/"+name), name
         assert "/ressources/index.html" in (site / "index.html").read_text()
         assert "/ressources/pacte-republicain-effectivite.html" in (site / "annexes.html").read_text()
         for name in ("index.html", "en-preparation.html"):

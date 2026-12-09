@@ -17,6 +17,20 @@ on:
       - "projects/capable/site/magazine.html"
       - "projects/capable/site/annexes.html"
       - "projects/capable/site/homepage.json"
+      - "projects/capable/site/participation.json"
+      - "projects/capable/site/contribuer.html"
+      - "projects/capable/site/mentions.html"
+      - "projects/capable/site/matrix.html"
+      - "projects/capable/site/acteurs.html"
+      - "projects/capable/site/chronologie.html"
+      - "projects/capable/site/sources.html"
+      - "projects/capable/manifest.yml"
+      - "projects/capable/corpus.yml"
+      - "projects/capable/README.md"
+      - "projects/capable/contribuer.md"
+      - "scripts/ops/render-living-book-participation.py"
+      - "scripts/ops/check-living-book-participation.py"
+      - "scripts/ops/check-living-book-contribution.mjs"
       - "projects/capable/site/homepage.css"
       - "projects/capable/site/assistants.html"
       - "projects/capable/site/marche/**"
@@ -243,12 +257,19 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install canonical manifest parser
+        run: python3 -m pip install --disable-pip-version-check PyYAML==6.0.2
       - name: Nonprivileged atomic-release and frozen-book preservation test
         run: |
           set -euo pipefail
           git fetch --no-tags origin main
           python3 scripts/ops/render-living-book-homepage.py projects/capable/site/homepage.json --check
           python3 scripts/ops/check-living-book-homepage.py
+          python3 scripts/ops/check-living-book-participation.py
+          node scripts/ops/check-living-book-contribution.mjs
           python3 scripts/ops/check-deploy-capable-working.py
           node scripts/ops/check-capable-guide.mjs
           node scripts/ops/check-privai-guide.mjs
