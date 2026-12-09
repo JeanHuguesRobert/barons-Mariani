@@ -4,7 +4,7 @@ description: 'Point d''entrée du Livre Vivant PrivAI : AI Safety, souveraineté
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-10-04'
-last_modified_at: '2026-11-13'
+last_modified_at: '2026-12-09'
 version: '0.1'
 status: working-paper
 license: CC BY-SA 4.0
@@ -52,7 +52,9 @@ changelog:
 **Accéder au Livre Vivant :** [PrivAI — site public](https://privai.acorsica.org/).
 
 
-**PrivAI** est un Livre Vivant consacré à l'AI Safety comprise comme une question de **souveraineté humaine effective**.
+**PrivAI, le Livre Vivant**, est consacré à l'AI Safety comprise comme une question de **souveraineté humaine effective**.
+
+Il documente et met en discussion les travaux de l'initiative de recherche PrivAI et la préfiguration de la future **PrivAI Foundation**, projet d'institution indépendante à vocation internationale. Le Livre Vivant est une publication, un observatoire, un moyen d'enquête et de transmission ; il ne constitue pas cette institution, n'exerce pas ses compétences envisagées et ne délivre pas de certification. Le référentiel institutionnel et la [charte de travail](https://github.com/acorsica/privai/blob/main/charte.md) résident dans [acorsica/privai](https://github.com/acorsica/privai).
 
 Sa thèse de départ est simple :
 
@@ -89,9 +91,15 @@ PrivAI couvre notamment :
 - DHITL — Democratic Humans in the Loop ;
 - articulation entre individus, communs et institutions.
 
+## Élargissement doctrinal — 9 décembre 2026
+
+Le [Nouveau Contrat Social du 27 novembre](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/doctrine/nouveau-contrat-social.md) étend la question aux infrastructures cognitives universelles et aux institutions qui les gouvernent. Il propose les droits d'exil et d'asile cognitifs : pouvoir quitter un opérateur sans perte dissuasive de capacité et retrouver un accueil indépendant. Le [réalignement documentaire](https://github.com/acorsica/privai/issues/2) organise sept missions de préfiguration : protection, liberté, souveraineté et équité cognitives, exil et asile, sûreté démocratique et assurance indépendante. La future fondation doit pouvoir évaluer Cogentia et les autres solutions sur les mêmes critères ouverts.
+
+Ces orientations sont à documenter, éprouver et contredire dans le Livre Vivant ; elles ne constituent pas une adoption automatique de chaque proposition normative ni un engagement juridique ou politique. La distinction entre souveraineté humaine et exécution sous mandat est essentielle : l'agent peut augmenter la capacité d'agir d'un Principal sans acquérir sa souveraineté.
+
 ## Statut institutionnel
 
-Formulation étroite, alignée sur [acorsica/privai](https://github.com/acorsica/privai) au commit `f7fe0c03e718bef1deb6c6f8beb2b3af84e39e55` :
+La distinction institutionnelle établie à partir du commit `f7fe0c03e718bef1deb6c6f8beb2b3af84e39e55` de [acorsica/privai](https://github.com/acorsica/privai) reste applicable ; l'élargissement documentaire du 9 décembre 2026 ne modifie pas le statut juridique :
 
 PrivAI est une initiative en développement dans le périmètre de l'Institut Mariani et de l'association C.O.R.S.I.C.A. Les liens documentaires ne valent ni fusion, ni transfert de données, ni portage juridique, ni financement, ni endorsement politique. Aucune certification n'est délivrée ici.
 
