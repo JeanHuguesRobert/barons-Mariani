@@ -31,9 +31,9 @@ review:
 
 Cet inventaire relie le projet Corti au fonds de mémoire collective d'A Rinascita. Il décrit la collecte du 27 novembre 2025, et non l'intégralité du site à la date actuelle. Les noms de catégories ont été retrouvés dans les menus et titres de pages du site original le 9 décembre 2026. Le site répond en HTTP depuis Fracta2 ; les tentatives HTTPS échouent à cette date.
 
-- [Index JSON Lines](cortideri-index.jsonl) : 454 références originales, une ligne par article, titre d'origine, identifiant WordPress, catégorie, nombre de références d'images, indicateur historique de synchronisation.
-- [Correspondance des catégories et du plan](cortideri-categories.json) : labels observés et rattachements éditoriaux candidats.
-- [Audit de disponibilité](audit-cortideri-2026-12-09.md).
+- [Index JSON Lines](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/annexes/cortideri-index.jsonl) : 454 références originales, une ligne par article, titre d'origine, identifiant WordPress, catégorie, nombre de références d'images, indicateur historique de synchronisation.
+- [Correspondance des catégories et du plan](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/annexes/cortideri-categories.json) : labels observés et rattachements éditoriaux candidats.
+- [Audit de disponibilité](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/annexes/audit-cortideri-2026-12-09.md).
 
 L'URL originale de chaque article est construite comme `http://cortideri.fr/?p=<post_id>` (égalité avec les 454 URL stockées contrôlée). Le titre n'est pas une affirmation corroborée ; aucune transcription de contenu, image ou donnée privée de connexion n'est publiée dans l'index. Le champ `image_count` compte les références du tableau image_urls, pas des fichiers sauvegardés. La licence des textes originaux du projet n'est pas étendue aux documents tiers référencés.
 
@@ -41,7 +41,7 @@ SHA-256 de l'index : `2fa4e04348fc9e92afa0a4e92a9dda35bbbef169c9d58eb55ca20f8c75
 
 ## Correspondance avec le plan de Corti
 
-Les numéros de chapitres renvoient à [plan.md](../plan.md). Ils indiquent une orientation de recherche, non une affectation vérifiée article par article. Les catégories d'époque sont souvent transversales.
+Les numéros de chapitres renvoient à [plan.md](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/plan.md). Ils indiquent une orientation de recherche, non une affectation vérifiée article par article. Les catégories d'époque sont souvent transversales.
 
 | ID source | Catégorie originale | Notices collectées | Chapitres candidats |
 |---:|---|---:|---|

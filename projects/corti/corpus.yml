@@ -18,6 +18,7 @@ architecture:
   reference_index: projects/corti/annexes/cortideri-index.jsonl
   category_crosswalk: projects/corti/annexes/cortideri-categories.json
   atlas: projects/corti/atlas/
+  chronology: projects/corti/chronology/
   contribuer: projects/corti/contribuer.md
   rule: "Source originale, témoignage, fait corroboré et interprétation restent distincts."
 sources:

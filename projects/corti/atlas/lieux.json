@@ -11,6 +11,16 @@
       "status": "documentary-seed",
       "sources": [
         "cortideri:574"
+      ],
+      "events": [
+        "corti:event:castellu-1419",
+        "corti:event:fortifications-1769",
+        "corti:event:caserne-padoue-1776",
+        "corti:event:castellacce-1830",
+        "corti:event:citadelle-public-1984"
+      ],
+      "manuscript_chapters": [
+        "manuscript/03-du-castellu-aux-castellacce.md"
       ]
     },
     {
@@ -22,6 +32,12 @@
       "sources": [
         "cortideri:673",
         "cortideri:3872"
+      ],
+      "events": [
+        "corti:event:sainte-croix-1911"
+      ],
+      "manuscript_chapters": [
+        "manuscript/05-une-ville-au-quotidien.md"
       ]
     },
     {
@@ -34,6 +50,12 @@
         "cortideri:673",
         "cortideri:3872",
         "cortideri:3767"
+      ],
+      "events": [
+        "corti:event:sainte-croix-1911"
+      ],
+      "manuscript_chapters": [
+        "manuscript/05-une-ville-au-quotidien.md"
       ]
     },
     {
@@ -45,7 +67,9 @@
       "sources": [
         "cortideri:929",
         "cortideri:3767"
-      ]
+      ],
+      "events": [],
+      "manuscript_chapters": []
     },
     {
       "id": "corti:place:baliri",
@@ -57,6 +81,12 @@
         "cortideri:3793",
         "cortideri:3798",
         "cortideri:5233"
+      ],
+      "events": [
+        "corti:event:baliri-1948"
+      ],
+      "manuscript_chapters": [
+        "manuscript/05-une-ville-au-quotidien.md"
       ]
     },
     {
@@ -67,6 +97,12 @@
       "status": "documentary-seed",
       "sources": [
         "cortideri:4693"
+      ],
+      "events": [
+        "corti:event:courses-anes-1948"
+      ],
+      "manuscript_chapters": [
+        "manuscript/05-une-ville-au-quotidien.md"
       ]
     },
     {
@@ -79,7 +115,9 @@
         "cortideri:501",
         "cortideri:873",
         "cortideri:3889"
-      ]
+      ],
+      "events": [],
+      "manuscript_chapters": []
     },
     {
       "id": "corti:place:fontaine-panate",
@@ -89,7 +127,9 @@
       "status": "documentary-seed",
       "sources": [
         "cortideri:873"
-      ]
+      ],
+      "events": [],
+      "manuscript_chapters": []
     },
     {
       "id": "corti:place:place-paoli",
@@ -99,7 +139,15 @@
       "status": "documentary-seed",
       "sources": [
         "cortideri:3935",
-        "cortideri:5690"
+        "cortideri:5690",
+        "merimee-statue-paoli"
+      ],
+      "events": [
+        "corti:event:paoli-statue-1854",
+        "corti:event:marche-1950"
+      ],
+      "manuscript_chapters": [
+        "manuscript/05-une-ville-au-quotidien.md"
       ]
     },
     {
@@ -110,6 +158,13 @@
       "status": "documentary-seed",
       "sources": [
         "cortideri:3813"
+      ],
+      "events": [
+        "corti:event:rail-1888",
+        "corti:event:gare-1914-1918"
+      ],
+      "manuscript_chapters": [
+        "manuscript/05-une-ville-au-quotidien.md"
       ]
     },
     {
@@ -120,7 +175,12 @@
       "status": "documentary-seed",
       "sources": [
         "cortideri:861"
-      ]
+      ],
+      "events": [
+        "corti:event:bartholdi-1865",
+        "corti:event:padoue-1902"
+      ],
+      "manuscript_chapters": []
     },
     {
       "id": "corti:place:a-loghja",
@@ -130,7 +190,9 @@
       "status": "documentary-seed",
       "sources": [
         "cortideri:3757"
-      ]
+      ],
+      "events": [],
+      "manuscript_chapters": []
     },
     {
       "id": "corti:place:e-scaravaglie",
@@ -142,7 +204,9 @@
         "cortideri:867",
         "cortideri:3881",
         "cortideri:7085"
-      ]
+      ],
+      "events": [],
+      "manuscript_chapters": []
     },
     {
       "id": "corti:place:a-sculiscia",
@@ -152,7 +216,9 @@
       "status": "documentary-seed",
       "sources": [
         "cortideri:3772"
-      ]
+      ],
+      "events": [],
+      "manuscript_chapters": []
     },
     {
       "id": "corti:place:fontaine-quatre-canons",
@@ -163,7 +229,9 @@
       "sources": [
         "cortideri:3820",
         "cortideri:9419"
-      ]
+      ],
+      "events": [],
+      "manuscript_chapters": []
     },
     {
       "id": "corti:place:place-d-arme",
@@ -173,7 +241,9 @@
       "status": "documentary-seed",
       "sources": [
         "cortideri:3847"
-      ]
+      ],
+      "events": [],
+      "manuscript_chapters": []
     },
     {
       "id": "corti:place:hotel-de-ville",
@@ -183,8 +253,95 @@
       "status": "documentary-seed",
       "sources": [
         "cortideri:7221"
+      ],
+      "events": [],
+      "manuscript_chapters": []
+    },
+    {
+      "id": "corti:place:castellacce",
+      "name": "E Castellacce (quartier historique)",
+      "type": "quartier historique",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "musee-citadelle",
+        "cortideri:574"
+      ],
+      "events": [
+        "corti:event:fortifications-1769",
+        "corti:event:castellacce-1830"
+      ],
+      "manuscript_chapters": [
+        "manuscript/03-du-castellu-aux-castellacce.md"
+      ]
+    },
+    {
+      "id": "corti:place:casa-trecenti-patroni",
+      "name": "Casa di i trecenti patroni",
+      "type": "édifice historique",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "musee-citadelle"
+      ],
+      "events": [
+        "corti:event:castellacce-1830"
+      ],
+      "manuscript_chapters": [
+        "manuscript/03-du-castellu-aux-castellacce.md"
+      ]
+    },
+    {
+      "id": "corti:place:caserne-padoue",
+      "name": "Caserne Padoue",
+      "type": "édifice historique",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "musee-citadelle",
+        "cortideri:574"
+      ],
+      "events": [
+        "corti:event:caserne-padoue-1776"
+      ],
+      "manuscript_chapters": [
+        "manuscript/03-du-castellu-aux-castellacce.md"
+      ]
+    },
+    {
+      "id": "corti:place:palais-national",
+      "name": "Palais National (siège des institutions paoliennes)",
+      "type": "édifice historique",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "merimee-palais-national",
+        "livre-1755"
+      ],
+      "events": [
+        "corti:event:corte-capitale-1755"
+      ],
+      "manuscript_chapters": [
+        "manuscript/03-du-castellu-aux-castellacce.md"
+      ]
+    },
+    {
+      "id": "corti:place:campus-grossetti",
+      "name": "Campus Grossetti",
+      "type": "campus",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "cortideri:6704"
+      ],
+      "events": [
+        "corti:event:rentree-1998"
+      ],
+      "manuscript_chapters": [
+        "manuscript/04-deux-universites-une-ville.md"
       ]
     }
   ],
-  "rule": "References locate topics in source documents, not verified coordinates, historical boundaries or assertions of present existence."
+  "rule": "References locate topics in source documents, not verified coordinates, historical boundaries or assertions of present existence.",
+  "source_registry": "../chronology/evenements.json"
 }

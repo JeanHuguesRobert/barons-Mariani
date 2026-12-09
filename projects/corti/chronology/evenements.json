@@ -1,0 +1,782 @@
+{
+  "schema": "corti.chronology/v1",
+  "date": "2026-12-09",
+  "status": "working",
+  "sources": {
+    "musee-citadelle": {
+      "url": "https://www.museudiacorsica.corsica/fr/la-citadelle/",
+      "kind": "institutional-synthesis",
+      "label": "Musée de la Corse — La Citadelle"
+    },
+    "universite-historique": {
+      "url": "https://www.universita.corsica/fr/universita/historique/",
+      "kind": "institutional-synthesis",
+      "label": "Université de Corse — Historique"
+    },
+    "cancellieri-universite": {
+      "url": "https://m3c.universita.corsica/s/fr/page/documents-inedits-universite-pasquale-paoli",
+      "kind": "archival-exhibition-record",
+      "label": "J.-A. Cancellieri, documents inédits (1765–1768)"
+    },
+    "cfd-reseau": {
+      "url": "https://www.cfd.fr/documents/lexploitation-du-reseau-de-corse-par-les-compagnies-de-chemin-de-fer",
+      "kind": "operator-historical-synthesis",
+      "label": "CFD — Histoire de l'exploitation ferroviaire"
+    },
+    "defense-liberation": {
+      "url": "https://www.defense.gouv.fr/80-ans-liberation-corse-recit-trois-actes",
+      "kind": "institutional-synthesis",
+      "label": "Ministère des Armées — Libération de la Corse"
+    },
+    "livre-1755": {
+      "url": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/1755/chronology/README.md",
+      "kind": "corpus-cross-reference",
+      "label": "1755 — chronologie et sources"
+    },
+    "cortideri:10536": {
+      "url": "http://cortideri.fr/?p=10536",
+      "kind": "documentary-notice",
+      "label": "21 Novembre 1980, « A Corte, le chantier de l’Université de Corse »"
+    },
+    "cortideri:1191": {
+      "url": "http://cortideri.fr/?p=1191",
+      "kind": "documentary-notice",
+      "label": "Libération de Corte en septembre 1943"
+    },
+    "cortideri:2276": {
+      "url": "http://cortideri.fr/?p=2276",
+      "kind": "documentary-notice",
+      "label": "Manifestation pour l’ouverture de l’Université à Corte, 1974"
+    },
+    "cortideri:2280": {
+      "url": "http://cortideri.fr/?p=2280",
+      "kind": "documentary-notice",
+      "label": "Monsieur Michel Pierucci: université de Corse à Corte en 1981"
+    },
+    "cortideri:3757": {
+      "url": "http://cortideri.fr/?p=3757",
+      "kind": "documentary-notice",
+      "label": "A loghja"
+    },
+    "cortideri:3767": {
+      "url": "http://cortideri.fr/?p=3767",
+      "kind": "documentary-notice",
+      "label": "A riccia : rampe Sainte Croix"
+    },
+    "cortideri:3772": {
+      "url": "http://cortideri.fr/?p=3772",
+      "kind": "documentary-notice",
+      "label": "A Sculiscia"
+    },
+    "cortideri:3793": {
+      "url": "http://cortideri.fr/?p=3793",
+      "kind": "documentary-notice",
+      "label": "Baliri"
+    },
+    "cortideri:3798": {
+      "url": "http://cortideri.fr/?p=3798",
+      "kind": "documentary-notice",
+      "label": "Baliri bagna"
+    },
+    "cortideri:3813": {
+      "url": "http://cortideri.fr/?p=3813",
+      "kind": "documentary-notice",
+      "label": "La gare"
+    },
+    "cortideri:3820": {
+      "url": "http://cortideri.fr/?p=3820",
+      "kind": "documentary-notice",
+      "label": "La Fontaine des 4 canons"
+    },
+    "cortideri:3847": {
+      "url": "http://cortideri.fr/?p=3847",
+      "kind": "documentary-notice",
+      "label": "La Place d’arme"
+    },
+    "cortideri:3872": {
+      "url": "http://cortideri.fr/?p=3872",
+      "kind": "documentary-notice",
+      "label": "Rue Colonel Feracci et Chapelle Sainte Croix"
+    },
+    "cortideri:3881": {
+      "url": "http://cortideri.fr/?p=3881",
+      "kind": "documentary-notice",
+      "label": "E Scaravaglie"
+    },
+    "cortideri:3889": {
+      "url": "http://cortideri.fr/?p=3889",
+      "kind": "documentary-notice",
+      "label": "Panate"
+    },
+    "cortideri:3935": {
+      "url": "http://cortideri.fr/?p=3935",
+      "kind": "documentary-notice",
+      "label": "La Place Paoli"
+    },
+    "cortideri:4693": {
+      "url": "http://cortideri.fr/?p=4693",
+      "kind": "documentary-notice",
+      "label": "Courses d’ânes en mai 1948 sur le cours Paoli"
+    },
+    "cortideri:501": {
+      "url": "http://cortideri.fr/?p=501",
+      "kind": "documentary-notice",
+      "label": "Panate. La gendarmerie"
+    },
+    "cortideri:5052": {
+      "url": "http://cortideri.fr/?p=5052",
+      "kind": "documentary-notice",
+      "label": "Pierre Messmer et Jacques Chirac autour de Michel Pierucci pour l’université en 1974"
+    },
+    "cortideri:5233": {
+      "url": "http://cortideri.fr/?p=5233",
+      "kind": "documentary-notice",
+      "label": "Dimanche 25 juillet 1948 à Baliri"
+    },
+    "cortideri:5690": {
+      "url": "http://cortideri.fr/?p=5690",
+      "kind": "documentary-notice",
+      "label": "Le marché de la place Paoli en 1950"
+    },
+    "cortideri:5713": {
+      "url": "http://cortideri.fr/?p=5713",
+      "kind": "documentary-notice",
+      "label": "Guerre 1914-18 : Gare de Corte, départs pour le front"
+    },
+    "cortideri:574": {
+      "url": "http://cortideri.fr/?p=574",
+      "kind": "documentary-notice",
+      "label": "La place forte de Corte : un grand projet architectural 1769-1860 par Christian Corvisier historien de l’architecture et de la fortification"
+    },
+    "cortideri:6704": {
+      "url": "http://cortideri.fr/?p=6704",
+      "kind": "documentary-notice",
+      "label": "Rentrée universitaire 1998, campus Grossetti"
+    },
+    "cortideri:673": {
+      "url": "http://cortideri.fr/?p=673",
+      "kind": "documentary-notice",
+      "label": "Rue Colonel Feracci, Chapelle Sainte Croix. 10 septembre 1911"
+    },
+    "cortideri:7085": {
+      "url": "http://cortideri.fr/?p=7085",
+      "kind": "documentary-notice",
+      "label": "E Scaravaglie"
+    },
+    "cortideri:7221": {
+      "url": "http://cortideri.fr/?p=7221",
+      "kind": "documentary-notice",
+      "label": "Hôtel de ville après la guerre 14-18, transformé en hôpital"
+    },
+    "cortideri:861": {
+      "url": "http://cortideri.fr/?p=861",
+      "kind": "documentary-notice",
+      "label": "L’ancienne fontaine de la Place Padoue"
+    },
+    "cortideri:867": {
+      "url": "http://cortideri.fr/?p=867",
+      "kind": "documentary-notice",
+      "label": "Fontaine à l’entrée des Scaravaglie"
+    },
+    "cortideri:873": {
+      "url": "http://cortideri.fr/?p=873",
+      "kind": "documentary-notice",
+      "label": "Fontaine Panate"
+    },
+    "cortideri:927": {
+      "url": "http://cortideri.fr/?p=927",
+      "kind": "documentary-notice",
+      "label": "Parc Hôtel le 13 Juillet 1917"
+    },
+    "cortideri:929": {
+      "url": "http://cortideri.fr/?p=929",
+      "kind": "documentary-notice",
+      "label": "A Riccia. Fontaine du jet d’eau"
+    },
+    "cortideri:9419": {
+      "url": "http://cortideri.fr/?p=9419",
+      "kind": "documentary-notice",
+      "label": "La Fontaine des Quatre Canons"
+    },
+    "cortideri:9431": {
+      "url": "http://cortideri.fr/?p=9431",
+      "kind": "documentary-notice",
+      "label": "Lettre d’Auguste Bartholdi à Roch-Abel Palazzi / 17 aout 1865"
+    },
+    "cortideri:967": {
+      "url": "http://cortideri.fr/?p=967",
+      "kind": "documentary-notice",
+      "label": "Statue du Général Arrighi de Casanova Duc de Padoue le 11 août 1902"
+    },
+    "cortideri:990": {
+      "url": "http://cortideri.fr/?p=990",
+      "kind": "documentary-notice",
+      "label": "Vue générale de Corte en 1898"
+    },
+    "cortideri:9941": {
+      "url": "http://cortideri.fr/?p=9941",
+      "kind": "documentary-notice",
+      "label": "Inauguration de la statue de Pasquale Paoli en 1854"
+    },
+    "merimee-palais-national": {
+      "url": "https://pop.culture.gouv.fr/notice/merimee/PA00099195",
+      "kind": "patrimonial-inventory",
+      "label": "Mérimée PA00099195 — Palais National"
+    },
+    "merimee-statue-paoli": {
+      "url": "https://pop.culture.gouv.fr/notice/merimee/IA2B001774",
+      "kind": "patrimonial-inventory",
+      "label": "Mérimée IA2B001774 — monument Paoli"
+    }
+  },
+  "events": [
+    {
+      "id": "corti:event:castellu-1419",
+      "start": "1419",
+      "end": null,
+      "precision": "year",
+      "label": "Construction du château de Corte",
+      "evidence": "institutional-synthesis",
+      "sources": [
+        "musee-citadelle"
+      ],
+      "places": [
+        "corti:place:citadelle"
+      ],
+      "plan_chapters": [
+        5,
+        6
+      ],
+      "note": "Le Musée distingue le château médiéval de la citadelle française ultérieure.",
+      "manuscript_chapters": [
+        "manuscript/03-du-castellu-aux-castellacce.md"
+      ]
+    },
+    {
+      "id": "corti:event:revendication-universitaire-1731",
+      "start": "1731",
+      "end": null,
+      "precision": "year",
+      "label": "Revendication d'une université insulaire",
+      "evidence": "institutional-synthesis",
+      "sources": [
+        "universite-historique",
+        "livre-1755"
+      ],
+      "places": [],
+      "plan_chapters": [
+        8,
+        10
+      ],
+      "note": "Contexte insulaire ; ne pas localiser la revendication à Corte sans document.",
+      "manuscript_chapters": [
+        "manuscript/04-deux-universites-une-ville.md"
+      ]
+    },
+    {
+      "id": "corti:event:corte-capitale-1755",
+      "start": "1755",
+      "end": null,
+      "precision": "year",
+      "label": "Corte devient le centre des institutions paoliennes",
+      "evidence": "institutional-synthesis",
+      "sources": [
+        "merimee-palais-national",
+        "livre-1755"
+      ],
+      "places": [
+        "corti:place:palais-national"
+      ],
+      "plan_chapters": [
+        9
+      ],
+      "note": "La notice Mérimée situe le siège du Parlement dans cet édifice de 1755 à 1769 ; voir aussi le Livre Vivant 1755.",
+      "manuscript_chapters": [
+        "manuscript/03-du-castellu-aux-castellacce.md"
+      ]
+    },
+    {
+      "id": "corti:event:universite-1765",
+      "start": "1765-01-03",
+      "end": null,
+      "precision": "day",
+      "label": "Ouverture de l'Université paolienne",
+      "evidence": "institutional-synthesis",
+      "sources": [
+        "universite-historique",
+        "cancellieri-universite"
+      ],
+      "places": [],
+      "plan_chapters": [
+        10
+      ],
+      "note": "Date donnée par l'Université ; lieu précis des enseignements à documenter.",
+      "manuscript_chapters": [
+        "manuscript/04-deux-universites-une-ville.md"
+      ]
+    },
+    {
+      "id": "corti:event:universite-1768",
+      "start": "1765",
+      "end": "1768",
+      "precision": "year-range",
+      "label": "Période d'activité de l'Université paolienne",
+      "evidence": "institutional-synthesis",
+      "sources": [
+        "cancellieri-universite",
+        "universite-historique"
+      ],
+      "places": [],
+      "plan_chapters": [
+        10
+      ],
+      "note": "Période retenue par le catalogue Cancellieri ; date précise de fermeture à établir.",
+      "manuscript_chapters": [
+        "manuscript/04-deux-universites-une-ville.md"
+      ]
+    },
+    {
+      "id": "corti:event:fortifications-1769",
+      "start": "1769",
+      "end": null,
+      "precision": "year",
+      "label": "Début des travaux de la citadelle française",
+      "evidence": "institutional-synthesis",
+      "sources": [
+        "musee-citadelle",
+        "cortideri:574"
+      ],
+      "places": [
+        "corti:place:citadelle",
+        "corti:place:castellacce"
+      ],
+      "plan_chapters": [
+        6,
+        11,
+        12
+      ],
+      "note": "La notice Corvisier couvre les phases du projet jusqu'en 1860.",
+      "manuscript_chapters": [
+        "manuscript/03-du-castellu-aux-castellacce.md"
+      ]
+    },
+    {
+      "id": "corti:event:caserne-padoue-1776",
+      "start": "1776",
+      "end": null,
+      "precision": "year",
+      "label": "Achèvement de la caserne Padoue",
+      "evidence": "institutional-synthesis",
+      "sources": [
+        "musee-citadelle"
+      ],
+      "places": [
+        "corti:place:caserne-padoue",
+        "corti:place:citadelle"
+      ],
+      "plan_chapters": [
+        12,
+        14
+      ],
+      "note": "",
+      "manuscript_chapters": [
+        "manuscript/03-du-castellu-aux-castellacce.md"
+      ]
+    },
+    {
+      "id": "corti:event:castellacce-1830",
+      "start": "1830-01-17",
+      "end": null,
+      "precision": "day",
+      "label": "Ordonnance déclarant d'utilité publique les maisons des Castellacce",
+      "evidence": "institutional-synthesis",
+      "sources": [
+        "musee-citadelle"
+      ],
+      "places": [
+        "corti:place:castellacce",
+        "corti:place:casa-trecenti-patroni",
+        "corti:place:citadelle"
+      ],
+      "plan_chapters": [
+        14,
+        23
+      ],
+      "note": "Le texte original de l'ordonnance et les dates effectives du relogement restent à consulter.",
+      "manuscript_chapters": [
+        "manuscript/03-du-castellu-aux-castellacce.md"
+      ]
+    },
+    {
+      "id": "corti:event:paoli-statue-1854",
+      "start": "1854",
+      "end": null,
+      "precision": "year",
+      "label": "Érection du monument de Paoli",
+      "evidence": "institutional-synthesis",
+      "sources": [
+        "merimee-statue-paoli",
+        "cortideri:9941"
+      ],
+      "places": [
+        "corti:place:place-paoli"
+      ],
+      "plan_chapters": [
+        14,
+        23
+      ],
+      "note": "La notice Mérimée confirme l'implantation sur la place Paoli, la date 1854 et la souscription publique.",
+      "manuscript_chapters": []
+    },
+    {
+      "id": "corti:event:bartholdi-1865",
+      "start": "1865-08-17",
+      "end": null,
+      "precision": "day",
+      "label": "Lettre de Bartholdi à Roch-Abel Palazzi (notice)",
+      "evidence": "documentary-notice",
+      "sources": [
+        "cortideri:9431"
+      ],
+      "places": [
+        "corti:place:place-padoue"
+      ],
+      "plan_chapters": [
+        14,
+        23
+      ],
+      "note": "La notice décrit un projet de statue du duc de Padoue ; original à examiner.",
+      "manuscript_chapters": []
+    },
+    {
+      "id": "corti:event:rail-1888",
+      "start": "1888-02-01",
+      "end": null,
+      "precision": "day",
+      "label": "Mise en exploitation de la section ferroviaire Bastia–Corte",
+      "evidence": "institutional-synthesis",
+      "sources": [
+        "cfd-reseau",
+        "cortideri:3813"
+      ],
+      "places": [
+        "corti:place:gare"
+      ],
+      "plan_chapters": [
+        14,
+        20
+      ],
+      "note": "",
+      "manuscript_chapters": [
+        "manuscript/05-une-ville-au-quotidien.md"
+      ]
+    },
+    {
+      "id": "corti:event:vue-1898",
+      "start": "1898",
+      "end": null,
+      "precision": "year",
+      "label": "Vue générale de Corte (notice)",
+      "evidence": "documentary-notice",
+      "sources": [
+        "cortideri:990"
+      ],
+      "places": [],
+      "plan_chapters": [
+        14,
+        23
+      ],
+      "note": "",
+      "manuscript_chapters": []
+    },
+    {
+      "id": "corti:event:padoue-1902",
+      "start": "1902-08-11",
+      "end": null,
+      "precision": "day",
+      "label": "Statue du duc de Padoue : document daté",
+      "evidence": "documentary-notice",
+      "sources": [
+        "cortideri:967"
+      ],
+      "places": [
+        "corti:place:place-padoue"
+      ],
+      "plan_chapters": [
+        14,
+        23
+      ],
+      "note": "Date du document selon son titre, pas date d'inauguration.",
+      "manuscript_chapters": []
+    },
+    {
+      "id": "corti:event:sainte-croix-1911",
+      "start": "1911-09-10",
+      "end": null,
+      "precision": "day",
+      "label": "Vue de la rue Colonel Feracci et de Sainte-Croix (notice)",
+      "evidence": "documentary-notice",
+      "sources": [
+        "cortideri:673"
+      ],
+      "places": [
+        "corti:place:rue-colonel-feracci",
+        "corti:place:chapelle-sainte-croix"
+      ],
+      "plan_chapters": [
+        14,
+        15,
+        23
+      ],
+      "note": "",
+      "manuscript_chapters": [
+        "manuscript/05-une-ville-au-quotidien.md"
+      ]
+    },
+    {
+      "id": "corti:event:gare-1914-1918",
+      "start": "1914",
+      "end": "1918",
+      "precision": "year-range",
+      "label": "Départs vers le front depuis la gare (notice)",
+      "evidence": "documentary-notice",
+      "sources": [
+        "cortideri:5713"
+      ],
+      "places": [
+        "corti:place:gare"
+      ],
+      "plan_chapters": [
+        16,
+        22
+      ],
+      "note": "",
+      "manuscript_chapters": [
+        "manuscript/05-une-ville-au-quotidien.md"
+      ]
+    },
+    {
+      "id": "corti:event:parc-hotel-1917",
+      "start": "1917-07-13",
+      "end": null,
+      "precision": "day",
+      "label": "Document daté concernant le Parc Hôtel",
+      "evidence": "documentary-notice",
+      "sources": [
+        "cortideri:927"
+      ],
+      "places": [],
+      "plan_chapters": [
+        16,
+        23
+      ],
+      "note": "Lieu à préciser par recoupement.",
+      "manuscript_chapters": []
+    },
+    {
+      "id": "corti:event:liberation-corte-1943",
+      "start": "1943-09",
+      "end": null,
+      "precision": "month",
+      "label": "Libération de Corte (notice locale)",
+      "evidence": "documentary-notice",
+      "sources": [
+        "cortideri:1191"
+      ],
+      "places": [],
+      "plan_chapters": [
+        16
+      ],
+      "note": "Date locale à confirmer indépendamment ; ne pas confondre avec la libération complète de l'île.",
+      "manuscript_chapters": []
+    },
+    {
+      "id": "corti:event:liberation-corse-1943",
+      "start": "1943-10-04",
+      "end": null,
+      "precision": "day",
+      "label": "Libération complète de la Corse",
+      "evidence": "institutional-synthesis",
+      "sources": [
+        "defense-liberation"
+      ],
+      "places": [],
+      "plan_chapters": [
+        16
+      ],
+      "note": "Contexte insulaire.",
+      "manuscript_chapters": []
+    },
+    {
+      "id": "corti:event:courses-anes-1948",
+      "start": "1948-05",
+      "end": null,
+      "precision": "month",
+      "label": "Courses d'ânes sur le cours Paoli (notice)",
+      "evidence": "documentary-notice",
+      "sources": [
+        "cortideri:4693"
+      ],
+      "places": [
+        "corti:place:cours-paoli"
+      ],
+      "plan_chapters": [
+        17,
+        22
+      ],
+      "note": "",
+      "manuscript_chapters": [
+        "manuscript/05-une-ville-au-quotidien.md"
+      ]
+    },
+    {
+      "id": "corti:event:baliri-1948",
+      "start": "1948-07-25",
+      "end": null,
+      "precision": "day",
+      "label": "Série documentaire à Baliri (notice)",
+      "evidence": "documentary-notice",
+      "sources": [
+        "cortideri:5233"
+      ],
+      "places": [
+        "corti:place:baliri"
+      ],
+      "plan_chapters": [
+        17,
+        22
+      ],
+      "note": "",
+      "manuscript_chapters": [
+        "manuscript/05-une-ville-au-quotidien.md"
+      ]
+    },
+    {
+      "id": "corti:event:marche-1950",
+      "start": "1950",
+      "end": null,
+      "precision": "year",
+      "label": "Marché sur la place Paoli (notice)",
+      "evidence": "documentary-notice",
+      "sources": [
+        "cortideri:5690"
+      ],
+      "places": [
+        "corti:place:place-paoli"
+      ],
+      "plan_chapters": [
+        20,
+        22
+      ],
+      "note": "",
+      "manuscript_chapters": [
+        "manuscript/05-une-ville-au-quotidien.md"
+      ]
+    },
+    {
+      "id": "corti:event:mobilisation-1974",
+      "start": "1974",
+      "end": null,
+      "precision": "year",
+      "label": "Mobilisation en faveur de l'ouverture de l'Université (notice)",
+      "evidence": "documentary-notice",
+      "sources": [
+        "cortideri:2276",
+        "cortideri:5052"
+      ],
+      "places": [],
+      "plan_chapters": [
+        18,
+        19
+      ],
+      "note": "",
+      "manuscript_chapters": [
+        "manuscript/04-deux-universites-une-ville.md"
+      ]
+    },
+    {
+      "id": "corti:event:chantier-universite-1980",
+      "start": "1980-11-21",
+      "end": null,
+      "precision": "day",
+      "label": "Document de presse sur le chantier universitaire (notice)",
+      "evidence": "documentary-notice",
+      "sources": [
+        "cortideri:10536"
+      ],
+      "places": [],
+      "plan_chapters": [
+        18
+      ],
+      "note": "",
+      "manuscript_chapters": [
+        "manuscript/04-deux-universites-une-ville.md"
+      ]
+    },
+    {
+      "id": "corti:event:universite-1981",
+      "start": "1981",
+      "end": null,
+      "precision": "year",
+      "label": "Réouverture de l'Université de Corse à Corte",
+      "evidence": "institutional-synthesis",
+      "sources": [
+        "universite-historique",
+        "cortideri:2280"
+      ],
+      "places": [],
+      "plan_chapters": [
+        18
+      ],
+      "note": "",
+      "manuscript_chapters": [
+        "manuscript/04-deux-universites-une-ville.md"
+      ]
+    },
+    {
+      "id": "corti:event:citadelle-public-1984",
+      "start": "1984",
+      "end": null,
+      "precision": "year",
+      "label": "Ouverture de la citadelle au public",
+      "evidence": "institutional-synthesis",
+      "sources": [
+        "musee-citadelle"
+      ],
+      "places": [
+        "corti:place:citadelle"
+      ],
+      "plan_chapters": [
+        19,
+        23
+      ],
+      "note": "",
+      "manuscript_chapters": [
+        "manuscript/03-du-castellu-aux-castellacce.md"
+      ]
+    },
+    {
+      "id": "corti:event:rentree-1998",
+      "start": "1998",
+      "end": null,
+      "precision": "year",
+      "label": "Rentrée universitaire au campus Grossetti (notice)",
+      "evidence": "documentary-notice",
+      "sources": [
+        "cortideri:6704"
+      ],
+      "places": [
+        "corti:place:campus-grossetti"
+      ],
+      "plan_chapters": [
+        18,
+        22
+      ],
+      "note": "",
+      "manuscript_chapters": [
+        "manuscript/04-deux-universites-une-ville.md"
+      ]
+    }
+  ],
+  "rule": "Temporal precision, type of evidence and document dates remain explicit; labels of documentary notices are not independently established facts."
+}

@@ -36,6 +36,19 @@ review:
 - [Corte : du XVIIIe siècle à nos jours](https://www.corsicatheque.com/Histoire/Histoire-des-villes-et-villages-corses/Corte-du-18e-siecle-a-nos-jours), Corsicathèque : synthèse citant Suberbielle et la contribution municipale, à recouper.
 - [Corte au Moyen Âge](https://www.corsicatheque.com/Histoire/Histoire-des-villes-et-villages-corses/Corte-au-moyen-age), même filiation ; source secondaire de repérage.
 
+## Sources historiques complémentaires
+
+- [Musée de la Corse, La Citadelle](https://www.museudiacorsica.corsica/fr/la-citadelle/) : chronologie architecturale, quartier Castellacce, usages successifs.
+- [Université de Corse, Historique](https://www.universita.corsica/fr/universita/historique/) : création et réouverture de l'Université.
+- [CFD, histoire du réseau ferroviaire corse](https://www.cfd.fr/documents/lexploitation-du-reseau-de-corse-par-les-compagnies-de-chemin-de-fer) : mise en exploitation de Bastia–Corte en 1888.
+- [Ministère des Armées, Libération de la Corse](https://www.defense.gouv.fr/80-ans-liberation-corse-recit-trois-actes) : contexte insulaire de 1943.
+- [Chronologie du Livre Vivant 1755](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/1755/chronology/README.md) : sources et débats de la période constitutionnelle.
+
+- [Mérimée PA00099195, Palais National](https://pop.culture.gouv.fr/notice/merimee/PA00099195) : usage institutionnel de l'édifice.
+- [Mérimée IA2B001774, monument de Paoli](https://pop.culture.gouv.fr/notice/merimee/IA2B001774) : souscription, dénomination de la place et érection en 1854.
+
+Les dates et les références sont reliées dans la [chronologie de Corti](chronology/README.md).
+
 ## Extrait consulté : tome I, édition FeniXX
 
 [Extrait PDF de 37 pages, ISBN numérique 9782307352044](https://excerpts.numilog.com/books/9782307352044.pdf), vérifié le 9 décembre 2026. Original de 1989, ISBN 2-86523-025-2 ; exemplaire numérisé issu des collections de la BnF selon la notice de fin d'extrait.
