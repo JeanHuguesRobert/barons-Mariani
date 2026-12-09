@@ -5,6 +5,7 @@ import hashlib
 import json
 from pathlib import Path
 import subprocess
+import shutil
 
 def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
@@ -17,6 +18,7 @@ def main():
     parser.add_argument('--repo',required=True,type=Path)
     parser.add_argument('--factory',required=True,type=Path)
     parser.add_argument('--out',required=True,type=Path)
+    parser.add_argument('--artifact',type=Path)
     args=parser.parse_args()
     repo=args.repo.resolve();factory=args.factory.resolve();out=args.out.resolve()
     out.mkdir()
@@ -33,7 +35,7 @@ def main():
         assert model['mission']['kind']=='contribute-to-living-book'
         assert model['state']=='model-not-singularized'
         assert model['cartouche']['original_code'] is None and model['cartouche']['handwritten_code'] is None
-        assert model['files'].keys()=={'tract.html','tract.pdf','tract-qr.svg'}
+        assert model['files'].keys()=={'tract.html','tract.pdf','tract-qr.svg','index.html'}
         for name,meta in model['files'].items():
             f=dest/name
             assert meta=={'sha256':sha(f),'size':f.stat().st_size}
@@ -47,6 +49,20 @@ def main():
              'factory_revision':git(factory,'rev-parse','HEAD'),'publication':'not_attempted',
              'models':models}
     (out/'tract-build-receipt.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+'\n')
+    if args.artifact:
+        artifact=args.artifact.resolve(strict=True)
+        br=artifact/'build-receipt.json'
+        data=json.loads(br.read_text())
+        if data['corpus_revision']!=receipt['corpus_revision'] or data['factory_revision']!=receipt['factory_revision']:
+            raise ValueError('Tract build identity differs from resource build')
+        by_book={m['book_id']:m for m in models}
+        if set(by_book)!={m['book_id'] for m in data['books']}:
+            raise ValueError('Tract and resource book sets differ')
+        for item in data['books']:
+            book=item['book_id']
+            shutil.copytree(out/book,artifact/book/'tract')
+            item['tract_model']=by_book[book]
+        br.write_text(json.dumps(data,sort_keys=True,ensure_ascii=False,separators=(',',':'))+'\n')
     print('LIVING_BOOK_TRACT_MODELS_PREPARED',len(models))
 
 if __name__=='__main__':main()

@@ -247,3 +247,25 @@ mutualiser la quatrième de couverture/cartouche QR, la structure de
 lecture et la provenance visible, vérifier la qualité typographique et
 le contrat du déployeur avant la bascule. Ne pas traiter une recette
 d'intégrité comme une équivalence graphique ou éditoriale.
+
+## 9 décembre 2026 — Faire vivre ce Livre
+
+La Factory génère le parcours commun dans `tract/index.html`, avec
+`tract.pdf`, `tract.html`, `tract-qr.svg` et `tract.json`.
+La mission de base est de contribuer au Livre Vivant. Le parcours permet
+de contribuer, télécharger le modèle, le reproduire et le transmettre ;
+la singularisation par John reste explicitement en préparation.
+
+Le workflow commun archive les modèles séparément et dans le paquet
+de ressources authentifié. Le transport vérifie leur provenance et leurs
+empreintes, l'assembleur gère un espace `tract/` appartenant à la release
+et ajoute « Faire vivre ce Livre » au menu d'accueil et le parcours au
+sitemap. Si la destination contributive n'existe pas dans l'origine
+candidate, le bouton et l'espace ne sont pas publiables ; le modèle reste
+fabriqué. Une disparition après activation ou une divergence de fichiers
+déjà possédés par la release entraîne un refus, non un écrasement.
+
+Le propriétaire de déploiement demeure le même ; aucun nouveau canal
+d'activation. Les éditions durables sont préservées. Cette couche ne
+réserve ni n'enregistre de codes, ne transmet aucun email et ne déclare
+pas de fabrication matérielle.

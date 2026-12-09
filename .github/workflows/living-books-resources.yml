@@ -45,11 +45,12 @@ jobs:
           python3 corpus/scripts/ops/check-living-book-ci-transport.py
           python3 corpus/scripts/ops/check-living-book-ci-freshness.py
           python3 corpus/scripts/ops/check-prepare-living-book-resource-release.py
+          python3 corpus/scripts/ops/check-living-book-tract-layer.py
       - name: Checkout pinned Living Book Factory
         uses: actions/checkout@v4
         with:
           repository: JeanHuguesRobert/cogentia
-          ref: b26df1c323f468bb4a3cc0aa2d03a93a439d13de
+          ref: 8ed5787c4b2282226b9ea920f07fa25c85b054da
           path: factory
           persist-credentials: false
       - uses: pnpm/action-setup@v4
@@ -90,8 +91,9 @@ jobs:
           python3 corpus/scripts/ops/living-books-resource-ci.py finish "$RESOURCE_PLAN" "$RESOURCE_RESULT" "$RESOURCE_CACHE" "$RUNNER_TEMP/lbf-resource-artifacts" "$GITHUB_SHA" "$(git -C factory rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
       - name: Build declared working format layers using the same Factory
         run: python3 corpus/scripts/ops/living-book-working-layer.py --repo corpus --factory factory --artifact "$RUNNER_TEMP/lbf-resource-artifacts"
+      # tract-layer-required/v1
       - name: Generate the contribution tract of every declared Living Book
-        run: python3 corpus/scripts/ops/build-living-book-tract-models.py --repo corpus --factory factory --out "$RUNNER_TEMP/lbf-tract-models"
+        run: python3 corpus/scripts/ops/build-living-book-tract-models.py --repo corpus --factory factory --out "$RUNNER_TEMP/lbf-tract-models" --artifact "$RUNNER_TEMP/lbf-resource-artifacts"
       - name: Archive non-singularized tract models
         uses: actions/upload-artifact@v4
         with:

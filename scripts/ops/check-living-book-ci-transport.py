@@ -80,6 +80,12 @@ def check(root):
         meta = create(extra)
         reject(lambda: m.unpack_verified_archive(archive, meta, bad), "archive member")
         assert not bad.exists()
+    meta=create(extra=[("capable/tract/index.html","partial tract")])
+    reject(lambda:m.unpack_verified_archive(archive,meta,bad),"Incomplete")
+    complete=[(f"{book}/tract/{name}","fixture") for book in m.SITES for name in m.release.tract_layer().NAMES]
+    meta=create(extra=complete)
+    proof=m.unpack_verified_archive(archive,meta,root/"with-tracts")
+    assert proof["member_count"]==receipt["member_count"]+len(complete)
     meta = create(omit="build-receipt.json")
     reject(lambda: m.unpack_verified_archive(archive, meta, bad), "Incomplete")
     assert not bad.exists()

@@ -138,6 +138,26 @@ def add_sitemap(data, host, routes, previous_routes=()):
     return result
 
 
+def tract_layer():
+    spec = importlib.util.spec_from_file_location("tract_layer", Path(__file__).with_name("living-book-tract-layer.py"))
+    module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+    return module
+
+
+def add_tract_layer(repo,revision,book,host,base,build,inherited,expected,changes,previous,home_page="index.html",navigation_container="nav"):
+    old=json.loads(previous.read_bytes()) if previous else {}
+    result=tract_layer().plan(repo,revision,book,host,base,build,inherited,expected,changes,old,home_page,navigation_container)
+    if result.get("tract_files"):
+        # Keep the new public page discoverable without duplicate ownership.
+        data=changes["sitemap.xml"]
+        route=tract_layer().ROUTE
+        prior=[route] if old.get("tract_files") else []
+        data=add_sitemap(data,host,[route],prior)
+        changes["sitemap.xml"]=data
+        expected["sitemap.xml"]={"sha256":digest(data),"size":len(data)}
+    return result
+
+
 SOURCE_URL = "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/"
 
 
@@ -233,6 +253,7 @@ def apply_resource_overlay(site, build, old_resources, expected, changes):
         shutil.rmtree(site / "ressources")
     shutil.copytree(build / "site" / "ressources", site / "ressources")
     for name, content in changes.items():
+        (site / name).parent.mkdir(parents=True, exist_ok=True)
         (site / name).write_bytes(content)
     if inventory(site) != expected:
         raise ValueError("Assembled release differs from complete byte manifest")
@@ -280,6 +301,7 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
             if name in changes: raise ValueError("Working layer conflicts with managed resource page")
             changes[name] = (build / "working/site" / name).read_bytes()
             expected[name] = meta
+    tract_meta=add_tract_layer(repo,revision,book,host,base,build,inherited,expected,changes,previous,home_page,navigation_container)
     tree_sha = digest(canonical(expected))
     dest = out / f"{book}-resources-{tree_sha}"
     result = {
@@ -294,6 +316,7 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
         "resource_files": resource_files, "files": expected,
         "working_link_routes": route_map if working_link_pages else {},
     }
+    result.update(tract_meta)
     if working_date is not None:
         result.update(working_files=working_meta, working_receipt_sha256=wr_sha)
     # Do not create a duplicate release when the current site already serves

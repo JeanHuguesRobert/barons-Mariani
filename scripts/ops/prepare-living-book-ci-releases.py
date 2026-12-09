@@ -210,12 +210,13 @@ def unpack_verified_archive(archive, meta, destination):
     allowed = {f"{book}/receipt.json" for book in SITES} | {"build-receipt.json"}
     allowed |= {f"{book}/working/receipt.json" for book in WORKING_BOOKS}
     allowed |= {f"{book}/working/site/{name}" for book in WORKING_BOOKS for name in working_layer.NAMES}
+    tract_allowed={f"{book}/tract/{name}" for book in SITES for name in release.tract_layer().NAMES}
     with zipfile.ZipFile(archive) as z:
         entries = z.infolist()
         names = set()
         for item in entries:
             name = item.filename
-            valid = name in allowed or any(re.fullmatch(
+            valid = name in allowed or name in tract_allowed or any(re.fullmatch(
                 re.escape(book) + r"/site/ressources/[a-z0-9][a-z0-9-]*\.html", name)
                 for book in SITES)
             mode = stat.S_IFMT(item.external_attr >> 16)
@@ -223,7 +224,7 @@ def unpack_verified_archive(archive, meta, destination):
                     or mode not in (0, stat.S_IFREG) or item.flag_bits & 1):
                 raise ValueError("Unexpected, duplicate or nonregular archive member: " + name)
             names.add(name)
-        if not allowed <= names:
+        if not allowed <= names or (names & tract_allowed and not tract_allowed <= names):
             raise ValueError("Incomplete transport archive")
         destination.mkdir()
         for item in entries:
@@ -295,12 +296,15 @@ def verify_transfer(repo, revision, artifact, run):
     if {p.name for p in artifact.iterdir()} != {"build-receipt.json", *ids}:
         raise ValueError("Unexpected artifact entries")
     projections = {}
+    tract_required = "# tract-layer-required/v1" in release.git_bytes(repo,built,WORKFLOW).decode()
+    if tract_required and not all("tract_model" in item for item in books):
+        raise ValueError("Missing declared tract models in CI receipt")
     for item in books:
         book = item["book_id"]
         if item["status"] not in ("BUILT_VERIFIED", "REUSED_VERIFIED"):
             raise ValueError("Unverified CI artifact")
         build = artifact / book
-        expected_entries = {"site", "receipt.json"} | ({"working"} if book in WORKING_BOOKS else set())
+        expected_entries = {"site", "receipt.json"} | ({"working"} if book in WORKING_BOOKS else set()) | ({"tract"} if "tract_model" in item else set())
         if build.is_symlink() or {p.name for p in build.iterdir()} != expected_entries:
             raise ValueError("Unexpected projection build entries")
         pr, digest, _ = release.verify_resource_build(repo, built, book, build)
@@ -322,6 +326,10 @@ def verify_transfer(repo, revision, artifact, run):
                     raise ValueError("Working link target inventory changed; require fresh CI")
         elif "working_projection_sha256" in item or "working_artifacts" in item:
             raise ValueError("Unexpected undeclared working projection")
+        if "tract_model" in item:
+            layer=release.tract_layer()
+            for rev in {built,revision}:
+                layer.verify(repo,rev,book,SITES[book][1],build/"tract",item["tract_model"])
         projections[book] = pr
     freshness = prove_equivalent_inputs(repo, built, revision, projections)
     return receipt, projections, {"build_revision": built, "composition_revision": revision,

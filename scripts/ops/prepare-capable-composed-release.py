@@ -118,6 +118,7 @@ def prepare(repo, revision, base, build, out, previous=None):
         _, old_resources, expected, changes, route_map = resource.resource_overlay_plan(
             site, BOOK, HOST, selected, resource_files, previous,
             tuple(sibling("living-book-publication-profiles").load_profiles()[BOOK]["working_link_pages"]))
+        tract_meta=resource.add_tract_layer(repo,revision,BOOK,HOST,site,build,resource.inventory(site),expected,changes,previous)
         resource.apply_resource_overlay(site, build, old_resources, expected, changes)
         for name, meta in original.items():
             if name != PUBLIC_RECEIPT and name not in payload and name not in changes and name not in old_resources:
@@ -150,6 +151,7 @@ def prepare(repo, revision, base, build, out, previous=None):
             "tree_sha256": tree, "release": dest.name, "files": complete,
             "resource_files": resource_files, "working_link_routes": route_map,
         }
+        result.update(tract_meta)
         if resource.inventory(base) != original:
             raise ValueError("Active base changed during preparation")
         if complete == original:
