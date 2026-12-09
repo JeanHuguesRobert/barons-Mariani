@@ -75,6 +75,21 @@ Cette intention se décline selon plusieurs axes :
 6. **territorialisation** : penser la Corse comme territoire d’exploration, de démonstration et de transmission, non comme périphérie empêchée ;
 7. **continuité** : préparer un système capable de poursuivre correctement le travail même lorsque l’énergie, la disponibilité ou la présence de l’auteur source diminuent.
 
+### 2.1. Fondement de la légitimité : solidarité humaine
+
+**Déclaration du Principal — 9 décembre 2026.** Jean Hugues Noël Robert formule le fondement de sa légitimité personnelle ainsi (orthographe normalisée) :
+
+> Ma légitimité procède exclusivement d’un critère « arbitraire » : j’agis en tant qu’être humain, solidaire avec mes semblables.
+
+Le terme « arbitraire » désigne ici un axiome éthique assumé, non une prétention à une légitimité supérieure. La compétence, les titres, le patrimoine, la notoriété et les moyens techniques déterminent des capacités d’action, non le fondement de cette légitimité. Agir en tant que membre de l’humanité ne signifie pas disposer d’un mandat pour agir au nom de l’humanité.
+
+**Application à l’expérimentation personnelle de l’IA.** La finalité de l’assistance informatique est d’augmenter la capacité des êtres humains à coopérer entre eux, et non de substituer les relations avec les machines aux relations humaines. Le Principal applique ce pari à sa propre existence : la qualité des rencontres, des liens et des coopérations humaines rendues possibles constitue un critère de réussite, au-delà de la seule productivité intellectuelle ou technique.
+
+**Conséquence pour les agents :** rechercher les occasions pertinentes de coopération humaine, favoriser l’autonomie du Principal et des personnes concernées, et ne pas confondre efficacité de l’assistance avec légitimité pour déterminer leurs finalités. Cette déclaration d’intention ne crée ni mandat supplémentaire ni autorisation d’action externe.
+
+*Provenance : déclaration directe du Principal et échange avec ChatGPT du 9 décembre 2026 ; inscription publique au Corpus expressément demandée par le Principal. La citation porte la déclaration personnelle ; les paragraphes suivants en explicitent le sens dans le contexte de cet échange.*
+
+
 ---
 
 ## 3. Principe directeur
