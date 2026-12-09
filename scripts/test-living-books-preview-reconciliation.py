@@ -14,6 +14,45 @@ capable = module.BOOKS["capable"]
 assert 'projects/capable/manuscript/11-nouveau-contrat-social.md' in capable["chapters"]
 for path in ['projects/capable/doctrine/nouveau-contrat-social.md', 'projects/capable/annexes/2026-11-27-college-interlocuteurs-nouveau-contrat-social.md', 'projects/capable/annexes/2026-11-27-minitelia-hypotheses-et-epreuves.md']:
     assert path in capable["annexes"] and path not in capable["chapters"]
+# No reader profile is required for a new ordinary book. Selection is data.
+with tempfile.TemporaryDirectory(prefix="living-books-selection-test-") as td:
+    path = Path(td) / "selection.json"
+    import copy
+    config = json.loads(module.SELECTIONS.read_text())
+    extra = copy.deepcopy(config)
+    extra["books"]["new-book"] = {"edition": "projects/new-book/editions/working.md",
+                                   "chapters": ["projects/new-book/manuscript/intro.md"]}
+    path.write_text(json.dumps(extra))
+    loaded, related = module.load_selections(path)
+    assert loaded["new-book"] == extra["books"]["new-book"]
+    for change in (
+        {"chapters": ["../private.md"]},
+        {"chapters": ["projects/new-book/editions/working.md"]},
+        {"reader_profile": "unknown"},
+        {"reader_profile": "capable-reader"},
+    ):
+        bad = copy.deepcopy(extra)
+        bad["books"]["new-book"].update(change)
+        path.write_text(json.dumps(bad))
+        try:
+            module.load_selections(path)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("Invalid selection accepted: " + str(change))
+    path.write_text('{"schema":"living-book.news-selections/v1","books":{},"books":{},"related_sources":[]}')
+    try:
+        module.load_selections(path)
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("Duplicate JSON key accepted")
+# The count must come from the selection, not the renderer's prose.
+paths = (capable["chapters"] + capable["magazine"] + capable["cases"]
+         + capable["annexes"] + [capable["edition"]])
+page, _, _ = module.render_capable(paths, capable)
+assert f"{len(capable['chapters'])} chapitres pour découvrir" in page
+assert "Onze chapitres" not in page
 with tempfile.TemporaryDirectory(prefix="living-books-recovered-test-") as temporary:
     root = Path(temporary)
     docs = root / "sample"

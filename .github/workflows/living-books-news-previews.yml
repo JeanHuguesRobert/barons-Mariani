@@ -42,6 +42,8 @@ on:
       - "projects/1755/editions/**"
       - "projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/**"
       - "scripts/build-living-books-news-previews.py"
+      - "scripts/ops/living-book-news-selections.json"
+      - "scripts/test-living-books-preview-reconciliation.py"
       - "scripts/build-living-books-working-formats.py"
       - "scripts/ops/deploy-capable-working.py"
       - "scripts/ops/capable-deploy-trigger.sh"

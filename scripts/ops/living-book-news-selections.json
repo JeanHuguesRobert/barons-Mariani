@@ -1,0 +1,91 @@
+{
+  "schema": "living-book.news-selections/v1",
+  "books": {
+    "capable": {
+      "edition": "projects/capable/editions/2026-10-28-projection-candidate-n1.md",
+      "chapters": [
+        "projects/capable/manuscript/00-ouverture.md",
+        "projects/capable/manuscript/01-capable-est-un-adjectif.md",
+        "projects/capable/manuscript/02-subsidiarite-rendue-effective.md",
+        "projects/capable/manuscript/03-effectivite.md",
+        "projects/capable/manuscript/04-liberte-egalite-fraternite-effectives.md",
+        "projects/capable/manuscript/05-machines-et-correction.md",
+        "projects/capable/manuscript/06-fractalite-et-echelles.md",
+        "projects/capable/manuscript/07-campagnes-comme-reality-tests.md",
+        "projects/capable/manuscript/08-presidentielle-2027.md",
+        "projects/capable/manuscript/09-communs-et-moyens.md",
+        "projects/capable/manuscript/10-capable-test.md",
+        "projects/capable/manuscript/11-nouveau-contrat-social.md"
+      ],
+      "magazine": [
+        "projects/capable/magazine/2026-10-28-autonomie-corse.md",
+        "projects/capable/magazine/2026-10-28-campagne-du-reel-et-presentations.md",
+        "projects/capable/magazine/2026-10-28-energie-et-capacites-territoriales.md",
+        "projects/capable/magazine/2026-10-28-genese-capable.md",
+        "projects/capable/magazine/2026-10-28-procedures-et-effectivite.md",
+        "projects/capable/magazine/2026-10-28-retrospective-notes-de-campagne.md",
+        "projects/capable/magazine/2026-11-13-qui-choisit-agenda-politique.md",
+        "projects/capable/magazine/2026-11-13-ia-contradiction-et-autonomie.md",
+        "projects/capable/magazine/2026-11-13-bleu-de-chine-appartenances.md",
+        "projects/capable/magazine/2026-11-20-pacte-republicain-effectivite.md",
+        "projects/capable/magazine/2026-10-05-epreuve-de-l-effectivite.md",
+        "projects/capable/magazine/historique/2026-10-02-n1-lancement-campagne-presidentielle.md",
+        "projects/capable/magazine/historique/2026-10-05-jalon-p1-p18-matrice-eim.md",
+        "projects/capable/magazine/historique/2026-10-05-lancement-du-mouvement-capable.md"
+      ],
+      "cases": [
+        "projects/capable/cases/README.md",
+        "projects/capable/cases/case-01-kouchner-acces-dossier-medical.md",
+        "projects/capable/cases/case-02-parrainages-presidentiels-verrou-rural.md",
+        "projects/capable/cases/case-03-dalo-droit-au-logement-sans-toit.md",
+        "projects/capable/cases/case-04-consignation-radars-automatiques.md",
+        "projects/capable/cases/case-05-dematerialisation-service-public-rural.md"
+      ],
+      "annexes": [
+        "projects/capable/annexes/2026-10-28-dossiers-a1-a4.md",
+        "projects/capable/annexes/2026-10-28-dossiers-a5-a8.md",
+        "projects/capable/doctrine/revision_constitutionnelle_article_72.md",
+        "projects/capable/doctrine/pacte-republicain-effectivite.md",
+        "research/devise_republicaine/etat_chantier_2026-11-20.md",
+        "projects/capable/campaign/marche-du-soleil.md",
+        "projects/capable/campaign/observatoire-presentations-2027.md",
+        "projects/capable/doctrine/metaprogramme-politique-generatif.md",
+        "research/autonomia/grammaire_autonomie_de_capacite.md",
+        "projects/capable/annexes/2026-11-13-recherches-decisions-et-objections.md",
+        "projects/capable/doctrine/nouveau-contrat-social.md",
+        "projects/capable/annexes/2026-11-27-college-interlocuteurs-nouveau-contrat-social.md",
+        "projects/capable/annexes/2026-11-27-minitelia-hypotheses-et-epreuves.md"
+      ],
+      "reader_profile": "capable-reader"
+    },
+    "suicide-corse": {
+      "edition": "projects/suicide-corse/editions/2026-10-09-n4-en-preparation.md",
+      "chapters": []
+    },
+    "1755": {
+      "edition": "projects/1755/editions/2026-10-09-rc1-en-preparation.md",
+      "chapters": [
+        "projects/1755/manuscript/n1/05-epilogue-lheritage-et-les-possibles-contemporains.md"
+      ],
+      "cases": [
+        "projects/1755/cases/case-01-dieta-generale-1755.md",
+        "projects/1755/cases/case-02-reception-transnationale-boswell.md"
+      ]
+    },
+    "rise-and-fall": {
+      "edition": "projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/README.md",
+      "chapters": [
+        "projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/livre.md",
+        "projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/magazine.md",
+        "projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/annexes.md",
+        "projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/passerelles.md"
+      ]
+    }
+  },
+  "related_sources": [
+    "research/autonomia/observatoire_processus_autonomie_corse.md",
+    "research/autonomia.md",
+    "research/methode_terrains_feconds.md",
+    "research/noyau_doctrinal_rendre_capable.md"
+  ]
+}

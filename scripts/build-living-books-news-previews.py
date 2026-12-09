@@ -13,90 +13,59 @@ import base64
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "previews" / "en-preparation"
-BOOKS = {
-    "capable": {
-        "edition": "projects/capable/editions/2026-10-28-projection-candidate-n1.md",
-        "chapters": [
-            "projects/capable/manuscript/00-ouverture.md",
-            "projects/capable/manuscript/01-capable-est-un-adjectif.md",
-            "projects/capable/manuscript/02-subsidiarite-rendue-effective.md",
-            "projects/capable/manuscript/03-effectivite.md",
-            "projects/capable/manuscript/04-liberte-egalite-fraternite-effectives.md",
-            "projects/capable/manuscript/05-machines-et-correction.md",
-            "projects/capable/manuscript/06-fractalite-et-echelles.md",
-            "projects/capable/manuscript/07-campagnes-comme-reality-tests.md",
-            "projects/capable/manuscript/08-presidentielle-2027.md",
-            "projects/capable/manuscript/09-communs-et-moyens.md",
-            "projects/capable/manuscript/10-capable-test.md",
-            "projects/capable/manuscript/11-nouveau-contrat-social.md",
-        ],
-        "magazine": [
-            "projects/capable/magazine/2026-10-28-autonomie-corse.md",
-            "projects/capable/magazine/2026-10-28-campagne-du-reel-et-presentations.md",
-            "projects/capable/magazine/2026-10-28-energie-et-capacites-territoriales.md",
-            "projects/capable/magazine/2026-10-28-genese-capable.md",
-            "projects/capable/magazine/2026-10-28-procedures-et-effectivite.md",
-            "projects/capable/magazine/2026-10-28-retrospective-notes-de-campagne.md",
-            "projects/capable/magazine/2026-11-13-qui-choisit-agenda-politique.md",
-            "projects/capable/magazine/2026-11-13-ia-contradiction-et-autonomie.md",
-            "projects/capable/magazine/2026-11-13-bleu-de-chine-appartenances.md",
-            "projects/capable/magazine/2026-11-20-pacte-republicain-effectivite.md",
-            "projects/capable/magazine/2026-10-05-epreuve-de-l-effectivite.md",
-            "projects/capable/magazine/historique/2026-10-02-n1-lancement-campagne-presidentielle.md",
-            "projects/capable/magazine/historique/2026-10-05-jalon-p1-p18-matrice-eim.md",
-            "projects/capable/magazine/historique/2026-10-05-lancement-du-mouvement-capable.md",
-        ],
-        "cases": [
-            "projects/capable/cases/README.md",
-            "projects/capable/cases/case-01-kouchner-acces-dossier-medical.md",
-            "projects/capable/cases/case-02-parrainages-presidentiels-verrou-rural.md",
-            "projects/capable/cases/case-03-dalo-droit-au-logement-sans-toit.md",
-            "projects/capable/cases/case-04-consignation-radars-automatiques.md",
-            "projects/capable/cases/case-05-dematerialisation-service-public-rural.md",
-        ],
-        "annexes": [
-            "projects/capable/annexes/2026-10-28-dossiers-a1-a4.md",
-            "projects/capable/annexes/2026-10-28-dossiers-a5-a8.md",
-            # Public, unfreezed normative/doctrinal sources of the November candidate.
-            "projects/capable/doctrine/revision_constitutionnelle_article_72.md",
-            "projects/capable/doctrine/pacte-republicain-effectivite.md",
-            "research/devise_republicaine/etat_chantier_2026-11-20.md",
-            "projects/capable/campaign/marche-du-soleil.md",
-            "projects/capable/campaign/observatoire-presentations-2027.md",
-            "projects/capable/doctrine/metaprogramme-politique-generatif.md",
-            "research/autonomia/grammaire_autonomie_de_capacite.md",
-            "projects/capable/annexes/2026-11-13-recherches-decisions-et-objections.md",
-            "projects/capable/doctrine/nouveau-contrat-social.md",
-            "projects/capable/annexes/2026-11-27-college-interlocuteurs-nouveau-contrat-social.md",
-            "projects/capable/annexes/2026-11-27-minitelia-hypotheses-et-epreuves.md",
-        ],
-    },
-    "suicide-corse": {
-        "edition": "projects/suicide-corse/editions/2026-10-09-n4-en-preparation.md",
-        "chapters": [],
-    },
-    "1755": {
-        "edition": "projects/1755/editions/2026-10-09-rc1-en-preparation.md",
-        "chapters": ["projects/1755/manuscript/n1/05-epilogue-lheritage-et-les-possibles-contemporains.md"],
-        "cases": [
-            "projects/1755/cases/case-01-dieta-generale-1755.md",
-            "projects/1755/cases/case-02-reception-transnationale-boswell.md",
-        ],
-    },
-    "rise-and-fall": {
-        "edition": "projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/README.md",
-        "chapters": [
-            "projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/livre.md",
-            "projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/magazine.md",
-            "projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/annexes.md",
-            "projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/passerelles.md",
-        ],
-    },
-}
-COMMON = ["research/autonomia/observatoire_processus_autonomie_corse.md",
-          "research/autonomia.md",
-          "research/methode_terrains_feconds.md",
-          "research/noyau_doctrinal_rendre_capable.md"]
+SELECTIONS = ROOT / "scripts/ops/living-book-news-selections.json"
+
+
+def load_selections(path=SELECTIONS):
+    """Explicit, ordered editorial selections for the legacy preview adapter."""
+    def unique(items):
+        result = {}
+        for key, value in items:
+            if key in result:
+                raise ValueError("Duplicate editorial selection key: " + key)
+            result[key] = value
+        return result
+
+    data = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=unique)
+    if not isinstance(data, dict) or set(data) != {"schema", "books", "related_sources"} or data["schema"] != "living-book.news-selections/v1":
+        raise ValueError("Unexpected editorial selection schema")
+    books = data["books"]
+    if not isinstance(books, dict) or not books:
+        raise ValueError("No books selected")
+    sections = ("chapters", "magazine", "cases", "annexes")
+
+    def source(value):
+        if not isinstance(value, str) or not re.fullmatch(r"(?:[a-zA-Z0-9_-]+/)+[a-zA-Z0-9_.-]+\.md", value):
+            raise ValueError("Invalid selected source path: " + str(value))
+        if not value.startswith(("projects/", "research/")):
+            raise ValueError("Source outside public editorial trees: " + value)
+        return value
+
+    def sources(value):
+        if not isinstance(value, list):
+            raise ValueError("Expected ordered source list")
+        return [source(item) for item in value]
+
+    for book, cfg in books.items():
+        if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", book) or not isinstance(cfg, dict) or not {"edition", "chapters"} <= cfg.keys() or set(cfg) - {"edition", "reader_profile", *sections}:
+            raise ValueError("Invalid book selection: " + book)
+        chosen = [source(cfg["edition"])]
+        for section in sections:
+            chosen += sources(cfg.get(section, []))
+        if len(chosen) != len(set(chosen)):
+            raise ValueError("Duplicate source in book selection: " + book)
+        profile = cfg.get("reader_profile", "default")
+        if profile not in ("default", "capable-reader"):
+            raise ValueError("Unsupported reader profile: " + str(profile))
+        if profile == "capable-reader" and (book != "capable" or not all(cfg.get(k) for k in sections)):
+            raise ValueError("Invalid Capable reader profile")
+    related = sources(data["related_sources"])
+    if len(related) != len(set(related)):
+        raise ValueError("Duplicate related source")
+    return books, related
+
+
+BOOKS, COMMON = load_selections()
 
 def md_body(raw):
     if raw.startswith("---\n"):
@@ -283,7 +252,7 @@ def render_capable(paths, cfg):
         "Vous pouvez commencer par le Livre sans connaître le projet.</p></div>",
         part_nav,
         "<div class='part-intro' id='part-livre'><h2>Le Livre — comprendre Capable</h2>"
-        "<p>Onze chapitres pour découvrir les idées, leurs usages et leurs limites.</p>"
+        f"<p>{len(chapters)} chapitres pour découvrir les idées, leurs usages et leurs limites.</p>"
         + toc(chapters) + "</div>",
         "".join(section(path) for path in chapters),
         "<div class='part-intro' id='part-magazine'><h2>Le Magazine — faits et débats datés</h2>"
@@ -293,11 +262,11 @@ def render_capable(paths, cfg):
         + toc(current_magazine) + "</div>",
         "".join(section(path) for path in current_magazine),
         "<details class='archive'><summary>Archives de lancement d'octobre 2026 "
-        "(trois textes de travail, aucun numéro publié)</summary>"
+        f"({len(archive_magazine)} textes de travail, aucun numéro publié)</summary>"
         "<p>Ces documents conservent les formulations de départ, même quand elles "
         "ne correspondent plus exactement au projet actuel.</p>"
         + "".join(section(path) for path in archive_magazine) + "</details>",
-        "<div class='part-intro' id='part-cases'><h2>Cas du Réel — cinq dossiers concrets</h2>"
+        f"<div class='part-intro' id='part-cases'><h2>Cas du Réel — {sum(Path(path).name != 'README.md' for path in cfg['cases'])} dossiers concrets</h2>"
         "<p>Ces recherches portent notamment sur l'accès aux documents médicaux, "
         "le logement, les démarches administratives et les présentations "
         "des candidats à la présidentielle. Elles restent ouvertes à la vérification.</p></div>",
@@ -400,7 +369,7 @@ def main():
     index = ["<h1>Livres Vivants — versions publiques en préparation</h1>",
              "<p>Versions évolutives de travail. Aucun gel éditorial n’est déduit de la mise en ligne.</p>"]
     for name, cfg in BOOKS.items():
-        if name == "capable":
+        if cfg.get("reader_profile") == "capable-reader":
             paths = (cfg["chapters"] + cfg.get("magazine", []) +
                      cfg.get("cases", []) + cfg.get("annexes", []) + [cfg["edition"]])
             out, inputs, book_digest = render_capable(paths, cfg)
