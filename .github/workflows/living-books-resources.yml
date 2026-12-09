@@ -49,7 +49,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: JeanHuguesRobert/cogentia
-          ref: 850af90d8ce848e32eedbc6b89c2c881edd9c74c
+          ref: 912b3daed8df6aad198c7de32b52b7ceeebb2a81
           path: factory
           persist-credentials: false
       - uses: pnpm/action-setup@v4
@@ -62,6 +62,10 @@ jobs:
       - name: Install pinned Factory dependencies
         working-directory: factory
         run: pnpm install --frozen-lockfile --ignore-scripts
+      - name: Compare legacy and common reader projections
+        run: |
+          node --test factory/scripts/lib/living-book-factory/projection-selection.test.js
+          python3 corpus/scripts/ops/check-living-book-reader-convergence.py --repo corpus --factory factory --out "$RUNNER_TEMP/lbf-reader-comparison"
       - name: Compute exact declared resource dependency fingerprints
         id: plan
         shell: bash

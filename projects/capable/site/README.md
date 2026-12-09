@@ -226,3 +226,24 @@ dépendance n'est effectué par l'adaptateur.
 La migration du moteur a été contrôlée octet pour octet sur les pages
 Capable existantes. Cogentia est un deuxième consommateur réel, avec un
 accueil de lancement préservé et ses propres sections de participation.
+
+## 9 décembre 2026 — convergence des sélections et du rendu des éditions
+
+La sélection ordonnée de l'édition de travail est désormais
+`projects/capable/projections/reader-working.yml`, déclarée par
+`manifest.yml`. Le JSON (sous-ensemble de YAML) évite un second parseur
+dans l'adaptateur historique. Les 46 documents et leurs parties sont
+communs aux deux moteurs : Livre, Magazine, Cas du Réel, Annexes, Notes
+éditoriales. Les sources de recherche hors projet exigent une sélection
+explicite et une visibilité publique. L'identité de l'édition est celle
+déjà enregistrée dans `edition-identity.json`, sans recréation de 3Code.
+
+La CI des ressources exécute une recette comparative de la Factory
+épinglée : même sélection et empreintes, identité EPUB, 3Code en trois
+formats, ancres sources stables, deux rendus identiques, XML EPUB valide,
+sommaire PDF multipage. Le rendu commun reste en comparaison, sans
+remplacer les projections historiques de production. Il faut encore
+mutualiser la quatrième de couverture/cartouche QR, la structure de
+lecture et la provenance visible, vérifier la qualité typographique et
+le contrat du déployeur avant la bascule. Ne pas traiter une recette
+d'intégrité comme une équivalence graphique ou éditoriale.

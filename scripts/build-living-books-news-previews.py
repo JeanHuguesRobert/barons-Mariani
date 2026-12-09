@@ -47,6 +47,19 @@ def load_selections(path=SELECTIONS):
         return [source(item) for item in value]
 
     for book, cfg in books.items():
+        if "selection" in cfg:
+            if set(cfg) != {"selection", "reader_profile"} or cfg["selection"] != f"projects/{book}/projections/reader-working.yml":
+                raise ValueError("Invalid canonical reader selection binding")
+            # JSON is a strict subset of YAML: both renderers read the same
+            # canonical declaration without adding a legacy parser dependency.
+            selected = json.loads((ROOT / cfg["selection"]).read_text(encoding="utf-8"), object_pairs_hook=unique)
+            if selected.get("schema") != "living-book.selection/v0" or selected.get("status") != "working" or selected.get("frozen") is not False or selected.get("source_scope") != "corpus-public":
+                raise ValueError("Expected public non-frozen canonical selection")
+            notes = selected.get("editorial_notes")
+            if not isinstance(notes, list) or len(notes) != 1:
+                raise ValueError("Legacy adapter requires one editorial note")
+            cfg = {"edition": notes[0], **{k: selected[k] for k in sections}, "reader_profile": cfg["reader_profile"]}
+            books[book] = cfg
         if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", book) or not isinstance(cfg, dict) or not {"edition", "chapters"} <= cfg.keys() or set(cfg) - {"edition", "reader_profile", *sections}:
             raise ValueError("Invalid book selection: " + book)
         chosen = [source(cfg["edition"])]

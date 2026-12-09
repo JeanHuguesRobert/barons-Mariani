@@ -30,3 +30,6 @@ magazine:
 extensions:
   - cases
   - living-book-press
+
+projection:
+  selection: projections/reader-working.yml

@@ -25,6 +25,7 @@ on:
       - "projects/capable/site/chronologie.html"
       - "projects/capable/site/sources.html"
       - "projects/capable/manifest.yml"
+      - "projects/capable/projections/reader-working.yml"
       - "projects/capable/corpus.yml"
       - "projects/capable/README.md"
       - "projects/capable/contribuer.md"
