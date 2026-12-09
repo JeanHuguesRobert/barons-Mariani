@@ -70,6 +70,19 @@ def main():
     assert pdf.startswith(b'%PDF-') and pdf.rstrip().endswith(b'%%EOF')
     assert item['edition_identity']['code'].encode() in pdf
     assert len(re.findall(b'SOMMAIRE DU MANUSCRIT',pdf))>1
+    tract=json.loads((common/'projections/tract.json').read_text())
+    assert tract['mission']['kind']=='contribute-to-living-book'
+    assert tract['edition_identity']['code']==item['edition_identity']['code']
+    assert tract['cartouche']['original_code'] is None and tract['cartouche']['handwritten_code'] is None
+    assert 'id="living-back-cover"' in html
+    assert tract['mission']['text'] in html
+    with ZipFile(common/'site/book.epub') as z:
+        assert tract['mission']['text'].encode() in z.read('OEBPS/tract.xhtml')
+        ET.fromstring(z.read('OEBPS/tract-qr.svg'))
+    pages=lambda b:re.findall(rb'<< /Length (\d+) >>\nstream\n([\s\S]*?)\nendstream',b)
+    detached=(common/'projections/tract.pdf').read_bytes()
+    assert len(pages(detached))==1 and pages(pdf)[-1]==pages(detached)[0]
+    assert receipt['tract_model']==tract
     print(json.dumps({'status':'READER_CONVERGENCE_PASS','sources':len(expected),'stable_identity':item['edition_identity']['edition_id'],
           'source_anchors':len(expected),'deterministic':True,'publication':'not_attempted','output':str(common)}))
 

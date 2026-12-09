@@ -49,7 +49,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: JeanHuguesRobert/cogentia
-          ref: 912b3daed8df6aad198c7de32b52b7ceeebb2a81
+          ref: b26df1c323f468bb4a3cc0aa2d03a93a439d13de
           path: factory
           persist-credentials: false
       - uses: pnpm/action-setup@v4
@@ -64,7 +64,7 @@ jobs:
         run: pnpm install --frozen-lockfile --ignore-scripts
       - name: Compare legacy and common reader projections
         run: |
-          node --test factory/scripts/lib/living-book-factory/projection-selection.test.js
+          node --test factory/scripts/lib/living-book-factory/projection-selection.test.js factory/scripts/lib/living-book-factory/living-tract.test.js
           python3 corpus/scripts/ops/check-living-book-reader-convergence.py --repo corpus --factory factory --out "$RUNNER_TEMP/lbf-reader-comparison"
       - name: Compute exact declared resource dependency fingerprints
         id: plan
@@ -90,6 +90,15 @@ jobs:
           python3 corpus/scripts/ops/living-books-resource-ci.py finish "$RESOURCE_PLAN" "$RESOURCE_RESULT" "$RESOURCE_CACHE" "$RUNNER_TEMP/lbf-resource-artifacts" "$GITHUB_SHA" "$(git -C factory rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
       - name: Build declared working format layers using the same Factory
         run: python3 corpus/scripts/ops/living-book-working-layer.py --repo corpus --factory factory --artifact "$RUNNER_TEMP/lbf-resource-artifacts"
+      - name: Generate the contribution tract of every declared Living Book
+        run: python3 corpus/scripts/ops/build-living-book-tract-models.py --repo corpus --factory factory --out "$RUNNER_TEMP/lbf-tract-models"
+      - name: Archive non-singularized tract models
+        uses: actions/upload-artifact@v4
+        with:
+          name: living-books-tract-models-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/lbf-tract-models/
+          if-no-files-found: error
+          retention-days: 7
       - name: Save current resource cache
         if: steps.cache.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4
