@@ -1,5 +1,5 @@
 {
-  "schema": "living-book-homepage/v1",
+  "schema": "living-book-homepage/v2",
   "name": "Capable",
   "canonical_base": "https://capable.acorsica.org",
   "kicker": "MOUVEMENT CIVIQUE ET POLITIQUE",
@@ -13,17 +13,6 @@
   "secondary_action": {
     "label": "Découvrir le Pacte Républicain",
     "href": "en-preparation.html#pacte-20261120"
-  },
-  "focus": {
-    "eyebrow": "LE PROJET EN MOUVEMENT",
-    "title": "La Marche du Soleil",
-    "text": "Aller vers les habitants et les élus, découvrir ce qui fonctionne et ce qui empêche, chercher des solutions vérifiables. Chaque marcheur peut également solliciter des élus en faveur du candidat de son choix à l'élection présidentielle de 2027.",
-    "action": {
-      "label": "Entrer dans la Marche du Soleil",
-      "href": "marche/"
-    },
-    "convergence": "La Marche reste ouverte au candidat choisi par chaque marcheur. Une hypothèse distincte envisage des désistements volontaires entre candidatures à partir de promesses de présentation vérifiées, avec un éventuel engagement public sur le Pacte Républicain d’Effectivité. Aucun accord ni transfert automatique de parrainages n’est présumé.",
-    "source_url": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/campaign/marche-du-soleil.md"
   },
   "community": {
     "enabled": true,
@@ -89,12 +78,14 @@
         "href": "https://gemini.google.com/"
       }
     ],
-    "prompt": "Je souhaite explorer le Mouvement Capable et la notion de Démocratie Assistée par Ordinateur (DAO). Je reste souverain : l'IA m'aide à comprendre, examiner, contredire et décider, mais ne décide pas à ma place.\n\nPoint de départ : https://capable.acorsica.org/\nLire le Livre Vivant en préparation : https://capable.acorsica.org/candidate.html\nPrésentation du Pacte Républicain d’Effectivité : https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/doctrine/pacte-republicain-effectivite.md\nLa Marche du Soleil : https://capable.acorsica.org/marche/\nSources de la Marche : https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/campaign/marche-du-soleil.md\n\nSi tu peux consulter ces pages, commence par les lire ; sinon, demande-moi de coller les passages utiles. Distingue les faits documentés, les intentions, les propositions et les inconnues. Cherche des arguments contraires et des alternatives. Ne suppose ni présentation d'élu déjà acquise ni candidature officiellement validée.\n\nCommence par me proposer trois voies : (1) comprendre Capable, (2) examiner librement une proposition et ses objections, (3) découvrir la Marche du Soleil et envisager une contribution volontaire."
+    "prompt": "Je souhaite explorer le Mouvement Capable et la notion de Démocratie Assistée par Ordinateur (DAO). Je reste souverain : l'IA m'aide à comprendre, examiner, contredire et décider, mais ne décide pas à ma place.\n\nPoint de départ : https://capable.acorsica.org/\nLire le Livre Vivant en préparation : https://capable.acorsica.org/candidate.html\nPrésentation du Pacte Républicain d’Effectivité : https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/doctrine/pacte-republicain-effectivite.md\nLa Marche du Soleil : https://capable.acorsica.org/marche/\nSources de la Marche : https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/campaign/marche-du-soleil.md\n\nSi tu peux consulter ces pages, commence par les lire ; sinon, demande-moi de coller les passages utiles. Distingue les faits documentés, les intentions, les propositions et les inconnues. Cherche des arguments contraires et des alternatives. Ne suppose ni présentation d'élu déjà acquise ni candidature officiellement validée.\n\nCommence par me proposer trois voies : (1) comprendre Capable, (2) examiner librement une proposition et ses objections, (3) découvrir la Marche du Soleil et envisager une contribution volontaire.",
+    "eyebrow": "DÉMOCRATIE ASSISTÉE PAR ORDINATEUR",
+    "guide": {
+      "label": "Ouvrir le Guide Capable",
+      "href": "guide.html"
+    }
   },
   "pacte": {
-    "eyebrow": "LE PACTE RÉPUBLICAIN D’EFFECTIVITÉ",
-    "title": "Liberté, Égalité, Fraternité. Pour de vrai.",
-    "lead": "Une autonomie de capacité : non pas seulement des droits proclamés ou des pouvoirs attribués, mais des possibilités réellement exerçables à toutes les échelles.",
     "principles": [
       {
         "title": "Liberté effective",
@@ -112,8 +103,192 @@
     "revelateur": "Rendre visibles les capacités empêchées et les demandes locales latentes, sans présumer que toutes sont justifiées.",
     "stabilisateur": "Évaluer les adaptations avant, pendant et après leur application, rendre les décisions contestables et les effets corrigibles.",
     "norme": "Une proposition de révision de l’article 72 ouvre un droit commun à l’adaptation territoriale sans transférer le pouvoir législatif national à des assemblées régionales.",
-    "source_url": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/doctrine/pacte-republicain-effectivite.md",
     "article_url": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/doctrine/revision_constitutionnelle_article_72.md",
     "history_url": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/devise_republicaine/etat_chantier_2026-11-20.md"
-  }
+  },
+  "navigation": [
+    {
+      "label": "Accueil",
+      "href": "index.html"
+    },
+    {
+      "label": "La Marche",
+      "href": "marche/"
+    },
+    {
+      "label": "Avec mon IA",
+      "href": "assistants.html"
+    },
+    {
+      "label": "Guide",
+      "href": "guide.html"
+    },
+    {
+      "label": "Le Pacte",
+      "href": "en-preparation.html#pacte-20261120"
+    },
+    {
+      "label": "Le Livre actuel",
+      "href": "candidate.html"
+    },
+    {
+      "label": "Magazine",
+      "href": "magazine.html"
+    },
+    {
+      "label": "Sources",
+      "href": "annexes.html"
+    },
+    {
+      "label": "Contribuer",
+      "href": "contribuer.html"
+    }
+  ],
+  "footer": {
+    "text": "Le citoyen reste souverain. Les idées restent discutables.",
+    "links": [
+      {
+        "label": "Le Livre actuel",
+        "href": "candidate.html"
+      },
+      {
+        "label": "En préparation",
+        "href": "en-preparation.html"
+      },
+      {
+        "label": "Sources et annexes",
+        "href": "annexes.html"
+      },
+      {
+        "label": "Contribuer",
+        "href": "contribuer.html"
+      },
+      {
+        "label": "Mentions",
+        "href": "mentions.html"
+      }
+    ]
+  },
+  "focus_panels": [
+    {
+      "id": "pacte",
+      "eyebrow": "LE PACTE RÉPUBLICAIN D’EFFECTIVITÉ",
+      "title": "Liberté, Égalité, Fraternité. Pour de vrai.",
+      "text": "Une autonomie de capacité : non pas seulement des droits proclamés ou des pouvoirs attribués, mais des possibilités réellement exerçables à toutes les échelles.",
+      "action": {
+        "label": "Comprendre le Pacte Républicain",
+        "href": "en-preparation.html#pacte-20261120"
+      },
+      "source": {
+        "label": "Lire la source doctrinale",
+        "href": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/doctrine/pacte-republicain-effectivite.md"
+      }
+    },
+    {
+      "id": "marche",
+      "eyebrow": "LE PROJET EN MOUVEMENT",
+      "title": "La Marche du Soleil",
+      "text": "Aller vers les habitants et les élus, découvrir ce qui fonctionne et ce qui empêche, chercher des solutions vérifiables. Chaque marcheur peut également solliciter des élus en faveur du candidat de son choix à l'élection présidentielle de 2027.",
+      "action": {
+        "label": "Entrer dans la Marche du Soleil",
+        "href": "marche/"
+      },
+      "source": {
+        "label": "Lire le document source",
+        "href": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/campaign/marche-du-soleil.md"
+      }
+    }
+  ],
+  "paths_heading": {
+    "eyebrow": "VOUS CHOISISSEZ VOTRE PARCOURS",
+    "title": "Trois façons d’explorer Capable",
+    "text": "Aucun assistant imposé. Vous pouvez changer de chemin à tout moment."
+  },
+  "principles_heading": {
+    "eyebrow": "DÉMOCRATIE ASSISTÉE PAR ORDINATEUR",
+    "title": "Accroître la capacité, jamais confisquer la décision",
+    "links": [
+      {
+        "label": "le Livre Vivant en préparation",
+        "href": "candidate.html"
+      },
+      {
+        "label": "son Guide",
+        "href": "guide.html"
+      },
+      {
+        "label": "la doctrine et ses sources",
+        "href": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/doctrine.md"
+      }
+    ]
+  },
+  "detail_pages": [
+    {
+      "path": "marche/index.html",
+      "eyebrow": "MOUVEMENT CAPABLE · PRÉSIDENTIELLE 2027",
+      "title": "La Marche du Soleil",
+      "lead": "Aller vers les habitants et les élus, découvrir ce qui fonctionne et ce qui empêche, chercher des solutions vérifiables. Chaque marcheur peut également solliciter des élus en faveur du candidat de son choix à l'élection présidentielle de 2027.",
+      "sections": [
+        {
+          "title": "Deux objectifs distincts, une démarche ouverte",
+          "cards": [
+            {
+              "title": "Explorer les capacités",
+              "text": "Aller à la rencontre des habitants, écouter les obstacles et les solutions, documenter et confronter les observations."
+            },
+            {
+              "title": "Solliciter les élus",
+              "text": "Chaque marcheur peut rencontrer des élus habilités à présenter le candidat de son choix. Chaque présentation reste une décision libre de l’élu."
+            },
+            {
+              "title": "Rendre des comptes",
+              "text": "Distinguer contact, intérêt, promesse et présentation officiellement établie. Une intention n’est pas un résultat."
+            }
+          ]
+        },
+        {
+          "title": "Une convergence éventuelle, jamais imposée",
+          "paragraphs": [
+            "La Marche reste ouverte au candidat choisi par chaque marcheur. Une hypothèse distincte envisage des désistements volontaires entre candidatures à partir de promesses de présentation vérifiées, avec un éventuel engagement public sur le Pacte Républicain d’Effectivité. Aucun accord ni transfert automatique de parrainages n’est présumé."
+          ]
+        }
+      ],
+      "callout": {
+        "eyebrow": "PASSER À L’ACTION",
+        "title": "La Marche du Soleil est ouverte",
+        "paragraphs": [
+          "Choisissez librement la candidature que vous souhaitez aider. Le parcours 3Code vous permet d’imprimer un tract, de lui attribuer un numéro, de déclarer votre exemplaire et de préparer son enregistrement. Vous pouvez ensuite faire circuler le tract et solliciter des élus habilités à présenter ce candidat.",
+          "Le même service est ouvert à toutes les candidatures recensées : vous n’avez pas à soutenir Capable pour participer."
+        ],
+        "action": {
+          "label": "Choisir une candidature et obtenir mon tract",
+          "href": "https://services.acorsica.org/3code/marche-du-soleil"
+        },
+        "links": [
+          {
+            "label": "Lire le mode d’emploi",
+            "href": "https://services.acorsica.org/3code/marche-du-soleil/mode-emploi"
+          },
+          {
+            "label": "Lire le document source",
+            "href": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/campaign/marche-du-soleil.md"
+          },
+          {
+            "label": "L’explorer avec mon IA",
+            "href": "assistants.html"
+          }
+        ]
+      },
+      "reading_links": [
+        {
+          "label": "Retour au Mouvement Capable",
+          "href": "index.html"
+        },
+        {
+          "label": "Lire le Livre Vivant en préparation",
+          "href": "candidate.html"
+        }
+      ]
+    }
+  ]
 }

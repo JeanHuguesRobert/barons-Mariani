@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""Render an optional Living Book homepage and portable-AI orientation from JSON.
+"""Render optional static Living Book orientation pages from declared content.
 
-Source: projects/<book>/site/homepage.json (living-book-homepage/v1).
-Output: static site/index.html, assistants.html, marche/index.html and homepage.css.
-No networking, runtime account, third-party SDK or platform-specific prompt delivery.
+All routes are relative to the book's root, except explicitly external HTTPS
+links. A book without an assistant or detail pages needs no such outputs.
 """
 import argparse
 from html import escape
 import json
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 import re
 import sys
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[2]
 CSS = ROOT / "scripts/lib/living-book-homepage.css"
@@ -20,28 +20,53 @@ def e(value):
     return escape(str(value), quote=True)
 
 
-def href(value):
-    value = str(value)
-    if not (value.startswith(("https://", "#")) or re.fullmatch(r"[A-Za-z0-9_./#-]+", value)):
+def target(value, page="index.html"):
+    if not isinstance(value, str) or not value:
+        raise ValueError("Missing link target")
+    p = urlsplit(value)
+    if p.scheme == "https" and p.netloc and not p.username and not p.password:
+        return value
+    if p.scheme or p.netloc or value.startswith("/") or not re.fullmatch(r"[A-Za-z0-9_./#-]+", value) or any(x in (".", "..") for x in p.path.split("/")):
         raise ValueError("Unsupported link target: " + value)
-    if ".." in value.split("/"):
-        raise ValueError("Unsafe path traversal: " + value)
-    return e(value)
+    if value.startswith("#"):
+        return value
+    return "../" * (len(PurePosixPath(page).parts)-1) + value
 
 
-def anchor(item, css_class=""):
+def anchor(item, css_class="", page="index.html", arrow=False, current=False):
     css = f' class="{e(css_class)}"' if css_class else ""
-    ext = ' target="_blank" rel="noopener noreferrer"' if str(item["href"]).startswith("https://") else ""
-    return f'<a{css} href="{href(item["href"])}"{ext}>{e(item["label"])}<span aria-hidden="true"> ↗</span></a>'
+    route = target(item["href"], page)
+    ext = ' target="_blank" rel="noopener noreferrer"' if route.startswith("https://") else ""
+    here = ' aria-current="page"' if current else ""
+    mark = '<span aria-hidden="true"> ↗</span>' if arrow else ""
+    return f'<a{css} href="{e(route)}"{ext}{here}>{e(item["label"])}{mark}</a>'
 
 
-def layout(title, description, canonical, content, nav, prefix="", community=None):
-    links = "".join(f'<a href="{prefix}{href(path)}">{e(label)}</a>' for label, path in nav)
-    community_footer = ""
-    if community and community.get("enabled"):
-        url = href(community["url"])
-        label = e(community.get("label", "Discord"))
-        community_footer = f' · <a href="{url}" target="_blank" rel="noopener noreferrer">{label}</a>'
+def is_current(route, page):
+    p = urlsplit(route)
+    return not p.scheme and not p.fragment and (p.path + "index.html" if p.path.endswith("/") else p.path) == page
+
+
+def links(items, page="index.html"):
+    return " · ".join(anchor(item, page=page) for item in items)
+
+
+def layout(cfg, title, description, content, page="index.html"):
+    base = cfg["canonical_base"]
+    canonical_path = page.removesuffix("index.html") if page.endswith("index.html") else page
+    canonical = base + "/" + canonical_path
+    prefix = "../" * (len(PurePosixPath(page).parts)-1)
+    nav = list(cfg["navigation"])
+    community = cfg.get("community", {})
+    if community.get("enabled"):
+        nav.append({"label": community.get("label", "Communauté"), "href": community["url"]})
+    nav_html = "".join(anchor(item, page=page, current=is_current(item["href"],page)) for item in nav)
+    footer = cfg.get("footer", {})
+    footer_links = list(footer.get("links", []))
+    if community.get("enabled"):
+        footer_links.append({"label":community.get("label","Communauté"),"href":community["url"]})
+    tagline = " · " + e(footer["text"]) if footer.get("text") else ""
+    name = e(cfg["name"])
     return f'''<!doctype html>
 <html lang="fr">
 <head>
@@ -49,90 +74,92 @@ def layout(title, description, canonical, content, nav, prefix="", community=Non
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(description)}">
-<link rel="canonical" href="{href(canonical)}">
+<link rel="canonical" href="{e(canonical)}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(description)}">
-<meta property="og:url" content="{href(canonical)}">
+<meta property="og:url" content="{e(canonical)}">
 <link rel="stylesheet" href="{prefix}styles.css">
 <link rel="stylesheet" href="{prefix}homepage.css">
 </head>
-<body class="capable-landing">
+<body class="living-book-landing">
 <a class="skip" href="#contenu">Aller au contenu principal</a>
 <header class="site landing-nav">
- <p class="mark"><a href="{prefix}index.html">Capable</a></p>
- <nav aria-label="Navigation principale">{links}</nav>
+ <p class="mark"><a href="{prefix}index.html">{name}</a></p>
+ <nav aria-label="Navigation principale">{nav_html}</nav>
 </header>
 <main id="contenu" class="landing-main">{content}</main>
 <footer class="landing-footer">
- <p><strong>Capable</strong> · Le citoyen reste souverain. Les idées restent discutables.</p>
- <p><a href="{prefix}candidate.html">Le Livre actuel</a> · <a href="{prefix}en-preparation.html">En préparation</a> · <a href="{prefix}annexes.html">Sources et annexes</a> · <a href="{prefix}contribuer.html">Contribuer</a> · <a href="{prefix}mentions.html">Mentions</a>{community_footer}</p>
+ <p><strong>{name}</strong>{tagline}</p>
+ <p>{links(footer_links,page)}</p>
 </footer>
 </body>
 </html>
 '''
 
 
+def cards(items):
+    return "".join(f'<article><h3>{e(p["title"])}</h3><p>{e(p["text"])}</p></article>' for p in items)
+
+
+def heading(data, id):
+    return f'<p class="eyebrow">{e(data["eyebrow"])}</p><h2 id="{id}">{e(data["title"])}</h2>'
+
+
 def home(cfg):
-    paths = "".join(
-        f'''<article class="journey-card"><span class="journey-index">{e(p["number"])}</span>
-<h3>{e(p["title"])}</h3><p>{e(p["description"])}</p>
-{anchor({"label": p["label"], "href": p["href"]}, "card-action")}</article>'''
-        for p in cfg["paths"]
-    )
-    principles = "".join(
-        f'<article><h3>{e(p["title"])}</h3><p>{e(p["text"])}</p></article>'
-        for p in cfg["principles"]
-    )
-    focus = cfg["focus"]
+    actions = "".join(anchor(cfg[k], css, arrow=True) for k, css in
+                      (("primary_action","action-primary"),("secondary_action","action-secondary")) if cfg.get(k))
     body = f'''
 <section class="hero-panel" aria-labelledby="headline">
  <p class="eyebrow">{e(cfg["kicker"])}</p>
  <h1 id="headline">{e(cfg["headline"])}</h1>
  <p class="hero-lead">{e(cfg["lead"])}</p>
  <p class="hero-description">{e(cfg["introduction"])}</p>
- <div class="action-row">{anchor(cfg["primary_action"], "action-primary")}{anchor(cfg["secondary_action"], "action-secondary")}</div>
-</section>
-<section class="focus-panel" id="pacte" aria-labelledby="pacte-title">
- <div><p class="eyebrow">{e(cfg["pacte"]["eyebrow"])}</p><h2 id="pacte-title">{e(cfg["pacte"]["title"])}</h2>
- <p>{e(cfg["pacte"]["lead"])}</p></div>
- <div class="focus-actions"><a class="action-primary" href="en-preparation.html#pacte-20261120">Comprendre le Pacte Républicain<span aria-hidden="true"> ↗</span></a>
- <a class="subtle-link" href="{href(cfg["pacte"]["source_url"])}">Lire la source doctrinale</a></div>
-</section>
-<section class="focus-panel" id="marche" aria-labelledby="marche-title">
- <div><p class="eyebrow">{e(focus["eyebrow"])}</p><h2 id="marche-title">{e(focus["title"])}</h2>
- <p>{e(focus["text"])}</p></div>
- <div class="focus-actions">{anchor(focus["action"], "action-primary")}
- <a class="subtle-link" href="{href(focus["source_url"])}">Lire le document source</a></div>
-</section>
-<section id="explorer" aria-labelledby="explorer-title">
- <p class="eyebrow">VOUS CHOISISSEZ VOTRE PARCOURS</p>
- <h2 id="explorer-title">Trois façons d'explorer Capable</h2>
- <p>Aucun assistant imposé. Vous pouvez changer de chemin à tout moment.</p>
- <div class="journey-grid">{paths}</div>
-</section>
-<section id="comprendre" aria-labelledby="comprendre-title">
- <p class="eyebrow">DÉMOCRATIE ASSISTÉE PAR ORDINATEUR</p>
- <h2 id="comprendre-title">Accroître la capacité, jamais confisquer la décision</h2>
- <div class="principle-grid">{principles}</div>
- <p class="reading-link">Pour approfondir : <a href="candidate.html">le Livre Vivant en préparation</a> · <a href="guide.html">son Guide</a> · <a href="https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/doctrine.md">la doctrine et ses sources</a></p>
+ <div class="action-row">{actions}</div>
 </section>
 '''
-    nav = [("Accueil", "index.html"), ("La Marche", "marche/"), ("Avec mon IA", "assistants.html"),
-           ("Guide", "guide.html"), ("Le Pacte", "en-preparation.html#pacte-20261120"), ("Le Livre actuel", "candidate.html"), ("Sources", "annexes.html")]
-    community = cfg.get("community", {})
-    if community.get("enabled"):
-        nav.append((community.get("label", "Discord"), community["url"]))
-    return layout(cfg["name"] + " — " + cfg["headline"], cfg["lead"], cfg["canonical_base"] + "/", body, nav, community=community)
+    seen = {"headline", "explorer", "explorer-title", "comprendre", "comprendre-title", "contenu"}
+    for panel in cfg.get("focus_panels", []):
+        id = panel["id"]
+        if not re.fullmatch(r"[a-z][a-z0-9-]*", id) or id in seen or id+"-title" in seen:
+            raise ValueError("Invalid or duplicate focus panel ID")
+        seen.update((id,id+"-title"))
+        actions = anchor(panel["action"],"action-primary",arrow=True) if panel.get("action") else ""
+        if panel.get("source"):
+            actions += anchor(panel["source"],"subtle-link")
+        body += f'''<section class="focus-panel" id="{id}" aria-labelledby="{id}-title">
+ <div>{heading(panel,id+"-title")}<p>{e(panel["text"])}</p></div>
+ <div class="focus-actions">{actions}</div>
+</section>
+'''
+    if cfg.get("paths"):
+        paths = "".join(f'''<article class="journey-card"><span class="journey-index">{e(p.get("number",f"{i:02}"))}</span>
+<h3>{e(p["title"])}</h3><p>{e(p["description"])}</p>
+{anchor(p,"card-action",arrow=True)}</article>''' for i,p in enumerate(cfg["paths"],1))
+        h = cfg["paths_heading"]
+        body += f'''<section id="explorer" aria-labelledby="explorer-title">
+ {heading(h,"explorer-title")}<p>{e(h.get("text",""))}</p>
+ <div class="journey-grid">{paths}</div>
+</section>
+'''
+    if cfg.get("principles"):
+        h = cfg["principles_heading"]
+        body += f'''<section id="comprendre" aria-labelledby="comprendre-title">
+ {heading(h,"comprendre-title")}
+ <div class="principle-grid">{cards(cfg["principles"])}</div>
+ <p class="reading-link">Pour approfondir : {links(h.get("links",[]))}</p>
+</section>
+'''
+    return layout(cfg,cfg["name"]+" — "+cfg["headline"],cfg["lead"],body)
 
 
 def assistants(cfg):
-    a = cfg["assistant"]
-    providers = "".join(anchor(p, "provider-link") for p in a["providers"])
-    prompt = e(a["prompt"])
-    body = f'''
+    a=cfg["assistant"]
+    providers="".join(anchor(p,"provider-link",arrow=True) for p in a["providers"])
+    guide = f'Vous préférez un dialogue sur place ? {anchor(a["guide"])}. Ou ' if a.get("guide") else ""
+    body=f'''
 <section class="inner-page">
- <p class="eyebrow">DÉMOCRATIE ASSISTÉE PAR ORDINATEUR</p>
+ <p class="eyebrow">{e(a.get("eyebrow","ASSISTANCE À LA LECTURE"))}</p>
  <h1>{e(a["headline"])}</h1><p class="hero-lead">{e(a["lead"])}</p>
  <ol class="steps"><li>Choisissez l'assistant que vous utilisez habituellement.</li>
  <li>Copiez ce contexte dans votre conversation.</li>
@@ -140,12 +167,12 @@ def assistants(cfg):
  <div class="provider-list">{providers}<a class="provider-link" href="#contexte">Autre assistant</a></div>
  <div id="contexte" class="prompt-panel">
  <label for="prompt">Contexte à transmettre à votre assistant</label>
- <textarea id="prompt" rows="17" readonly>{prompt}</textarea>
+ <textarea id="prompt" rows="17" readonly>{e(a["prompt"])}</textarea>
  <button type="button" class="action-primary copy-button" id="copy-prompt">Copier le contexte</button>
  <span id="copy-status" role="status" aria-live="polite"></span>
  <p class="prompt-help">Le texte peut aussi être sélectionné et copié manuellement. Aucun dialogue n'est transmis par ce site.</p>
  </div>
- <p class="reading-link">Vous préférez un dialogue sur place ? <a href="guide.html">Ouvrir le Guide Capable</a>. Ou <a href="index.html">retourner à l'accueil</a>.</p>
+ <p class="reading-link">{guide}<a href="index.html">retourner à l'accueil</a>.</p>
 </section>
 <script>
 (() => {{
@@ -164,75 +191,81 @@ def assistants(cfg):
 }})();
 </script>
 '''
-    nav = [("Accueil", "index.html"), ("La Marche", "marche/"), ("Guide", "guide.html"), ("Le Livre actuel", "candidate.html")]
-    return layout("Avec mon IA — " + cfg["name"], a["lead"], cfg["canonical_base"] + "/assistants.html", body, nav)
+    return layout(cfg,"Avec mon IA — "+cfg["name"],a["lead"],body,"assistants.html")
 
 
-def marche(cfg):
-    focus = cfg["focus"]
-    body = f'''
-<section class="inner-page">
- <p class="eyebrow">MOUVEMENT CAPABLE · PRÉSIDENTIELLE 2027</p>
- <h1>{e(focus["title"])}</h1>
- <p class="hero-lead">{e(focus["text"])}</p>
- <h2>Deux objectifs distincts, une démarche ouverte</h2>
- <div class="principle-grid">
-  <article><h3>Explorer les capacités</h3><p>Aller à la rencontre des habitants, écouter les obstacles et les solutions, documenter et confronter les observations.</p></article>
-  <article><h3>Solliciter les élus</h3><p>Chaque marcheur peut rencontrer des élus habilités à présenter le candidat de son choix. Chaque présentation reste une décision libre de l'élu.</p></article>
-  <article><h3>Rendre des comptes</h3><p>Distinguer contact, intérêt, promesse et présentation officiellement établie. Une intention n'est pas un résultat.</p></article>
- </div>
- <h2>Une convergence éventuelle, jamais imposée</h2>
- <p>{e(focus["convergence"])}</p>
- <div class="focus-panel"><div><p class="eyebrow">PASSER À L’ACTION</p><h2>La Marche du Soleil est ouverte</h2>
- <p>Choisissez librement la candidature que vous souhaitez aider. Le parcours 3Code vous permet d’imprimer un tract, de lui attribuer un numéro, de déclarer votre exemplaire et de préparer son enregistrement. Vous pouvez ensuite faire circuler le tract et solliciter des élus habilités à présenter ce candidat.</p>
- <p>Le même service est ouvert à toutes les candidatures recensées : vous n’avez pas à soutenir Capable pour participer.</p></div>
- <div class="focus-actions"><a class="action-primary" href="https://services.acorsica.org/3code/marche-du-soleil">Choisir une candidature et obtenir mon tract ↗</a>
- <a class="subtle-link" href="https://services.acorsica.org/3code/marche-du-soleil/mode-emploi">Lire le mode d’emploi</a>
- <a class="subtle-link" href="{href(focus["source_url"])}">Lire le document source</a>
- <a class="subtle-link" href="../assistants.html">L’explorer avec mon IA</a></div></div>
- <p class="reading-link"><a href="../index.html">Retour au Mouvement Capable</a> · <a href="../candidate.html">Lire le Livre Vivant en préparation</a></p>
-</section>
+def paragraphs(items):
+    return "".join(f"<p>{e(text)}</p>" for text in items)
+
+
+def detail(cfg, data):
+    page=data["path"]
+    body=f'''<section class="inner-page">
+ <p class="eyebrow">{e(data["eyebrow"])}</p>
+ <h1>{e(data["title"])}</h1><p class="hero-lead">{e(data["lead"])}</p>
 '''
-    nav = [("Accueil", "index.html"), ("Avec mon IA", "assistants.html"), ("Guide", "guide.html"), ("Le Livre actuel", "candidate.html")]
-    return layout("La Marche du Soleil — " + cfg["name"], focus["text"], cfg["canonical_base"] + "/marche/", body, nav, prefix="../")
+    for section in data.get("sections",[]):
+        body+=f'<h2>{e(section["title"])}</h2>'+paragraphs(section.get("paragraphs",[]))
+        if section.get("cards"):
+            body+=f'<div class="principle-grid">{cards(section["cards"])}</div>'
+    c=data.get("callout")
+    if c:
+        body+=f'''<div class="focus-panel"><div><p class="eyebrow">{e(c["eyebrow"])}</p><h2>{e(c["title"])}</h2>
+{paragraphs(c.get("paragraphs",[]))}</div><div class="focus-actions">
+{anchor(c["action"],"action-primary",page,arrow=True) if c.get("action") else ""}
+{"".join(anchor(item,"subtle-link",page) for item in c.get("links",[]))}
+</div></div>'''
+    body+=f'<p class="reading-link">{links(data.get("reading_links",[]),page)}</p></section>'
+    return layout(cfg,data["title"]+" — "+cfg["name"],data["lead"],body,page)
 
 
 def render(config_path):
-    cfg = json.loads(config_path.read_text(encoding="utf-8"))
-    if cfg.get("schema") != "living-book-homepage/v1":
+    def unique(items):
+        result={}
+        for key,value in items:
+            if key in result:
+                raise ValueError("Duplicate homepage configuration key: "+key)
+            result[key]=value
+        return result
+    cfg=json.loads(config_path.read_text(encoding="utf-8"), object_pairs_hook=unique)
+    if cfg.get("schema")!="living-book-homepage/v2":
         raise ValueError("Unsupported homepage schema")
-    if not cfg.get("canonical_base", "").startswith("https://"):
-        raise ValueError("canonical_base must be HTTPS")
-    site = config_path.parent
-    return {
-        site / "index.html": home(cfg),
-        site / "assistants.html": assistants(cfg),
-        site / "marche" / "index.html": marche(cfg),
-        site / "homepage.css": CSS.read_text(encoding="utf-8"),
-    }
+    base=cfg.get("canonical_base","")
+    if not re.fullmatch(r"https://[a-z0-9.-]+",base):
+        raise ValueError("canonical_base must identify an HTTPS origin")
+    site=config_path.parent
+    outputs={"index.html":home(cfg),"homepage.css":CSS.read_text(encoding="utf-8")}
+    if cfg.get("assistant"):
+        outputs["assistants.html"]=assistants(cfg)
+    for data in cfg.get("detail_pages",[]):
+        page=data["path"]
+        if not re.fullmatch(r"[a-z0-9-]+/index\.html",page) or page.split("/")[0] in ("editions","ressources") or page in outputs:
+            raise ValueError("Invalid or duplicate detail page path")
+        outputs[page]=detail(cfg,data)
+    return {site/name:content for name,content in outputs.items()}
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("config", type=Path, help="Path to homepage.json")
-    parser.add_argument("--check", action="store_true", help="Verify committed outputs match their sources")
-    args = parser.parse_args()
-    outputs = render(args.config.resolve())
-    mismatches = []
-    for path, content in outputs.items():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("config",type=Path,help="Path to homepage.json")
+    parser.add_argument("--check",action="store_true",help="Verify committed outputs match their sources")
+    args=parser.parse_args()
+    outputs=render(args.config.resolve())
+    mismatches=[]
+    for path,content in outputs.items():
         if args.check:
-            if not path.is_file() or path.read_text(encoding="utf-8") != content:
+            if not path.is_file() or path.read_text(encoding="utf-8")!=content:
                 mismatches.append(str(path))
         else:
-            path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_text(content, encoding="utf-8")
-            print("RENDER", path)
+            path.parent.mkdir(parents=True,exist_ok=True)
+            path.write_text(content,encoding="utf-8")
+            print("RENDER",path)
     if mismatches:
-        print("OUT_OF_DATE", *mismatches, sep="\n", file=sys.stderr)
+        print("OUT_OF_DATE",*mismatches,sep="\n",file=sys.stderr)
         return 1
     print("HOMEPAGE_CHECK_OK" if args.check else "HOMEPAGE_RENDER_OK")
     return 0
 
 
-if __name__ == "__main__":
+if __name__=="__main__":
     sys.exit(main())

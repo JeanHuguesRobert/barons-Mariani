@@ -144,3 +144,30 @@ opérationnelle (#285, #348, #158). Le test
 `check-capable-composed-release.py --run ... --activation-kernel ...`
 exerce la bascule et son rejeu sur une origine temporaire, depuis l'artefact
 CI réel. Vérifier la production séparément.
+
+## 9 décembre 2026 — convergence des sélections et de l'accueil
+
+Les listes ordonnées de la prévisualisation historique de quatre livres sont
+déclarées dans [living-book-news-selections.json](../../../scripts/ops/living-book-news-selections.json).
+Le rendu historique reste un adaptateur distinct de la Factory Cogentia :
+aucune seconde sélection n'est maintenue dans son code Python. Le manifeste
+et l'ordre des sources sont conservés ; les décomptes de Capable sont dérivés
+des listes. La sélection des ressources publiques reste indépendante.
+
+L'accueil, le parcours avec son IA et les pages d'extension sont générés par
+[render-living-book-homepage.py](../../../scripts/ops/render-living-book-homepage.py)
+à partir de [homepage.json](homepage.json), schéma
+`living-book-homepage/v2`. Le menu, le pied de page, les panneaux
+éditoriaux, les parcours et les pages facultatives sont des données. La
+Marche du Soleil est une page d'extension déclarée, pas une fonctionnalité
+obligatoire du générateur. Le même menu est rendu sur les trois pages,
+avec des liens relatifs au bon niveau et l'indication de la page courante.
+L'identité graphique reste paramétrable via les styles du livre.
+Le Guide, les éditions et les autres pages historiques ne sont pas
+régénérés par ce composant.
+
+Test : `python3 scripts/ops/check-living-book-homepage.py` depuis la racine
+du dépôt. Il contrôle Capable et un profil de L'Orta sur une origine
+temporaire, sans modifier le site de L'Orta. La généralisation de cette
+navigation aux autres pages de travail et aux autres livres reste une
+tranche distincte (#274/#112).
