@@ -1,6 +1,7 @@
 ---
 title: "Corti — plan de recherche et de rédaction"
 author: unknown
+affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 date: "2026-12-09"
 last_modified_at: "2026-12-09"
@@ -19,6 +20,7 @@ provenance:
   origin_repository: JeanHuguesRobert/barons-Mariani
   origin_ref: "https://github.com/JeanHuguesRobert/barons-Mariani/issues/165"
   origin_date: "2026-12-09"
+  derived_from: ["https://github.com/JeanHuguesRobert/barons-Mariani/issues/165"]
 review:
   status: unreviewed
   reviewed_by: []
@@ -26,12 +28,12 @@ review:
 
 # Plan provisoire
 
-Le plan ci-dessous est une proposition originale inspirée des périodes et thèmes des notices M3C de Jean Suberbielle, **pas** la table des matières transcrite de ses ouvrages. Les sommaires détaillés n'ont pas encore été consultés. Réviser cette structure après leur consultation.
+Le plan ci-dessous est une proposition originale inspirée des périodes et thèmes des notices M3C de Jean Suberbielle, **pas** la table des matières transcrite de ses ouvrages. Les sommaires détaillés n'ont pas encore été consultés. L'extrait du tome I (voir [sources](sources.md)) confirme une introduction géographique, toponymique et héraldique ; le plan en tient désormais compte. Réviser après consultation du sommaire intégral.
 
 ## I. La terre et les premières traces (avant le Moyen Âge)
 1. Le site : relief, Tavignanu, Restonica, voies de passage et ressources.
 2. Archéologie, préhistoire, protohistoire et Antiquité : établir les découvertes localisées et distinguer vestiges et récits.
-3. Toponymes et premiers lieux de peuplement : formes attestées et hypothèses.
+3. Toponymes et premiers lieux de peuplement : formes attestées, légendes et hypothèses étymologiques. Enquête transversale sur les armoiries de Corte, leurs variantes, supports et dates d'usage.
 
 ## II. La formation de la cité (Moyen Âge–1729)
 4. Christianisation, églises et communautés rurales.
@@ -63,4 +65,4 @@ Le plan ci-dessous est une proposition originale inspirée des périodes et thè
 22. Métiers, écoles, fêtes, commerces, rues et photographies.
 23. Mémoire des lieux disparus, transformations du bâti et transmission.
 
-Les annexes portent les notices de sources, une chronologie vérifiable, un index des lieux et personnes, et les divergences historiographiques. Les chapitres renvoient à des entrées stables pour éviter de répéter les mêmes données entre le récit, la carte et les autres Livres Vivants. Les dates de rupture sont des repères éditoriaux à affiner par l'enquête.
+Les annexes portent les notices de sources, une chronologie vérifiable, un index des lieux et personnes, un inventaire iconographique, et les divergences historiographiques. Les annexes génoises signalées par Suberbielle constituent une piste de transcription et de traduction à explorer avec des spécialistes. Les chapitres renvoient à des entrées stables pour éviter de répéter les mêmes données entre le récit, la carte et les autres Livres Vivants. Les dates de rupture sont des repères éditoriaux à affiner par l'enquête.

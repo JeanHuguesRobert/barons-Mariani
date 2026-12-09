@@ -1,0 +1,9 @@
+schema: living-book.selection/v0
+status: working
+frozen: false
+updated: "2026-12-09"
+chapters:
+  - manuscript/01-ouverture.md
+  - manuscript/02-territoire-nom-emblemes.md
+annexes:
+  - sources.md

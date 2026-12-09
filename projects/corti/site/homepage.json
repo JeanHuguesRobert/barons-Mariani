@@ -1,0 +1,56 @@
+{
+  "schema": "living-book-homepage/v2",
+  "name": "Corti",
+  "canonical_base": "https://corti.acorsica.org",
+  "kicker": "LIVRE VIVANT · CORTE",
+  "headline": "Histoire et mémoire d'une ville",
+  "lead": "De ses premières traces à nos jours, redécouvrir Corte à travers ses habitants, ses lieux et ses archives.",
+  "introduction": "Un livre ouvert aux contributions, dans la continuité des recherches de Jean Suberbielle et de la mémoire collective de Corti d’Eri.",
+  "primary_action": {
+    "label": "Lire le livre en préparation",
+    "href": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/manuscript/01-ouverture.md"
+  },
+  "secondary_action": {
+    "label": "Contribuer à l'histoire de Corte",
+    "href": "contribuer.html"
+  },
+  "navigation": [
+    {
+      "label": "Accueil",
+      "href": "index.html"
+    },
+    {
+      "label": "Lire",
+      "href": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/manuscript/01-ouverture.md"
+    },
+    {
+      "label": "Plan",
+      "href": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/plan.md"
+    },
+    {
+      "label": "Sources",
+      "href": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/sources.md"
+    },
+    {
+      "label": "Contribuer",
+      "href": "contribuer.html"
+    },
+    {
+      "label": "Mentions",
+      "href": "mentions.html"
+    }
+  ],
+  "footer": {
+    "text": "Un Livre Vivant · C.O.R.S.I.C.A.",
+    "links": [
+      {
+        "label": "Corpus",
+        "href": "https://github.com/JeanHuguesRobert/barons-Mariani/tree/main/projects/corti"
+      },
+      {
+        "label": "Mentions",
+        "href": "mentions.html"
+      }
+    ]
+  }
+}

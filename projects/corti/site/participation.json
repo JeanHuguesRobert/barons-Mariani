@@ -1,0 +1,42 @@
+{
+  "schema": "living-book.participation/v1",
+  "source_repository": "https://github.com/JeanHuguesRobert/barons-Mariani",
+  "source_path": "projects/corti",
+  "source_manifest": "manifest.yml",
+  "source_issue": 165,
+  "contribution_source": "contribuer.md",
+  "contribution_intro": {
+    "title": "Apportez votre fragment d'histoire",
+    "lead": "Une photographie, un souvenir ou une correction peuvent enrichir la mémoire de Corte."
+  },
+  "groups": [
+    {
+      "label": "Mémoire cortenaise",
+      "options": [
+        {
+          "value": "photo",
+          "label": "Identifier une photographie"
+        },
+        {
+          "value": "lieu",
+          "label": "Identifier un lieu ou un toponyme"
+        },
+        {
+          "value": "temoignage",
+          "label": "Raconter un souvenir"
+        },
+        {
+          "value": "archive",
+          "label": "Signaler une archive ou un document"
+        },
+        {
+          "value": "correction",
+          "label": "Proposer une correction"
+        }
+      ]
+    }
+  ],
+  "privacy_notes": [
+    "Le formulaire prépare un brouillon local. Ne publiez pas de documents familiaux confidentiels dans un espace public."
+  ]
+}

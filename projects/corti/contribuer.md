@@ -1,6 +1,7 @@
 ---
 title: "Corti — contribuer à la mémoire de la ville"
 author: unknown
+affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 date: "2026-12-09"
 last_modified_at: "2026-12-09"
@@ -19,6 +20,7 @@ provenance:
   origin_repository: JeanHuguesRobert/barons-Mariani
   origin_ref: "https://github.com/JeanHuguesRobert/barons-Mariani/issues/165"
   origin_date: "2026-12-09"
+  derived_from: ["https://github.com/JeanHuguesRobert/barons-Mariani/issues/165"]
 review:
   status: unreviewed
   reviewed_by: []
@@ -32,4 +34,4 @@ Préparez une description du document ou du témoignage : qui l'a produit, quand
 
 Les corrections d'une date, d'un nom ou d'une légende sont aussi précieuses que les nouveaux documents. Le but est de mieux comprendre ensemble la ville, non d'imposer un récit unique.
 
-Le point de contribution public et le Tract Vivant seront reliés à la chaîne commune des Livres Vivants.
+Le formulaire de contribution prépare un brouillon ; choisissez de le transmettre ou non. Ne publiez pas de documents familiaux confidentiels dans un espace public. Le Tract Vivant invite à contribuer à la mémoire de la ville.

@@ -1,6 +1,7 @@
 ---
 title: "Corti — Histoire et mémoire d'une ville"
 author: unknown
+affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 date: "2026-12-09"
 last_modified_at: "2026-12-09"
@@ -19,6 +20,7 @@ provenance:
   origin_repository: JeanHuguesRobert/barons-Mariani
   origin_ref: "https://github.com/JeanHuguesRobert/barons-Mariani/issues/165"
   origin_date: "2026-12-09"
+  derived_from: ["https://github.com/JeanHuguesRobert/barons-Mariani/issues/165"]
 review:
   status: unreviewed
   reviewed_by: []

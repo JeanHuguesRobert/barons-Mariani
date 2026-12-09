@@ -30,3 +30,6 @@ magazine:
 extensions:
   - chronology
   - living-book-press
+
+projection:
+  selection: projections/reader-working.yml

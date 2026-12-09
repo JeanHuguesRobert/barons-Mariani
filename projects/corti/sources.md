@@ -1,6 +1,7 @@
 ---
 title: "Corti — registre initial des sources"
 author: unknown
+affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 date: "2026-12-09"
 last_modified_at: "2026-12-09"
@@ -19,6 +20,7 @@ provenance:
   origin_repository: JeanHuguesRobert/barons-Mariani
   origin_ref: "https://github.com/JeanHuguesRobert/barons-Mariani/issues/165"
   origin_date: "2026-12-09"
+  derived_from: ["https://github.com/JeanHuguesRobert/barons-Mariani/issues/165"]
 review:
   status: unreviewed
   reviewed_by: []
@@ -28,11 +30,22 @@ review:
 
 ## Bibliographie vérifiée par notices (9 décembre 2026)
 
-- SUBERBIELLE, Jean. *Histoire de Corte et des Cortenais de la préhistoire à l'annexion française*. La Marge, 1989. Notice de la Médiathèque Culturelle de la Corse, [8967](https://m3c.universita.corsica/s/fr/item/8967), 212 p. Elle confirme deux grandes parties, une table des matières et des index. Le fichier PDF est décrit mais son contenu n'a pas été obtenu ; les pages des sommaires restent à consulter. Les mots-clés indexés ne sont pas les titres des chapitres.
-- SUBERBIELLE, Jean. *Histoire de Corté et des Cortenais, tome II : Corté sous la domination française*. La Marge, 1996. Médiathèque Culturelle de la Corse, [8966](https://m3c.universita.corsica/s/fr/item/8966), 326 p., période 1769–1945. Même état d'accès. Les deux notices indiquent CC BY-NC-ND 4.0 ; conserver l'attribution et la provenance, citer et rédiger indépendamment plutôt que republier ou modifier les ouvrages. Les deux notices sont des sources bibliographiques, non des preuves directes de tous les faits du récit.
+- SUBERBIELLE, Jean. *Histoire de Corte et des Cortenais de la préhistoire à l'annexion française*. La Marge, 1989. Notice de la Médiathèque Culturelle de la Corse, [8967](https://m3c.universita.corsica/s/fr/item/8967), 212 p. Elle confirme deux grandes parties, une table des matières et des index. Le PDF intégral M3C reste à obtenir ; un extrait FeniXX de 37 pages est accessible (voir ci-dessous). Les mots-clés indexés ne sont pas les titres des chapitres.
+- SUBERBIELLE, Jean. *Histoire de Corté et des Cortenais, tome II : Corté sous la domination française*. La Marge, 1996. Médiathèque Culturelle de la Corse, [8966](https://m3c.universita.corsica/s/fr/item/8966), 326 p., période 1769–1945. Le texte intégral et le sommaire de ce volume restent à obtenir. Les deux notices indiquent CC BY-NC-ND 4.0 ; conserver l'attribution et la provenance, citer et rédiger indépendamment plutôt que republier ou modifier les ouvrages. Les deux notices sont des sources bibliographiques, non des preuves directes de tous les faits du récit.
 - CANCELLIERI, Jean-André. [Documents inédits sur l’Université de Pasquale Paoli (1765–1768)](https://m3c.universita.corsica/s/fr/page/documents-inedits-universite-pasquale-paoli), M3C. Corpus de textes d'archives traduits du toscan ; première porte d'entrée pour le chapitre sur l'Université paolienne. Consulter les documents unitaires et leur provenance.
 - [Corte : du XVIIIe siècle à nos jours](https://www.corsicatheque.com/Histoire/Histoire-des-villes-et-villages-corses/Corte-du-18e-siecle-a-nos-jours), Corsicathèque : synthèse citant Suberbielle et la contribution municipale, à recouper.
 - [Corte au Moyen Âge](https://www.corsicatheque.com/Histoire/Histoire-des-villes-et-villages-corses/Corte-au-moyen-age), même filiation ; source secondaire de repérage.
+
+## Extrait consulté : tome I, édition FeniXX
+
+[Extrait PDF de 37 pages, ISBN numérique 9782307352044](https://excerpts.numilog.com/books/9782307352044.pdf), vérifié le 9 décembre 2026. Original de 1989, ISBN 2-86523-025-2 ; exemplaire numérisé issu des collections de la BnF selon la notice de fin d'extrait.
+
+- p. I : organisation de l'ouvrage ; références p. 189–192, noms propres p. 193–201, sommaire p. 202–209, illustrations p. 210–212. Ces quatre ensembles ne figurent pas dans l'extrait.
+- p. II–III : l'auteur explique sa démarche de synthèse documentaire ouverte aux corrections, aux hypothèses, aux apports des habitants et au retour aux références. Des pièces génoises restent à traduire.
+- Introduction, p. 1 et suivantes : géographie communale, origines du nom de la ville et héraldique. Les interprétations toponymiques et des emblèmes ne sont pas toutes résolues. Le premier chapitre porte sur la préhistoire.
+- À rechercher : les références complètes, le sommaire et les annexes. Une piste d'enquête ne vaut pas confirmation archéologique ou linguistique.
+
+L'extrait et les ouvrages sont des ressources tierces : leur régime propre ne se confond pas avec celui des textes originaux du projet Corti.
 
 ## Mémoire collective et travaux préexistants
 
