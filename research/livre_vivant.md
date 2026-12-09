@@ -265,6 +265,16 @@ Un Livre Vivant distingue donc trois résultats, sans les confondre :
 
 Le dernier niveau n'est pas automatiquement atteint par les deux premiers. Un livre peut être utile sans déclencher une action mesurable ; inversement, fréquentation, nombre de conversations, contributions ou éditions ne démontrent pas à eux seuls un effet sur le Réel. L'objectif n'est pas de maximiser l'activité éditoriale pour elle-même.
 
+### La coopération comme finalité extérieure — décision du Principal, 10 décembre 2026
+
+Le Livre Vivant est aussi un lieu de découverte mutuelle : des personnes qui ne se connaissent pas peuvent reconnaître une question, une expérience, une conviction ou une possibilité de coopération commune. L'originalité des idées n'est pas le but ; la rencontre et la mise en commun de capacités complémentaires le sont. Une contribution, y compris une objection, ne vaut pas adhésion à l'auteur ou à une doctrine.
+
+Chaque Livre Vivant rend explicites les voies **Découvrir, Contribuer, Rencontrer, Coopérer, Transmettre**, adaptées à sa finalité et à ses capacités réelles. Un courriel ou une contribution GitHub peuvent suffire au premier échange ; aucun compte sur une plateforme particulière n'est requis pour le parcours minimal. Proposer des mises en relation sur des sujets et travaux explicitement déclarés, avec accord des personnes concernées avant tout partage de coordonnées. Les groupes qui émergent conservent leurs propres finalités et leur autonomie ; les outils et connaissances sont réutilisables.
+
+Le test de référence est la possibilité pour deux personnes, arrivées indépendamment sur un Livre, de se découvrir par une contribution, de consentir à une mise en relation et de poursuivre librement un travail commun. Distinguer une invitation, une contribution reçue, une rencontre effectivement réalisée, une coopération engagée, un résultat et une initiative autonome. Les chiffres de consultation ne prouvent aucun de ces effets. Ne pas attendre la perfection des outils : utiliser le parcours minimal, observer, corriger, améliorer.
+
+Cette orientation relie [la Factory](https://github.com/JeanHuguesRobert/cogentia/issues/274), [les campagnes contributives](https://github.com/JeanHuguesRobert/cogentia/issues/319), [le parcours de contribution](https://github.com/JeanHuguesRobert/barons-Mariani/issues/87) et [les jumeaux numériques](https://github.com/JeanHuguesRobert/barons-Mariani/issues/100). Elle ne crée ni nouvelle institution, ni obligation d'adhérer, ni mandat externe.
+
 ### Le Cahier des Charges Motivé (CCM), mémoire révisable de l'exploration
 
 Pour les travaux qui le justifient, un **Cahier des Charges Motivé** peut expliciter les finalités, exigences, raisons des arbitrages, hypothèses, objections, chemins explorés et impasses. Il conserve la mémoire des choix tout en permettant leur révision selon l'**Exploration Rationnelle du Possible** et la **Seconde Méthode**.
