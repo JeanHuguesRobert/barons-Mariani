@@ -5,7 +5,6 @@ Profiles describe existing operational layouts, not authority to publish them.
 No code or paths outside the declared book are loaded from profile data.
 """
 import json
-from datetime import date
 from pathlib import Path
 import re
 
@@ -14,7 +13,7 @@ SLUG = re.compile(r'[a-z0-9][a-z0-9-]*\Z')
 HOST = re.compile(r'(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,}\Z')
 HTML = re.compile(r'(?:[a-z0-9-]+/)*[a-z0-9-]+\.html\Z')
 FIELDS = {'origin_slug', 'canonical_host', 'working_link_pages', 'home_page',
-          'entry_route', 'navigation_container', 'bootstrap_site', 'composition_adapter', 'working_projection_date'}
+          'entry_route', 'navigation_container', 'bootstrap_site', 'composition_adapter', 'working_projection'}
 ADAPTERS = {'prepare-capable-composed-release'}
 
 
@@ -56,10 +55,9 @@ def load_profiles(path=PROFILE):
             raise ValueError('Invalid navigation container: ' + book)
         if 'bootstrap_site' in p and p['bootstrap_site'] != f'projects/{book}/site':
             raise ValueError('Invalid bootstrap site: ' + book)
-        if 'working_projection_date' in p:
-            value = p['working_projection_date']
-            if not isinstance(value, str) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', value) or date.fromisoformat(value).isoformat() != value or 'composition_adapter' in p:
-                raise ValueError('Invalid working projection date or incompatible adapter: ' + book)
+        if 'working_projection' in p:
+            if p['working_projection'] is not True or 'composition_adapter' in p:
+                raise ValueError('Invalid working projection or incompatible adapter: ' + book)
         if 'composition_adapter' in p and (not isinstance(p['composition_adapter'], str) or p['composition_adapter'] not in ADAPTERS or 'bootstrap_site' in p):
             raise ValueError('Invalid composition adapter: ' + book)
     return books

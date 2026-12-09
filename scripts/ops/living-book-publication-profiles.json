@@ -80,7 +80,7 @@
       "origin_slug": "orta",
       "canonical_host": "orta.acorsica.org",
       "bootstrap_site": "projects/orta/site",
-      "working_projection_date": "2026-11-16"
+      "working_projection": true
     },
     "capable": {
       "origin_slug": "capable",

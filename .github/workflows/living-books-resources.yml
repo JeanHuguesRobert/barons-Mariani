@@ -31,9 +31,15 @@ jobs:
           path: corpus
           fetch-depth: 0
           persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install selection parser dependency
+        run: python3 -m pip install --disable-pip-version-check PyYAML==6.0.2
       - name: Test shared publication profiles, transfer and public link audit without network
         run: |
           python3 corpus/scripts/ops/check-living-book-publication-profiles.py
+          python3 corpus/scripts/ops/check-living-book-working-selection.py
           python3 corpus/scripts/ops/check-living-book-link-audit.py
           python3 corpus/scripts/ops/check-living-book-ci-transport.py
           python3 corpus/scripts/ops/check-living-book-ci-freshness.py

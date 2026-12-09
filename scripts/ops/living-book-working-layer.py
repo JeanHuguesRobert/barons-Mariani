@@ -5,6 +5,7 @@ The CI resource artifact carries only the three reader files and their receipt.
 No live writes, frozen editions, or private source paths are part of this layer.
 """
 import argparse
+from datetime import date as calendar_date
 import hashlib
 import importlib.util
 import json
@@ -34,6 +35,53 @@ def git(repo, *args):
     return subprocess.check_output(['git', '-C', str(repo), *args])
 
 
+def selection_identity(repo, revision, book):
+    """Resolve the canonical manifest/selection from committed Git, not the clock.
+
+    PyYAML is the only parser dependency of the Python delivery adapter.
+    Reject duplicates rather than accepting a different date from the Factory.
+    """
+    import yaml
+    class UniqueLoader(yaml.SafeLoader):
+        pass
+    def mapping(loader, node):
+        result = {}
+        for k, v in node.value:
+            key = loader.construct_object(k, deep=True)
+            if not isinstance(key, str) or key in result:
+                raise ValueError('Duplicate or invalid YAML key')
+            result[key] = loader.construct_object(v, deep=True)
+        return result
+    UniqueLoader.add_constructor('tag:yaml.org,2002:map', mapping)
+    prefix = f'projects/{book}/'
+    def read(path):
+        mode = git(repo, 'ls-tree', revision, '--', path).decode().split()
+        if not mode or mode[0] not in ('100644', '100755') or mode[1] != 'blob':
+            raise ValueError('Missing or nonregular committed YAML: ' + path)
+        raw = git(repo, 'show', revision+':'+path)
+        data = yaml.load(raw, Loader=UniqueLoader)
+        if not isinstance(data, dict): raise ValueError('Expected YAML mapping: '+path)
+        return data, digest(raw)
+    manifest_path = prefix+'living-book.yml'
+    if not git(repo, 'ls-tree', revision, '--', manifest_path):
+        manifest_path = prefix+'manifest.yml'
+    manifest, manifest_sha = read(manifest_path)
+    if manifest.get('schema') != 'living-book/v1' or manifest.get('book', {}).get('id') != book:
+        raise ValueError('Working manifest identity mismatch: '+book)
+    selection = manifest.get('projection', {}).get('selection')
+    if not isinstance(selection, str) or not re.fullmatch(r'(?:[a-zA-Z0-9_-]+/)*[a-zA-Z0-9_-]+\.ya?ml', selection):
+        raise ValueError('Invalid working selection path: '+book)
+    selection_path = prefix+selection
+    data, selection_sha = read(selection_path)
+    if data.get('status') != 'working' or data.get('frozen') is not False:
+        raise ValueError('Expected explicitly non-frozen working selection: '+book)
+    updated = data.get('updated')
+    if isinstance(updated, calendar_date): updated = updated.isoformat()
+    if not isinstance(updated, str) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', updated) or calendar_date.fromisoformat(updated).isoformat() != updated:
+        raise ValueError('Expected explicit selection updated date: '+book)
+    return updated, {manifest_path: manifest_sha, selection_path: selection_sha}
+
+
 def verify(repo, revision, book, host, date, directory):
     if directory.is_symlink() or {p.name for p in directory.iterdir()} != {'site','receipt.json'}:
         raise ValueError('Unexpected working projection directory')
@@ -44,10 +92,14 @@ def verify(repo, revision, book, host, date, directory):
     if (d.get('schema'), d.get('book_id'), d.get('canonical_host'), d.get('status'), d.get('projection_date')) != (
         'living-book.working-projection/v1', book, host, 'working-non-frozen', date):
         raise ValueError('Invalid working projection receipt identity')
+    expected_date, selection_inputs = selection_identity(repo, revision, book)
+    if date != expected_date: raise ValueError('Working date differs from canonical selection')
     prefix = f'projects/{book}/'
     inputs = d.get('inputs')
     if not isinstance(inputs, dict) or not inputs or not any(prefix+x in inputs for x in ('living-book.yml','manifest.yml')) or prefix+'site/index.html' not in inputs:
         raise ValueError('Incomplete working input provenance')
+    if any(inputs.get(path) != sha for path, sha in selection_inputs.items()):
+        raise ValueError('Working receipt lacks canonical selection provenance')
     for path, sha in inputs.items():
         if (not isinstance(path, str) or not path.startswith('projects/') or any(x in ('','.','..') for x in path.split('/')) or '\\' in path or ':' in path or not isinstance(sha,str) or not SHA.fullmatch(sha) or digest(git(repo,'show',revision+':'+path)) != sha):
             raise ValueError('Stale or invalid working projection input: '+str(path))
@@ -78,8 +130,8 @@ def attach(repo, factory, artifact):
         raise ValueError('Working render checkout differs from build identity')
     entries = {item['book_id']:item for item in receipt['books']}
     for book,p in profiles.items():
-        if 'working_projection_date' not in p: continue
-        date=p['working_projection_date']; dest=artifact/book/'working'
+        if not p.get('working_projection'): continue
+        date,_=selection_identity(repo,revision,book); dest=artifact/book/'working'
         if dest.exists(): raise ValueError('Working layer already exists')
         with tempfile.TemporaryDirectory(prefix='lbf-working-') as td:
             out=Path(td)/'render'
