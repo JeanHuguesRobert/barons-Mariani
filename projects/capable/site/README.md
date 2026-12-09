@@ -116,3 +116,31 @@ Suivi : [audit différentiel du 27 octobre](freshness-audit-2026-10-27.md) et [C
 **Recette nécessaire avant mise en service :** inventorier les services et ports déjà employés par JHN sur Fracta2, contrôler le Caddyfile réel et les droits d'accès ; choisir le répertoire de publication et les permissions ; valider DNS, certificat, réponse HTTP, liens, empreinte du manifeste et publication `en-preparation` ; tester rollback et absence de régression pour JHN. Corriger les anciennes URL `capable.lepp.fr` et les balises canonical, mais ne pas supposer que le DNS ou le déploiement sont déjà effectifs.
 
 **Coordination :** publication des Livres Vivants dans `barons-Mariani#112` ; évolution de l'identité JHN dans `inseme#33` et migration de LePP dans `inseme#59`. Ne pas créer un second moteur de publication ni intervenir sur la production sans contrôle du socle partagé.
+
+## 9 décembre 2026 — migration du propriétaire de déploiement vers la composition commune
+
+Le consommateur CI commun prépare désormais Capable avec ses ressources et
+émet une demande d'activation exacte (répertoire, empreinte du reçu, current
+attendu, arguments du propriétaire), sans émettre d'autorisation.
+Le noyau Operium [6952de5](https://github.com/JeanHuguesRobert/operium/commit/6952de5c3409a9c864c00931fe0af77650d125f3)
+est réutilisé par le point d'entrée historique
+`/usr/local/sbin/deploy-capable-working --composed-candidate ...`.
+Il conserve le verrou `.capable-working-deploy.lock`, vérifie l'inventaire,
+le reçu public v2, la base active et les éditions durables, et bascule
+atomiquement. L'ancienne voie `--revision ... --apply` refuse de remplacer
+une release composée ; elle reste utilisable avant migration.
+
+Installation administrative à effectuer sous le mandat existant : installer
+le noyau Operium validé en
+`/usr/local/lib/operium/activate-living-book-release.py` et le nouveau
+déployeur canonique en `/usr/local/sbin/deploy-capable-working`, tous deux
+root-owned, à partir des révisions vérifiées. Ne pas élargir le sudoers
+historique de la CI : l'activation composée requiert l'admission COP de
+l'effet exact, indépendamment de la fabrication. Aucun deuxième propriétaire
+ou verrou n'est introduit. Le workflow historique v1 ne devient pas
+automatiquement un consommateur de composition ; raccorder le dispatch
+récurrent au consommateur commun et au broker avant de déclarer la migration
+opérationnelle (#285, #348, #158). Le test
+`check-capable-composed-release.py --run ... --activation-kernel ...`
+exerce la bascule et son rejeu sur une origine temporaire, depuis l'artefact
+CI réel. Vérifier la production séparément.

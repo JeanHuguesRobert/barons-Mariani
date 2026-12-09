@@ -138,6 +138,20 @@ def main():
             assert (root / "current" / "candidate-manifest.json").read_bytes() == changed_files["manifest.json"]
             assert module.perform(REPO, root, revision, True)["release"] == sibling["release"]
         assert len(list(releases.iterdir())) == 3
+        # Once the existing owner switches to a composed release, the old
+        # forced command must never replace it with a legacy projection.
+        active = (root / "current").resolve()
+        (active / "ressources").mkdir()
+        (active / "ressources" / "index.html").write_bytes(b"resource layer")
+        for apply in (False, True):
+            try:
+                module.perform(REPO, root, revision, apply)
+            except ValueError as error:
+                assert "COMPOSED_OWNER_REQUIRED" in str(error), error
+            else:
+                raise AssertionError("Legacy deploy accepted a composed base")
+        assert (root / "current").resolve() == active
+        assert (active / "ressources" / "index.html").read_bytes() == b"resource layer"
         print("CANONICAL_DEPLOY_TEST_PASS", new["release"],
               "source_count", new["input_count"], "idempotent", True)
 

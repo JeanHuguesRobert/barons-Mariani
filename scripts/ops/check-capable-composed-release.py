@@ -119,6 +119,44 @@ def check_common_consumer(repo, revision, artifact, run, base):
         print("CAPABLE_COMMON_CONSUMER_TEST_PASS", result["release"])
 
 
+def check_owner_activation(repo, revision, build, base, kernel_path):
+    """Exercise the actual shared activation kernel through the Capable owner."""
+    spec = importlib.util.spec_from_file_location("operium_activation", kernel_path)
+    kernel = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(kernel)
+    with tempfile.TemporaryDirectory(prefix="capable-owner-activation-") as td:
+        root = Path(td)
+        site_root = root / "www/capable"
+        releases = site_root / "releases"
+        releases.mkdir(parents=True)
+        old = releases / "legacy"
+        shutil.copytree(base, old)
+        current = site_root / "current"
+        current.symlink_to(old)
+        out = root / "out"
+        out.mkdir()
+        r = m.prepare(repo, revision, old, build, out)
+        candidate = out / r["release"]
+        raw = (candidate / "receipt.json").read_bytes()
+        sha = m.resource.digest(raw)
+        def activate(apply):
+            return m.owner.perform_composed(site_root, old.name, candidate, sha, apply, kernel)
+        assert activate(False)["status"] == "PRECHECK_PASS"
+        assert activate(True)["status"] == "ACTIVATED_VERIFIED"
+        assert activate(True)["status"] == "CURRENT_VERIFIED"
+        assert current.resolve() == releases / r["release"]
+        assert kernel.inventory(current.resolve()) == r["files"]
+        assert (site_root / ".capable-working-deploy.lock").is_file()
+        assert not (site_root / ".living-book-deploy.lock").exists()
+        try:
+            m.owner.perform(repo, site_root, revision, True)
+        except ValueError as error:
+            assert "COMPOSED_OWNER_REQUIRED" in str(error), error
+        else:
+            raise AssertionError("Legacy deploy overwrote composed release")
+        print("CAPABLE_EXISTING_OWNER_ACTIVATION_TEST_PASS", r["release"])
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--repo", type=Path, required=True)
@@ -127,6 +165,7 @@ if __name__ == "__main__":
     source.add_argument("--run", type=int, help="Test the complete canonical CI transfer and common consumer")
     p.add_argument("--base", type=Path, required=True,
                    help="Uncomposed working site fixture (read only)")
+    p.add_argument("--activation-kernel", type=Path, help="Test the Operium owner adapter on an isolated origin")
     a = p.parse_args()
     revision = m.resource.git(a.repo, "rev-parse", "origin/main").decode().strip()
     if a.run is not None:
@@ -141,5 +180,9 @@ if __name__ == "__main__":
             transfer.verify_transfer(a.repo, revision, artifact, run)
             check(a.repo, revision, artifact / "capable", a.base)
             check_common_consumer(a.repo, revision, artifact, run, a.base)
+            if a.activation_kernel:
+                check_owner_activation(a.repo, revision, artifact / "capable", a.base, a.activation_kernel)
     else:
         check(a.repo, revision, a.build, a.base)
+        if a.activation_kernel:
+            check_owner_activation(a.repo, revision, a.build, a.base, a.activation_kernel)

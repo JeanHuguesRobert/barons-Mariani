@@ -333,19 +333,24 @@ def activation_request(book, host, current, base, out, result, adapter):
     """Handoff data only; the request confers no authority to activate."""
     if result["outcome"] != "RELEASE_PREPARED" or base is None:
         return None
-    if adapter is not None:
-        return {"schema": "living-book.activation-request/v1", "book_id": book,
-                "status": "EXISTING_OWNER_REQUIRED", "grants_authority": False}
     candidate = out.resolve(strict=True) / result["release"]
     raw = (candidate / "receipt.json").read_bytes()
     stored = json.loads(raw)
     if stored != result or current.resolve(strict=True) != base:
         raise ValueError("Activation handoff differs from prepared release or current")
-    return {"schema": "living-book.activation-request/v1", "status": "PREPARED_NOT_AUTHORIZED",
+    request = {"schema": "living-book.activation-request/v1",
+            "status": "EXISTING_OWNER_REQUIRED" if adapter is not None else "PREPARED_NOT_AUTHORIZED",
+            "deployment_owner": result.get("deployment_owner", "existing site owner"),
             "book_id": book, "origin_slug": current.parent.name, "canonical_host": host,
             "expected_current": base.name, "candidate": str(candidate),
             "receipt_sha256": release.digest(raw), "tree_sha256": result["tree_sha256"],
             "site_owner_uid": current.parent.stat().st_uid, "grants_authority": False}
+    if book == "capable" and adapter is not None:
+        request["owner_entrypoint"] = "/usr/local/sbin/deploy-capable-working"
+        request["owner_arguments"] = ["--composed-candidate", str(candidate),
+                                      "--expected-current", base.name,
+                                      "--receipt-sha256", request["receipt_sha256"], "--apply"]
+    return request
 
 
 def consume(repo, revision, artifact, out, previous_dir, run, webroot=Path("/srv/www"), selected_books=None):

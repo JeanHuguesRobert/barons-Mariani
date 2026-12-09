@@ -8,6 +8,7 @@ does not confer privileges or modify frozen book.* artifacts.
 import argparse
 import fcntl
 import hashlib
+import importlib.util
 import json
 import os
 from pathlib import Path
@@ -19,6 +20,7 @@ import tempfile
 
 DEFAULT_REPO = Path("/home/ubuntu/barons-Mariani")
 DEFAULT_SITE = Path("/srv/www/capable")
+ACTIVATION_KERNEL = Path("/usr/local/lib/operium/activate-living-book-release.py")
 PREFIX = "previews/en-preparation/"
 PREVIEW = ("capable.html", "capable.pdf", "capable.epub",
            "capable-formats.json", "manifest.json")
@@ -135,6 +137,35 @@ def comparable_release_receipts(previous, requested):
     }
     return normalize(previous) == normalize(requested)
 
+def require_legacy_base(existing):
+    if (existing / "ressources").exists():
+        raise ValueError("COMPOSED_OWNER_REQUIRED: legacy deploy cannot overwrite resource layer")
+    receipt = existing / "candidate-deploy.json"
+    if receipt.is_file() and json.loads(receipt.read_bytes()).get("schema") == "capable.canonical-working-deploy.v2":
+        raise ValueError("COMPOSED_OWNER_REQUIRED: legacy deploy cannot overwrite composed release")
+
+
+def perform_composed(site_root, expected_current, candidate, receipt_sha, apply, kernel):
+    """Reuse the Operium activation kernel inside the existing owner entrypoint."""
+    if site_root.name != "capable":
+        raise ValueError("Unexpected Capable origin")
+    return kernel.execute_capable_owner(site_root.parent, expected_current,
+                                         candidate, receipt_sha, apply)
+
+
+def installed_kernel():
+    # Never import agent-writable source as root. The operator installs the
+    # reviewed Operium module once into the existing owner's trusted path.
+    for path in (ACTIVATION_KERNEL, *ACTIVATION_KERNEL.parents):
+        st = path.lstat()
+        if path.is_symlink() or st.st_uid != 0 or st.st_mode & 0o022:
+            raise ValueError("Activation kernel path is not root-owned: " + str(path))
+    spec = importlib.util.spec_from_file_location("living_book_activation", ACTIVATION_KERNEL)
+    kernel = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(kernel)
+    return kernel
+
+
 def perform(repo, site_root, revision, apply):
     if not re.fullmatch(r"[0-9a-f]{40}", revision):
         raise ValueError("Revision must be an immutable 40-digit Git SHA")
@@ -153,6 +184,7 @@ def perform(repo, site_root, revision, apply):
     existing = current.resolve(strict=True)
     if existing.parent != releases:
         raise ValueError("Current release resolves outside releases directory")
+    require_legacy_base(existing)
     if not (existing / "book.html").is_file():
         raise ValueError("Current frozen/durable book is missing")
     new_page = localize_site_page(site_page)
@@ -195,6 +227,10 @@ def perform(repo, site_root, revision, apply):
     # The lock is held through the copy, validation and atomic pointer swap.
     with open(resolved / ".capable-working-deploy.lock", "a+") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
+        # Recheck under the exact same lock as the composed owner.
+        if current.resolve(strict=True) != existing:
+            raise ValueError("Current changed since legacy preparation")
+        require_legacy_base(existing)
         if dest.exists():
             stored = json.loads((dest / "candidate-deploy.json").read_text())
             # A later commit may change unrelated Corpus files without changing
@@ -263,7 +299,11 @@ def perform(repo, site_root, revision, apply):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--revision", required=True)
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--revision")
+    mode.add_argument("--composed-candidate", type=Path)
+    parser.add_argument("--expected-current")
+    parser.add_argument("--receipt-sha256")
     parser.add_argument("--repo", type=Path, default=DEFAULT_REPO)
     parser.add_argument("--site-root", type=Path, default=DEFAULT_SITE)
     parser.add_argument("--test-root", action="store_true",
@@ -281,8 +321,20 @@ def main():
         or args.site_root != DEFAULT_SITE
     ):
         parser.error("Root deployment is restricted to the canonical repo/site")
+    if args.composed_candidate is not None:
+        if not args.expected_current or not args.receipt_sha256:
+            parser.error("Composed activation requires exact current and receipt SHA-256")
+        if args.apply and os.geteuid() != 0:
+            parser.error("Composed production activation requires existing root owner")
+    elif args.expected_current or args.receipt_sha256:
+        parser.error("Composed arguments require --composed-candidate")
     try:
-        result = perform(args.repo, args.site_root, args.revision, args.apply)
+        if args.composed_candidate is not None:
+            result = perform_composed(args.site_root, args.expected_current,
+                                      args.composed_candidate, args.receipt_sha256,
+                                      args.apply, installed_kernel())
+        else:
+            result = perform(args.repo, args.site_root, args.revision, args.apply)
         print(json.dumps(result, ensure_ascii=False, indent=2))
     except Exception as error:
         print(f"DEPLOY_FAILED: {error}", file=sys.stderr)

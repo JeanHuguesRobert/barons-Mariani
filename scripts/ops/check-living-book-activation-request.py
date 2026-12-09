@@ -13,7 +13,14 @@ with tempfile.TemporaryDirectory() as td:
     args=('book','book.example',current,base,out,result,None)
     request=m.activation_request(*args)
     assert request['expected_current']=='old' and request['candidate']==str(candidate) and request['receipt_sha256']==m.release.digest(raw) and request['grants_authority'] is False
-    assert m.activation_request(*args[:-1],object())['status']=='EXISTING_OWNER_REQUIRED'
+    composed=m.activation_request(*args[:-1],object())
+    assert composed['status']=='EXISTING_OWNER_REQUIRED'
+    assert composed['candidate']==request['candidate'] and composed['receipt_sha256']==request['receipt_sha256']
+    assert composed['expected_current']==request['expected_current'] and composed['grants_authority'] is False
+    capable=m.activation_request('capable','capable.acorsica.org',current,base,out,result,object())
+    assert capable['owner_entrypoint']=='/usr/local/sbin/deploy-capable-working'
+    assert capable['owner_arguments']==['--composed-candidate',str(candidate),
+        '--expected-current','old','--receipt-sha256',request['receipt_sha256'],'--apply']
     assert m.activation_request(*args[:5],{'outcome':'CURRENT_VERIFIED'},None) is None
     (candidate/'receipt.json').write_text('{}')
     try: m.activation_request(*args)
