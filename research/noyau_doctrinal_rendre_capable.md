@@ -1,5 +1,5 @@
 ---
-last_modified_at: '2026-11-26'
+last_modified_at: '2026-12-09'
 title: Rendre capable — noyau doctrinal provisoire
 subtitle: Possibilisme, autonomie de capacité, packetisation, trace, mandat, continuations et corpus vivant
 author: Jean Hugues Noël Robert
@@ -190,6 +190,16 @@ Voir [Souveraineté, délégation et Agents Mandatés](souverainete_delegation_a
 ## Clarification doctrinale — liberté, volonté et responsabilité (31 octobre 2026)
 
 **Liberté opérationnelle.** La liberté d'un sujet, dans une situation donnée, porte sur ce qu'il est effectivement capable de faire ou de ne pas faire, selon son choix. Le possible nominal, la permission juridique, la simple envie et l'action accomplie ne sont pas équivalents. Le refus, l'abstention, l'attente et le renoncement volontaire font partie des options pertinentes. Les capacités sont situées et susceptibles d'évoluer.
+
+**Formulation personnelle du 9 décembre 2026 (Jean Hugues Noël Robert, baron Mariani).**
+
+> Ma liberté, c'est choisir quoi faire parmi ce dont je suis effectivement capable.
+
+L'auteur insiste sur « effectivement », par opposition à une capacité seulement théorique. Il relie cette définition au sens opératoire de la Liberté à sa formule antérieure : « La liberté des uns s'arrête à la sécurité des autres », en contraste avec la maxime usuelle selon laquelle la liberté des uns s'arrête à celle des autres. La justification « pour votre propre sécurité nous réduisons votre liberté » illustre, selon lui, le déplacement de la réciprocité des libertés vers l'appréciation sécuritaire des possibles.
+
+Dans cette lecture, restreindre l'accès effectif à une action réduit l'espace des choix, même si la capacité technique et la permission formelle subsistent. La sécurité peut aussi rendre des actions effectivement possibles : il convient donc d'examiner les effets réels de la protection et de la restriction, et non leur seule justification nominale.
+
+Rapprochements : [Ordre, liberté et sécurité](autonomia/marianisme_ame_corse_hypothese.md#9-ordre-liberté-et-sécurité--la-frontière-de-la-réciprocité-25-octobre-2026) ; [incident opérationnel du 9 décembre 2026](https://github.com/JeanHuguesRobert/operium/issues/75#issuecomment-7543871473), exemple de dissociation entre capacité disponible et action effectivement accessible. La cause interne et le bien-fondé du contrôle en question restent indéterminés.
 
 **Liberté d'action et liberté de vouloir.** Choisir entre des actes accessibles et pouvoir influer sur les motifs, désirs ou dispositions qui orientent ce choix sont deux capacités distinctes. Les déterminations culturelles, biographiques, sociales, physiques et ponctuelles peuvent limiter l'une ou l'autre. Se savoir conditionné, ou vouloir changer, ne garantit pas qu'on le puisse. Une liberté réflexive de second rang est donc envisageable, mais ne doit jamais être présumée illimitée.
 
