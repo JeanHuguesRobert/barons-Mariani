@@ -35,6 +35,8 @@ Il reconnaît deux filiations majeures : l'œuvre de Jean Suberbielle, *Histoire
 - [Manuscrit : ouverture](manuscript/01-ouverture.md)
 - [Plan de travail](plan.md)
 - [Sources et provenance](sources.md)
+- [Inventaire de Corti d'Eri](annexes/inventaire-cortideri.md)
+- [Atlas historique en préparation](atlas/README.md)
 - [Contribuer](contribuer.md)
 - [Manifeste](manifest.yml) et [corpus](corpus.yml)
 

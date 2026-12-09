@@ -1,0 +1,190 @@
+{
+  "schema": "corti.atlas-place-seeds/v1",
+  "status": "working",
+  "date": "2026-12-09",
+  "places": [
+    {
+      "id": "corti:place:citadelle",
+      "name": "Citadelle / place forte",
+      "type": "fortification",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "cortideri:574"
+      ]
+    },
+    {
+      "id": "corti:place:rue-colonel-feracci",
+      "name": "Rue Colonel Feracci",
+      "type": "rue",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "cortideri:673",
+        "cortideri:3872"
+      ]
+    },
+    {
+      "id": "corti:place:chapelle-sainte-croix",
+      "name": "Chapelle Sainte-Croix",
+      "type": "édifice",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "cortideri:673",
+        "cortideri:3872",
+        "cortideri:3767"
+      ]
+    },
+    {
+      "id": "corti:place:a-riccia",
+      "name": "A Riccia",
+      "type": "lieu / toponyme",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "cortideri:929",
+        "cortideri:3767"
+      ]
+    },
+    {
+      "id": "corti:place:baliri",
+      "name": "Baliri",
+      "type": "lieu / toponyme",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "cortideri:3793",
+        "cortideri:3798",
+        "cortideri:5233"
+      ]
+    },
+    {
+      "id": "corti:place:cours-paoli",
+      "name": "Cours Paoli",
+      "type": "voie",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "cortideri:4693"
+      ]
+    },
+    {
+      "id": "corti:place:panate",
+      "name": "Panate",
+      "type": "quartier / toponyme",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "cortideri:501",
+        "cortideri:873",
+        "cortideri:3889"
+      ]
+    },
+    {
+      "id": "corti:place:fontaine-panate",
+      "name": "Fontaine de Panate",
+      "type": "fontaine",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "cortideri:873"
+      ]
+    },
+    {
+      "id": "corti:place:place-paoli",
+      "name": "Place Paoli",
+      "type": "place",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "cortideri:3935",
+        "cortideri:5690"
+      ]
+    },
+    {
+      "id": "corti:place:gare",
+      "name": "Gare de Corte",
+      "type": "édifice",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "cortideri:3813"
+      ]
+    },
+    {
+      "id": "corti:place:place-padoue",
+      "name": "Place Padoue",
+      "type": "place",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "cortideri:861"
+      ]
+    },
+    {
+      "id": "corti:place:a-loghja",
+      "name": "A Loghja",
+      "type": "lieu / toponyme",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "cortideri:3757"
+      ]
+    },
+    {
+      "id": "corti:place:e-scaravaglie",
+      "name": "E Scaravaglie",
+      "type": "lieu / toponyme",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "cortideri:867",
+        "cortideri:3881",
+        "cortideri:7085"
+      ]
+    },
+    {
+      "id": "corti:place:a-sculiscia",
+      "name": "A Sculiscia",
+      "type": "lieu / toponyme",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "cortideri:3772"
+      ]
+    },
+    {
+      "id": "corti:place:fontaine-quatre-canons",
+      "name": "Fontaine des Quatre Canons",
+      "type": "fontaine",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "cortideri:3820",
+        "cortideri:9419"
+      ]
+    },
+    {
+      "id": "corti:place:place-d-arme",
+      "name": "Place d’arme",
+      "type": "place",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "cortideri:3847"
+      ]
+    },
+    {
+      "id": "corti:place:hotel-de-ville",
+      "name": "Hôtel de ville (ancien usage à préciser)",
+      "type": "édifice",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "cortideri:7221"
+      ]
+    }
+  ],
+  "rule": "References locate topics in source documents, not verified coordinates, historical boundaries or assertions of present existence."
+}

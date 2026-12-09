@@ -1,0 +1,301 @@
+{
+  "schema": "corti.cortideri-category-crosswalk/v1",
+  "snapshot_date": "2025-11-27",
+  "category_labels_observed": "2026-12-09",
+  "category_url_template": "http://cortideri.fr/?cat={category_id}",
+  "article_url_template": "http://cortideri.fr/?p={post_id}",
+  "categories": [
+    {
+      "category_id": 2,
+      "label": "Politique",
+      "snapshot_articles": 40,
+      "candidate_plan_chapters": [
+        8,
+        9,
+        12,
+        13,
+        19
+      ]
+    },
+    {
+      "category_id": 3,
+      "label": "Patrimoine",
+      "snapshot_articles": 38,
+      "candidate_plan_chapters": [
+        3,
+        5,
+        6,
+        14,
+        23
+      ]
+    },
+    {
+      "category_id": 4,
+      "label": "Religion",
+      "snapshot_articles": 49,
+      "candidate_plan_chapters": [
+        4,
+        15,
+        19,
+        22
+      ]
+    },
+    {
+      "category_id": 5,
+      "label": "Vie Associative",
+      "snapshot_articles": 32,
+      "candidate_plan_chapters": [
+        15,
+        19,
+        22
+      ]
+    },
+    {
+      "category_id": 8,
+      "label": "Sport",
+      "snapshot_articles": 44,
+      "candidate_plan_chapters": [
+        19,
+        22
+      ]
+    },
+    {
+      "category_id": 9,
+      "label": "Université",
+      "snapshot_articles": 20,
+      "candidate_plan_chapters": [
+        10,
+        18
+      ]
+    },
+    {
+      "category_id": 10,
+      "label": "Photos de classes",
+      "snapshot_articles": 39,
+      "candidate_plan_chapters": [
+        15,
+        18,
+        22
+      ]
+    },
+    {
+      "category_id": 11,
+      "label": "Musique",
+      "snapshot_articles": 12,
+      "candidate_plan_chapters": [
+        19,
+        22
+      ]
+    },
+    {
+      "category_id": 12,
+      "label": "Personnalités",
+      "snapshot_articles": 28,
+      "candidate_plan_chapters": [
+        9,
+        13,
+        21
+      ]
+    },
+    {
+      "category_id": 13,
+      "label": "Divers",
+      "snapshot_articles": 44,
+      "candidate_plan_chapters": [
+        17,
+        20,
+        22,
+        23
+      ]
+    },
+    {
+      "category_id": 16,
+      "label": "Quartiers",
+      "snapshot_articles": 24,
+      "candidate_plan_chapters": [
+        6,
+        14,
+        17,
+        23
+      ]
+    },
+    {
+      "category_id": 17,
+      "label": "Origines",
+      "snapshot_articles": 6,
+      "candidate_plan_chapters": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "category_id": 23,
+      "label": "A Riccia",
+      "snapshot_articles": 2,
+      "candidate_plan_chapters": [
+        6,
+        14,
+        23
+      ]
+    },
+    {
+      "category_id": 30,
+      "label": "Baliri",
+      "snapshot_articles": 3,
+      "candidate_plan_chapters": [
+        1,
+        20,
+        22,
+        23
+      ]
+    },
+    {
+      "category_id": 35,
+      "label": "Cours Paoli",
+      "snapshot_articles": 10,
+      "candidate_plan_chapters": [
+        14,
+        20,
+        22,
+        23
+      ]
+    },
+    {
+      "category_id": 38,
+      "label": "Lubiacce",
+      "snapshot_articles": 1,
+      "candidate_plan_chapters": [
+        14,
+        23
+      ]
+    },
+    {
+      "category_id": 41,
+      "label": "Panate",
+      "snapshot_articles": 4,
+      "candidate_plan_chapters": [
+        1,
+        14,
+        17,
+        23
+      ]
+    },
+    {
+      "category_id": 48,
+      "label": "Place Paoli",
+      "snapshot_articles": 2,
+      "candidate_plan_chapters": [
+        14,
+        20,
+        22
+      ]
+    },
+    {
+      "category_id": 51,
+      "label": "Calanche",
+      "snapshot_articles": 1,
+      "candidate_plan_chapters": [
+        14,
+        23
+      ]
+    },
+    {
+      "category_id": 53,
+      "label": "Gare",
+      "snapshot_articles": 1,
+      "candidate_plan_chapters": [
+        14,
+        20
+      ]
+    },
+    {
+      "category_id": 58,
+      "label": "Place Padoue",
+      "snapshot_articles": 4,
+      "candidate_plan_chapters": [
+        14,
+        23
+      ]
+    },
+    {
+      "category_id": 70,
+      "label": "Vie militaire",
+      "snapshot_articles": 34,
+      "candidate_plan_chapters": [
+        12,
+        13,
+        16
+      ]
+    },
+    {
+      "category_id": 78,
+      "label": "Vue générale de corté",
+      "snapshot_articles": 4,
+      "candidate_plan_chapters": [
+        6,
+        14,
+        17,
+        23
+      ]
+    },
+    {
+      "category_id": 79,
+      "label": "A Loghja",
+      "snapshot_articles": 1,
+      "candidate_plan_chapters": [
+        14,
+        23
+      ]
+    },
+    {
+      "category_id": 80,
+      "label": "E scaravaglie",
+      "snapshot_articles": 3,
+      "candidate_plan_chapters": [
+        14,
+        23
+      ]
+    },
+    {
+      "category_id": 82,
+      "label": "A Sculiscia",
+      "snapshot_articles": 2,
+      "candidate_plan_chapters": [
+        14,
+        23
+      ]
+    },
+    {
+      "category_id": 83,
+      "label": "Fontaines des quatre canons",
+      "snapshot_articles": 2,
+      "candidate_plan_chapters": [
+        1,
+        14,
+        23
+      ]
+    },
+    {
+      "category_id": 84,
+      "label": "Parc hôtel",
+      "snapshot_articles": 3,
+      "candidate_plan_chapters": [
+        14,
+        16,
+        23
+      ]
+    },
+    {
+      "category_id": 85,
+      "label": "Place d’arme",
+      "snapshot_articles": 1,
+      "candidate_plan_chapters": [
+        6,
+        12,
+        23
+      ]
+    }
+  ],
+  "rule": "Labels observed on original site; chapter mapping editorial and many-to-many, not a classification of each article."
+}

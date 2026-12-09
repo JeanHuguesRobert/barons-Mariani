@@ -1,0 +1,60 @@
+---
+title: "Corti — premier répertoire de lieux"
+author: unknown
+affiliation: "Institut Mariani / C.O.R.S.I.C.A."
+ai_assisted_by: ["ChatGPT GPT-6.2"]
+date: "2026-12-09"
+version: "0.1"
+status: working-paper
+document_role: source
+document_kind: research-note
+visibility: public
+lifecycle_state: working
+language: fr
+license: CC BY-SA 4.0
+update_policy: UP-DEFAULT-REVIEWED
+canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/README.md
+provenance:
+  origin_type: conversation
+  origin_repository: JeanHuguesRobert/barons-Mariani
+  origin_ref: "https://github.com/JeanHuguesRobert/barons-Mariani/issues/165"
+  origin_date: "2026-12-09"
+  derived_from:
+    - projects/corti/annexes/audit-cortideri-2026-12-09.md
+    - "http://cortideri.fr/"
+review:
+  status: unreviewed
+  reviewed_by: []
+---
+
+# Atlas historique de Corti
+
+L'atlas relie le récit aux lieux, aux événements, aux personnes et aux documents, selon l'approche GIS de [Survey](https://github.com/JeanHuguesRobert/survey/blob/main/docs/GIS_IMPACT_ANALYSIS.md) et les travaux cartographiques de [L'Orta](../../orta/atlas/README.md). Il constitue une extension éditoriale ; aucun moteur cartographique particulier n'est introduit ici.
+
+Le [répertoire de lieux](lieux.json) contient 17 entrées documentaires initiales, reliées à des références de [Corti d'Eri](../annexes/inventaire-cortideri.md). Les identifiants sont stables à l'intérieur du projet. Les géométries restent nulles tant qu'une localisation et sa source n'ont pas été vérifiées.
+
+| Lieu | Nature proposée | Articles de repérage |
+|---|---|---|
+| Citadelle / place forte | fortification | [574](http://cortideri.fr/?p=574) |
+| Rue Colonel Feracci | rue | [673](http://cortideri.fr/?p=673), [3872](http://cortideri.fr/?p=3872) |
+| Chapelle Sainte-Croix | édifice | [673](http://cortideri.fr/?p=673), [3872](http://cortideri.fr/?p=3872), [3767](http://cortideri.fr/?p=3767) |
+| A Riccia | lieu / toponyme | [929](http://cortideri.fr/?p=929), [3767](http://cortideri.fr/?p=3767) |
+| Baliri | lieu / toponyme | [3793](http://cortideri.fr/?p=3793), [3798](http://cortideri.fr/?p=3798), [5233](http://cortideri.fr/?p=5233) |
+| Cours Paoli | voie | [4693](http://cortideri.fr/?p=4693) |
+| Panate | quartier / toponyme | [501](http://cortideri.fr/?p=501), [873](http://cortideri.fr/?p=873), [3889](http://cortideri.fr/?p=3889) |
+| Fontaine de Panate | fontaine | [873](http://cortideri.fr/?p=873) |
+| Place Paoli | place | [3935](http://cortideri.fr/?p=3935), [5690](http://cortideri.fr/?p=5690) |
+| Gare de Corte | édifice | [3813](http://cortideri.fr/?p=3813) |
+| Place Padoue | place | [861](http://cortideri.fr/?p=861) |
+| A Loghja | lieu / toponyme | [3757](http://cortideri.fr/?p=3757) |
+| E Scaravaglie | lieu / toponyme | [867](http://cortideri.fr/?p=867), [3881](http://cortideri.fr/?p=3881), [7085](http://cortideri.fr/?p=7085) |
+| A Sculiscia | lieu / toponyme | [3772](http://cortideri.fr/?p=3772) |
+| Fontaine des Quatre Canons | fontaine | [3820](http://cortideri.fr/?p=3820), [9419](http://cortideri.fr/?p=9419) |
+| Place d’arme | place | [3847](http://cortideri.fr/?p=3847) |
+| Hôtel de ville (ancien usage à préciser) | édifice | [7221](http://cortideri.fr/?p=7221) |
+
+Une notice de lieu peut recevoir des variantes de nom, géométries datées et sourcées, états successifs, événements, documents et liens vers d'autres lieux. Une source n'est pas un lieu : plusieurs photos peuvent documenter un même lieu et un même document peut porter sur plusieurs lieux. Une carte future distinguera les localisations attestées et celles qui restent à identifier.
+
+Premier chantier transversal : les fontaines et les noms de lieux. Le dossier [Minesteggio–Panate](../../../research/enquete_hydro_toponymique_source_minesteggio_panate.md) fournit une piste à relier au répertoire sans transformer ses hypothèses en faits établis. La chronologie, les personnes historiques et les sources iconographiques pourront partager ces identifiants.
+
+Une contribution particulièrement utile consiste à identifier le lieu et la date d'une photographie ancienne. Les coordonnées ne sont pas inventées ; la localisation des personnes privées ne fait pas partie de cette démarche.

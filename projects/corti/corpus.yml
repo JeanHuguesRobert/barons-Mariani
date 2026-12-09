@@ -15,6 +15,9 @@ architecture:
   manuscript: projects/corti/manuscript/
   plan: projects/corti/plan.md
   sources_policy: projects/corti/sources.md
+  reference_index: projects/corti/annexes/cortideri-index.jsonl
+  category_crosswalk: projects/corti/annexes/cortideri-categories.json
+  atlas: projects/corti/atlas/
   contribuer: projects/corti/contribuer.md
   rule: "Source originale, témoignage, fait corroboré et interprétation restent distincts."
 sources:
