@@ -16,12 +16,21 @@
 </header>
 <main id="contenu">
 <h1>Apportez votre fragment d&#x27;histoire</h1>
-<p class="lede">Une photographie, un souvenir ou une correction peuvent enrichir la mémoire de Corte.</p>
+<p class="lede">Une photographie, un souvenir ou une correction peuvent enrichir la mémoire de Corte.</p><section id="cooperation" class="card">
+<h2>Construisons ensemble la suite</h2>
+<p>Ce Livre Vivant est un espace ouvert de connaissance et de coopération. Il n'est pas nécessaire de partager les convictions de ses initiateurs pour y participer.</p>
+<ul><li><a href="index.html">Découvrir</a> — lire, comprendre et interroger.</li>
+<li><a href="#contrib-form">Contribuer</a> — apporter une idée, une source, une expérience ou une objection.</li>
+<li><a href="#contrib-form" data-contribution-kind="Rencontre">Rencontrer</a> — proposer une mise en relation autour d'une question commune.</li>
+<li><a href="#contrib-form" data-contribution-kind="Coopération">Coopérer</a> — proposer une initiative ou un travail partagé.</li>
+<li>Transmettre — partager l'adresse publique du Livre : <a href="https://corti.acorsica.org/">https://corti.acorsica.org/</a>.</li></ul>
+<p>Une demande de rencontre n'est pas une rencontre réalisée. Les mises en relation sont volontaires ; toute transmission de coordonnées à d'autres personnes nécessite leur accord préalable.</p>
+<p>Sans compte GitHub : écrivez à <a href="mailto:institutmariani@gmail.com">institutmariani@gmail.com</a>. Indiquez le nom du Livre, votre question ou votre proposition. Vous pouvez aussi préparer votre message ci-dessous.</p></section>
 <p>Indiquez le passage, la question ou le document concerné. Les corrections documentées doivent laisser une trace de version ; une proposition n'est pas une décision adoptée.</p>
 <p><a href="https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/contribuer.md" target="_blank" rel="noopener noreferrer">Protocole éditorial de contribution</a>.</p>
-<form id="contrib-form" data-book="Corti" data-origin="https://corti.acorsica.org">
+<form id="contrib-form" data-book="Corti" data-origin="https://corti.acorsica.org" data-email="institutmariani@gmail.com">
 <label for="kind">Nature de la contribution</label>
-<select id="kind"><option>Correction</option><option>Contradiction</option><option>Source ou témoignage</option><option>Proposition</option><option>Question</option><option>Droit de réponse</option></select>
+<select id="kind"><option>Correction</option><option>Contradiction</option><option>Source ou témoignage</option><option>Proposition</option><option>Question</option><option>Droit de réponse</option><option>Rencontre</option><option>Coopération</option></select>
 <label for="target-case">Cible (facultative)</label>
 <select id="target-case"><option value="GENERAL">Observation générale sur le Livre</option><optgroup label="Mémoire cortenaise"><option value="photo">Identifier une photographie</option><option value="lieu">Identifier un lieu ou un toponyme</option><option value="temoignage">Raconter un souvenir</option><option value="archive">Signaler une archive ou un document</option><option value="correction">Proposer une correction</option></optgroup></select>
 <label for="reference">Référence précise (page, chapitre, lien, citation)</label><input id="reference" type="text">
@@ -30,6 +39,7 @@
 <label for="confidence">Niveau de confiance</label><select id="confidence"><option>Non précisé</option><option>Certain</option><option>Probable</option><option>Hypothèse</option></select>
 <label for="observation">Observation</label><textarea id="observation" rows="6" required></textarea>
 <label for="proposed-effect">Correction ou suite proposée (facultatif)</label><textarea id="proposed-effect" rows="3"></textarea>
+<p><input type="checkbox" id="meet"> <label for="meet">Je souhaite que l’équipe me propose une mise en relation ; demander mon accord avant de transmettre mes coordonnées.</label></p>
 <button type="submit" class="action-btn">Préparer le brouillon</button>
 </form>
 <section id="preview-section" class="card" hidden>
@@ -38,6 +48,7 @@
 <textarea id="formatted-text" rows="10" readonly></textarea>
 <button type="button" class="action-btn" id="btn-copy">Copier le brouillon</button>
 <a id="btn-gh" href="https://github.com/JeanHuguesRobert/barons-Mariani/issues/new" target="_blank" rel="noopener noreferrer">Ouvrir une issue sur GitHub</a>
+<p>Destinataire : <strong>institutmariani@gmail.com</strong> · Objet : Contribution au Livre Vivant Corti</p><a id="btn-email" href="mailto:institutmariani@gmail.com">Ouvrir mon logiciel de messagerie</a>
 <p id="copy-status" role="status"></p>
 </section>
 
@@ -48,6 +59,10 @@
   const target=field('target-case');
   const selected=new URLSearchParams(location.search).get('case');
   if (selected && Array.from(target.options).some(o=>o.value===selected)) target.value=selected;
+  const mail=field('btn-email');
+  for(const a of document.querySelectorAll('[data-contribution-kind]')) {
+    a.addEventListener('click',()=>{field('kind').value=a.dataset.contributionKind;});
+  }
   form.addEventListener('submit', event=>{
     event.preventDefault();
     const parts=[
@@ -58,11 +73,13 @@
       '- **Auteur :** '+(field('author-info').value||'Non renseigné'),
       '- **Source / preuve :** '+(field('trace-evidence').value||'Non renseignée'),
       '- **Confiance :** '+field('confidence').value,
+      '- **Mise en relation souhaitée :** '+(field('meet').checked?'Oui, me proposer une rencontre ; demander mon accord avant de transmettre mes coordonnées.':'Non demandée'),
       '', '#### Observation', field('observation').value,
       '', '#### Correction ou suite proposée', field('proposed-effect').value||'À examiner',
       '', '---', 'Préparé depuis '+form.dataset.origin+'/contribuer.html'
     ];
     field('formatted-text').value=parts.join('\n');
+    if(mail) mail.href='mailto:'+form.dataset.email+'?subject='+encodeURIComponent('Contribution au Livre Vivant '+form.dataset.book)+'&body='+encodeURIComponent(field('formatted-text').value);
     field('preview-section').hidden=false;
     field('formatted-text').focus();
   });
