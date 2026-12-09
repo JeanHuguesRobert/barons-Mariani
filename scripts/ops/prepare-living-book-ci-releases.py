@@ -36,6 +36,11 @@ LAYOUTS = {book: {k: p[k] for k in ("home_page", "entry_route", "navigation_cont
            for book, p in PROFILES.items()}
 BOOTSTRAP = {book: p["bootstrap_site"] for book, p in PROFILES.items() if "bootstrap_site" in p}
 COMPOSERS = {book: p["composition_adapter"] for book, p in PROFILES.items() if "composition_adapter" in p}
+WORKING_DATES = {book: p["working_projection_date"] for book,p in PROFILES.items() if "working_projection_date" in p}
+working_spec = importlib.util.spec_from_file_location("working_layer", Path(__file__).with_name("living-book-working-layer.py"))
+working_layer = importlib.util.module_from_spec(working_spec)
+working_spec.loader.exec_module(working_layer)
+
 
 
 def composition_adapter(book):
@@ -203,6 +208,8 @@ def unpack_verified_archive(archive, meta, destination):
     if actual != meta["digest"] or archive.stat().st_size != meta["size_in_bytes"]:
         raise ValueError("Transport archive digest or size mismatch")
     allowed = {f"{book}/receipt.json" for book in SITES} | {"build-receipt.json"}
+    allowed |= {f"{book}/working/receipt.json" for book in WORKING_DATES}
+    allowed |= {f"{book}/working/site/{name}" for book in WORKING_DATES for name in working_layer.NAMES}
     with zipfile.ZipFile(archive) as z:
         entries = z.infolist()
         names = set()
@@ -293,13 +300,28 @@ def verify_transfer(repo, revision, artifact, run):
         if item["status"] not in ("BUILT_VERIFIED", "REUSED_VERIFIED"):
             raise ValueError("Unverified CI artifact")
         build = artifact / book
-        if build.is_symlink() or {p.name for p in build.iterdir()} != {"site", "receipt.json"}:
+        expected_entries = {"site", "receipt.json"} | ({"working"} if book in WORKING_DATES else set())
+        if build.is_symlink() or {p.name for p in build.iterdir()} != expected_entries:
             raise ValueError("Unexpected projection build entries")
         pr, digest, _ = release.verify_resource_build(repo, built, book, build)
         if (digest != item["projection_receipt_sha256"]
                 or pr["input_sha256"] != item["input_sha256"]
                 or pr["artifacts"] != item["artifacts"]):
             raise ValueError("CI-to-projection receipt mismatch")
+        if book in WORKING_DATES:
+            wr, ws, wf = working_layer.verify(repo, built, book, SITES[book][1], WORKING_DATES[book], build / "working")
+            if ws != item.get("working_projection_sha256") or wf != item.get("working_artifacts"):
+                raise ValueError("CI-to-working receipt mismatch")
+            # Recheck committed source inputs at the exact composition revision.
+            working_layer.verify(repo, revision, book, SITES[book][1], WORKING_DATES[book], build / "working")
+            if built != revision:
+                profile_path = "scripts/ops/living-book-publication-profiles.json"
+                if release.git_bytes(repo, built, profile_path) != release.git_bytes(repo, revision, profile_path):
+                    raise ValueError("Working publication profile changed")
+                if committed_entries(repo, built).keys() != committed_entries(repo, revision).keys():
+                    raise ValueError("Working link target inventory changed; require fresh CI")
+        elif "working_projection_sha256" in item or "working_artifacts" in item:
+            raise ValueError("Unexpected undeclared working projection")
         projections[book] = pr
     freshness = prove_equivalent_inputs(repo, built, revision, projections)
     return receipt, projections, {"build_revision": built, "composition_revision": revision,
@@ -338,7 +360,7 @@ def consume(repo, revision, artifact, out, previous_dir, run, webroot=Path("/srv
                 committed_site(repo, revision, BOOTSTRAP[book], staged)
                 r = release.prepare(repo, revision, book, host, staged, build, out,
                                     working_link_pages=WORKING_LINK_PAGES.get(book, ()),
-                                    **LAYOUTS.get(book, {}))
+                                    working_date=WORKING_DATES.get(book), **LAYOUTS.get(book, {}))
             if current.exists() or current.is_symlink():
                 raise ValueError("Current appeared during bootstrap: " + book)
             r = {**r, "outcome": "BOOTSTRAP_PREPARED", "publication": "origin_not_provisioned"}
@@ -347,7 +369,7 @@ def consume(repo, revision, artifact, out, previous_dir, run, webroot=Path("/srv
                 r = adapter.prepare(repo, revision, base, build, out, previous)
             else:
                 r = release.prepare(repo, revision, book, host, base, build, out, previous,
-                                    WORKING_LINK_PAGES.get(book, ()), **LAYOUTS.get(book, {}))
+                                    WORKING_LINK_PAGES.get(book, ()), working_date=WORKING_DATES.get(book), **LAYOUTS.get(book, {}))
             if current.resolve() != base:
                 raise ValueError("Current changed during assembly: " + book)
         results.append(r)

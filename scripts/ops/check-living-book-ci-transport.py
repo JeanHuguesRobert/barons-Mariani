@@ -35,7 +35,7 @@ def check(root):
             warnings.simplefilter("ignore", UserWarning)
             with zipfile.ZipFile(archive, "w") as z:
                 for path in ["build-receipt.json", *(
-                        f"{b}/receipt.json" for b in m.SITES)]:
+                        f"{b}/receipt.json" for b in m.SITES), *(f"{b}/working/receipt.json" for b in m.WORKING_DATES), *(f"{b}/working/site/{n}" for b in m.WORKING_DATES for n in m.working_layer.NAMES)]:
                     if path != omit:
                         z.writestr(path, "{}")
                 z.writestr("capable/site/ressources/index.html", "<p>test</p>")
@@ -59,7 +59,7 @@ def check(root):
     receipt = m.unpack_verified_archive(archive, meta, dest)
     assert receipt["archive_sha256"] == meta["digest"]
     assert receipt["archive_bytes"] == meta["size_in_bytes"]
-    assert receipt["member_count"] == len(m.SITES) + 2
+    assert receipt["member_count"] == len(m.SITES) + 2 + len(m.WORKING_DATES) * 4
     assert (dest / "capable/site/ressources/index.html").read_text() == "<p>test</p>"
     bad = root / "bad"
     reject(lambda: m.unpack_verified_archive(archive, {**meta, "size_in_bytes": 1}, bad),

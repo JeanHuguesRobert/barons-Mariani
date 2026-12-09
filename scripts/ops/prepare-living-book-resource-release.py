@@ -6,6 +6,7 @@ of a site tree and a separate receipt. It neither installs nor activates it.
 """
 import argparse
 import hashlib
+import importlib.util
 from html import escape
 import json
 from pathlib import Path
@@ -239,7 +240,7 @@ def apply_resource_overlay(site, build, old_resources, expected, changes):
 
 def prepare(repo, revision, book, host, base, build, out, previous=None,
             working_link_pages=(), *, home_page="index.html",
-            entry_route="/", navigation_container="nav"):
+            entry_route="/", navigation_container="nav", working_date=None):
     if not re.fullmatch(r"(?:[a-z0-9-]+/)*[a-z0-9-]+\.html", home_page):
         raise ValueError("Invalid homepage path")
     if entry_route not in ("/", "/" + home_page):
@@ -260,6 +261,25 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
         base, book, host, receipt, resource_files, previous, working_link_pages,
         home_page=home_page, entry_route=entry_route,
         navigation_container=navigation_container)
+    working_meta = {}
+    if working_date is not None:
+        spec = importlib.util.spec_from_file_location("working_layer", Path(__file__).with_name("living-book-working-layer.py"))
+        layer = importlib.util.module_from_spec(spec); spec.loader.exec_module(layer)
+        wr, wr_sha, working_meta = layer.verify(repo, revision, book, host, working_date, build / "working")
+        old = json.loads(previous.read_bytes()) if previous else {}
+        prior_working = old.get("working_files", {})
+        if prior_working and any(inherited.get(n) != m for n,m in prior_working.items()):
+            raise ValueError("Existing working projection differs from previous receipt")
+        if not prior_working and any(n in inherited for n in ("book.pdf", "book.epub")):
+            raise ValueError("Refusing to overwrite unowned book formats")
+        if "book.html" in inherited and not prior_working:
+            committed = git_bytes(repo, revision, f"projects/{book}/site/book.html")
+            if digest(committed) != inherited["book.html"]["sha256"]:
+                raise ValueError("Refusing to replace noncanonical existing book HTML")
+        for name, meta in working_meta.items():
+            if name in changes: raise ValueError("Working layer conflicts with managed resource page")
+            changes[name] = (build / "working/site" / name).read_bytes()
+            expected[name] = meta
     tree_sha = digest(canonical(expected))
     dest = out / f"{book}-resources-{tree_sha}"
     result = {
@@ -274,6 +294,8 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
         "resource_files": resource_files, "files": expected,
         "working_link_routes": route_map if working_link_pages else {},
     }
+    if working_date is not None:
+        result.update(working_files=working_meta, working_receipt_sha256=wr_sha)
     # Do not create a duplicate release when the current site already serves
     # exactly the requested bytes. Verify ownership and all inputs above first.
     if expected == inherited:

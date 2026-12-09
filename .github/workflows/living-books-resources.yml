@@ -42,7 +42,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: JeanHuguesRobert/cogentia
-          ref: c02f95a75463f2d2169e70f0ccc0b85db01e4476
+          ref: e4e35d2d63e8869e7a3ddfc9ca0574cb2e01e1eb
           path: factory
           persist-credentials: false
       - uses: pnpm/action-setup@v4
@@ -78,6 +78,8 @@ jobs:
           set -euo pipefail
           node factory/scripts/living-book.js build-resources corpus --out "$RESOURCE_CACHE" > "$RESOURCE_RESULT"
           python3 corpus/scripts/ops/living-books-resource-ci.py finish "$RESOURCE_PLAN" "$RESOURCE_RESULT" "$RESOURCE_CACHE" "$RUNNER_TEMP/lbf-resource-artifacts" "$GITHUB_SHA" "$(git -C factory rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+      - name: Build declared working format layers using the same Factory
+        run: python3 corpus/scripts/ops/living-book-working-layer.py --repo corpus --factory factory --artifact "$RUNNER_TEMP/lbf-resource-artifacts"
       - name: Save current resource cache
         if: steps.cache.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4
