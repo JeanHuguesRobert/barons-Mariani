@@ -1,0 +1,32 @@
+schema: living-book/v1
+
+book:
+  id: corti
+  title: "Corti"
+  subtitle: "Histoire et mémoire d'une ville"
+  canonical_host: corti.acorsica.org
+  language: fr
+  description: >
+    Histoire de Corte et des Cortenais, des origines au présent, à partir des
+    travaux historiographiques, des archives, des lieux et des mémoires des habitants.
+
+institution:
+  publisher: C.O.R.S.I.C.A.
+  research_unit: Institut Mariani
+  editorial_director: Jean Hugues Noël Robert, baron Mariani
+  license: CC BY-SA 4.0
+
+editorial:
+  book: true
+  magazine: true
+  site: true
+  guide: true
+  contributions: true
+  janus: true
+
+magazine:
+  mode: local
+
+extensions:
+  - chronology
+  - living-book-press

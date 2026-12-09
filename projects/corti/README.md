@@ -1,0 +1,39 @@
+---
+title: "Corti — Histoire et mémoire d'une ville"
+author: unknown
+ai_assisted_by: ["ChatGPT GPT-6.2"]
+date: "2026-12-09"
+last_modified_at: "2026-12-09"
+status: working-paper
+version: "0.1"
+document_role: source
+document_kind: project-index
+visibility: public
+lifecycle_state: working
+language: fr
+license: CC BY-SA 4.0
+update_policy: UP-DEFAULT-REVIEWED
+canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/README.md
+provenance:
+  origin_type: conversation
+  origin_repository: JeanHuguesRobert/barons-Mariani
+  origin_ref: "https://github.com/JeanHuguesRobert/barons-Mariani/issues/165"
+  origin_date: "2026-12-09"
+review:
+  status: unreviewed
+  reviewed_by: []
+---
+
+# Corti — Histoire et mémoire d'une ville
+
+Corti est un projet de Livre Vivant consacré à Corte et à ses habitants, de leurs premières traces au présent. Son adresse cible est **corti.acorsica.org**, retenue le 9 décembre 2026. Son ambition est de relier les recherches existantes aux documents, lieux et mémoires des habitants et de leurs descendants.
+
+Il reconnaît deux filiations majeures : l'œuvre de Jean Suberbielle, *Histoire de Corte et des Cortenais*, et le projet participatif Corti d'Eri d'A Rinascita. Il ne se substitue ni à leurs éditeurs ni à leurs responsables. Il cherche la coopération, les références croisées et la transmission.
+
+- [Manuscrit : ouverture](manuscript/01-ouverture.md)
+- [Plan de travail](plan.md)
+- [Sources et provenance](sources.md)
+- [Contribuer](contribuer.md)
+- [Manifeste](manifest.yml) et [corpus](corpus.yml)
+
+Le modèle éditorial commun est celui du [Livre Vivant](../../research/livre_vivant.md). L'instance doit réutiliser la Living Book Factory, sans générateur particulier. Les sources historiques, les témoignages et leurs interprétations doivent rester distingués. Le chantier est suivi dans [#165](https://github.com/JeanHuguesRobert/barons-Mariani/issues/165).

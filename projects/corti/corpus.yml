@@ -1,0 +1,40 @@
+schema: corti.corpus.v0
+project: Corti
+slug: corti
+status: working
+language: fr
+visibility: public
+updated: "2026-12-09"
+source_of_truth: "projects/corti and GitHub issue 165; external references retain their own authority"
+issue: "https://github.com/JeanHuguesRobert/barons-Mariani/issues/165"
+target_identity: "https://corti.acorsica.org"
+target_identity_status: "name adopted; deployment and DNS not verified"
+canonical_question: "Comment transmettre une histoire documentée de Corte et de ses habitants, enrichie par leurs contributions ?"
+architecture:
+  editorial: projects/corti/README.md
+  manuscript: projects/corti/manuscript/
+  plan: projects/corti/plan.md
+  sources_policy: projects/corti/sources.md
+  contribuer: projects/corti/contribuer.md
+  rule: "Source originale, témoignage, fait corroboré et interprétation restent distincts."
+sources:
+  - id: issue-165
+    path: "https://github.com/JeanHuguesRobert/barons-Mariani/issues/165"
+    role: continuation-packet
+    required: true
+  - id: livre-vivant
+    path: research/livre_vivant.md
+    role: editorial-grammar
+    required: true
+  - id: suberbielle-1989
+    path: "https://m3c.universita.corsica/s/fr/item/8967"
+    role: bibliographic-record
+    required: true
+  - id: suberbielle-1996
+    path: "https://m3c.universita.corsica/s/fr/item/8966"
+    role: bibliographic-record
+    required: true
+  - id: cortideri
+    path: "https://cpie-centrecorse.fr/cpie/presentation/%7BId%7D/%7BName%7D?ID=217606"
+    role: cooperative-source
+    required: true
