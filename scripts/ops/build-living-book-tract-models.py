@@ -13,6 +13,30 @@ def sha(path):
 def git(repo,*args):
     return subprocess.check_output(['git','-C',str(repo),*args],text=True).strip()
 
+def attach_models(out, artifact, receipt):
+    br = artifact/'build-receipt.json'
+    data = json.loads(br.read_text())
+    if any(data[k] != receipt[k] for k in ('corpus_revision', 'factory_revision')):
+        raise ValueError('Tract build identity differs from resource build')
+    by_book = {m['book_id']: m for m in receipt['models']}
+    ids = [m['book_id'] for m in data['books']]
+    if len(by_book) != len(receipt['models']) or len(set(ids)) != len(ids):
+        raise ValueError('Duplicate tract or resource book identity')
+    # Editorial onboarding precedes publication selection. Every resource book
+    # must have a tract, but a manifest-only book has no resource transport yet.
+    if not set(ids) <= by_book.keys():
+        raise ValueError('Resource book missing its tract model')
+    for book in ids:
+        if not (out/book).is_dir() or not (artifact/book).is_dir() or (artifact/book/'tract').exists():
+            raise ValueError('Missing source or occupied tract destination: '+book)
+    for item in data['books']:
+        book = item['book_id']
+        shutil.copytree(out/book, artifact/book/'tract')
+        item['tract_model'] = by_book[book]
+    br.write_text(json.dumps(data,sort_keys=True,ensure_ascii=False,separators=(',',':'))+'\n')
+    return sorted(by_book.keys()-set(ids))
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--repo',required=True,type=Path)
@@ -50,19 +74,8 @@ def main():
              'models':models}
     (out/'tract-build-receipt.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+'\n')
     if args.artifact:
-        artifact=args.artifact.resolve(strict=True)
-        br=artifact/'build-receipt.json'
-        data=json.loads(br.read_text())
-        if data['corpus_revision']!=receipt['corpus_revision'] or data['factory_revision']!=receipt['factory_revision']:
-            raise ValueError('Tract build identity differs from resource build')
-        by_book={m['book_id']:m for m in models}
-        if set(by_book)!={m['book_id'] for m in data['books']}:
-            raise ValueError('Tract and resource book sets differ')
-        for item in data['books']:
-            book=item['book_id']
-            shutil.copytree(out/book,artifact/book/'tract')
-            item['tract_model']=by_book[book]
-        br.write_text(json.dumps(data,sort_keys=True,ensure_ascii=False,separators=(',',':'))+'\n')
+        model_only = attach_models(out, args.artifact.resolve(strict=True), receipt)
+        print('LIVING_BOOK_TRACT_MODEL_ONLY', json.dumps(model_only))
     print('LIVING_BOOK_TRACT_MODELS_PREPARED',len(models))
 
 if __name__=='__main__':main()

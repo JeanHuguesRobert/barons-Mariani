@@ -61,4 +61,25 @@ with tempfile.TemporaryDirectory(prefix='lbf-tract-release-') as td:
     reject(lambda:prepare(site,dest/'receipt.json'),'destination disappeared')
     (base/'tract').mkdir();(base/'tract/other.html').write_text('unowned')
     reject(prepare,'prior ownership receipt')
+# Editorial onboarding: a new manifest-only book is archived as a model,
+# without implicitly enrolling it in resource publication or breaking CI.
+spec=importlib.util.spec_from_file_location('models',Path(__file__).with_name('build-living-book-tract-models.py'))
+m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+with tempfile.TemporaryDirectory(prefix='lbf-tract-transport-') as td:
+    root=Path(td); models=root/'models'; artifact=root/'artifact'
+    for name in ('existing','new-book'):
+        (models/name).mkdir(parents=True); (models/name/'tract.json').write_text(name)
+    (artifact/'existing').mkdir(parents=True)
+    identity={'corpus_revision':'source','factory_revision':'factory'}
+    receipt={**identity,'models':[{'book_id':'existing'},{'book_id':'new-book'}]}
+    br=artifact/'build-receipt.json'
+    def setup(ids):br.write_text(json.dumps({**identity,'books':[{'book_id':b} for b in ids]}))
+    setup(['existing','missing']); before=br.read_bytes()
+    reject(lambda:m.attach_models(models,artifact,receipt),'missing its tract model')
+    assert br.read_bytes()==before and not (artifact/'existing'/'tract').exists()
+    setup(['existing','existing']); reject(lambda:m.attach_models(models,artifact,receipt),'Duplicate')
+    setup(['existing']); assert m.attach_models(models,artifact,receipt)==['new-book']
+    assert (artifact/'existing/tract/tract.json').read_text()=='existing'
+    assert not (artifact/'new-book').exists()
+    assert json.loads(br.read_text())['books']==[{'book_id':'existing','tract_model':{'book_id':'existing'}}]
 print('LIVING_BOOK_TRACT_LAYER_TEST_PASS')

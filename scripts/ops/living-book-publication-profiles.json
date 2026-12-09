@@ -17,6 +17,7 @@
     "musee": {
       "origin_slug": "musee",
       "canonical_host": "museum.baronsmariani.org",
+      "working_projection": true,
       "working_link_pages": [
         "annexes.html",
         "magazine.html"

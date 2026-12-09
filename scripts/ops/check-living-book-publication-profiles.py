@@ -14,7 +14,7 @@ books = p.load_profiles()
 assert {"orta", "capable", "diaspora", "suicide-corse"} <= books.keys()
 assert m.SITES['orta'] == ('orta', 'orta.acorsica.org')
 assert m.BOOTSTRAP['orta'] == 'projects/orta/site'
-assert 'orta' in m.WORKING_BOOKS and 'capable' not in m.WORKING_BOOKS
+assert {'orta', 'musee'} <= m.WORKING_BOOKS and 'capable' not in m.WORKING_BOOKS
 assert m.COMPOSERS['capable'] == 'prepare-capable-composed-release'
 assert m.composition_adapter('capable').BOOK == 'capable'
 assert m.LAYOUTS['diaspora'] == {'home_page': 'web/index.html', 'entry_route': '/web/index.html'}
