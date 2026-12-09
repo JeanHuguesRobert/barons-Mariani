@@ -1,0 +1,20 @@
+{
+  "schema": "living-book.biography-references/v1",
+  "book_id": "capable",
+  "events": [
+    {
+      "id": "tract-model-first",
+      "kind": "model.prepared",
+      "date": "2026-12-09",
+      "summary": "Le modèle générique de contribution a été fabriqué et archivé par la Factory. Aucun exemplaire physique ni code individuel ne découle de cet acte.",
+      "source_url": "https://github.com/JeanHuguesRobert/barons-Mariani/actions/runs/48296401480"
+    },
+    {
+      "id": "correction-assistant",
+      "kind": "correction.integrated",
+      "date": "2026-12-09",
+      "summary": "La coquille « notrere assistant » a été corrigée dans la source de la page Cas du Réel.",
+      "source_url": "https://github.com/JeanHuguesRobert/barons-Mariani/commit/253a264a528aa611978c0f3bb94bdc0c3b898f3d"
+    }
+  ]
+}

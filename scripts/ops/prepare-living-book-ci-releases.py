@@ -211,6 +211,7 @@ def unpack_verified_archive(archive, meta, destination):
     allowed |= {f"{book}/working/receipt.json" for book in WORKING_BOOKS}
     allowed |= {f"{book}/working/site/{name}" for book in WORKING_BOOKS for name in working_layer.NAMES}
     tract_allowed={f"{book}/tract/{name}" for book in SITES for name in release.tract_layer().NAMES}
+    tract_legacy={f"{book}/tract/{name}" for book in SITES for name in release.tract_layer().LEGACY_NAMES}
     with zipfile.ZipFile(archive) as z:
         entries = z.infolist()
         names = set()
@@ -224,7 +225,7 @@ def unpack_verified_archive(archive, meta, destination):
                     or mode not in (0, stat.S_IFREG) or item.flag_bits & 1):
                 raise ValueError("Unexpected, duplicate or nonregular archive member: " + name)
             names.add(name)
-        if not allowed <= names or (names & tract_allowed and not tract_allowed <= names):
+        if not allowed <= names or (names & tract_allowed and (names & tract_allowed) not in (tract_allowed,tract_legacy)):
             raise ValueError("Incomplete transport archive")
         destination.mkdir()
         for item in entries:
@@ -328,6 +329,8 @@ def verify_transfer(repo, revision, artifact, run):
             raise ValueError("Unexpected undeclared working projection")
         if "tract_model" in item:
             layer=release.tract_layer()
+            if "# tract-biography-required/v1" in release.git_bytes(repo,built,WORKFLOW).decode() and {p.name for p in (build/"tract").iterdir()}!=layer.NAMES:
+                raise ValueError("Missing declared biography layer")
             for rev in {built,revision}:
                 layer.verify(repo,rev,book,SITES[book][1],build/"tract",item["tract_model"])
         projections[book] = pr

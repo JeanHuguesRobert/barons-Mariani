@@ -1,0 +1,13 @@
+{
+  "schema": "living-book.biography-references/v1",
+  "book_id": "commons",
+  "events": [
+    {
+      "id": "tract-model-first",
+      "kind": "model.prepared",
+      "date": "2026-12-09",
+      "summary": "Le modèle générique de contribution a été fabriqué et archivé par la Factory. Aucun exemplaire physique ni code individuel ne découle de cet acte.",
+      "source_url": "https://github.com/JeanHuguesRobert/barons-Mariani/actions/runs/48296401480"
+    }
+  ]
+}

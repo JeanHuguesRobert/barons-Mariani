@@ -269,3 +269,20 @@ Le propriétaire de déploiement demeure le même ; aucun nouveau canal
 d'activation. Les éditions durables sont préservées. Cette couche ne
 réserve ni n'enregistre de codes, ne transmet aucun email et ne déclare
 pas de fabrication matérielle.
+
+## 9 décembre 2026 — biographie contributive
+
+Le parcours « Faire vivre ce Livre » donne accès à
+`tract/biographie.html` et à sa projection machine `biographie.json`.
+La Factory lit les références publiques examinées dans
+`projections/biography-references.json`. Les sources demeurent
+les actes et registres d'origine ; cette liste ne constitue pas un
+registre de contributions ou d'exemplaires. Le modèle fabriqué,
+l'enregistrement d'une copie et sa vivification physique sont des
+jalons distincts. Les indicateurs comptent les références recensées ;
+les totaux réels restent non établis tant que les flux du service
+contributif et du registrar John ne sont pas raccordés. Aucun
+message privé, nom de détenteur ou jeton d'accès n'est importé.
+L'assembleur vérifie les références Git et les empreintes des sept
+fichiers du parcours. Les anciennes couches de cinq fichiers restent
+lisibles pour permettre la migration sans écraser un espace non possédé.

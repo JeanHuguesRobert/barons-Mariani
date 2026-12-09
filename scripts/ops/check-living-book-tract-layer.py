@@ -51,6 +51,22 @@ with tempfile.TemporaryDirectory(prefix='lbf-tract-release-') as td:
     assert (site/'sitemap.xml').read_text().count('https://fixture.example/tract/index.html')==1
     assert (site/'book.pdf').read_bytes()==b'old frozen pdf'
     assert prepare(site,dest/'receipt.json')['outcome']=='CURRENT_VERIFIED'
+    # Upgrade legacy model from five to seven files, without rewriting the book.
+    legacy_model=json.loads((tract/'tract.json').read_text())
+    bio={'schema':'living-book.biography/v1','book_id':'fixture','coverage':'partial-reviewed-references','events':[],
+         'indicators':[{'id':'corrections','total':None}]}
+    newdata={**data,'index.html':data['index.html']+b'<a href="biographie.html">Biographie</a>',
+             'biographie.html':b'Biographie contributive','biographie.json':json.dumps(bio).encode()}
+    for name,value in newdata.items():(tract/name).write_bytes(value)
+    upgraded={**legacy_model,'files':{n:t.metadata(b) for n,b in newdata.items()}}
+    (tract/'tract.json').write_text(json.dumps(upgraded))
+    newer=prepare(site,dest/'receipt.json');assert len(newer['tract_files'])==7
+    upgraded_site=out/newer['release']/'site'
+    assert prepare(upgraded_site,out/newer['release']/'receipt.json')['outcome']=='CURRENT_VERIFIED'
+    assert (upgraded_site/'book.pdf').read_bytes()==b'old frozen pdf'
+    for name in ('biographie.html','biographie.json'):(tract/name).unlink()
+    for name,value in data.items():(tract/name).write_bytes(value)
+    (tract/'tract.json').write_text(json.dumps(legacy_model))
     (tract/'tract.pdf').write_bytes(b'%PDF-tampered\n%%EOF')
     reject(prepare,'integrity mismatch')
     (tract/'tract.pdf').write_bytes(data['tract.pdf'])

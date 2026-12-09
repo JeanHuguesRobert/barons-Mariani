@@ -1,0 +1,13 @@
+{
+  "schema": "living-book.biography-references/v1",
+  "book_id": "corti",
+  "events": [
+    {
+      "id": "editorial-onboarding",
+      "kind": "editorial.source-published",
+      "date": "2026-12-09",
+      "summary": "Initialisation du corpus éditorial et du manifeste du Livre Vivant Corti.",
+      "source_url": "https://github.com/JeanHuguesRobert/barons-Mariani/commit/6dcf7a75e7ec55c57357881e4a4b4b083a0a49b6"
+    }
+  ]
+}

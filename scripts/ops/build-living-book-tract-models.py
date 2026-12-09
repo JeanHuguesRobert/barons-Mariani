@@ -59,12 +59,12 @@ def main():
         assert model['mission']['kind']=='contribute-to-living-book'
         assert model['state']=='model-not-singularized'
         assert model['cartouche']['original_code'] is None and model['cartouche']['handwritten_code'] is None
-        assert model['files'].keys()=={'tract.html','tract.pdf','tract-qr.svg','index.html'}
+        assert model['files'].keys()=={'tract.html','tract.pdf','tract-qr.svg','index.html','biographie.html','biographie.json'}
         for name,meta in model['files'].items():
             f=dest/name
             assert meta=={'sha256':sha(f),'size':f.stat().st_size}
         inputs={}
-        for name in ('living-book.yml','manifest.yml','projections/back-cover.json','projections/edition-identity.json'):
+        for name in ('living-book.yml','manifest.yml','projections/back-cover.json','projections/edition-identity.json','projections/biography-references.json'):
             f=project/name
             if f.is_file():inputs[f.relative_to(repo).as_posix()]=sha(f)
         models.append({'book_id':project.name,'model_sha256':model['model_sha256'],'receipt_sha256':sha(dest/'tract.json'),
