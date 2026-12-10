@@ -64,6 +64,26 @@ with tempfile.TemporaryDirectory(prefix='lbf-tract-release-') as td:
     upgraded_site=out/newer['release']/'site'
     assert prepare(upgraded_site,out/newer['release']/'receipt.json')['outcome']=='CURRENT_VERIFIED'
     assert (upgraded_site/'book.pdf').read_bytes()==b'old frozen pdf'
+    # A transport receipt cannot invent a service observation.
+    copy_id='aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa'
+    binding={'schema':'living-book.contributive-bindings/v1','book_id':'fixture','copies':[{'copy_id':copy_id,'campaign_id':'bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb','mission_id':None}]}
+    event={'id':'cs-copy-'+copy_id,'kind':'copy.declared','date':'2026-12-09','summary':'Fixture only','source_url':'https://services.acorsica.org/3code/e/'+copy_id,'copy_ref':copy_id,'mission_ref':None}
+    snapshot={'schema':'living-book.contributive-observation/v1','book_id':'fixture','service':'https://services.acorsica.org/3code','coverage':'explicit-copies-currently-public','collected_at':'2026-12-09T12:00:00Z','bindings_sha256':r.digest(json.dumps(binding,ensure_ascii=False,separators=(',',':')).encode()),'events':[event]}
+    projected={**bio,'events':[{**event,'label':'Exemplaire déclaré','evidence_kind':'observed-public-service'}],'contributive_observed_at':snapshot['collected_at'],'sources':{'contributive_service':'public-observation'}}
+    newdata['biographie.json']=json.dumps(projected).encode()
+    (tract/'biographie.json').write_bytes(newdata['biographie.json'])
+    (tract/'tract.json').write_text(json.dumps({**upgraded,'files':{n:t.metadata(b) for n,b in newdata.items()}}))
+    reject(lambda:t.verify(repo,rev,'fixture','fixture.example',tract),'Unbacked')
+    (project/'projections/contributive-bindings.json').write_text(json.dumps(binding))
+    (project/'projections/contributive-observation.json').write_text(json.dumps(snapshot))
+    git('add','.');git('-c','user.name=Test','-c','user.email=test@example.invalid','commit','-qm','observation fixture')
+    observed_rev=git('rev-parse','HEAD')
+    t.verify(repo,observed_rev,'fixture','fixture.example',tract)
+    projected['events'][0]['summary']='Altered'
+    newdata['biographie.json']=json.dumps(projected).encode()
+    (tract/'biographie.json').write_bytes(newdata['biographie.json'])
+    (tract/'tract.json').write_text(json.dumps({**upgraded,'files':{n:t.metadata(b) for n,b in newdata.items()}}))
+    reject(lambda:t.verify(repo,observed_rev,'fixture','fixture.example',tract),'differs from committed service observation')
     for name in ('biographie.html','biographie.json'):(tract/name).unlink()
     for name,value in data.items():(tract/name).write_bytes(value)
     (tract/'tract.json').write_text(json.dumps(legacy_model))

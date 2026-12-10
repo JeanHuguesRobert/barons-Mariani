@@ -62,7 +62,7 @@ def verify(repo,revision,book,host,directory,record=None):
         if 'Biographie contributive' not in files['biographie.html'].decode():
             raise ValueError('Missing biography surface')
     inputs={}
-    for name in ('living-book.yml','manifest.yml','projections/back-cover.json','projections/edition-identity.json','projections/biography-references.json'):
+    for name in ('living-book.yml','manifest.yml','projections/back-cover.json','projections/edition-identity.json','projections/biography-references.json','projections/contributive-bindings.json','projections/contributive-observation.json'):
         p=f'projects/{book}/{name}'
         try: inputs[p]=digest(git(repo,revision,p))
         except subprocess.CalledProcessError: pass
@@ -71,9 +71,32 @@ def verify(repo,revision,book,host,directory,record=None):
         name=f'projects/{book}/projections/biography-references.json'
         references=json.loads(git(repo,revision,name))['events'] if name in inputs else []
         keys={'id','kind','date','summary','source_url'}
-        projected=[{k:v for k,v in event.items() if k in keys} for event in biography['events']]
+        source_keys=keys|{'copy_ref','mission_ref'}
+        events=biography['events']
+        if len({event['id'] for event in events})!=len(events):
+            raise ValueError('Duplicate biography identity')
+        projected=[{k:v for k,v in event.items() if k in keys} for event in events if event.get('evidence_kind')=='reviewed-public-reference']
         if sorted(projected,key=lambda e:e['id'])!=sorted(references,key=lambda e:e['id']):
             raise ValueError('Biography differs from committed public references')
+        binding_name=f'projects/{book}/projections/contributive-bindings.json'
+        observation_name=f'projects/{book}/projections/contributive-observation.json'
+        if (binding_name in inputs)!=(observation_name in inputs):
+            raise ValueError('Unpaired contributive observation')
+        observed=[{k:v for k,v in event.items() if k in source_keys} for event in events if event.get('evidence_kind')=='observed-public-service']
+        if len(projected)+len(observed)!=len(events):
+            raise ValueError('Unknown biography evidence kind')
+        if observation_name in inputs:
+            snapshot=json.loads(git(repo,revision,observation_name))
+            binding=json.loads(git(repo,revision,binding_name))
+            canonical_binding=json.dumps(binding,ensure_ascii=False,separators=(',',':')).encode()
+            if (snapshot.get('book_id')!=book or binding.get('book_id')!=book or
+                snapshot.get('bindings_sha256')!=digest(canonical_binding) or
+                snapshot.get('collected_at')!=biography.get('contributive_observed_at') or
+                biography.get('sources',{}).get('contributive_service')!='public-observation' or
+                sorted(observed,key=lambda e:e['id'])!=sorted(snapshot['events'],key=lambda e:e['id'])):
+                raise ValueError('Biography differs from committed service observation')
+        elif observed or biography.get('contributive_observed_at') or biography.get('sources',{}).get('contributive_service')=='public-observation':
+            raise ValueError('Unbacked contributive observation')
 
     actual={'book_id':book,'model_sha256':model['model_sha256'],'receipt_sha256':digest(files['tract.json']),
             'contribution_url':model['contribution_url'],'inputs':inputs}

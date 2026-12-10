@@ -64,7 +64,7 @@ def main():
             f=dest/name
             assert meta=={'sha256':sha(f),'size':f.stat().st_size}
         inputs={}
-        for name in ('living-book.yml','manifest.yml','projections/back-cover.json','projections/edition-identity.json','projections/biography-references.json'):
+        for name in ('living-book.yml','manifest.yml','projections/back-cover.json','projections/edition-identity.json','projections/biography-references.json','projections/contributive-bindings.json','projections/contributive-observation.json'):
             f=project/name
             if f.is_file():inputs[f.relative_to(repo).as_posix()]=sha(f)
         models.append({'book_id':project.name,'model_sha256':model['model_sha256'],'receipt_sha256':sha(dest/'tract.json'),
