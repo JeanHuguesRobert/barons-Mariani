@@ -218,7 +218,7 @@ def resource_overlay_plan(base, book, host, receipt, resource_files, previous=No
         if previous is None:
             raise ValueError("Existing resource namespace requires its previous release receipt")
         old = json.loads(previous.read_bytes())
-        if (old.get("schema") != "living-book.resource-release/v1"
+        if (old.get("schema") not in ("living-book.resource-release/v1", "living-book.initial-site-release/v1")
                 or old.get("book_id") != book or old.get("canonical_host") != host
                 or old.get("resource_files") != old_resources):
             raise ValueError("Existing resource namespace differs from prior receipt")
@@ -261,7 +261,7 @@ def apply_resource_overlay(site, build, old_resources, expected, changes):
 
 def prepare(repo, revision, book, host, base, build, out, previous=None,
             working_link_pages=(), *, home_page="index.html",
-            entry_route="/", navigation_container="nav", working_date=None):
+            entry_route="/", navigation_container="nav", working_date=None, initial=False):
     if not re.fullmatch(r"(?:[a-z0-9-]+/)*[a-z0-9-]+\.html", home_page):
         raise ValueError("Invalid homepage path")
     if entry_route not in ("/", "/" + home_page):
@@ -277,6 +277,8 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
     # Output is a local build directory, not a deployment destination.
     if any(out == p or p in out.parents for p in (base, build, repo.resolve(), Path("/srv/www"))):
         raise ValueError("Release output must be outside source/build/public trees")
+    if initial and previous is not None:
+        raise ValueError("Initial release must not have a prior receipt")
     receipt, receipt_sha, resource_files = verify_resource_build(repo, revision, book, build)
     inherited, old_resources, expected, changes, route_map = resource_overlay_plan(
         base, book, host, receipt, resource_files, previous, working_link_pages,
@@ -303,25 +305,27 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
             expected[name] = meta
     tract_meta=add_tract_layer(repo,revision,book,host,base,build,inherited,expected,changes,previous,home_page,navigation_container)
     tree_sha = digest(canonical(expected))
-    dest = out / f"{book}-resources-{tree_sha}"
+    dest = out / f"{book}-{'site' if initial else 'resources'}-{tree_sha}"
     result = {
-        "schema": "living-book.resource-release/v1",
+        "schema": "living-book.initial-site-release/v1" if initial else "living-book.resource-release/v1",
         "book_id": book, "canonical_host": host,
         "status": "working-non-frozen", "outcome": "RELEASE_PREPARED",
         "corpus_revision": revision,
         "resource_input_sha256": receipt["input_sha256"],
         "resource_receipt_sha256": receipt_sha,
-        "base_tree_sha256": digest(canonical(inherited)),
+        "base_tree_sha256": digest(canonical({} if initial else inherited)),
         "tree_sha256": tree_sha, "release": dest.name,
         "resource_files": resource_files, "files": expected,
         "working_link_routes": route_map if working_link_pages else {},
     }
+    if initial:
+        result["bootstrap_base_tree_sha256"] = digest(canonical(inherited))
     result.update(tract_meta)
     if working_date is not None:
         result.update(working_files=working_meta, working_receipt_sha256=wr_sha)
     # Do not create a duplicate release when the current site already serves
     # exactly the requested bytes. Verify ownership and all inputs above first.
-    if expected == inherited:
+    if not initial and expected == inherited:
         result["outcome"] = "CURRENT_VERIFIED"
         return result
     # Keep provenance and operational metadata outside the public document root.

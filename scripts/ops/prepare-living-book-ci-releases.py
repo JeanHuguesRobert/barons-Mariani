@@ -65,7 +65,8 @@ def previous_receipt(base, book, directory, adapter):
     # Both ordinary and composed releases must match their complete
     # inventory. The adapter owns only the release naming convention.
     expected_name = (adapter.release_name(old) if adapter is not None
-                     else book + "-resources-" + old["tree_sha256"])
+                     else book + ("-site-" if old.get("schema") == "living-book.initial-site-release/v1"
+                                  else "-resources-") + old["tree_sha256"])
     if (old.get("book_id") != book
             or old.get("release") != base.name
             or old.get("tree_sha256") != release.digest(release.canonical(old["files"]))
@@ -342,20 +343,27 @@ def verify_transfer(repo, revision, artifact, run):
 
 def activation_request(book, host, current, base, out, result, adapter):
     """Handoff data only; the request confers no authority to activate."""
-    if result["outcome"] != "RELEASE_PREPARED" or base is None:
+    if result["outcome"] not in ("RELEASE_PREPARED", "BOOTSTRAP_PREPARED"):
+        return None
+    initial = base is None
+    if initial and (adapter is not None or result.get("schema") != "living-book.initial-site-release/v1"):
         return None
     candidate = out.resolve(strict=True) / result["release"]
     raw = (candidate / "receipt.json").read_bytes()
     stored = json.loads(raw)
-    if stored != result or current.resolve(strict=True) != base:
+    if initial:
+        expected = {**stored, "outcome": "BOOTSTRAP_PREPARED", "publication": "origin_not_provisioned"}
+        if result != expected or current.exists() or current.is_symlink():
+            raise ValueError("Initial activation handoff differs from prepared release or absent current")
+    elif stored != result or current.resolve(strict=True) != base:
         raise ValueError("Activation handoff differs from prepared release or current")
     request = {"schema": "living-book.activation-request/v1",
             "status": "EXISTING_OWNER_REQUIRED" if adapter is not None else "PREPARED_NOT_AUTHORIZED",
             "deployment_owner": result.get("deployment_owner", "existing site owner"),
             "book_id": book, "origin_slug": current.parent.name, "canonical_host": host,
-            "expected_current": base.name, "candidate": str(candidate),
+            "expected_current": "@absent" if initial else base.name, "candidate": str(candidate),
             "receipt_sha256": release.digest(raw), "tree_sha256": result["tree_sha256"],
-            "site_owner_uid": current.parent.stat().st_uid, "grants_authority": False}
+            "site_owner_uid": (current.parent.parent if initial else current.parent).stat().st_uid, "grants_authority": False}
     if book == "capable" and adapter is not None:
         request["owner_entrypoint"] = "/usr/local/sbin/deploy-capable-working"
         request["owner_arguments"] = ["--composed-candidate", str(candidate),
@@ -395,7 +403,7 @@ def consume(repo, revision, artifact, out, previous_dir, run, webroot=Path("/srv
                 committed_site(repo, revision, BOOTSTRAP[book], staged)
                 r = release.prepare(repo, revision, book, host, staged, build, out,
                                     working_link_pages=WORKING_LINK_PAGES.get(book, ()),
-                                    working_date=working_layer.selection_identity(repo, revision, book)[0] if book in WORKING_BOOKS else None, **LAYOUTS.get(book, {}))
+                                    working_date=working_layer.selection_identity(repo, revision, book)[0] if book in WORKING_BOOKS else None, initial=True, **LAYOUTS.get(book, {}))
             if current.exists() or current.is_symlink():
                 raise ValueError("Current appeared during bootstrap: " + book)
             r = {**r, "outcome": "BOOTSTRAP_PREPARED", "publication": "origin_not_provisioned"}

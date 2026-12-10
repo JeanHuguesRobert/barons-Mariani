@@ -22,6 +22,18 @@ with tempfile.TemporaryDirectory() as td:
     assert capable['owner_arguments']==['--composed-candidate',str(candidate),
         '--expected-current','old','--receipt-sha256',request['receipt_sha256'],'--apply']
     assert m.activation_request(*args[:5],{'outcome':'CURRENT_VERIFIED'},None) is None
+    fresh=root/'fresh'/'current'
+    initial={**result,'schema':'living-book.initial-site-release/v1','release':'fresh-site-'+'a'*64}
+    init_dir=out/initial['release']; init_dir.mkdir()
+    (init_dir/'receipt.json').write_bytes(json.dumps(initial).encode())
+    observed={**initial,'outcome':'BOOTSTRAP_PREPARED','publication':'origin_not_provisioned'}
+    req=m.activation_request('fresh','fresh.example',fresh,None,out,observed,None)
+    assert req['expected_current']=='@absent' and req['site_owner_uid']==root.stat().st_uid and not req['grants_authority']
+    fresh.parent.mkdir(); fresh.symlink_to(base)
+    try: m.activation_request('fresh','fresh.example',fresh,None,out,observed,None)
+    except ValueError: pass
+    else: raise AssertionError('Accepted a competing initial current')
+
     (candidate/'receipt.json').write_text('{}')
     try: m.activation_request(*args)
     except ValueError: pass

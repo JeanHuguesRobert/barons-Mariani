@@ -65,6 +65,16 @@ with tempfile.TemporaryDirectory(prefix="resource-release-test-") as tmp:
         repo, rev, "test", "test.example", b, build, out, previous)
     first = prepare()
     assert first == prepare()
+    initial = release.prepare(repo, rev, "test", "test.example", base, build, out, initial=True)
+    assert initial["schema"] == "living-book.initial-site-release/v1"
+    assert initial["release"] == "test-site-" + first["tree_sha256"]
+    assert initial["base_tree_sha256"] == release.digest(release.canonical({}))
+    assert initial["bootstrap_base_tree_sha256"] == first["base_tree_sha256"]
+    assert initial["files"] == first["files"]
+    assert release.inventory(out / initial["release"] / "site") == initial["files"]
+    assert initial == release.prepare(repo, rev, "test", "test.example", base, build, out, initial=True)
+    assert release.prepare(repo, rev, "test", "test.example", out / initial["release"] / "site",
+                           build, out, out / initial["release"] / "receipt.json")["outcome"] == "CURRENT_VERIFIED"
     new = out / first["release"]
     assert release.inventory(base) == before
     assert release.inventory(new / "site") == first["files"]
