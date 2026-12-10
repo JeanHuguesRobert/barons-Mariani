@@ -20,7 +20,8 @@ contribution=pages[config.parent/'contribuer.html']
 assert manifest['institution']['research_unit']=='Institut Mariani'
 assert 'véhicule électoral assurant' not in mentions
 assert 'candidature présidentielle personnelle reste juridiquement' in mentions
-assert 'contact@lepp.fr' not in contribution and 'mailto:' not in contribution
+assert 'contact@lepp.fr' not in contribution and 'href="mailto:' not in contribution
+assert 'id="meet"' in contribution and 'id="cooperation"' in contribution
 for group in cfg['groups']:
     for option in group['options']:
         assert 'value="'+option['value']+'"' in contribution

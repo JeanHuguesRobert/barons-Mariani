@@ -16,12 +16,21 @@
 </header>
 <main id="contenu">
 <h1>Corriger, contredire, contribuer</h1>
-<p class="lede">Une correction, une contradiction, une source ou une proposition peut enrichir le Livre Vivant. Il n'est pas nécessaire d'approuver ses conclusions.</p>
+<p class="lede">Une correction, une contradiction, une source ou une proposition peut enrichir le Livre Vivant. Il n'est pas nécessaire d'approuver ses conclusions.</p><section id="cooperation" class="card">
+<h2>Construisons ensemble la suite</h2>
+<p>Ce Livre Vivant est un espace ouvert de connaissance et de coopération. Il n'est pas nécessaire de partager les convictions de ses initiateurs pour y participer.</p>
+<ul><li><a href="index.html">Découvrir</a> — lire, comprendre et interroger.</li>
+<li><a href="#contrib-form">Contribuer</a> — apporter une idée, une source, une expérience ou une objection.</li>
+<li><a href="#contrib-form" data-contribution-kind="Rencontre">Rencontrer</a> — proposer une mise en relation autour d'une question commune.</li>
+<li><a href="#contrib-form" data-contribution-kind="Coopération">Coopérer</a> — proposer une initiative ou un travail partagé.</li>
+<li>Transmettre — partager l'adresse publique du Livre : <a href="https://capable.acorsica.org/">https://capable.acorsica.org/</a>.</li></ul>
+<p>Une demande de rencontre n'est pas une rencontre réalisée. Les mises en relation sont volontaires ; toute transmission de coordonnées à d'autres personnes nécessite leur accord préalable.</p>
+</section>
 <p>Indiquez le passage, la question ou le document concerné. Les corrections documentées doivent laisser une trace de version ; une proposition n'est pas une décision adoptée.</p>
 <p><a href="https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/contribuer.md" target="_blank" rel="noopener noreferrer">Protocole éditorial de contribution</a>.</p>
-<form id="contrib-form" data-book="Capable" data-origin="https://capable.acorsica.org">
+<form id="contrib-form" data-book="Capable" data-origin="https://capable.acorsica.org" data-email="">
 <label for="kind">Nature de la contribution</label>
-<select id="kind"><option>Correction</option><option>Contradiction</option><option>Source ou témoignage</option><option>Proposition</option><option>Question</option><option>Droit de réponse</option></select>
+<select id="kind"><option>Correction</option><option>Contradiction</option><option>Source ou témoignage</option><option>Proposition</option><option>Question</option><option>Droit de réponse</option><option>Rencontre</option><option>Coopération</option></select>
 <label for="target-case">Cible (facultative)</label>
 <select id="target-case"><option value="GENERAL">Observation générale sur le Livre</option><optgroup label="Tribunal administratif (D1–D10)"><option value="D1">D1 — Sagace : nature et heure de l&#x27;entrée du 14/09</option><option value="D2">D2 — Productions préfectorales avant jugement</option><option value="D3a">D3a — Présence du courriel de 17:57:55</option><option value="D3b">D3b — Présence du lien vidéo</option><option value="D3c">D3c — Matérialisation de la vidéo</option><option value="D4">D4 — Trace de transmission complémentaire</option><option value="D5">D5 — Trace ou plumitif d&#x27;audience</option><option value="D6">D6 — Identité du greffier d&#x27;audience</option><option value="D7">D7 — Consultabilité de la minute originale</option><option value="D8">D8 — Horodatages prononcé et mise à disposition</option><option value="D9">D9 — État chronologique complet du dossier</option><option value="D10">D10 — Disponibilité effective avant délibéré</option></optgroup><optgroup label="Préfecture de Haute-Corse (P1–P18)"><option value="P1-P4">P1–P4 — Modalités et heure limite de dépôt CC</option><option value="P5-P8">P5–P8 — Traçabilité et accusé vidéo du 11/09 17:57:55</option><option value="P9-P12">P9–P12 — Télérecours : fichiers natifs et PVN</option><option value="P13-P16">P13–P16 — Chaîne décisionnelle et arrêté de refus</option><option value="P17-P18">P17–P18 — Compétence, délégations et routage</option></optgroup></select>
 <label for="reference">Référence précise (page, chapitre, lien, citation)</label><input id="reference" type="text">
@@ -30,6 +39,7 @@
 <label for="confidence">Niveau de confiance</label><select id="confidence"><option>Non précisé</option><option>Certain</option><option>Probable</option><option>Hypothèse</option></select>
 <label for="observation">Observation</label><textarea id="observation" rows="6" required></textarea>
 <label for="proposed-effect">Correction ou suite proposée (facultatif)</label><textarea id="proposed-effect" rows="3"></textarea>
+<p><input type="checkbox" id="meet"> <label for="meet">Je souhaite que l’équipe me propose une mise en relation ; demander mon accord avant de transmettre mes coordonnées.</label></p>
 <button type="submit" class="action-btn">Préparer le brouillon</button>
 </form>
 <section id="preview-section" class="card" hidden>
@@ -38,6 +48,7 @@
 <textarea id="formatted-text" rows="10" readonly></textarea>
 <button type="button" class="action-btn" id="btn-copy">Copier le brouillon</button>
 <a id="btn-gh" href="https://github.com/JeanHuguesRobert/barons-Mariani/issues/new" target="_blank" rel="noopener noreferrer">Ouvrir une issue sur GitHub</a>
+
 <p id="copy-status" role="status"></p>
 </section>
 
@@ -48,6 +59,10 @@
   const target=field('target-case');
   const selected=new URLSearchParams(location.search).get('case');
   if (selected && Array.from(target.options).some(o=>o.value===selected)) target.value=selected;
+  const mail=field('btn-email');
+  for(const a of document.querySelectorAll('[data-contribution-kind]')) {
+    a.addEventListener('click',()=>{field('kind').value=a.dataset.contributionKind;});
+  }
   form.addEventListener('submit', event=>{
     event.preventDefault();
     const parts=[
@@ -58,11 +73,13 @@
       '- **Auteur :** '+(field('author-info').value||'Non renseigné'),
       '- **Source / preuve :** '+(field('trace-evidence').value||'Non renseignée'),
       '- **Confiance :** '+field('confidence').value,
+      '- **Mise en relation souhaitée :** '+(field('meet').checked?'Oui, me proposer une rencontre ; demander mon accord avant de transmettre mes coordonnées.':'Non demandée'),
       '', '#### Observation', field('observation').value,
       '', '#### Correction ou suite proposée', field('proposed-effect').value||'À examiner',
       '', '---', 'Préparé depuis '+form.dataset.origin+'/contribuer.html'
     ];
     field('formatted-text').value=parts.join('\n');
+    if(mail) mail.href='mailto:'+form.dataset.email+'?subject='+encodeURIComponent('Contribution au Livre Vivant '+form.dataset.book)+'&body='+encodeURIComponent(field('formatted-text').value);
     field('preview-section').hidden=false;
     field('formatted-text').focus();
   });
