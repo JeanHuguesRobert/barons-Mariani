@@ -88,6 +88,17 @@ pas les différentes représentations situées. Les actes d'enrichissement et
 les ressources effectivement mobilisées relèvent de COP, sans double
 enregistrement comptable entre les Livres Vivants.
 
+**Invariant fractal précisé par le Principal : la personne est le territoire,
+ses représentations sont des cartes multiples.** DIASPORA est une projection
+située et fédérable, non l'annuaire central des Corses du monde. Des familles,
+associations, chercheurs et Twins indépendants peuvent conserver et enrichir
+leurs propres annuaires, rapprocher leurs références et échanger des assertions
+sourcées sans fusion obligatoire de leurs cartes. Une synthèse commune reste
+une carte supplémentaire, révisable, et ne remplace pas ses sources. Le partage
+du protocole COP et, éventuellement, d'un hébergement Supabase ne transfère
+ni la souveraineté documentaire ni les mandats. Voir
+[Fractal plurality of maps](https://github.com/JeanHuguesRobert/inseme/blob/main/docs/provisional-twins-multi-instance.md#12-fractal-plurality-of-maps--principal-decision-2026-12-10).
+
 Le seed de phase 1 ne contient actuellement aucune entité de type person
 (9 organizations et 3 projects). Le raccordement Supabase et la résolution
 d'identité sont des travaux à réaliser, non une capacité déjà déployée.
