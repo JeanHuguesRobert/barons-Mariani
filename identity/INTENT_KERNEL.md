@@ -24,6 +24,7 @@ provenance:
   origin_ref: unknown
   origin_date: unknown
   derived_from: []
+last_modified_at: '2026-12-10'
 ---
 
 
@@ -145,6 +146,14 @@ La solidarité humaine est le fondement moral de la démarche : je veux que mes 
 La proposition politique consiste à rendre les personnes capables de construire ensemble la société dans laquelle elles souhaitent vivre, plutôt qu'à leur imposer une société idéale prédéterminée. La démocratie assistée par ordinateur, les mandats contrôlables et la traçabilité sont des moyens au service de cette finalité. La primauté morale de la Fraternité n'implique pas que la liberté individuelle doive automatiquement céder devant une invocation de l'intérêt collectif.
 
 Voir [Fraternité effective](../research/fraternite_effective.md) et [Pacte Républicain d'Effectivité](../projects/capable/doctrine/pacte-republicain-effectivite.md). La décision du Principal valide cette compréhension et demande son explicitation documentaire ; elle ne confère aucun mandat supplémentaire aux agents.
+
+### 2.5. Asymétrie démocratique de la transparence — clarification validée, 10 décembre 2026
+
+Le Principal recherche la transparence volontaire dans les affaires communes comme moyen de contrôle, de découverte mutuelle et de coopération. Il considère le secret comme potentiellement nécessaire pour résister à un pouvoir insuffisamment protecteur, mais comme un obstacle à réduire à mesure que les protections démocratiques deviennent effectives. La démocratie doit permettre au citoyen d'assumer publiquement ses opinions licites sans crainte de représailles, sans l'obliger à les révéler.
+
+Pour les mandataires, le principe est inverse : la transparence des actes relevant du mandat et la reddition de comptes aux mandants sont des obligations. Cette asymétrie est fondée sur le rôle et le pouvoir confié, non sur la personne entière. Agent John est lui-même concerné par cette exigence ; il doit rendre ses actes et leurs effets intelligibles au Principal, sans que cela élargisse son mandat.
+
+Voir [La pathologie du secret](../research/pathologie_du_secret.md#171-asymétrie-démocratique-de-la-transparence--clarification-du-principal-10-décembre-2026). Synthèse de l'échange du 10 décembre 2026 validée et précisée par le Principal ; pas une citation littérale.
 
 ## 3. Principe directeur
 

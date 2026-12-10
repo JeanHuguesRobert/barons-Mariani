@@ -10,7 +10,7 @@ description: >
 author: "Jean Hugues Noël Robert, baron Mariani"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-09-30"
-last_modified_at: "2026-10-06"
+last_modified_at: '2026-12-10'
 version: "0.5-draft"
 status: "working-paper"
 canonical_url: "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/moyens_et_finalites.md"
@@ -533,6 +533,14 @@ La question résiduelle devient :
 > **quelle information politiquement utile manque encore une fois ces mécanismes pris en compte, et peut-elle être rendue observable sans constituer directement ou pratiquement une preuve du bulletin individuel ?**
 
 H2 doit être abandonnée comme piste de réforme si tout signal suffisamment corrélé au choix individuel recrée, dans un collège de petite taille, la contrôlabilité que le secret constitutionnel cherche précisément à empêcher.
+
+### 6.5. Horizon démocratique et asymétrie du mandat — 10 décembre 2026
+
+Le Principal distingue la protection du choix par son secret et la protection effective du citoyen qui choisit de rendre son opinion publique. Le premier moyen peut être nécessaire contre la coercition ; sa nécessité ne démontre pas que la seconde protection est effective. La crainte de représailles à l'occasion de l'expression publique d'une opinion licite constitue un indice possible d'insuffisance démocratique. L'objectif est de réduire cette crainte, non de contraindre le citoyen à divulguer son suffrage.
+
+Inversement, le mandataire est tenu de rendre compte des actes accomplis dans l'exercice du mandat à ses mandants. Cette exigence de transparence n'autorise pas à reconstituer le choix protégé d'un électeur. L'horizon normatif et le droit positif étudié en 6.4 restent distincts ; H2 conserve ses conditions de réfutation.
+
+Voir la clarification du Principal dans [La pathologie du secret](pathologie_du_secret.md#171-asymétrie-démocratique-de-la-transparence--clarification-du-principal-10-décembre-2026).
 
 # 7. Cas III — Présentations à l'élection présidentielle
 

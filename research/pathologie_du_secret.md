@@ -26,6 +26,7 @@ provenance:
   origin_ref: unknown
   origin_date: unknown
   derived_from: []
+last_modified_at: '2026-12-10'
 ---
 <!-- BEGIN_AUTO: trails -->
 > 🧭 **Trail: From Autonomia to DHITL**
@@ -610,6 +611,20 @@ Formule politique :
 Ou plus précisément :
 
 > **Protéger l’intimité des personnes ; rendre contrôlables les actes qui engagent autrui.**
+
+---
+
+### 17.1. Asymétrie démocratique de la transparence — clarification du Principal, 10 décembre 2026
+
+La transparence a deux finalités complémentaires : permettre le contrôle des pouvoirs et faciliter la découverte mutuelle, la transmission des connaissances et la coopération humaine. Dans les affaires publiques, le secret est à minimiser à mesure que les protections démocratiques deviennent effectives ; il peut être nécessaire pour protéger une personne ou une résistance légitime face à un pouvoir insuffisamment démocratique et protecteur.
+
+Une démocratie accomplie ne contraint pas le citoyen, agissant en son nom propre, à la transparence de ses opinions : elle le protège suffisamment pour qu'il puisse exprimer publiquement ses opinions licites sans craindre de représailles, s'il choisit de le faire. La nécessité de se dissimuler par crainte de représailles, et non la simple existence d'un droit au secret, est un indice possible d'un déficit de protection démocratique. Le citoyen doit aussi pouvoir participer à la révision démocratique des règles communes, y compris lorsqu'il est minoritaire.
+
+**L'obligation est inverse pour le mandataire : celui qui reçoit un pouvoir d'autrui doit rendre compte de son exercice à ses mandants.** La transparence des actes accomplis au titre du mandat n'est pas une faveur ni une option laissée au mandataire. Les mandants doivent pouvoir connaître l'autorité invoquée, les décisions et omissions significatives, leurs motifs, leurs effets et les moyens de les contester ou corriger. Pour un mandat public, la publicité est le régime de référence ; les protections nécessaires à des tiers ou à l'exercice légitime du mandat ne peuvent devenir un moyen d'échapper à la reddition de comptes. Cette obligation porte sur les actes et le rôle, pas sur l'intimité de la personne.
+
+Le bulletin secret illustre la distinction entre la protection d'une liberté par la dissimulation et la protection effective de son exercice ouvert. Son rôle contre la coercition et l'achat de votes demeure substantiel tant que ces risques existent. L'horizon démocratique proposé n'est pas d'abolir cette protection par contrainte, mais de réduire le besoin de dissimulation en renforçant les protections. Voir [Moyens et finalités](moyens_et_finalites.md#64-question-ouverte-h2--imputabilité-compatible-avec-le-secret-constitutionnel) et [Act, mandate and responsibility](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/act_mandate_responsibility.md#accountability-asymmetry-citizen-and-mandatary).
+
+*Provenance : synthèse éditoriale de l'échange du 10 décembre 2026, approuvée par le Principal et complétée par sa déclaration explicite sur l'obligation de transparence des mandataires. Horizon normatif, non modification du droit positif ni d'un mandat opérationnel.*
 
 ---
 
