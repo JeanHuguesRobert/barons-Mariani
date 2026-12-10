@@ -20,7 +20,7 @@ editorial:
   book: true
   magazine: true
   site: true
-  guide: true
+  guide: false
   contributions: true
   janus: true
 

@@ -1,7 +1,7 @@
 schema: living-book.selection/v0
 status: working
 frozen: false
-updated: '2026-12-09'
+updated: '2026-12-10'
 chapters:
 - manuscript/01-ouverture.md
 - manuscript/02-territoire-nom-emblemes.md
@@ -12,13 +12,3 @@ annexes:
 - sources.md
 - chronology/README.md
 - atlas/README.md
-resources:
-- id: chronologie
-  route: /ressources/chronologie.html
-  source: projects/corti/chronology/README.md
-- id: atlas
-  route: /ressources/atlas.html
-  source: projects/corti/atlas/README.md
-- id: inventaire-cortideri
-  route: /ressources/inventaire-cortideri.html
-  source: projects/corti/annexes/inventaire-cortideri.md

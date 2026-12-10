@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avec mon IA — Corti</title>
+<meta name="description" content="Utilisez l’assistant de votre choix avec les ressources publiques. Le Guide conversationnel intégré est en préparation ; cette voie est utilisable dès la publication.">
+<link rel="canonical" href="https://corti.acorsica.org/assistants.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Avec mon IA — Corti">
+<meta property="og:description" content="Utilisez l’assistant de votre choix avec les ressources publiques. Le Guide conversationnel intégré est en préparation ; cette voie est utilisable dès la publication.">
+<meta property="og:url" content="https://corti.acorsica.org/assistants.html">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="homepage.css">
+</head>
+<body class="living-book-landing">
+<a class="skip" href="#contenu">Aller au contenu principal</a>
+<header class="site landing-nav">
+ <p class="mark"><a href="index.html">Corti</a></p>
+ <nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="book.html">Livre</a><a href="ressources/chronologie.html">Chronologie</a><a href="ressources/atlas.html">Atlas</a><a href="magazine/index.html">Magazine</a><a href="assistants.html" aria-current="page">Avec mon IA</a><a href="contribuer.html">Contribuer</a><a href="mentions.html">Mentions</a></nav>
+</header>
+<main id="contenu" class="landing-main">
+<section class="inner-page">
+ <p class="eyebrow">ASSISTANCE À LA LECTURE</p>
+ <h1>Explorer Corti avec votre assistant IA</h1><p class="hero-lead">Utilisez l’assistant de votre choix avec les ressources publiques. Le Guide conversationnel intégré est en préparation ; cette voie est utilisable dès la publication.</p>
+ <ol class="steps"><li>Choisissez l'assistant que vous utilisez habituellement.</li>
+ <li>Copiez ce contexte dans votre conversation.</li>
+ <li>Choisissez votre question, demandez des sources et faites-vous votre propre opinion.</li></ol>
+ <div class="provider-list"><a class="provider-link" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT<span aria-hidden="true"> ↗</span></a><a class="provider-link" href="https://claude.ai/" target="_blank" rel="noopener noreferrer">Claude<span aria-hidden="true"> ↗</span></a><a class="provider-link" href="https://chat.mistral.ai/" target="_blank" rel="noopener noreferrer">Mistral<span aria-hidden="true"> ↗</span></a><a class="provider-link" href="#contexte">Autre assistant</a></div>
+ <div id="contexte" class="prompt-panel">
+ <label for="prompt">Contexte à transmettre à votre assistant</label>
+ <textarea id="prompt" rows="17" readonly>Je souhaite explorer l’histoire de Corte à partir du Livre Vivant Corti. Consulte si possible https://corti.acorsica.org/book.html, https://corti.acorsica.org/ressources/chronologie.html et https://corti.acorsica.org/ressources/atlas.html. Distingue faits sourcés, légendes photographiques, témoignages et hypothèses. Cite les documents, ne déduis pas un fait de la seule absence de preuve. Propose-moi un parcours de lecture, ou aide-moi à préparer une contribution volontaire. Si tu ne peux pas lire les pages, demande-moi les passages utiles.</textarea>
+ <button type="button" class="action-primary copy-button" id="copy-prompt">Copier le contexte</button>
+ <span id="copy-status" role="status" aria-live="polite"></span>
+ <p class="prompt-help">Le texte peut aussi être sélectionné et copié manuellement. Aucun dialogue n'est transmis par ce site.</p>
+ </div>
+ <p class="reading-link"><a href="index.html">retourner à l'accueil</a>.</p>
+</section>
+<script>
+(() => {
+  const button = document.getElementById('copy-prompt');
+  const box = document.getElementById('prompt');
+  const status = document.getElementById('copy-status');
+  button.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(box.value);
+      status.textContent = 'Contexte copié. Vous pouvez le coller dans votre assistant.';
+    } catch (_) {
+      box.focus(); box.select();
+      status.textContent = 'Texte sélectionné : copiez-le avec Ctrl+C (ou le menu du navigateur).';
+    }
+  });
+})();
+</script>
+</main>
+<footer class="landing-footer">
+ <p><strong>Corti</strong> · Un Livre Vivant · C.O.R.S.I.C.A.</p>
+ <p><a href="https://github.com/JeanHuguesRobert/barons-Mariani/tree/main/projects/corti" target="_blank" rel="noopener noreferrer">Corpus</a> · <a href="mentions.html">Mentions</a></p>
+</footer>
+</body>
+</html>

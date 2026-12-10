@@ -95,6 +95,12 @@
         "assistants.html",
         "marche/index.html"
       ]
+    },
+    "corti": {
+      "origin_slug": "corti",
+      "canonical_host": "corti.acorsica.org",
+      "bootstrap_site": "projects/corti/site",
+      "working_projection": true
     }
   }
 }

@@ -5,10 +5,10 @@
   "kicker": "LIVRE VIVANT · CORTE",
   "headline": "Histoire et mémoire d'une ville",
   "lead": "De ses premières traces à nos jours, redécouvrir Corte à travers ses habitants, ses lieux et ses archives.",
-  "introduction": "Un livre ouvert aux contributions, dans la continuité des recherches de Jean Suberbielle et de la mémoire collective de Corti d’Eri.",
+  "introduction": "Corti rassemble l'histoire documentée et les mémoires des habitants. Lisez librement, explorez les lieux et les dates, ou apportez une photographie, une source, un souvenir ou une correction. Le travail de Jean Suberbielle et celui de Corti d’Eri sont des points de départ, non des fonds absorbés par ce projet.",
   "primary_action": {
     "label": "Lire le livre en préparation",
-    "href": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/manuscript/01-ouverture.md"
+    "href": "book.html"
   },
   "secondary_action": {
     "label": "Contribuer à l'histoire de Corte",
@@ -20,16 +20,24 @@
       "href": "index.html"
     },
     {
-      "label": "Lire",
-      "href": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/manuscript/01-ouverture.md"
+      "label": "Livre",
+      "href": "book.html"
     },
     {
-      "label": "Plan",
-      "href": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/plan.md"
+      "label": "Chronologie",
+      "href": "ressources/chronologie.html"
     },
     {
-      "label": "Sources",
-      "href": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/sources.md"
+      "label": "Atlas",
+      "href": "ressources/atlas.html"
+    },
+    {
+      "label": "Magazine",
+      "href": "magazine/index.html"
+    },
+    {
+      "label": "Avec mon IA",
+      "href": "assistants.html"
     },
     {
       "label": "Contribuer",
@@ -52,5 +60,110 @@
         "href": "mentions.html"
       }
     ]
-  }
+  },
+  "paths_heading": {
+    "eyebrow": "À CHACUN SON PARCOURS",
+    "title": "Entrer dans l’histoire de Corte",
+    "text": "Les documents de travail sont ouverts à la lecture et à la correction."
+  },
+  "paths": [
+    {
+      "title": "Lire",
+      "description": "Le manuscrit actuel, à télécharger également en PDF ou EPUB.",
+      "label": "Ouvrir le livre",
+      "href": "book.html"
+    },
+    {
+      "title": "Explorer les lieux et les dates",
+      "description": "Chronologie, atlas historique et inventaire des références de Corti d’Eri.",
+      "label": "Explorer les ressources",
+      "href": "ressources/chronologie.html"
+    },
+    {
+      "title": "Avec mon assistant IA",
+      "description": "Emporter les sources publiques dans la conversation de votre choix.",
+      "label": "Explorer avec mon IA",
+      "href": "assistants.html"
+    },
+    {
+      "title": "Contribuer",
+      "description": "Identifier une photo, signaler un document, raconter un souvenir ou corriger un fait.",
+      "label": "Apporter ma contribution",
+      "href": "contribuer.html"
+    }
+  ],
+  "principles_heading": {
+    "eyebrow": "UNE MÉMOIRE COOPÉRATIVE",
+    "title": "Ce qui fait vivre ce livre",
+    "text": "",
+    "links": [
+      {
+        "label": "Plan du livre",
+        "href": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/plan.md"
+      }
+    ]
+  },
+  "principles": [
+    {
+      "title": "Sources et provenance",
+      "text": "Chaque document conserve son origine. Les dates, témoignages et hypothèses sont distingués."
+    },
+    {
+      "title": "La mémoire des habitants",
+      "text": "L'histoire est aussi celle des familles, des quartiers, des écoles et de la vie quotidienne."
+    },
+    {
+      "title": "Coopération volontaire",
+      "text": "Chaque lecteur peut contribuer, sans adhésion préalable ni obligation."
+    }
+  ],
+  "assistant": {
+    "headline": "Explorer Corti avec votre assistant IA",
+    "lead": "Utilisez l’assistant de votre choix avec les ressources publiques. Le Guide conversationnel intégré est en préparation ; cette voie est utilisable dès la publication.",
+    "providers": [
+      {
+        "label": "ChatGPT",
+        "href": "https://chatgpt.com/"
+      },
+      {
+        "label": "Claude",
+        "href": "https://claude.ai/"
+      },
+      {
+        "label": "Mistral",
+        "href": "https://chat.mistral.ai/"
+      }
+    ],
+    "prompt": "Je souhaite explorer l’histoire de Corte à partir du Livre Vivant Corti. Consulte si possible https://corti.acorsica.org/book.html, https://corti.acorsica.org/ressources/chronologie.html et https://corti.acorsica.org/ressources/atlas.html. Distingue faits sourcés, légendes photographiques, témoignages et hypothèses. Cite les documents, ne déduis pas un fait de la seule absence de preuve. Propose-moi un parcours de lecture, ou aide-moi à préparer une contribution volontaire. Si tu ne peux pas lire les pages, demande-moi les passages utiles."
+  },
+  "detail_pages": [
+    {
+      "path": "magazine/index.html",
+      "eyebrow": "LES NOUVELLES DU LIVRE",
+      "title": "Magazine de Corti",
+      "lead": "Les découvertes, corrections et contributions font évoluer le livre.",
+      "sections": [
+        {
+          "title": "Premier numéro en préparation",
+          "paragraphs": [
+            "Le magazine publiera les nouveaux résultats documentés et les appels à contribution. Le manuscrit et les ressources documentaires restent consultables pendant cette préparation."
+          ]
+        }
+      ],
+      "reading_links": [
+        {
+          "label": "Lire le livre",
+          "href": "book.html"
+        },
+        {
+          "label": "Chronologie",
+          "href": "ressources/chronologie.html"
+        },
+        {
+          "label": "Contribuer",
+          "href": "contribuer.html"
+        }
+      ]
+    }
+  ]
 }
