@@ -5,7 +5,7 @@ author: "Jean Hugues Noël Robert"
 affiliation: "Mouvement Capable"
 publisher: "Mouvement Capable"
 date: "2026-11-20"
-last_modified_at: '2026-11-27'
+last_modified_at: '2026-12-10'
 language: fr
 license: "CC BY-SA 4.0"
 status: working-paper
@@ -47,6 +47,14 @@ Le nom du Pacte est retenu le **20 novembre 2026** pour désigner l'articulation
 - **Fraternité :** de quoi pouvons-nous devenir capables ensemble, en aidant sans abandonner, remplacer ni capturer ?
 
 Il ne s'agit ni d'imposer un résultat identique à chacun ni de fusionner les trois principes en un score : les tensions entre eux doivent rester explicites. [Étude des tensions](../../../research/tensions_liberte_egalite_fraternite_effectives.md).
+
+## Fondement moral et finalité politique — clarification du 10 décembre 2026
+
+La Fraternité exprime la solidarité qui motive la recherche de la liberté et de l'égalité effectives de tous. Elle est première dans l'ordre des motivations, non un principe de préséance juridique automatique sur les autres termes de la devise. Voir la [clarification source](../../../research/fraternite_effective.md#0-la-fraternité-comme-fondement-moral--clarification-du-principal-10-décembre-2026) et le [noyau d'intention](../../../identity/INTENT_KERNEL.md).
+
+La finalité politique est de rendre les êtres humains effectivement capables de construire ensemble la société dans laquelle ils souhaitent vivre, sans présumer à leur place des décisions particulières à prendre. L'autonomie de capacité, la subsidiarité, la participation directe, les mandats contrôlables et révocables, la traçabilité et la correction des décisions s'inscrivent dans cette perspective. Le [métaprogramme politique](metaprogramme-politique-generatif.md) en explore la méthode de délibération et d'épreuve du Réel.
+
+L'assistance informatique est un moyen de réduire le coût cognitif et organisationnel de cette coopération. Sa réussite s'apprécie aussi à la capacité humaine, individuelle et collective, qu'elle rend effective, et non à la seule performance des machines. Cette clarification ne modifie pas le texte de la proposition constitutionnelle ni le statut des mécanismes institutionnels encore à l'étude.
 
 ## Hypothèse de travail : l'autonomie latente à toutes les échelles
 

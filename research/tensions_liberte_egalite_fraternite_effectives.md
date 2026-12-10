@@ -97,6 +97,10 @@ La doctrine capacitaire refuse donc les arguments de forme :
 
 Le Principe d’effectivité impose de regarder les effets réels et leur distribution.
 
+### 2.1. Primauté morale et arbitrage institutionnel — clarification du 10 décembre 2026
+
+La [Fraternité comme fondement moral](fraternite_effective.md#0-la-fraternité-comme-fondement-moral--clarification-du-principal-10-décembre-2026) explique pourquoi nous voulons aussi la liberté et l'égalité effectives d'autrui. Cette filiation normative n'est pas un ordre de préséance juridique entre les trois axes. Elle ne modifie ni le refus du score unique ni les exigences de proportionnalité, de justification, de contrôle et de correction. La question d'une éventuelle règle de priorité en cas de conflit irréductible n'est pas tranchée par cette clarification.
+
 ## 3. Le droit comme enveloppe préalable
 
 Les arbitrages capacitaires ne remplacent pas :

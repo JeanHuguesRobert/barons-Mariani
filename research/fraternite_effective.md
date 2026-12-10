@@ -41,6 +41,18 @@ related_documents:
 
 ## Ne pas abandonner, rendre capable
 
+## 0. La Fraternité comme fondement moral — clarification du Principal, 10 décembre 2026
+
+La légitimité personnelle revendiquée par Jean Hugues Noël Robert procède de son appartenance à l'humanité et de sa solidarité avec ses semblables (voir [Noyau d'intention](../identity/INTENT_KERNEL.md#21-fondement-de-la-légitimité--solidarité-humaine)). Cette solidarité est un axiome éthique assumé.
+
+**La Fraternité est première dans l'ordre des motivations : c'est parce que la liberté d'autrui nous importe que nous cherchons à la rendre effective, et parce que chaque être humain compte également que nous recherchons l'égalité d'accès aux capacités.** Elle fonde ainsi la volonté de faire société sans absorber les deux autres principes.
+
+Cette primauté morale ne constitue pas une règle de priorité juridique automatique. La liberté d'une personne ne peut être écartée sur la seule invocation de la fraternité ; les tensions effectives restent soumises aux garanties et arbitrages exposés dans [Tensions entre Liberté, Égalité et Fraternité effectives](tensions_liberte_egalite_fraternite_effectives.md).
+
+L'enjeu de l'assistance informatique est notamment de rendre les êtres humains plus capables de coopérer entre eux, et non de remplacer leur coopération par une dépendance commune aux machines. La capacité collective ainsi créée doit préserver la liberté de chacun.
+
+*Provenance : explicitation de l'interprétation soumise au Principal et reconnue exacte par lui dans cet échange, avec demande expresse d'inscription au Corpus. La clarification ne tranche pas une éventuelle priorité en cas de conflit irréductible.*
+
 ## 1. Formule
 
 > **La Fraternité effective est la capacité d’un collectif à rendre effectivement accessibles, dans le temps utile, des formes d’entraide, de coopération et de soutien permettant de préserver, restaurer ou accroître les capacités d’un sujet menacé d’une incapacité évitable, sans lui retirer inutilement sa liberté ni le rendre captif de l’aide.**

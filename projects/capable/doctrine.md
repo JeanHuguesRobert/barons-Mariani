@@ -3,7 +3,7 @@ title: "Capable — Carte doctrinale"
 author: "Jean Hugues Noël Robert"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-09-26"
-last_modified_at: '2026-11-16'
+last_modified_at: '2026-12-10'
 status: "working-paper"
 language: "fr"
 license: "CC BY-SA 4.0"
@@ -30,6 +30,10 @@ provenance:
 ---
 
 # Capable — Carte doctrinale
+
+## Fondement moral et finalité politique — clarification validée le 10 décembre 2026
+
+La [Fraternité effective](../../research/fraternite_effective.md) donne son fondement moral à la recherche de la Liberté et de l'Égalité effectives d'autrui. Cette primauté dans l'ordre des motivations ne vaut pas hiérarchie juridique automatique. La proposition politique vise à rendre les personnes capables de construire ensemble leur société ; les mécanismes démocratiques et informatiques sont des moyens, non des finalités autonomes. Voir le [Pacte Républicain d'Effectivité](doctrine/pacte-republicain-effectivite.md#fondement-moral-et-finalité-politique--clarification-du-10-décembre-2026), le [noyau d'intention](../../identity/INTENT_KERNEL.md) et les [tensions entre les trois axes](../../research/tensions_liberte_egalite_fraternite_effectives.md).
 
 ## Position républicaine de l'auteur (29 octobre 2026)
 

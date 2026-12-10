@@ -138,6 +138,14 @@ Lorsqu’un rapprochement significatif émerge, conserver une trace datée dans 
 
 ---
 
+### 2.4. Fraternité et finalité politique — clarification validée par le Principal, 10 décembre 2026
+
+La solidarité humaine est le fondement moral de la démarche : je veux que mes semblables soient libres et effectivement capables d'agir parce que leur devenir me concerne et que leur légitimité est égale à la mienne. Cette formulation est une synthèse éditoriale, non une citation littérale du Principal.
+
+La proposition politique consiste à rendre les personnes capables de construire ensemble la société dans laquelle elles souhaitent vivre, plutôt qu'à leur imposer une société idéale prédéterminée. La démocratie assistée par ordinateur, les mandats contrôlables et la traçabilité sont des moyens au service de cette finalité. La primauté morale de la Fraternité n'implique pas que la liberté individuelle doive automatiquement céder devant une invocation de l'intérêt collectif.
+
+Voir [Fraternité effective](../research/fraternite_effective.md) et [Pacte Républicain d'Effectivité](../projects/capable/doctrine/pacte-republicain-effectivite.md). La décision du Principal valide cette compréhension et demande son explicitation documentaire ; elle ne confère aucun mandat supplémentaire aux agents.
+
 ## 3. Principe directeur
 
 Le principe directeur est :
