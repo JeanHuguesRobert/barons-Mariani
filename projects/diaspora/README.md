@@ -3,12 +3,12 @@ title: "DIASPORA"
 author: "Jean Hugues Noël Robert"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-09-30"
-last_modified_at: '2026-11-13'
+last_modified_at: '2026-12-10'
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/diaspora/README.md
 status: "working-paper"
 language: "fr"
 license: "CC BY-SA 4.0"
-document_role: "project"
+document_role: "index"
 document_kind: "project-index"
 visibility: "public"
 lifecycle_state: "working"
@@ -59,6 +59,42 @@ Entrées :
 - chantier « Corse furtive » : [`annexes/corse-furtive/README.md`](annexes/corse-furtive/README.md) et [`magazine/2026-10-02-corse-furtive.md`](magazine/2026-10-02-corse-furtive.md)
 - journal du Reality Test : [`journals/reality-test-2026-09-30.md`](journals/reality-test-2026-09-30.md)
 - issue : <https://github.com/JeanHuguesRobert/barons-Mariani/issues/96>
+
+## Convergence avec l'annuaire des Subjects — orientation du 10 décembre 2026
+
+Le Principal souhaite prolonger la généalogie documentaire et les rapprochements
+avec les sources publiques sur Internet par un enrichissement de DIASPORA.
+L'annuaire des capacités doit réutiliser progressivement l'annuaire situé des
+Subjects et Provisional Twins d'Inseme, plutôt que devenir un second registre
+de personnes. Voir [architecture générique, §4.2 à §4.4](https://github.com/JeanHuguesRobert/inseme/blob/main/docs/provisional-twins-multi-instance.md)
+et [Inseme #30](https://github.com/JeanHuguesRobert/inseme/issues/30).
+
+Le cas historique Gaffory (Barons-Mariani #122 et #64) sert de premier
+Dogfooding : généalogie sourcée, variantes nominatives, alliances, migrations
+et références externes (Wikidata, archives, GEDCOM). DIASPORA étend ensuite
+cette capacité aux trajectoires familiales et institutionnelles à travers le
+monde. Une affiliation corse documentée, une présence géographique, une
+compétence et une disponibilité volontaire pour coopérer restent des faits
+distincts. Ni le patronyme, ni une filiation, ni une localisation ne prouvent
+une appartenance, une compétence ou un consentement à être sollicité.
+
+L'annuaire public existant est une projection métier : conserver ses URLs
+et identifiants locaux, relier les personnes et collectifs aux Subjects
+lorsqu'une correspondance est établie, et conserver les offres, besoins,
+lieux et projets comme objets du graphe de capacités, non comme personnes.
+Les assertions historiques et contemporaines gardent leur provenance,
+leur visibilité et leur qualification ; l'identité du référent ne fusionne
+pas les différentes représentations situées. Les actes d'enrichissement et
+les ressources effectivement mobilisées relèvent de COP, sans double
+enregistrement comptable entre les Livres Vivants.
+
+Le seed de phase 1 ne contient actuellement aucune entité de type person
+(9 organizations et 3 projects). Le raccordement Supabase et la résolution
+d'identité sont des travaux à réaliser, non une capacité déjà déployée.
+Commencer par une projection de quelques Subjects historiques sourcés,
+puis raccorder des organisations déjà présentes et enfin les contributions
+nominatives volontaires. Préserver la distinction entre documentation
+historique et mise en relation de personnes susceptibles de coopérer.
 
 ## Build and test
 
