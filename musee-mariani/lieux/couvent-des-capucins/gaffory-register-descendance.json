@@ -1,0 +1,692 @@
+{
+  "schema": "subject-directory.seed/v1",
+  "namespace": "corpus-mariani",
+  "register": "gaffory",
+  "visibility": "open",
+  "source_revision": "4855d97370a240855fef211fb2f8cbf6cca2fc9f",
+  "source_scope": "historical published documentary references only; no living descendants, private correspondence or contacts",
+  "extends": {
+    "receipt_id": "5e48ad39-6f51-46ce-8c0e-ef4a279e2f63",
+    "subject_ids": [
+      "gaffori-jean-pierre",
+      "gaffori-francois-antoine",
+      "sansonetti-marie-apollonie"
+    ]
+  },
+  "sources": {
+    "descendance": {
+      "uri": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/4855d97370a240855fef211fb2f8cbf6cca2fc9f/projects/1755/sources/gaffori-descendance-enquete-2026-11-18.md",
+      "kind": "critical-secondary-synthesis"
+    },
+    "notice": {
+      "uri": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/4855d97370a240855fef211fb2f8cbf6cca2fc9f/projects/1755/sources/notice-jean-pierre-gaffori.md",
+      "kind": "critical-secondary-synthesis"
+    },
+    "actes": {
+      "uri": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/4855d97370a240855fef211fb2f8cbf6cca2fc9f/musee-mariani/sources/gaffori-mariani-actes-2026-11-26.md",
+      "kind": "first-pass-reading-of-archival-reproductions"
+    },
+    "mariani": {
+      "uri": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/4855d97370a240855fef211fb2f8cbf6cca2fc9f/musee-mariani/mariani/personnes.tsv",
+      "kind": "structured-genealogy"
+    }
+  },
+  "subjects": [
+    {
+      "id": "gaffori-giovan-pietro-1782",
+      "name": "Giovan Pietro Gaffori",
+      "aliases": [],
+      "source_ids": [],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "birth",
+          "value": {
+            "year": 1782,
+            "precision": "estimated"
+          },
+          "status": "hypothesis",
+          "source": "descendance",
+          "locator": "Niveau B — Tertian pp.142,154"
+        }
+      ]
+    },
+    {
+      "id": "biguglia-nobilia",
+      "name": "Nobilia Biguglia",
+      "aliases": [],
+      "source_ids": [],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "identity",
+          "value": {
+            "role": "épouse rapportée de Giovan Pietro"
+          },
+          "status": "secondary",
+          "source": "descendance",
+          "locator": "Niveau B — Tertian p.154"
+        }
+      ]
+    },
+    {
+      "id": "gaffori-francois-marie-1803",
+      "name": "François-Marie Gaffori",
+      "aliases": [],
+      "source_ids": [],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "birth",
+          "value": {
+            "date": "1803-10-27",
+            "place": "Corte"
+          },
+          "status": "disputed",
+          "source": "descendance",
+          "locator": "Liste de preuves primaires, point 5"
+        },
+        {
+          "kind": "birth",
+          "value": {
+            "date": "1803-10-28",
+            "place": "Corte"
+          },
+          "status": "disputed",
+          "source": "descendance",
+          "locator": "Liste de preuves primaires, point 5"
+        },
+        {
+          "kind": "death",
+          "value": {
+            "year": 1895
+          },
+          "status": "secondary",
+          "source": "descendance",
+          "locator": "Niveau B — chaîne probable"
+        }
+      ]
+    },
+    {
+      "id": "filippini-marie-madeleine-1811",
+      "name": "Marie-Madeleine Filippini",
+      "aliases": [],
+      "source_ids": [],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "birth",
+          "value": {
+            "year": 1811
+          },
+          "status": "secondary",
+          "source": "descendance",
+          "locator": "Niveau B — chaîne probable"
+        },
+        {
+          "kind": "identity",
+          "value": {
+            "role": "épouse de François-Marie Gaffori"
+          },
+          "status": "secondary",
+          "source": "descendance",
+          "locator": "Niveau B — Tertian et Villa Flore"
+        }
+      ]
+    },
+    {
+      "id": "gaffori-ange-michel-1832",
+      "name": "Ange-Michel Gaffori",
+      "aliases": [],
+      "source_ids": [],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "birth",
+          "value": {
+            "date": "1832-02-23"
+          },
+          "status": "secondary",
+          "source": "descendance",
+          "locator": "Niveau B — Villa Flore notice 8079"
+        },
+        {
+          "kind": "death",
+          "value": {
+            "year": 1910
+          },
+          "status": "secondary",
+          "source": "descendance",
+          "locator": "Niveau B — chaîne probable"
+        }
+      ]
+    },
+    {
+      "id": "gaffori-apollonie-1837",
+      "name": "Apollonie Gaffori",
+      "aliases": [],
+      "source_ids": [],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "birth",
+          "value": {
+            "year": 1837
+          },
+          "status": "secondary",
+          "source": "descendance",
+          "locator": "Niveau B — chaîne probable"
+        }
+      ]
+    },
+    {
+      "id": "gaffori-madeleine-1886",
+      "name": "Madeleine de Gaffory",
+      "aliases": [
+        "Madeleine Gaffori"
+      ],
+      "source_ids": [],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "identity",
+          "value": {
+            "role": "épouse de Joseph Orenga en 1886"
+          },
+          "status": "historiographical",
+          "source": "descendance",
+          "locator": "Niveau B — Cahiers de la Méditerranée 92 (2016), §30"
+        }
+      ]
+    },
+    {
+      "id": "orenga-joseph-1858",
+      "name": "Jean Louis Joseph Orenga",
+      "aliases": [
+        "Joseph Orenga",
+        "Jean Louis Joseph Orenga de Gafforj",
+        "Joseph Orenga de Gaffory"
+      ],
+      "source_ids": [],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "birth",
+          "value": {
+            "year": 1858
+          },
+          "status": "secondary",
+          "source": "descendance",
+          "locator": "Affinement — Cronica di a Corsica, Répertoire O"
+        },
+        {
+          "kind": "death",
+          "value": {
+            "year": 1930
+          },
+          "status": "secondary",
+          "source": "descendance",
+          "locator": "Affinement — Cronica di a Corsica"
+        },
+        {
+          "kind": "name_change",
+          "value": {
+            "date": "1910-12-10",
+            "authorized_name": "Orenga de Gaffory"
+          },
+          "status": "historiographical_decree_not_seen",
+          "source": "descendance",
+          "locator": "Niveau B — Cahiers de la Méditerranée 92 (2016), §30"
+        }
+      ]
+    },
+    {
+      "id": "orenga-etienne-louis-1818",
+      "name": "Etienne-Louis Orenga",
+      "aliases": [],
+      "source_ids": [],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "birth",
+          "value": {
+            "year": 1818
+          },
+          "status": "historiographical",
+          "source": "descendance",
+          "locator": "Niveau B — Cahiers de la Méditerranée 92 (2016), titre"
+        },
+        {
+          "kind": "death",
+          "value": {
+            "year": 1892
+          },
+          "status": "historiographical",
+          "source": "descendance",
+          "locator": "Niveau B — même étude"
+        }
+      ]
+    },
+    {
+      "id": "orenga-louis-1887",
+      "name": "Louis Orenga de Gafforj",
+      "aliases": [],
+      "source_ids": [],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "birth",
+          "value": {
+            "year": 1887,
+            "place": "Bastia"
+          },
+          "status": "secondary",
+          "source": "descendance",
+          "locator": "Affinement — Cronica di a Corsica; acte de naissance à obtenir"
+        },
+        {
+          "kind": "death",
+          "value": {
+            "year": 1949
+          },
+          "status": "secondary",
+          "source": "descendance",
+          "locator": "Affinement — Cronica di a Corsica"
+        }
+      ]
+    },
+    {
+      "id": "blanc-marie-louise",
+      "name": "Marie-Louise Blanc",
+      "aliases": [],
+      "source_ids": [],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "identity",
+          "value": {
+            "role": "mère proposée d’Anne-Marie Madeleine"
+          },
+          "status": "secondary",
+          "source": "descendance",
+          "locator": "Affinement — arbre Geneanet pierfit, filiation à vérifier"
+        }
+      ]
+    },
+    {
+      "id": "orenga-anne-marie-madeleine-1924",
+      "name": "Anne-Marie Madeleine Orenga de Gafforj",
+      "aliases": [],
+      "source_ids": [],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "birth",
+          "value": {
+            "year": 1924,
+            "place": "Lyon"
+          },
+          "status": "reported",
+          "source": "descendance",
+          "locator": "Affinement — acte de naissance à rechercher"
+        },
+        {
+          "kind": "birth_date_alternative",
+          "value": {
+            "dates": [
+              "1924-06-04",
+              "1924-06-30"
+            ]
+          },
+          "status": "disputed",
+          "source": "descendance",
+          "locator": "Affinement — variante 4/30 juin, à arbitrer par acte"
+        },
+        {
+          "kind": "death",
+          "value": {
+            "year": 1995
+          },
+          "status": "reported_in_notarial_reproduction",
+          "source": "descendance",
+          "locator": "Jonction RCS d’Ajaccio — document MANAUS pp.10–11"
+        }
+      ]
+    },
+    {
+      "id": "luisi-jean-francois-1910",
+      "name": "Jean François Luisi",
+      "aliases": [],
+      "source_ids": [],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "birth",
+          "value": {
+            "year": 1910
+          },
+          "status": "reported_in_notarial_reproduction",
+          "source": "descendance",
+          "locator": "Jonction RCS d’Ajaccio — document MANAUS pp.10–11"
+        },
+        {
+          "kind": "death",
+          "value": {
+            "year": 1992
+          },
+          "status": "reported_in_notarial_reproduction",
+          "source": "descendance",
+          "locator": "Même document"
+        }
+      ]
+    },
+    {
+      "id": "mariani-maria-scolastica",
+      "name": "Maria Scolastica Mariani",
+      "aliases": [],
+      "source_ids": [
+        "MAR-MARIA-SCOLASTICA-1787"
+      ],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "birth",
+          "value": {
+            "year": 1787
+          },
+          "status": "secondary",
+          "source": "mariani",
+          "locator": "MAR-MARIA-SCOLASTICA-1787"
+        }
+      ]
+    },
+    {
+      "id": "filippini-michelangelo",
+      "name": "Michelangelo Filippini",
+      "aliases": [],
+      "source_ids": [
+        "FIL-MICHELANGELO-1787"
+      ],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "birth",
+          "value": {
+            "year": 1787
+          },
+          "status": "secondary",
+          "source": "mariani",
+          "locator": "FIL-MICHELANGELO-1787"
+        },
+        {
+          "kind": "death",
+          "value": {
+            "year": 1829
+          },
+          "status": "secondary",
+          "source": "mariani",
+          "locator": "FIL-MICHELANGELO-1787"
+        }
+      ]
+    },
+    {
+      "id": "gaffori-giulia-mattea",
+      "name": "Giulia Mattea Gafforj",
+      "aliases": [],
+      "source_ids": [],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "identity",
+          "value": {
+            "role": "fille proposée du général"
+          },
+          "status": "hypothesis",
+          "source": "descendance",
+          "locator": "Niveau B — notices collaboratives, actes à retrouver"
+        }
+      ]
+    },
+    {
+      "id": "colonna-ceccaldi-andre",
+      "name": "André Colonna-Ceccaldi",
+      "aliases": [],
+      "source_ids": [],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "identity",
+          "value": {
+            "role": "époux proposé de Giulia Mattea"
+          },
+          "status": "secondary",
+          "source": "descendance",
+          "locator": "Niveau B — notices collaboratives"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "filiation-fils-giovan",
+      "subject": "gaffori-francois-antoine",
+      "kind": "parent_of",
+      "object": "gaffori-giovan-pietro-1782",
+      "status": "hypothesis",
+      "source": "descendance",
+      "locator": "Niveau B — Tertian p.142"
+    },
+    {
+      "id": "filiation-sansonetti-giovan",
+      "subject": "sansonetti-marie-apollonie",
+      "kind": "parent_of",
+      "object": "gaffori-giovan-pietro-1782",
+      "status": "hypothesis",
+      "source": "descendance",
+      "locator": "Niveau B — chaîne probable"
+    },
+    {
+      "id": "union-giovan-biguglia",
+      "subject": "gaffori-giovan-pietro-1782",
+      "kind": "spouse_of",
+      "object": "biguglia-nobilia",
+      "status": "secondary",
+      "source": "descendance",
+      "locator": "Niveau B — Tertian p.154"
+    },
+    {
+      "id": "filiation-giovan-francois",
+      "subject": "gaffori-giovan-pietro-1782",
+      "kind": "parent_of",
+      "object": "gaffori-francois-marie-1803",
+      "status": "hypothesis",
+      "source": "descendance",
+      "locator": "Niveau B — Tertian p.154"
+    },
+    {
+      "id": "filiation-biguglia-francois",
+      "subject": "biguglia-nobilia",
+      "kind": "parent_of",
+      "object": "gaffori-francois-marie-1803",
+      "status": "hypothesis",
+      "source": "descendance",
+      "locator": "Niveau B — Tertian p.154"
+    },
+    {
+      "id": "union-1827",
+      "subject": "gaffori-francois-marie-1803",
+      "kind": "spouse_of",
+      "object": "filippini-marie-madeleine-1811",
+      "status": "secondary",
+      "source": "descendance",
+      "locator": "Liste des preuves primaires, point 4",
+      "date": "1827-04-24",
+      "place": "Corte"
+    },
+    {
+      "id": "filiation-francois-ange",
+      "subject": "gaffori-francois-marie-1803",
+      "kind": "parent_of",
+      "object": "gaffori-ange-michel-1832",
+      "status": "hypothesis",
+      "source": "descendance",
+      "locator": "Niveau B — Villa Flore 8079"
+    },
+    {
+      "id": "filiation-filippini-ange",
+      "subject": "filippini-marie-madeleine-1811",
+      "kind": "parent_of",
+      "object": "gaffori-ange-michel-1832",
+      "status": "hypothesis",
+      "source": "descendance",
+      "locator": "Niveau B — chaîne probable"
+    },
+    {
+      "id": "union-ange-apollonie",
+      "subject": "gaffori-ange-michel-1832",
+      "kind": "spouse_of",
+      "object": "gaffori-apollonie-1837",
+      "status": "secondary",
+      "source": "descendance",
+      "locator": "Niveau B — chaîne probable"
+    },
+    {
+      "id": "filiation-ange-madeleine",
+      "subject": "gaffori-ange-michel-1832",
+      "kind": "parent_of",
+      "object": "gaffori-madeleine-1886",
+      "status": "hypothesis",
+      "source": "descendance",
+      "locator": "Niveau B — Villa Flore 8080"
+    },
+    {
+      "id": "filiation-apollonie-madeleine",
+      "subject": "gaffori-apollonie-1837",
+      "kind": "parent_of",
+      "object": "gaffori-madeleine-1886",
+      "status": "hypothesis",
+      "source": "descendance",
+      "locator": "Liste des preuves primaires, point 3"
+    },
+    {
+      "id": "union-1886",
+      "subject": "gaffori-madeleine-1886",
+      "kind": "spouse_of",
+      "object": "orenga-joseph-1858",
+      "status": "historiographical",
+      "source": "descendance",
+      "locator": "Niveau B — Cahiers de la Méditerranée §30",
+      "year": 1886
+    },
+    {
+      "id": "filiation-etienne-joseph",
+      "subject": "orenga-etienne-louis-1818",
+      "kind": "parent_of",
+      "object": "orenga-joseph-1858",
+      "status": "historiographical",
+      "source": "descendance",
+      "locator": "Niveau B — Cahiers de la Méditerranée §30"
+    },
+    {
+      "id": "filiation-joseph-louis",
+      "subject": "orenga-joseph-1858",
+      "kind": "parent_of",
+      "object": "orenga-louis-1887",
+      "status": "secondary_convergent",
+      "source": "descendance",
+      "locator": "Affinement — Cronica et Villa Flore 8081"
+    },
+    {
+      "id": "filiation-madeleine-louis",
+      "subject": "gaffori-madeleine-1886",
+      "kind": "parent_of",
+      "object": "orenga-louis-1887",
+      "status": "secondary",
+      "source": "descendance",
+      "locator": "Affinement — Villa Flore 8081"
+    },
+    {
+      "id": "union-louis-blanc",
+      "subject": "orenga-louis-1887",
+      "kind": "spouse_of",
+      "object": "blanc-marie-louise",
+      "status": "secondary",
+      "source": "descendance",
+      "locator": "Jonction Luisi — arbre pierfit; mariage à rechercher"
+    },
+    {
+      "id": "filiation-louis-anne",
+      "subject": "orenga-louis-1887",
+      "kind": "parent_of",
+      "object": "orenga-anne-marie-madeleine-1924",
+      "status": "secondary",
+      "source": "descendance",
+      "locator": "Affinement — arbre pierfit"
+    },
+    {
+      "id": "filiation-blanc-anne",
+      "subject": "blanc-marie-louise",
+      "kind": "parent_of",
+      "object": "orenga-anne-marie-madeleine-1924",
+      "status": "secondary",
+      "source": "descendance",
+      "locator": "Affinement — arbre pierfit"
+    },
+    {
+      "id": "union-1959",
+      "subject": "orenga-anne-marie-madeleine-1924",
+      "kind": "spouse_of",
+      "object": "luisi-jean-francois-1910",
+      "status": "reported_in_notarial_reproduction",
+      "source": "descendance",
+      "locator": "Jonction RCS — MANAUS pp.10–11",
+      "date": "1959-06-08",
+      "place": "Paris"
+    },
+    {
+      "id": "union-scolastica-michelangelo",
+      "subject": "mariani-maria-scolastica",
+      "kind": "spouse_of",
+      "object": "filippini-michelangelo",
+      "status": "secondary",
+      "source": "mariani",
+      "locator": "MAR-MARIA-SCOLASTICA-1787; FIL-MICHELANGELO-1787"
+    },
+    {
+      "id": "filiation-scolastica-madeleine",
+      "subject": "mariani-maria-scolastica",
+      "kind": "parent_of",
+      "object": "filippini-marie-madeleine-1811",
+      "status": "hypothesis",
+      "source": "actes",
+      "locator": "Parentés à vérifier"
+    },
+    {
+      "id": "filiation-michelangelo-madeleine",
+      "subject": "filippini-michelangelo",
+      "kind": "parent_of",
+      "object": "filippini-marie-madeleine-1811",
+      "status": "hypothesis",
+      "source": "actes",
+      "locator": "Parentés à vérifier"
+    },
+    {
+      "id": "filiation-general-giulia",
+      "subject": "gaffori-jean-pierre",
+      "kind": "parent_of",
+      "object": "gaffori-giulia-mattea",
+      "status": "hypothesis",
+      "source": "descendance",
+      "locator": "Niveau B — notices collaboratives"
+    },
+    {
+      "id": "union-giulia-andre",
+      "subject": "gaffori-giulia-mattea",
+      "kind": "spouse_of",
+      "object": "colonna-ceccaldi-andre",
+      "status": "secondary",
+      "source": "descendance",
+      "locator": "Niveau B — notices collaboratives"
+    }
+  ]
+}
