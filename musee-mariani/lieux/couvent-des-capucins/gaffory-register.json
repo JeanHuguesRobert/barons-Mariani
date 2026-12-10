@@ -1,0 +1,425 @@
+{
+  "schema": "subject-directory.seed/v1",
+  "namespace": "corpus-mariani",
+  "register": "gaffory",
+  "visibility": "open",
+  "source_revision": "febef957fbafcbf4e8dc2fbd78e89ab9eb6d2482",
+  "source_scope": "historical public documentary sources only; no contemporary contacts; no original images",
+  "sources": {
+    "notice": {
+      "uri": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/febef957fbafcbf4e8dc2fbd78e89ab9eb6d2482/projects/1755/sources/notice-jean-pierre-gaffori.md",
+      "kind": "critical-secondary-synthesis"
+    },
+    "descendance": {
+      "uri": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/febef957fbafcbf4e8dc2fbd78e89ab9eb6d2482/projects/1755/sources/gaffori-descendance-enquete-2026-11-18.md",
+      "kind": "critical-secondary-synthesis"
+    },
+    "actes": {
+      "uri": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/febef957fbafcbf4e8dc2fbd78e89ab9eb6d2482/musee-mariani/sources/gaffori-mariani-actes-2026-11-26.md",
+      "kind": "first-pass-reading-of-archival-reproductions"
+    },
+    "meurgey": {
+      "uri": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/febef957fbafcbf4e8dc2fbd78e89ab9eb6d2482/musee-mariani/sources/meurgey-1933/apparatus/gaffori-mariani-capucins-enquete-2026-10.md",
+      "kind": "critical-secondary-synthesis"
+    },
+    "capucins": {
+      "uri": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/febef957fbafcbf4e8dc2fbd78e89ab9eb6d2482/musee-mariani/lieux/couvent-des-capucins/registre-preuves-2026-10.md",
+      "kind": "evidence-register"
+    }
+  },
+  "subjects": [
+    {
+      "id": "gaffori-jean-pierre",
+      "name": "Jean-Pierre Gaffori",
+      "aliases": [
+        "Giovan Pietro Gaffori",
+        "Ghjuvan Petru Gafforj",
+        "Gafforio",
+        "Gaffory"
+      ],
+      "source_ids": [
+        "GAFFORI-JEAN-PIERRE"
+      ],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "birth",
+          "value": {
+            "year": 1704,
+            "place": "Corte"
+          },
+          "status": "disputed",
+          "source": "notice",
+          "locator": "Identité et naissance — ministère de la Culture IA2B001773 et ADECEC"
+        },
+        {
+          "kind": "birth",
+          "value": {
+            "year": 1710,
+            "place": "Corte"
+          },
+          "status": "disputed",
+          "source": "notice",
+          "locator": "Naissance — Treccani et dossier municipal"
+        },
+        {
+          "kind": "death",
+          "value": {
+            "date": "1753-10-02",
+            "place": "Corte"
+          },
+          "status": "better_documented_not_final",
+          "source": "notice",
+          "locator": "Nouveaux résultats OSINT — Bitossi 2019, ASGe Archivio Segreto 2072"
+        },
+        {
+          "kind": "death",
+          "value": {
+            "date": "1753-10-03"
+          },
+          "status": "disputed",
+          "source": "notice",
+          "locator": "Assassinat en 1753 — dossier municipal"
+        },
+        {
+          "kind": "death",
+          "value": {
+            "year": 1753,
+            "month": 11
+          },
+          "status": "disputed",
+          "source": "notice",
+          "locator": "Assassinat en 1753 — Mérimée"
+        },
+        {
+          "kind": "burial",
+          "value": {
+            "place": "Couvent des Capucins de Corte"
+          },
+          "status": "reported_not_located",
+          "source": "capucins",
+          "locator": "CAP-002; CAP-015: document familial signalé, non consulté"
+        }
+      ]
+    },
+    {
+      "id": "gaffori-francois-antoine",
+      "name": "François-Antoine Gaffori",
+      "aliases": [
+        "François Antoine Gaffori"
+      ],
+      "source_ids": [
+        "GAFFORI-FRANCOIS-ANTOINE"
+      ],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "birth",
+          "value": {
+            "date": "1744-08-14"
+          },
+          "status": "disputed",
+          "source": "descendance",
+          "locator": "Niveau A — Chaix d'Est-Ange"
+        },
+        {
+          "kind": "birth",
+          "value": {
+            "date": "1744-08-17"
+          },
+          "status": "disputed",
+          "source": "descendance",
+          "locator": "Chercheur déjà identifié — Études corses 78, p. 91 n. 34"
+        },
+        {
+          "kind": "death",
+          "value": {
+            "year": 1796,
+            "month": 2
+          },
+          "status": "reported",
+          "source": "descendance",
+          "locator": "Niveau A — Chaix d'Est-Ange"
+        }
+      ]
+    },
+    {
+      "id": "matra-faustina",
+      "name": "Faustina Matra",
+      "aliases": [
+        "Faustine Matra"
+      ],
+      "source_ids": [],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "identity",
+          "value": {
+            "role": "épouse du général et mère de François-Antoine"
+          },
+          "status": "historiographical",
+          "source": "descendance",
+          "locator": "Niveau A"
+        }
+      ]
+    },
+    {
+      "id": "sansonetti-marie-apollonie",
+      "name": "Marie-Apollonie Sansonetti",
+      "aliases": [
+        "Marie-Apollonie Sansonetta"
+      ],
+      "source_ids": [],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "identity",
+          "value": {
+            "role": "épouse rapportée de François-Antoine"
+          },
+          "status": "secondary",
+          "source": "descendance",
+          "locator": "Niveau A — Tertian p. 142"
+        }
+      ]
+    },
+    {
+      "id": "gaffori-francesco-antonio-1801",
+      "name": "Francesco Antonio Gaffori",
+      "aliases": [
+        "François-Antoine Gaffori"
+      ],
+      "source_ids": [
+        "GAF-FRANCESCO-ANTONIO-1801"
+      ],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "identity",
+          "value": {
+            "role": "père de Maria Vincenza",
+            "distinct_from_candidate": "gaffori-francois-antoine"
+          },
+          "status": "working_reading",
+          "source": "actes",
+          "locator": "Inventaire et Identités et discordances — signature de 1801 à vérifier"
+        }
+      ]
+    },
+    {
+      "id": "maria-catarina-1777",
+      "name": "Maria Catarina",
+      "aliases": [
+        "Marie-Catherine"
+      ],
+      "source_ids": [
+        "GAF-MARIA-CATARINA-1777"
+      ],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "name_candidate",
+          "value": {
+            "surname": "Arrighi"
+          },
+          "status": "unresolved",
+          "source": "actes",
+          "locator": "Décès acte 86 de 1833 — lecture à contrôler"
+        }
+      ]
+    },
+    {
+      "id": "gaffori-maria-vincenza-1777",
+      "name": "Maria Vincenza Luigia Gafforio",
+      "aliases": [
+        "Marie-Louise Vincente Gaffori",
+        "Louise Gaffori"
+      ],
+      "source_ids": [
+        "GAF-MARIA-VINCENZA-1777"
+      ],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "birth",
+          "value": {
+            "date": "1777-05-20",
+            "place": "Corte"
+          },
+          "status": "working_reading",
+          "source": "actes",
+          "locator": "Baptême du 21 mai 1777 — nata il giorno antecedente"
+        },
+        {
+          "kind": "baptism",
+          "value": {
+            "date": "1777-05-21",
+            "place": "Corte"
+          },
+          "status": "working_reading",
+          "source": "actes",
+          "locator": "Inventaire — baptême"
+        },
+        {
+          "kind": "death",
+          "value": {
+            "date": "1833-05-09",
+            "place": "Corte"
+          },
+          "status": "working_reading",
+          "source": "actes",
+          "locator": "Décès acte 86"
+        },
+        {
+          "kind": "identity_candidate",
+          "value": {
+            "source_id": "GAFFORI-LOUISE"
+          },
+          "status": "probable",
+          "source": "actes",
+          "locator": "Meurgey Tableau I et relevé des actes — rapprochement"
+        }
+      ]
+    },
+    {
+      "id": "mariani-hyacinthe-1778",
+      "name": "Hyacinthe Mariani",
+      "aliases": [
+        "Giacinto Mariani"
+      ],
+      "source_ids": [
+        "MAR-HYACINTHE-1778"
+      ],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "birth",
+          "value": {
+            "year": 1778
+          },
+          "status": "provisional",
+          "source": "actes",
+          "locator": "Identités et discordances — Meurgey et correspondance"
+        },
+        {
+          "kind": "birth",
+          "value": {
+            "year": 1776
+          },
+          "status": "disputed",
+          "source": "actes",
+          "locator": "Identités et discordances — généalogie secondaire"
+        },
+        {
+          "kind": "death",
+          "value": {
+            "date": "1854-12-01"
+          },
+          "status": "reported",
+          "source": "actes",
+          "locator": "Identités et discordances"
+        }
+      ]
+    },
+    {
+      "id": "mariani-antoine-dominique",
+      "name": "Antoine-Dominique Mariani",
+      "aliases": [
+        "Antoine Dominique Mariani"
+      ],
+      "source_ids": [
+        "MAR-ANTOINE-DOMINIQUE"
+      ],
+      "subject_kind": "deceased_person",
+      "assertions": [
+        {
+          "kind": "birth",
+          "value": {
+            "date": "1776-09-15",
+            "place": "Muracciole"
+          },
+          "status": "secondary",
+          "source": "meurgey",
+          "locator": "Meurgey 1933 p. 11 — photographie consultée"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "union-general",
+      "subject": "gaffori-jean-pierre",
+      "kind": "spouse_of",
+      "object": "matra-faustina",
+      "status": "historiographical",
+      "source": "descendance",
+      "locator": "Niveau A"
+    },
+    {
+      "id": "filiation-general",
+      "subject": "gaffori-jean-pierre",
+      "kind": "parent_of",
+      "object": "gaffori-francois-antoine",
+      "status": "historiographical",
+      "source": "descendance",
+      "locator": "Niveau A — Chaix d'Est-Ange et ADECEC"
+    },
+    {
+      "id": "filiation-matra",
+      "subject": "matra-faustina",
+      "kind": "parent_of",
+      "object": "gaffori-francois-antoine",
+      "status": "historiographical",
+      "source": "descendance",
+      "locator": "Niveau A — Chaix d'Est-Ange"
+    },
+    {
+      "id": "union-fils",
+      "subject": "gaffori-francois-antoine",
+      "kind": "spouse_of",
+      "object": "sansonetti-marie-apollonie",
+      "status": "secondary",
+      "source": "descendance",
+      "locator": "Niveau A — Tertian"
+    },
+    {
+      "id": "filiation-pere-1777",
+      "subject": "gaffori-francesco-antonio-1801",
+      "kind": "parent_of",
+      "object": "gaffori-maria-vincenza-1777",
+      "status": "working_reading",
+      "source": "actes",
+      "locator": "Baptême et mariage"
+    },
+    {
+      "id": "filiation-mere-1777",
+      "subject": "maria-catarina-1777",
+      "kind": "parent_of",
+      "object": "gaffori-maria-vincenza-1777",
+      "status": "working_reading",
+      "source": "actes",
+      "locator": "Baptême"
+    },
+    {
+      "id": "union-1801",
+      "subject": "gaffori-maria-vincenza-1777",
+      "kind": "spouse_of",
+      "object": "mariani-hyacinthe-1778",
+      "status": "working_reading",
+      "source": "actes",
+      "locator": "Mariage, 15 nivôse an IX",
+      "date": "1801-01-05",
+      "original_date": "15 nivôse an IX",
+      "place": "Corte"
+    },
+    {
+      "id": "parrainage-1776",
+      "subject": "gaffori-francois-antoine",
+      "kind": "godparent_of",
+      "object": "mariani-antoine-dominique",
+      "status": "probable",
+      "source": "meurgey",
+      "locator": "Meurgey p. 11 — maréchal de camp Gaffori sans prénom; acte primaire manquant"
+    }
+  ]
+}
