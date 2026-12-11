@@ -1,0 +1,11 @@
+schema: living-book.selection/v0
+status: working
+frozen: false
+updated: '2026-12-11'
+chapters:
+- manuscript/01-ouverture.md
+- manuscript/02-habitat-et-temps.md
+- manuscript/03-capacites-territoriales.md
+- manuscript/04-trajectoire.md
+annexes:
+- annexes/sources-et-programme.md

@@ -1,0 +1,38 @@
+schema: living-book/v1
+book:
+  id: "2038"
+  title: "Corsica2038"
+  subtitle: "Une Corse capable"
+  canonical_host: 2038.baronsmariani.org
+  language: fr
+  description: >
+    Projet de transformation territoriale de la Corse à l'horizon 2038 :
+    capacités résidentielles, temporelles, énergétiques, alimentaires,
+    numériques et démocratiques, recherche ouverte et expérimentations.
+institution:
+  publisher: C.O.R.S.I.C.A.
+  research_unit: Institut Mariani
+  editorial_director: Jean Hugues Noël Robert, baron Mariani
+  license: CC BY-SA 4.0
+editorial:
+  book: true
+  magazine: true
+  site: true
+  guide: true
+  contributions: true
+  janus: true
+magazine:
+  mode: federated
+  sources:
+    - capable
+    - diaspora
+    - commons
+    - village
+    - school
+    - institut
+extensions:
+  - chronology
+  - cases
+  - living-book-press
+projection:
+  selection: projections/reader-working.yml

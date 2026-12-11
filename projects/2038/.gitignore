@@ -1,0 +1,15 @@
+# Living Book Factory — replaceable working artifacts
+/projections/preview.html
+/projections/preview.pdf
+/projections/preview.epub
+/projections/preview.yml
+/site/book.pdf
+/site/book.epub
+# Additional reproducible reader and tract outputs
+/projections/biographie.html
+/projections/biographie.json
+/projections/index.html
+/projections/tract-qr.svg
+/projections/tract.html
+/projections/tract.json
+/projections/tract.pdf

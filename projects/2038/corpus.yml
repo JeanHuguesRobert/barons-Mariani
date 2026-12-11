@@ -1,0 +1,50 @@
+schema: 2038.corpus.v0
+project: "Corsica2038"
+slug: 2038
+status: working
+language: fr
+visibility: public
+updated: "2026-12-11"
+source_of_truth: "repository files under projects/2038, and the referenced sources; this manifest points at them and does not replace them"
+target_identity: "https://2038.baronsmariani.org"
+target_identity_status: "prepared name only; DNS, TLS and deployment have not been independently checked for 2038.baronsmariani.org; not a live deployment and not a frozen edition"
+institutional_frame: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
+
+architecture:
+  implementation: projects/2038/architecture.md
+  editorial: projects/2038/editorial-architecture.md
+  project_index: projects/2038/README.md
+  manuscript: projects/2038/manuscript/
+  magazine: projects/2038/magazine/
+  annexes: projects/2038/annexes/
+  editions: projects/2038/editions/index.md
+  projections: projects/2038/projections/
+  deploy: projects/2038/deploy/README.md
+  guide_profile: projects/2038/guide-profile.yml
+  site: projects/2038/site/
+
+realities:
+  - id: public-host
+    status: prepared
+    statement: "The hostname 2038.baronsmariani.org is prepared. Deployment architecture documented in deploy/README.md. Operium owns deployment authority."
+  - id: janus-separation
+    status: active
+    statement: "Past documentary reconstruction and future prospective scenarios follow strictly distinct proof regimes."
+
+sources:
+  - id: livre-vivant
+    path: research/livre_vivant.md
+    role: editorial-grammar
+    required: true
+  - id: corsica2038-counter-report
+    path: research/autonomia/corsica2038_contre_rapport_pruspettiva2050.md
+    role: source-research
+    required: true
+  - id: corsica2038-experimentation
+    path: research/autonomia/corsica2038_capacite_experimentation_gouvernee.md
+    role: source-research
+    required: true
+  - id: packet-28
+    path: https://github.com/JeanHuguesRobert/barons-Mariani/issues/28
+    role: cognitive-packet
+    required: true
