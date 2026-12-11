@@ -101,6 +101,12 @@
       "canonical_host": "corti.acorsica.org",
       "bootstrap_site": "projects/corti/site",
       "working_projection": true
+    },
+    "2038": {
+      "origin_slug": "2038",
+      "canonical_host": "2038.baronsmariani.org",
+      "bootstrap_site": "projects/2038/site",
+      "working_projection": true
     }
   }
 }

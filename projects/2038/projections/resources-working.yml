@@ -1,0 +1,9 @@
+schema: living-book.selection/v0
+status: working
+resources:
+  - id: sources-et-programme
+    route: /ressources/sources-et-programme.html
+    source: projects/2038/annexes/sources-et-programme.md
+  - id: habitat-et-temps
+    route: /ressources/habitat-et-temps.html
+    source: projects/2038/manuscript/02-habitat-et-temps.md
