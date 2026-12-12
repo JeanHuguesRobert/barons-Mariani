@@ -5,6 +5,7 @@ author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-05-21'
 version: '0.4'
+last_modified_at: '2026-12-12'
 status: working-paper
 license: CC BY-SA 4.0
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/methode_terrains_feconds.md
@@ -1343,6 +1344,13 @@ Dans la grammaire du Corpus, le **Révélateur** identifie aussi les terrains co
 **Un terrain fécond n'est durablement fécond que s'il reste capable de révéler et corriger sa propre stérilisation.** Test contradictoire : quelle capacité nouvelle est apparue, qui peut réellement l'exercer, et quelle autre cause pourrait expliquer l'effet observé ?
 
 Voir [Autonomia](autonomia.md), [Rendre capable — noyau doctrinal](noyau_doctrinal_rendre_capable.md) et [Trois Machines, une boucle de correction](../projects/capable/manuscript/05-machines-et-correction.md).
+
+## Application — du désaccord sur les gouvernants au désaccord sur les résultats (12 décembre 2026)
+
+Le dégagisme constitue un cas possible de reconfiguration par finalité : l'accord sur le rejet d'un mandataire ne démontre ni l'accord sur les résultats recherchés ni l'accord sur les moyens. L'enquête distingue donc trois convergences : reconnaissance d'un problème documenté, accord éventuel sur un objectif vérifiable, comparaison contradictoire des moyens de l'atteindre. Le désaccord résiduel demeure légitime.
+
+Un terrain de recherche commun peut ainsi porter sur les écarts entre droits ou engagements et résultats constatés, y compris les résultats favorables. L'hypothèse et ses critères d'épreuve sont précisés dans le [Pacte Républicain d'Effectivité](../projects/capable/doctrine/pacte-republicain-effectivite.md#effectivité-confiance-et-représentation--clarification-du-12-décembre-2026).
+
 <!-- BEGIN_AUTO: backlinks -->
 ### Backlinks
 
