@@ -3,6 +3,7 @@
 import hashlib
 import json
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import sys
@@ -23,6 +24,49 @@ def run(revision, root, apply):
     if r.returncode:
         raise RuntimeError(r.stderr[-1500:])
     return json.loads(r.stdout)
+
+
+def check_reader_structure(module, revision, reader):
+    """Exercise the actual candidate admission path with edited HTML."""
+    from unittest.mock import patch
+
+    opening = "source-" + hashlib.sha256(
+        b"projects/capable/manuscript/00-ouverture.md"
+    ).hexdigest()[:12]
+    chapter = rf"(<section\b[^>]*\bid=['\"]{opening}['\"][^>]*>\s*<h3>).*?(</h3>)"
+    notes = r"(<details\b[^>]*\bid=['\"]part-edition['\"][^>]*>\s*<summary>).*?(</summary>)"
+    renamed, count = re.subn(chapter, r"\g<1>Un nouveau titre libre\g<2>", reader, count=1)
+    assert count == 1
+    renamed_notes, count = re.subn(notes, r"\g<1>Journal de fabrication\g<2>", reader, count=1)
+    assert count == 1
+    missing, count = re.subn(rf"\bid=['\"]{opening}['\"]", "id='absent'", reader, count=1)
+    assert count == 1
+    duplicate = reader.replace("</body>", f'<section id="{opening}"></section></body>', 1)
+    swapped = reader.replace("id='part-livre'", "id='temporary'", 1).replace(
+        "id='part-edition'", "id='part-livre'", 1
+    ).replace("id='temporary'", "id='part-edition'", 1)
+    original_blob = module.git_blob
+    for label, html, accepted in (
+        ("original", reader, True),
+        ("renamed opening", renamed, True),
+        ("renamed notes", renamed_notes, True),
+        ("missing opening", missing, False),
+        ("duplicate opening", duplicate, False),
+        ("swapped parts", swapped, False),
+    ):
+        def blob(repo, rev, path):
+            if path == module.PREFIX + "capable.html":
+                return html.encode("utf-8")
+            return original_blob(repo, rev, path)
+
+        with patch.object(module, "git_blob", side_effect=blob):
+            try:
+                module.read_candidate(REPO, revision)
+            except ValueError as error:
+                assert not accepted and "Invalid reader structure" in str(error), (label, error)
+            else:
+                assert accepted, label
+    print("READER_STRUCTURE_FBF_PASS (6 cases)")
 
 
 def main():
@@ -101,7 +145,6 @@ def main():
         assert "Le Livre — comprendre Capable" in reader
         assert "Aucun numéro Capable n'a encore été définitivement arrêté" in reader
         assert "Archives de lancement d'octobre" in reader
-        assert "<h3>De quoi voulons-nous être capables ?</h3>" in reader
         assert "<h3>Livre — 00-ouverture</h3>" not in reader
         assert "Les éditions gelées restent distinctes" not in reader
         assert receipt["source_sha256"] == new["source_sha256"]
@@ -118,6 +161,7 @@ def main():
         spec = spec_from_file_location("capable_deployer", DEPLOY)
         module = module_from_spec(spec)
         spec.loader.exec_module(module)
+        check_reader_structure(module, revision, reader)
         expected = dict(receipt)
         expected["revision"] = "a" * 40
         assert module.comparable_release_receipts(receipt, expected)

@@ -8,6 +8,7 @@ does not confer privileges or modify frozen book.* artifacts.
 import argparse
 import fcntl
 import hashlib
+from html.parser import HTMLParser
 import importlib.util
 import json
 import os
@@ -39,6 +40,35 @@ def git_blob(repo, revision, path):
     )
 
 
+def validate_reader_structure(html):
+    """Check the generator's stable anchors, not the author's prose."""
+    opening = "source-" + digest(
+        b"projects/capable/manuscript/00-ouverture.md"
+    )[:12]
+    required = (
+        ("div", "part-livre"), ("section", opening),
+        ("div", "part-magazine"), ("div", "part-cases"),
+        ("div", "part-annexes"), ("details", "part-edition"),
+    )
+    required_ids = {anchor for _, anchor in required}
+
+    class ReaderAnchors(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.found = []
+
+        def handle_starttag(self, tag, attrs):
+            for name, value in attrs:
+                if name == "id" and value in required_ids:
+                    self.found.append((tag, value))
+
+    parser = ReaderAnchors()
+    parser.feed(html)
+    parser.close()
+    if tuple(parser.found) != required:
+        raise ValueError("Invalid reader structure: expected unique ordered book and editorial anchors")
+
+
 def read_candidate(repo, revision):
     files = {name: git_blob(repo, revision, PREFIX + name) for name in PREVIEW}
     manifest = json.loads(files["manifest.json"])
@@ -57,10 +87,7 @@ def read_candidate(repo, revision):
     if not ("Les collectivités territoriales ont droit aux adaptations" in html
             and "Pacte Républicain d&#x27;Effectivité" in html):
         raise ValueError("Article 72 candidate not found in HTML")
-    opening = html.find("<h3>De quoi voulons-nous être capables ?</h3>")
-    note = html.find("<summary>Note de composition du numéro")
-    if opening < 0 or note <= opening:
-        raise ValueError("Reader-facing book must precede editorial production notes")
+    validate_reader_structure(html)
     if not files["capable.pdf"].startswith(b"%PDF-"):
         raise ValueError("Invalid PDF")
     if not files["capable.epub"].startswith(b"PK"):
