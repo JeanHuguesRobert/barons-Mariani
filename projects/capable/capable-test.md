@@ -4,6 +4,7 @@ author: "Jean Hugues Noël Robert"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-09-27"
 version: "0.4-draft"
+last_modified_at: '2026-12-12'
 status: "working-paper"
 language: "fr"
 license: "CC BY-SA 4.0"
@@ -319,6 +320,12 @@ effet
 ```
 
 > **L’effectivité n’interdit pas l’erreur ; elle interdit l’indifférence durable à l’erreur connue.**
+
+### J.2 — Continuité et correction après changement de responsable (application documentaire du 12 décembre 2026)
+
+Pour un engagement public ou un droit dont les effets se déploient sur plusieurs mandats, documenter : formulation, nature, auteur, échéance, résultats observés, écart résiduel, autorité actuellement capable de corriger et suites données aux observations antérieures. Le changement de responsable est-il accompagné d'une correction mesurable du mécanisme ? Les engagements réalisés et les résultats défavorables sont-ils également enregistrés ? Ne pas utiliser un indicateur de confiance comme substitut à une mesure d'effet matériel.
+
+Cette application de J.1 renvoie à la [Responsabilité d'effectivité](../../research/responsabilite_effectivite.md#18-bis-continuité-du-réexamen-malgré-lalternance--12-décembre-2026) et au [protocole de recherche du Pacte](doctrine/pacte-republicain-effectivite.md#effectivité-confiance-et-représentation--clarification-du-12-décembre-2026).
 
 ## Sorties standardisées
 
