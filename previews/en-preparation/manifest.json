@@ -5,7 +5,7 @@
     {
       "id": "capable",
       "page": "capable.html",
-      "source_sha256": "0fd205d770ea69d3be9157acea17b3be71bf174c42746b3182261a9566153f8b",
+      "source_sha256": "7ec0e16689282dfe949a1a49fde24a90d5a216cecaa93d6eb6843a50cd36d4b6",
       "inputs": [
         {
           "path": "projects/capable/manuscript/00-ouverture.md",
@@ -21,7 +21,7 @@
         },
         {
           "path": "projects/capable/manuscript/03-effectivite.md",
-          "sha256": "b146e752dacaa559118a8846d76f1da1dcf621f29ca080935cf369d0fe9f20f9"
+          "sha256": "80c533b58b2ee9bf0cbb843cb30b53449141c7dda0711c6fe47f849b35c16f11"
         },
         {
           "path": "projects/capable/manuscript/04-liberte-egalite-fraternite-effectives.md",
@@ -296,7 +296,7 @@
     },
     {
       "path": "research/methode_terrains_feconds.md",
-      "sha256": "966ffa90cc2e1a01716da5a86997b1f09131a9cb14ec7ef0d2495d18e7f34c43"
+      "sha256": "157fc5de79724ed08be2a68b2858efef00a69ba9a9dc7a8d2657c16e0ca69975"
     },
     {
       "path": "research/noyau_doctrinal_rendre_capable.md",
