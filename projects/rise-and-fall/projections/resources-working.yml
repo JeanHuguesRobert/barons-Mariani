@@ -1,6 +1,92 @@
 schema: living-book.selection/v0
 status: working
 resources:
+  # BEGIN generated documentary directory
+  - id: gaffory-annuaire
+    route: /ressources/gaffory-annuaire.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-annuaire.md
+  - id: gaffory-personne-gaffori-jean-pierre
+    route: /ressources/gaffory-personne-gaffori-jean-pierre.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-gaffori-jean-pierre.md
+  - id: gaffory-personne-gaffori-francois-antoine
+    route: /ressources/gaffory-personne-gaffori-francois-antoine.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-gaffori-francois-antoine.md
+  - id: gaffory-personne-matra-faustina
+    route: /ressources/gaffory-personne-matra-faustina.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-matra-faustina.md
+  - id: gaffory-personne-sansonetti-marie-apollonie
+    route: /ressources/gaffory-personne-sansonetti-marie-apollonie.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-sansonetti-marie-apollonie.md
+  - id: gaffory-personne-gaffori-francesco-antonio-1801
+    route: /ressources/gaffory-personne-gaffori-francesco-antonio-1801.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-gaffori-francesco-antonio-1801.md
+  - id: gaffory-personne-maria-catarina-1777
+    route: /ressources/gaffory-personne-maria-catarina-1777.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-maria-catarina-1777.md
+  - id: gaffory-personne-gaffori-maria-vincenza-1777
+    route: /ressources/gaffory-personne-gaffori-maria-vincenza-1777.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-gaffori-maria-vincenza-1777.md
+  - id: gaffory-personne-mariani-hyacinthe-1778
+    route: /ressources/gaffory-personne-mariani-hyacinthe-1778.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-mariani-hyacinthe-1778.md
+  - id: gaffory-personne-mariani-antoine-dominique
+    route: /ressources/gaffory-personne-mariani-antoine-dominique.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-mariani-antoine-dominique.md
+  - id: gaffory-personne-gaffori-giovan-pietro-1782
+    route: /ressources/gaffory-personne-gaffori-giovan-pietro-1782.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-gaffori-giovan-pietro-1782.md
+  - id: gaffory-personne-biguglia-nobilia
+    route: /ressources/gaffory-personne-biguglia-nobilia.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-biguglia-nobilia.md
+  - id: gaffory-personne-gaffori-francois-marie-1803
+    route: /ressources/gaffory-personne-gaffori-francois-marie-1803.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-gaffori-francois-marie-1803.md
+  - id: gaffory-personne-filippini-marie-madeleine-1811
+    route: /ressources/gaffory-personne-filippini-marie-madeleine-1811.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-filippini-marie-madeleine-1811.md
+  - id: gaffory-personne-gaffori-ange-michel-1832
+    route: /ressources/gaffory-personne-gaffori-ange-michel-1832.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-gaffori-ange-michel-1832.md
+  - id: gaffory-personne-gaffori-apollonie-1837
+    route: /ressources/gaffory-personne-gaffori-apollonie-1837.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-gaffori-apollonie-1837.md
+  - id: gaffory-personne-gaffori-madeleine-1886
+    route: /ressources/gaffory-personne-gaffori-madeleine-1886.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-gaffori-madeleine-1886.md
+  - id: gaffory-personne-orenga-joseph-1858
+    route: /ressources/gaffory-personne-orenga-joseph-1858.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-orenga-joseph-1858.md
+  - id: gaffory-personne-orenga-etienne-louis-1818
+    route: /ressources/gaffory-personne-orenga-etienne-louis-1818.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-orenga-etienne-louis-1818.md
+  - id: gaffory-personne-orenga-louis-1887
+    route: /ressources/gaffory-personne-orenga-louis-1887.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-orenga-louis-1887.md
+  - id: gaffory-personne-blanc-marie-louise
+    route: /ressources/gaffory-personne-blanc-marie-louise.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-blanc-marie-louise.md
+  - id: gaffory-personne-orenga-anne-marie-madeleine-1924
+    route: /ressources/gaffory-personne-orenga-anne-marie-madeleine-1924.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-orenga-anne-marie-madeleine-1924.md
+  - id: gaffory-personne-luisi-jean-francois-1910
+    route: /ressources/gaffory-personne-luisi-jean-francois-1910.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-luisi-jean-francois-1910.md
+  - id: gaffory-personne-mariani-maria-scolastica
+    route: /ressources/gaffory-personne-mariani-maria-scolastica.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-mariani-maria-scolastica.md
+  - id: gaffory-personne-filippini-michelangelo
+    route: /ressources/gaffory-personne-filippini-michelangelo.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-filippini-michelangelo.md
+  - id: gaffory-personne-gaffori-giulia-mattea
+    route: /ressources/gaffory-personne-gaffori-giulia-mattea.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-gaffori-giulia-mattea.md
+  - id: gaffory-personne-colonna-ceccaldi-andre
+    route: /ressources/gaffory-personne-colonna-ceccaldi-andre.html
+    source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-colonna-ceccaldi-andre.md
+  # END generated documentary directory
+  - id: gaffory-dossier-capucins
+    route: /ressources/gaffory-dossier-capucins.html
+    source: musee-mariani/lieux/couvent-des-capucins/README.md
   - id: gaffori-mariani-1801
     route: /ressources/gaffori-mariani-1801.html
     source: musee-mariani/sources/gaffori-mariani-actes-2026-11-26.md

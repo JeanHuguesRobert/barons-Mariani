@@ -38,6 +38,7 @@ jobs:
         run: python3 -m pip install --disable-pip-version-check PyYAML==6.0.2
       - name: Test shared publication profiles, transfer and public link audit without network
         run: |
+          python3 corpus/scripts/ops/render-documentary-directory.py --check
           python3 corpus/scripts/ops/check-living-book-publication-profiles.py
           python3 corpus/scripts/ops/check-living-book-working-selection.py
           python3 corpus/scripts/ops/check-living-book-activation-request.py

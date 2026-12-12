@@ -12,7 +12,10 @@
     },
     "rise-and-fall": {
       "origin_slug": "riseandfall",
-      "canonical_host": "riseandfall.baronsmariani.org"
+      "canonical_host": "riseandfall.baronsmariani.org",
+      "working_link_pages": [
+        "revolutions-lumineuses.html"
+      ]
     },
     "musee": {
       "origin_slug": "musee",
