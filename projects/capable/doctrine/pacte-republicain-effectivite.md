@@ -5,7 +5,7 @@ author: "Jean Hugues Noël Robert"
 affiliation: "Mouvement Capable"
 publisher: "Mouvement Capable"
 date: "2026-11-20"
-last_modified_at: '2026-12-10'
+last_modified_at: "2026-12-12"
 language: fr
 license: "CC BY-SA 4.0"
 status: working-paper
@@ -102,6 +102,23 @@ Voir [Corsica2038 — expérimentation gouvernée](../../../research/autonomia/c
 4. Si la révision et la loi organique étaient adoptées, les collectivités pourraient faire instruire leurs demandes. Des adaptations localement efficaces pourraient inspirer d'autres demandes, puis des évolutions du droit commun national ; aucune convergence n'impose mécaniquement une loi nationale.
 
 L'ambition est de faire travailler **l'initiative territoriale, la responsabilité parlementaire et le contrôle continu de l'effectivité** dans une même boucle.
+
+## De l'adaptation locale à l'évolution du droit commun — clarification du 12 décembre 2026
+
+Le Principal souligne que la généralisation nationale des adaptations adoptées à plusieurs reprises localement est une conséquence structurante du projet, et non un bénéfice secondaire de la subsidiarité. Le droit à l'adaptation ouvre une voie d'évolution ascendante du droit national : les territoires peuvent contribuer à la découverte de règles communes nouvelles sans devenir des législateurs concurrents du Parlement.
+
+```text
+obstacle ou capacité locale → adaptation autorisée → effets observés
+→ comparaison et réplication dans d'autres territoires
+→ examen de la généralisation par le législateur
+→ évolution éventuelle du droit commun → nouvelle évaluation
+```
+
+La répétition de demandes ou d'adaptations comparables constitue un signal d'intérêt général à examiner. La réplication de résultats favorables dans des contextes différents renforce l'argument en faveur d'une généralisation ; les échecs, les coûts, les effets sur les tiers et les différences de contexte doivent également être conservés. Une disposition peut devenir une règle commune, rester une faculté ouverte aux territoires ou demeurer une adaptation particulière.
+
+Cette boucle distingue trois décisions : autoriser une adaptation, reconnaître la transférabilité de ses résultats, modifier éventuellement le droit national. Le Parlement conserve la troisième. Le texte du 12 novembre prévoit la transmission des demandes législatives, leur évaluation et le réexamen des obstacles substantiels ; il ne fixe ni seuil numérique de généralisation ni obligation spécifique de voter une loi nationale. Une éventuelle procédure dédiée d'examen des convergences demeure à étudier.
+
+Le caractère transformateur de cette architecture tient à la possibilité d'une évolution cumulative des règles par apprentissage distribué, plutôt qu'à une réforme générale dont tous les résultats seraient connus d'avance. Cette lecture rapproche le Pacte de la [Seconde Méthode](../../../research/agile.md) et du [métaprogramme politique génératif](metaprogramme-politique-generatif.md). Elle n'ajoute aucune disposition à l'article unique proposé.
 
 ## Le test du Réel : trois réponses distinctes
 

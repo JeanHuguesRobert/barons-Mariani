@@ -584,6 +584,12 @@ Il est de permettre aux habitants d’expérimenter sur leurs propres conditions
 
 ---
 
+## 8 bis. De l'apprentissage territorial à la révision du droit commun (12 décembre 2026)
+
+Le [Pacte Républicain d'Effectivité](../projects/capable/doctrine/pacte-republicain-effectivite.md) fournit une application institutionnelle candidate de la seconde méthode : une adaptation territoriale autorisée est évaluée, éventuellement reproduite ailleurs, et les résultats comparés peuvent éclairer la décision du législateur de faire évoluer le droit commun. Il s'agit d'une boucle d'apprentissage ascendante, apparentée à la gouvernance expérimentale présentée en section 4.7, et non d'une assimilation du droit à un logiciel.
+
+La répétition des autorisations et la réplication des résultats sont deux données différentes. Une généralisation doit tenir compte de la transférabilité, des contextes divergents, des droits, des coûts, des effets sur les tiers et des résultats défavorables. Elle reste une décision des institutions compétentes. La [proposition de révision de l'article 72](../projects/capable/doctrine/revision_constitutionnelle_article_72.md) constitue un terrain d'étude de cette architecture, pas une preuve de son fonctionnement.
+
 # 9. Machine à empêcher, machine à explorer : métaphore opératoire
 
 La distinction entre méthode classique et seconde méthode peut être formulée politiquement par deux images. Ces images ne remplacent pas l’analyse ; elles la rendent manipulable dans le débat public.

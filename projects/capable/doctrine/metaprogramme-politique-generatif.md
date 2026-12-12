@@ -3,7 +3,7 @@ title: "Capable — Métaprogramme politique génératif"
 author: "Institut Mariani / C.O.R.S.I.C.A. — proposition de formalisation à revue par Jean Hugues Noël Robert"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-11-11"
-last_modified_at: '2026-11-27'
+last_modified_at: "2026-12-12"
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/doctrine/metaprogramme-politique-generatif.md
 status: "working-paper"
 language: fr
@@ -223,6 +223,14 @@ Le [Pacte Républicain d'Effectivité](pacte-republicain-effectivite.md), la [pr
 Éprouver la chaîne à partir d'un dossier communal concret : identifier la capacité empêchée et la compétence réelle, comparer les solutions possibles dans le droit existant et une éventuelle demande d'adaptation, examiner les effets attendus et les objections, puis définir le suivi et les critères de réexamen. Vérifier que la capacité d'instruction de l'autorité compétente suit la charge, et que les personnes non équipées d'IA bénéficient des mêmes garanties procédurales. Préserver les désaccords et ne pas utiliser le nombre d'agents ou de requêtes comme mesure du soutien politique.
 
 Ce complément est une application candidate du métaprogramme, non un nouveau programme électoral. Le [Nouveau Contrat Social](nouveau-contrat-social.md) conserve son horizon propre.
+
+### Boucle de généralisation ascendante — 12 décembre 2026
+
+L'application territoriale du métaprogramme ne s'arrête pas à la correction locale. Le [Pacte](pacte-republicain-effectivite.md) explicite une seconde boucle : une adaptation évaluée peut être reprise ailleurs ; les expériences comparables, y compris les résultats négatifs, alimentent ensuite l'examen parlementaire d'une éventuelle évolution du droit commun. La convergence est un signal à instruire, non un vote national de substitution.
+
+Pour rendre cette boucle testable, relier chaque dossier à la disposition concernée, au contexte territorial, à la capacité recherchée, aux résultats observés dans les trois matières de la devise, aux coûts et effets sur les tiers, aux demandes de réplication et aux divergences. Distinguer une répétition de demandes, une répétition d'autorisations et une réplication de résultats. L'évaluation doit permettre de choisir entre maintien local, faculté commune d'adaptation et généralisation de la règle, ainsi que l'abandon d'une solution décevante. La décision appartient aux autorités compétentes.
+
+Cette articulation constitue une application de la [Seconde Méthode](../../../research/agile.md) à l'évolution de la loi : apprentissage local, capitalisation des preuves et révision à une échelle supérieure. Elle conserve le statut de proposition institutionnelle à éprouver.
 
 ## 7. Test de cohérence contradictoire
 

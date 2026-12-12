@@ -3,7 +3,7 @@ title: "Subsidiarité rendue effective"
 author: "Jean Hugues Noël Robert"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-10-03"
-last_modified_at: '2026-11-12'
+last_modified_at: "2026-12-12"
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/manuscript/02-subsidiarite-rendue-effective.md
 status: draft
 language: "fr"
@@ -93,6 +93,14 @@ L'adaptation servirait autant à surmonter une difficulté locale qu'à mettre e
 Dans le [Pacte Républicain d'Effectivité](../doctrine/pacte-republicain-effectivite.md), le choix est délibéré : **renoncer à un législateur régional concurrent sans renoncer à des adaptations territoriales de la loi nationale**. Cette dissociation préserve le pouvoir législatif du Parlement et ouvre une possibilité d'apprentissage à partir de demandes formulées localement.
 
 L'hypothèse politique est que ce choix peut retirer un motif important d'opposition au Sénat après le rejet du projet corse d'article 72-5 le 26 octobre 2026. Il ne supprime pas l'exigence d'un vote sénatorial conforme sur toute révision constitutionnelle. Les députés conservent leur liberté de voter les adaptations ; les résultats observés peuvent alimenter une convergence ascendante sans imposer automatiquement de loi nationale.
+
+## Quand une solution locale peut devenir une loi nationale
+
+Imaginons qu'une commune constate qu'une règle nationale l'empêche d'exercer une compétence. Elle obtient une adaptation, l'applique et en publie les résultats. D'autres collectivités rencontrent le même obstacle, reprennent la solution et observent à leur tour ses effets.
+
+Le Parlement dispose alors d'expériences concrètes pour examiner la possibilité de modifier la règle nationale. Il peut retenir une disposition commune, permettre à d'autres territoires d'y recourir ou conserver des adaptations distinctes. Les résultats défavorables éclairent également ce choix.
+
+C'est une autre fonction de la subsidiarité : permettre à la loi d'apprendre de son application. L'initiative locale, la comparaison des résultats et la décision nationale forment une boucle qui peut se répéter. La révision constitutionnelle proposée ouvre cette perspective sans rendre la généralisation automatique. Voir le [mécanisme détaillé dans le Pacte](../doctrine/pacte-republicain-effectivite.md#de-ladaptation-locale-à-lévolution-du-droit-commun--clarification-du-12-décembre-2026).
 
 ## De Rousseau au débat corse : une application, pas une preuve historique
 

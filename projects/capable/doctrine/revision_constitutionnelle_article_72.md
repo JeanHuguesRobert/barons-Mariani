@@ -5,7 +5,7 @@ author: "Jean Hugues Noël Robert"
 affiliation: "Mouvement Capable"
 publisher: "Mouvement Capable"
 date: "2026-11-12"
-last_modified_at: "2026-11-12"
+last_modified_at: "2026-12-12"
 language: fr
 license: "CC BY-SA 4.0"
 status: working-paper
@@ -97,6 +97,12 @@ Les adaptations, leurs refus et leurs effets doivent faire l'objet d'une évalua
 Les obstacles substantiels constatés doivent provoquer un réexamen motivé par l'autorité compétente.
 
 L'objectif n'est pas de garantir que toute demande soit acceptée, mais d'empêcher que les exigences constitutionnelles d'autonomie territoriale puissent être neutralisées par une absence d'examen, un refus injustifié ou une indifférence durable aux résultats constatés.
+
+## De l'adaptation territoriale à l'apprentissage législatif national
+
+La proposition vise aussi à permettre une évolution ascendante du droit commun. Lorsqu'une adaptation répond à un obstacle territorial, son application et son évaluation peuvent éclairer des demandes similaires dans d'autres collectivités. Des adaptations répétées et des résultats comparables peuvent alors fournir au Parlement des éléments pour examiner leur généralisation à l'échelle nationale, ou pour ouvrir une faculté d'adaptation à l'ensemble des collectivités concernées.
+
+L'intérêt est double : limiter l'exposition initiale à une règle nouvelle et permettre au législateur de tirer parti d'expériences documentées et contradictoires. Les résultats négatifs et les obstacles à la transposition doivent également être transmis. Cette conséquence du dispositif, explicitée le 12 décembre 2026, relève de l'exposé des motifs ; elle ne crée aucun automatisme ni obligation de généralisation et ne modifie aucun mot de l'article unique du 12 novembre.
 
 ## Pacte Républicain d'Effectivité — articulation doctrinale du 20 novembre 2026
 

@@ -3,7 +3,7 @@ title: "Capable — Carte doctrinale"
 author: "Jean Hugues Noël Robert"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-09-26"
-last_modified_at: '2026-12-10'
+last_modified_at: "2026-12-12"
 status: "working-paper"
 language: "fr"
 license: "CC BY-SA 4.0"
@@ -216,6 +216,10 @@ La proposition publiée le 12 novembre 2026 est une **projection institutionnell
 Capable traite **Liberté, Égalité, Fraternité** non seulement comme des principes déclarés mais comme des finalités dont l’effectivité peut être observée. L’amendement d’effectivité constitue la première projection constitutionnelle explicite de cette orientation.
 
 Cette projection ne ferme pas le chantier doctrinal : la **Liberté effective** possède une formulation source dans [Rendre capable — noyau doctrinal provisoire](../../research/noyau_doctrinal_rendre_capable.md), l’**Égalité effective** dans [Égalité effective — Des mêmes droits aux capacités réellement accessibles](../../research/egalite_effective.md), et la **Fraternité effective** dans [Fraternité effective — Ne pas abandonner, rendre capable](../../research/fraternite_effective.md). Les tensions et arbitrages entre les trois axes sont désormais traités dans [Tensions entre Liberté, Égalité et Fraternité effectives](../../research/tensions_liberte_egalite_fraternite_effectives.md), sans réduction à un score unique.
+
+### Apprentissage législatif ascendant
+
+La clarification du 12 décembre 2026 place la généralisation possible des adaptations territoriales répétées et éprouvées parmi les conséquences structurantes du [Pacte Républicain d'Effectivité](doctrine/pacte-republicain-effectivite.md#de-ladaptation-locale-à-lévolution-du-droit-commun--clarification-du-12-décembre-2026). Le droit à l'adaptation ne sert donc pas seulement à corriger les obstacles locaux : il peut alimenter l'évolution du droit national. La chaîne adaptation, observation, réplication, comparaison et examen parlementaire relie le projet à la [Seconde Méthode](../../research/agile.md) et au [métaprogramme génératif](doctrine/metaprogramme-politique-generatif.md). La généralisation demeure une décision du législateur ; l'article unique du 12 novembre n'est pas modifié.
 
 ### Capable Test
 
