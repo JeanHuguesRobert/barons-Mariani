@@ -5,11 +5,11 @@
     {
       "id": "capable",
       "page": "capable.html",
-      "source_sha256": "8fc3392eb6139a681ca90034fddb7fda593e80cf4ec8a5da2fd93449696400a7",
+      "source_sha256": "2df4e70c1ddc7b51a69bba5351ed5c851e62070f46b17919598d48a620ab1d94",
       "inputs": [
         {
           "path": "projects/capable/manuscript/00-ouverture.md",
-          "sha256": "1f299306aec94a9efce3a774043a921b1eedc38d0f6af32990581104ebb4cf17"
+          "sha256": "a45f51a9531ba69e7c104e2974655cd10b8de8ee7f0616e7224206c3080db13c"
         },
         {
           "path": "projects/capable/manuscript/01-capable-est-un-adjectif.md",
@@ -25,11 +25,11 @@
         },
         {
           "path": "projects/capable/manuscript/04-liberte-egalite-fraternite-effectives.md",
-          "sha256": "24854ce1de3ef3805ea98e60b31897d90c4888950b7e4dd7ea45f4fdf3ae6545"
+          "sha256": "6f7ccb79c481049eebb166e6cb26476bcb25c229fc3eaf9d61eb56bf5d79df6b"
         },
         {
           "path": "projects/capable/manuscript/05-machines-et-correction.md",
-          "sha256": "5ffe5f381697bebc565184ed4ec79ec52221d1caea822e830f02f9f1a4989eb0"
+          "sha256": "8e662f3f1c0ddcb08b90eb416fe8b27992d4d265d106289a34a8efa2f44d10db"
         },
         {
           "path": "projects/capable/manuscript/06-fractalite-et-echelles.md",
@@ -37,11 +37,11 @@
         },
         {
           "path": "projects/capable/manuscript/07-campagnes-comme-reality-tests.md",
-          "sha256": "82990cf690f5cb4fc34b4ff456441ef284fc289fd229093719e5bf89bef7470c"
+          "sha256": "7875db403791965ce59ddc5bdddf1d5da411ad117d98bd56511e52444c8014c8"
         },
         {
           "path": "projects/capable/manuscript/08-presidentielle-2027.md",
-          "sha256": "56bd410bc9e9d06e3d9691962be76e79d1c35fb374311b65e26f9a63e0cdf381"
+          "sha256": "ab59f06d680ebc59e2c3896577597d2d88863e1f937c77940c5348419021ea9c"
         },
         {
           "path": "projects/capable/manuscript/09-communs-et-moyens.md",
@@ -54,6 +54,10 @@
         {
           "path": "projects/capable/manuscript/11-nouveau-contrat-social.md",
           "sha256": "a51ed824e68627017ef413fddeb63f56c2fbbd39e6aa43d78d715e30f7e74fb6"
+        },
+        {
+          "path": "projects/capable/magazine/2026-12-12-candidature-et-democratie-assistee.md",
+          "sha256": "b6615a7821f99417b311074b64c3fecab7ce81abcab7767e93d94cd8b6ef5e5e"
         },
         {
           "path": "projects/capable/magazine/2026-10-28-autonomie-corse.md",
@@ -188,6 +192,10 @@
           "sha256": "711ba18ccfa9009a68eef6f9b44a71bfae918933c34897439383f77e94a201ce"
         },
         {
+          "path": "projects/capable/annexes/2026-12-12-senatoriales-qpc-sources.md",
+          "sha256": "b1a4ede76bc56835f1048a2f805449222620f36c25d02e60fa512ce1acf16a5d"
+        },
+        {
           "path": "projects/capable/editions/2026-10-28-projection-candidate-n1.md",
           "sha256": "a7e31e3e5c0b9ed92481ffbc68f55d7bbca9e2c22518d29f694270e8d1c8515e"
         },
@@ -197,7 +205,7 @@
         },
         {
           "path": "projects/capable/projections/back-cover.json",
-          "sha256": "0e70e808ed2dac864980f8bc392adf0a3e75617abab018d035fbabe3e0b0f705"
+          "sha256": "9169ed5325df48185d8c5c61631580246b021b63d2f9453026df1fe30e2d032a"
         },
         {
           "path": "projects/capable/projections/back-cover-qr.svg",
