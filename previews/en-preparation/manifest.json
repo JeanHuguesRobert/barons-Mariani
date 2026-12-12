@@ -5,7 +5,7 @@
     {
       "id": "capable",
       "page": "capable.html",
-      "source_sha256": "1014c902581db266fec6141e59aee04ec6ef10c8d419c23d2193a41d28525e0a",
+      "source_sha256": "827ec3094c60fe2aaeb034f51e24cf7affec5469faf609698cf6adbb6896b706",
       "inputs": [
         {
           "path": "projects/capable/manuscript/00-ouverture.md",
@@ -17,7 +17,7 @@
         },
         {
           "path": "projects/capable/manuscript/02-subsidiarite-rendue-effective.md",
-          "sha256": "43e33bb6d9d3548f6ac441be3bd92266c471931e0fdfa42cc57196de0fb254dc"
+          "sha256": "cefa5529049454dfbc33398cd9e2a7154aedf51500507212133e269fcfb3149d"
         },
         {
           "path": "projects/capable/manuscript/03-effectivite.md",
@@ -149,11 +149,11 @@
         },
         {
           "path": "projects/capable/doctrine/revision_constitutionnelle_article_72.md",
-          "sha256": "d85ae9c71ea27b90430575f7c935db522f86e8db61ae1f0f52b9d2c2046aa165"
+          "sha256": "377fc022e8b6aaed0e08965569aa650e07ab06d2b5ccc1f594d6a293daff475a"
         },
         {
           "path": "projects/capable/doctrine/pacte-republicain-effectivite.md",
-          "sha256": "b835d6620573ae305e70ba961d580ca5a69ec72db1d64f45c1e0bea6655b3598"
+          "sha256": "d9d7b9b8c61d6dfe328eff2a235b3195a137d5cea2b45e748f656b06cf234bd2"
         },
         {
           "path": "research/devise_republicaine/etat_chantier_2026-11-20.md",
@@ -169,7 +169,7 @@
         },
         {
           "path": "projects/capable/doctrine/metaprogramme-politique-generatif.md",
-          "sha256": "a07f8b491a72cc363e3ceaa2f4ea3838753fadc344c93906258a82ef1d1028f1"
+          "sha256": "260303d6944a7288212031dde0c49a773ca9f2e104f6fde69f028df6fa0fb49f"
         },
         {
           "path": "research/autonomia/grammaire_autonomie_de_capacite.md",
