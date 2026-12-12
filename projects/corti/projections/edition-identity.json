@@ -1,0 +1,10 @@
+{
+  "schema": "living-book.edition-identity/v1",
+  "book_id": "corti",
+  "edition": "n1",
+  "edition_id": "22c63515-c69c-412f-a8f7-037bf8afbb39",
+  "code": "3BQ-DGK-10B",
+  "state": "preparing",
+  "registry_revision": 1,
+  "canonical_url": "https://corti.acorsica.org"
+}

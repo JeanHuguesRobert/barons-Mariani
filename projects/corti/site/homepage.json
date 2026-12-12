@@ -180,6 +180,12 @@
       "lead": "Première édition en préparation. Le texte est consultable librement ; aucune édition gelée ou offre imprimée n’est encore disponible.",
       "sections": [
         {
+          "title": "Première édition — 3BQ-DGK-10B",
+          "paragraphs": [
+            "Identité permanente de l’édition enregistrée dans le registre de John. Ce code identifie l’édition, non un exemplaire imprimé. Le contenu continue à évoluer jusqu’au gel."
+          ]
+        },
+        {
           "title": "Le livre et le magazine",
           "paragraphs": [
             "Le livre rassemble les connaissances durables. Le magazine présente les nouvelles découvertes et les contributions ; il pourra être imprimé séparément si sa périodicité le justifie."
@@ -225,7 +231,7 @@
       "id": "edition",
       "eyebrow": "LE LIVRE IMPRIMÉ",
       "title": "Une première édition en préparation",
-      "text": "Le manuscrit évolue avant son premier gel. Nous étudions des exemplaires imprimés personnalisables avec La Boutique du Musée Mariani des Possibles. Aucun exemplaire n’est encore proposé à la vente.",
+      "text": "Première édition en préparation · 3Code : 3BQ-DGK-10B. Le manuscrit évolue avant son premier gel. Nous étudions des exemplaires imprimés personnalisables avec La Boutique du Musée Mariani des Possibles. Aucun exemplaire n’est encore proposé à la vente.",
       "action": {
         "label": "Découvrir les éditions",
         "href": "parution/index.html"
