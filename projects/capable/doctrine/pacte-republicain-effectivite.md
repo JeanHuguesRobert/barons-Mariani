@@ -5,7 +5,7 @@ author: "Jean Hugues Noël Robert"
 affiliation: "Mouvement Capable"
 publisher: "Mouvement Capable"
 date: "2026-11-20"
-last_modified_at: "2026-12-12"
+last_modified_at: '2026-12-12'
 language: fr
 license: "CC BY-SA 4.0"
 status: working-paper
@@ -55,6 +55,20 @@ La Fraternité exprime la solidarité qui motive la recherche de la liberté et 
 La finalité politique est de rendre les êtres humains effectivement capables de construire ensemble la société dans laquelle ils souhaitent vivre, sans présumer à leur place des décisions particulières à prendre. L'autonomie de capacité, la subsidiarité, la participation directe, les mandats contrôlables et révocables, la traçabilité et la correction des décisions s'inscrivent dans cette perspective. Le [métaprogramme politique](metaprogramme-politique-generatif.md) en explore la méthode de délibération et d'épreuve du Réel.
 
 L'assistance informatique est un moyen de réduire le coût cognitif et organisationnel de cette coopération. Sa réussite s'apprécie aussi à la capacité humaine, individuelle et collective, qu'elle rend effective, et non à la seule performance des machines. Cette clarification ne modifie pas le texte de la proposition constitutionnelle ni le statut des mécanismes institutionnels encore à l'étude.
+
+## Effectivité, confiance et représentation — clarification du 12 décembre 2026
+
+L'échange du 12 décembre 2026 distingue trois dimensions de la représentation : la désignation des représentants, leur capacité de traduire les aspirations des citoyens en décisions et la capacité des institutions de mettre ces décisions en œuvre dans le Réel. La conformité d'une décision à un engagement n'implique pas que le résultat attendu soit atteint.
+
+**Hypothèse de recherche :** l'expérience répétée d'écarts entre droits ou engagements publics et résultats observables peut contribuer à la désillusion, à la défiance et au sentiment de non-représentation. Le dégagisme, entendu ici comme vote visant d'abord à écarter les gouvernants, peut alors servir de sanction. Le renouvellement des responsables ne corrige cependant pas nécessairement les obstacles institutionnels qui subsistent. Cette chaîne n'est ni une explication exclusive des comportements électoraux ni une causalité démontrée.
+
+Distinguer trois capacités démocratiques, complémentaires et non substituables : choisir ou révoquer les représentants ; participer à la décision ; obtenir l'examen, la mise en œuvre et, si nécessaire, la correction des décisions. La sanction électorale conserve sa fonction propre. La [Responsabilité d'effectivité](../../../research/responsabilite_effectivite.md) examine la continuité du réexamen des écarts connus, y compris au-delà des alternances. La [Démocratie capable](../../../research/democratie_capable.md) en fournit le cadre général.
+
+Deux cas empiriques justifient l'examen : le bilan du DALO publié par la [Cour des comptes en 2022](https://www.ccomptes.fr/fr/publications/le-droit-au-logement-opposable-dalo), qui fait état de 209 500 ménages prioritaires relogés entre 2008 et 2020 (62,8 % du total), et le [bilan de la loi handicap de 2005 par le Défenseur des droits en 2025](https://www.defenseurdesdroits.fr/handicap-20-ans-apres-la-loi-de-2005-et-maintenant-811), qui demande notamment l'effectivité des contrôles et sanctions d'accessibilité. Sur le versant des perceptions, [Luc Rouban, « La désillusion politique », CEVIPOF, avril 2025](https://www.sciencespo.fr/cevipof/fr/actualites/la-desillusion-politique/) décrit un sentiment d'impuissance politique. Ces sources établissent des constats distincts ; elles ne suffisent pas à établir un lien causal entre les cas étudiés et les choix électoraux.
+
+Protocole d'étude : conserver la formulation exacte, l'auteur, la date, la nature et l'échéance de chaque engagement ; distinguer mesures adoptées, moyens mobilisés, accès réel, résultats et effets non attendus ; comparer à périmètre constant, documenter aussi les engagements tenus et les causes alternatives de la défiance. Examiner la capacité de correction et son délai, sans assimiler toute insuffisance de résultat à une faute individuelle. La confiance et la représentativité perçue sont des variables à mesurer, non des résultats présumés.
+
+Cette clarification ne crée ni engagement électoral nouveau ni modification de l'article unique du 12 novembre.
 
 ## Hypothèse de travail : l'autonomie latente à toutes les échelles
 
