@@ -6,7 +6,7 @@ author: Jean Hugues Noël Robert
 affiliation: Institut Mariani — C.O.R.S.I.C.A.
 version: '0.5'
 date: '2026-09-06'
-last_modified_at: '2026-11-12'
+last_modified_at: '2026-12-12'
 status: working-paper — version consolidée avec entête documentaire
 license: CC BY-SA 4.0
 language: fr
@@ -188,6 +188,14 @@ La confiance dans des représentants n'a pas à être **aveugle** : elle devient
 La [proposition nationale du Mouvement Capable de révision de l'article 72](../projects/capable/doctrine/revision_constitutionnelle_article_72.md) fournit un cas de capacité démocratique **sans transfert automatique du pouvoir législatif** : les collectivités pourraient invoquer un droit commun à l'adaptation effective, tandis que le Parlement resterait législateur et que les autorités devraient répondre, justifier et réexaminer les obstacles substantiels. Ce cas ne prouve pas la réduction de la capture politique ; il rend possibles des tests d'effectivité sur la réalité des réponses, des délais et des effets.
 
 **Distinguer les degrés de garantie :** publicité des actes ≠ imputabilité complète ; motivation ≠ adaptation obtenue ; évaluation ≠ correction accomplie. Une meilleure autonomie locale peut aussi déplacer les risques de capture : les droits et capacités de contrôle des habitants demeurent indispensables.
+
+## Sanction, décision et correction — articulation du 12 décembre 2026
+
+L'analyse de la représentation distingue la capacité de choisir ou de remplacer les représentants, celle de participer aux décisions et celle de faire examiner leurs effets et corriger les mécanismes défaillants. La première ne garantit pas les deux autres ; une décision directe peut elle aussi rester inexécutée.
+
+L'hypothèse étudiée dans le [Pacte Républicain d'Effectivité](../projects/capable/doctrine/pacte-republicain-effectivite.md#effectivité-confiance-et-représentation--clarification-du-12-décembre-2026) relie les écarts d'effectivité répétés, la désillusion, la défiance et le dégagisme. Le remplacement des responsables peut modifier les résultats, mais ne constitue pas en lui-même une preuve de correction des causes. Il s'agit d'une distinction de capacités, non d'une hiérarchie des modes de participation.
+
+La boucle d'apprentissage démocratique suppose la conservation des observations et des questions de correction d'un mandat à l'autre. Voir [Responsabilité d'effectivité](responsabilite_effectivite.md). Le retour de la confiance est une hypothèse empirique à mesurer séparément des résultats matériels.
 
 ## Projection constitutionnelle : rendre une faculté démocratiquement capable
 
