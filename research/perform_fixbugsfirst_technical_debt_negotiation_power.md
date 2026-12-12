@@ -3,7 +3,7 @@ title: Perform, FixBugsFirst et le pouvoir de négociation (1987–1997)
 subtitle: Note historique — dette technique avant le nom, SAGE/X, indépendance multi-vendeur
 author: Jean Hugues Noël Robert, baron Mariani
 date: '2026-07-26'
-last_modified_at: '2026-07-26'
+last_modified_at: '2026-12-09'
 status: draft
 document_role: source
 document_kind: historical-source-note
@@ -498,3 +498,10 @@ doctrine Operium    ≠  monographie Perform
 
 Lorsqu’on cite cette note hors barons-Mariani, renvoyer ici pour le **contexte
 historique**, et vers Operium pour la **pratique Fix Bugs First d’aujourd’hui**.
+
+
+## Témoignage du 9 décembre 2026 — rajeunissement périodique de SAGE
+
+Jean Hugues Noël Robert rapporte, le 9 décembre 2026, avoir mis en œuvre dans les années 1990, chez Perform SA, une stratégie simple de fiabilisation de SAGE, son système de supervision de réseaux X.25 : le redémarrage complet du système une fois par jour. Il s’agit d’un témoignage autobiographique direct ; la date précise de mise en œuvre n’est pas spécifiée.
+
+Le rapprochement rétrospectif avec le *software rejuvenation* (rajeunissement logiciel), dont il indique avoir découvert le nom lors de cette conversation, éclaire la continuité technique avec Operium : renouveler préventivement un état d’exécution pour borner les effets du vieillissement logiciel. Cette expérience inspire aujourd’hui le rajeunissement périodique, opportuniste et conditionnel des composants hébergés, notamment des navigateurs Brave de Fractanet.
