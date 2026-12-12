@@ -27,7 +27,9 @@ review:
   reviewed_by: []
 ---
 
-# Prenons la République au mot
+# De quoi voulons-nous être capables ?
+
+**Prenons la République au mot.**
 
 En 1789, on a proclamé deux droits qui engagent encore la République : les citoyens peuvent concourir à la formation de la loi, et la société peut demander des comptes à ceux qui exercent une charge publique. Deux siècles plus tard, l’exercice de ces droits ne devrait pas dépendre de notre aptitude à franchir un guichet.
 
