@@ -4,9 +4,9 @@ author: unknown
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-11"
-last_modified_at: "2026-12-11"
+last_modified_at: "2026-12-12"
 status: working-paper
-version: "0.1"
+version: "0.2"
 document_role: source
 document_kind: research-note
 visibility: public
@@ -27,6 +27,8 @@ provenance:
     - https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/capable-test.md
     - https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/autonomia/corsica2038_contre_rapport_pruspettiva2050.md
     - https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/2038/manuscript/02-habitat-et-temps.md
+    - https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/case_studies/capable_test_senatoriales_2026_accessibilite.md
+    - https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/etat_de_droit_assiste_par_ordinateur.md
 review:
   status: unreviewed
   reviewed_by: []
@@ -132,3 +134,86 @@ Le format commun minimal à éprouver sur les dossiers suivants est : identité 
 ## 6. Suite du banc d'essai
 
 Conserver HAT-A et ENE-B comme deux dossiers de problèmes exploratoires, non comme pilotes réalisés. Les confronter à un troisième domaine moins analogue (par exemple l'accès à un recours démocratique), puis éprouver la Double Lecture et la dérivation institutionnelle à partir d'un dossier commun. Rechercher les travaux voisins comme ressources de coopération. Reprendre les tâches dans le paquet #28 et coordonner les éventuels travaux transversaux avec les sources existantes ; ne pas ouvrir un registre central ni une nouvelle Factory par anticipation.
+
+## 7. Dossier exploratoire C — Exercice effectif d'un recours (12 décembre 2026)
+
+Identifiant local DEM-C. Sources : [stress test sénatorial de 2026](../../../research/case_studies/capable_test_senatoriales_2026_accessibilite.md) et [État de droit assisté par ordinateur, notamment §0 bis DAO](../../../research/etat_de_droit_assiste_par_ordinateur.md). Le premier document distingue déjà formalités substantielles, probatoires et d'interface, délégation et acte personnel, temps utile, effets de seuil, réparation et prévention. Le présent transfert ne tranche pas le contentieux réel ni le droit positif ; il explore des mécanismes à partir de ces observations et de la doctrine.
+
+### 7.1 Double Lecture : une situation humaine et son dossier
+
+**Lecture immédiate.** Une personne dispose du droit de contester une décision, mais doit réunir des documents, comprendre la procédure et transmettre son dossier à temps. Même si son argumentation est pertinente, une difficulté matérielle peut empêcher qu'elle soit examinée. L'objectif est de rendre praticable le recours, non de garantir qu'il sera accueilli. Une assistance peut aider à préparer, contrôler, transmettre et conserver des preuves ; elle ne décide ni de la contestation personnelle ni du jugement.
+
+**Lecture savante.** Décomposer la chaîne en finalité, actes personnels, exigences substantielles et probatoires, moyens d'interface, transmission à l'autorité compétente, reçu, contradiction, décision et correction. Pour chaque étape : responsable, dépendances, échéance, alternatives autorisées et preuve. La capacité effective exige la réunion des conditions nécessaires dans le temps utile. L'informatique peut réduire une friction d'interface ; elle ne peut supprimer une condition de fond ou attribuer une compétence par simple automatisation.
+
+### 7.2 Transfert et mise en défaut des opérateurs
+
+| Opérateur | Application candidate au recours | Condition ou contre-exemple |
+| --- | --- | --- |
+| Changer la temporalité | Anticiper la constitution des pièces, préparer en parallèle les opérations indépendantes | Une échéance opposable ne peut être déplacée par l'assistant ; les dépendances réelles interdisent certaines parallélisations |
+| Mutualiser | Partager une assistance procédurale, une documentation ou des moyens matériels | Un consentement personnel ou un pouvoir juridictionnel ne se mutualise pas comme un stock |
+| Introduire une capacité intermédiaire | Dossier préparé, pièces indexées, copie vérifiable, reçu horodaté | Un dossier conservé localement n'est pas un recours déposé ; le reçu doit provenir du canal compétent |
+| Composer | Vérification préalable, dépôt, preuve de réception, alerte, canal de secours | Deux canaux incompétents ne produisent pas un canal compétent ; un secours doit être réellement admissible |
+| Changer d'échelle | Assistance individuelle, guichet mutualisé, procédure institutionnelle | L'assistance locale ne peut s'attribuer le pouvoir de modifier la règle nationale |
+| Réduire une dépendance | Éviter un déplacement uniquement matériel, lorsque la voie correspondante est admise | Ne pas supprimer le contrôle de l'identité, de l'intégrité, de l'égalité d'accès ou du consentement |
+| Bifurquer | Basculer vers une voie alternative reconnue si le canal initial échoue | Une voie de secours découverte après le délai ne restaure pas nécessairement le droit perdu |
+
+Le transfert fait émerger des opérateurs candidats supplémentaires : anticiper, rendre une chaîne observable, réserver une marge temporelle, vérifier les préconditions, choisir une voie de secours admissible, préserver l'acte personnel, distinguer la reprise individuelle de la réparation systémique. Plusieurs sont déjà des mécanismes du Corpus (COP, FractaLog, Stabilisateur, Capable Test) ; leur réemploi est préférable à une nouvelle nomenclature souveraine.
+
+### 7.3 Épreuve de table : effets de seuil et secours
+
+Expérience synthétique et reproductible, non une mesure de délais administratifs réels. Trois architectures hypothétiques pour un même dépôt, toutes supposées juridiquement admissibles dans ce scénario :
+
+- A : chaîne matérielle, 50 minutes ; correction d'une anomalie ordinaire, 15 minutes supplémentaires.
+- B : chaîne assistée numérique, 25 minutes ; correction, 10 minutes supplémentaires. Une panne du canal rend le dépôt impossible.
+- C : même chaîne assistée, avec secours indépendant admis et disponible lorsqu'il est annoncé. Une panne ajoute 20 minutes, représentant détection et bascule.
+
+Le délai disponible D est mesuré depuis le début de la chaîne. Le modèle exige une réception confirmée strictement avant l'échéance (t < D). Le consentement personnel et les autres conditions de fond sont supposés nécessaires. S'ils manquent, aucun gain de temps ne permet un succès. Le modèle ne juge ni la recevabilité juridique réelle ni l'issue au fond. Les durées et conditions sont des paramètres inventés pour tester la structure causale.
+
+| Cas | D (min) | Correction | Panne numérique | Secours disponible | Consentement | A | B | C |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| 1 — marge normale | 60 | non | non | oui | oui | PASS | PASS | PASS |
+| 2 — temps contraint | 35 | non | non | oui | oui | FAIL | PASS | PASS |
+| 3 — correction et seuil | 35 | oui | non | oui | oui | FAIL | FAIL | FAIL |
+| 4 — panne, marge normale | 60 | non | oui | oui | oui | PASS | FAIL | PASS |
+| 5 — panne, secours trop lent | 40 | non | oui | oui | oui | FAIL | FAIL | FAIL |
+| 6 — panne, aucun secours admis | 60 | non | oui | non | oui | PASS | FAIL | FAIL |
+| 7 — acte personnel absent | 60 | non | non | oui | non | FAIL | FAIL | FAIL |
+
+Vérification arithmétique reproductible :
+
+```python
+cases = [
+    (60, False, False, True, True, "PPP"),
+    (35, False, False, True, True, "FPP"),
+    (35, True,  False, True, True, "FFF"),
+    (60, False, True,  True, True, "PFP"),
+    (40, False, True,  True, True, "FFF"),
+    (60, False, True, False, True, "PFF"),
+    (60, False, False, True, False,"FFF"),
+]
+for D, correction, panne, secours, consentement, attendu in cases:
+    a = 50 + 15 * correction
+    b = 25 + 10 * correction
+    temps = (a, float("inf") if panne else b,
+             b + 20 if panne and secours else
+             float("inf") if panne else b)
+    obtenu = "".join("P" if consentement and t < D else "F"
+                     for t in temps)
+    assert obtenu == attendu
+```
+
+**Résultat du modèle.** Les sept cas distinguent gain de rapidité, fragilité numérique, valeur conditionnelle du secours, seuil strict et veto substantiel. A réussit 3/7, B 2/7, C 3/7 sur ces cas choisis ; ces totaux ne sont ni taux de succès réels ni classement généralisable. Les cas 2 et 6 montrent que A et C ne se dominent pas sur toutes les situations. Il faut donc conserver des alternatives, plutôt que substituer mécaniquement la voie numérique à la voie matérielle. L'architecture C n'améliore pas le cas 3 ; raccourcir encore une étape, anticiper la préparation ou clarifier le mécanisme de correction constituent des hypothèses distinctes. Les effets des pannes ne sont pas spécifiques au numérique ; des pannes matérielles pourraient aussi être modélisées.
+
+### 7.4 Capable Test et épreuve du Réel suivante
+
+Mesurer, sur des scénarios fictifs dépourvus de données personnelles, la capacité de personnes volontaires à préparer un dossier complet à partir d'une même consigne, avec ou sans assistance. Comparer les erreurs, le temps, la capacité à vérifier la provenance et à reconnaître les inconnues, la maîtrise du consentement, la récupération après une panne et l'effort humain total. Simuler les accusés de réception en les étiquetant comme tels ; ne jamais contacter une administration pendant ce test.
+
+Faire évaluer les erreurs de droit et de procédure par une personne qualifiée sur des instructions de référence identiques et datées. Comparer également à une checklist papier et à une assistance humaine ; ne pas attribuer automatiquement un bénéfice à l'IA. Prévoir des cas contradictoires, des sources manquantes et un canal indisponible. Un test en table ne démontre ni l'acceptation d'un canal par une juridiction ni l'effectivité d'un recours réel.
+
+### 7.5 Retour transversal : la grammaire doit connaître ses limites
+
+L'habitat, l'énergie et le recours possèdent tous des ressources, des flux, des contraintes et des dépendances temporelles. Mais des effets de seuil existent aussi dans l'énergie (service interrompu) et dans l'habitat (logement indisponible). Ils ne sont pas une exclusivité du droit. Le recours révèle surtout que la norme, la compétence, l'identité et l'acte personnel sont des conditions de validité non réductibles à une quantité de ressources.
+
+La grammaire candidate doit donc distinguer : (a) opérateurs de génération de variantes ; (b) contraintes et préconditions du domaine ; (c) jugement d'admissibilité et autorité ; (d) effet mesuré ; (e) retour d'expérience. La grammaire n'est pas un optimiseur scalaire universel. Elle doit savoir engendrer des alternatives non dominées, conserver un contre-exemple et refuser une composition invalide.
+
+**Résidu et suite.** Le troisième transfert est réalisé conceptuellement, avec sept tests de table. Il ne valide pas encore la capacité de la grammaire à améliorer le raisonnement d'un autre agent ou d'un humain. Le prochain incrément discriminant serait de soumettre les trois dossiers à des interprètes indépendants, avec et sans la grammaire, puis comparer les alternatives utiles, les contraintes oubliées et les erreurs introduites. Avant de coder une grammaire générale, éprouver sa transmissibilité en langage naturel. Garder la filiation avec le métaprogramme, Potentics, FractaXXXX et le Capable Test ; ne pas créer un service concurrent.
