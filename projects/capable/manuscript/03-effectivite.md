@@ -3,7 +3,7 @@ title: "Une loi ne vaut que par ses effets"
 author: "Jean Hugues Noël Robert"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-10-03"
-last_modified_at: "2026-11-17"
+last_modified_at: '2026-12-12'
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/manuscript/03-effectivite.md
 status: draft
 language: "fr"
@@ -21,6 +21,7 @@ provenance:
   origin_branch: main
   origin_date: "2026-10-03"
   derived_from:
+    - "../doctrine/pacte-republicain-effectivite.md"
     - "../doctrine/revision_constitutionnelle_article_72.md"
     - "../../../research/principe_effectivite.md"
     - "../../../research/responsabilite_effectivite.md"
@@ -50,6 +51,16 @@ Lorsque des effets significatifs deviennent connus, la question devient : **qui 
 Le Corpus suit alors le chemin : écart → signal → connaissance → autorité capable → délai raisonnable → réexamen → décision traçable → nouveau Reality Test.
 
 > **L’effectivité n’interdit pas l’erreur ; elle exige que l’erreur observable puisse devenir matière à correction.**
+
+## Deux cas d'étude : logement et accessibilité
+
+En 2007, la France a institué le droit au logement opposable. Dans son bilan publié en 2022, la [Cour des comptes](https://www.ccomptes.fr/fr/publications/le-droit-au-logement-opposable-dalo) indique que 209 500 ménages reconnus prioritaires ont été relogés entre 2008 et 2020, soit 62,8 % de l'ensemble des ménages concernés. Ce bilan rend visibles à la fois les résultats obtenus et les difficultés persistantes.
+
+Vingt ans après la loi du 11 février 2005 relative au handicap, le [Défenseur des droits](https://www.defenseurdesdroits.fr/handicap-20-ans-apres-la-loi-de-2005-et-maintenant-811) recommande notamment, en 2025, que les contrôles et les sanctions en matière d'accessibilité soient effectivement appliqués.
+
+Ces exemples distinguent l'existence du droit, l'accès à son exercice, les actions entreprises et le résultat matériel. Ils montrent aussi l'intérêt d'une évaluation qui conserve les engagements et les observations d'un mandat à l'autre.
+
+Le [Pacte Républicain d'Effectivité](../doctrine/pacte-republicain-effectivite.md#effectivité-confiance-et-représentation--clarification-du-12-décembre-2026) examine une hypothèse distincte : l'expérience répétée de ces écarts peut-elle contribuer à la désillusion et à la défiance politiques ? La sanction électorale, la participation à la décision et la correction des mécanismes constituent trois capacités différentes. Le remplacement des responsables ne prouve pas, à lui seul, que les causes d'un problème ont été corrigées.
 
 ## En démocratie aussi, c'est en forgeant qu'on devient forgeron
 
