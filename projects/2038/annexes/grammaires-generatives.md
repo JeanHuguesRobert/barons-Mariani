@@ -6,7 +6,7 @@ affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-11"
 last_modified_at: "2026-12-12"
 status: working-paper
-version: "0.2"
+version: "0.3"
 document_role: source
 document_kind: research-note
 visibility: public
@@ -217,3 +217,9 @@ L'habitat, l'énergie et le recours possèdent tous des ressources, des flux, de
 La grammaire candidate doit donc distinguer : (a) opérateurs de génération de variantes ; (b) contraintes et préconditions du domaine ; (c) jugement d'admissibilité et autorité ; (d) effet mesuré ; (e) retour d'expérience. La grammaire n'est pas un optimiseur scalaire universel. Elle doit savoir engendrer des alternatives non dominées, conserver un contre-exemple et refuser une composition invalide.
 
 **Résidu et suite.** Le troisième transfert est réalisé conceptuellement, avec sept tests de table. Il ne valide pas encore la capacité de la grammaire à améliorer le raisonnement d'un autre agent ou d'un humain. Le prochain incrément discriminant serait de soumettre les trois dossiers à des interprètes indépendants, avec et sans la grammaire, puis comparer les alternatives utiles, les contraintes oubliées et les erreurs introduites. Avant de coder une grammaire générale, éprouver sa transmissibilité en langage naturel. Garder la filiation avec le métaprogramme, Potentics, FractaXXXX et le Capable Test ; ne pas créer un service concurrent.
+
+## 8. Kudocracy et épreuve inter-agents (12 décembre 2026)
+
+Le [banc d'essai comparatif](banc-essai-grammaires.md) prolonge les trois dossiers par un quatrième KUD-D : le refus du cadrage et la génération de variantes dans une délibération versionnée. Il confronte le prototype historique (virteal/kudocracy) à Inseme et au profil COP/Kudocracy. Les opérations de génération, suggestion, délégation et décision doivent rester distinctes. Le code historique et l'intégration récente fournissent des mécanismes à réutiliser ; le vote false_choice constitue un signal candidat de réouverture de la grammaire.
+
+Le protocole de six sessions indépendantes (trois fournisseurs, deux conditions) est prêt, non exécuté. Les trois stubs edge Inseme ont été exécutés localement sans base de données ni acte civique. La note associée consigne les résultats et le défaut de reçu effectif, ainsi que les limites de la disponibilité des routes d'inférence. Rattachement à #28 et aux chantiers d'inférence existants ; aucune nouvelle autorité, édition ou publication de site.
