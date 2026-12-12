@@ -55,6 +55,8 @@ Elle a mobilisé des chronologies, des pièces sources, des demandes numérotée
 
 Cette instrumentation n’est pas le résultat de la campagne. Elle permet de préserver ce qui peut être vérifié. Le chapitre décrit cette méthode ; il ne déduit pas de son emploi un verdict sur l’issue du scrutin. Les faits et l’état procédural restent à lire dans le dossier canonique et ses pièces.
 
+Le Magazine en propose une [lecture ouverte aux citoyens](../magazine/2026-12-12-candidature-et-democratie-assistee.md), avec un test reproductible et les pièces de référence.
+
 ## Une campagne n’est pas Capable tout entier
 
 Le Livre est plus large que chacune de ses campagnes. La Campagne du Réel appartient à l’histoire de *Capable*, mais elle ne doit pas devenir le moule obligatoire des campagnes suivantes.

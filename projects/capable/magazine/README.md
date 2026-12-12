@@ -17,6 +17,8 @@ update_policy: UP-DEFAULT-REVIEWED
 
 ## Chroniques et entrées documentaires
 
+- **12 décembre 2026 — Sénatoriales et démocratie assistée par ordinateur.** [On ne protège pas la démocratie en écartant une candidature faute de papier](2026-12-12-candidature-et-democratie-assistee.md) : le récit, le test à refaire avec ou sans IA et un moyen d’agir.
+
 ## Chroniques historiques retrouvées — octobre 2026
 
 - [Projet de lancement présidentiel du 2 octobre](historique/2026-10-02-n1-lancement-campagne-presidentielle.md).

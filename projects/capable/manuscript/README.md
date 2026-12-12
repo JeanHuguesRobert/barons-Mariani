@@ -34,7 +34,7 @@ Ce répertoire contient la face **Livre** de *Capable*. Le manuscrit est un prod
 
 ## Chapitres
 
-1. [Ouverture — De quoi voulons-nous être capables ?](00-ouverture.md)
+1. [Ouverture — Prenons la République au mot](00-ouverture.md)
 2. [Capable est un adjectif](01-capable-est-un-adjectif.md)
 3. [Subsidiarité rendue effective](02-subsidiarite-rendue-effective.md)
 4. [Une loi ne vaut que par ses effets](03-effectivite.md)
@@ -42,7 +42,7 @@ Ce répertoire contient la face **Livre** de *Capable*. Le manuscrit est un prod
 6. [Trois Machines, une boucle de correction](05-machines-et-correction.md)
 7. [Changer d’échelle sans changer de grammaire](06-fractalite-et-echelles.md)
 8. [Des campagnes comme Reality Tests](07-campagnes-comme-reality-tests.md)
-9. [Présidentielle 2027 — seconde campagne](08-presidentielle-2027.md)
+9. [Présidentielle 2027 : faisons aussi campagne pour le droit de faire campagne](08-presidentielle-2027.md)
 10. [Communs ouverts, moyens partagés et coût marginal](09-communs-et-moyens.md)
 11. [Le Capable Test — Évaluer une règle par ses effets](10-capable-test.md)
 12. [Le Nouveau Contrat Social — rendre capable à l'heure de l'IA](11-nouveau-contrat-social.md) — chapitre candidat, en revue, sélectionné pour la composition en préparation ; voir le manifeste généré pour l’état rendu.

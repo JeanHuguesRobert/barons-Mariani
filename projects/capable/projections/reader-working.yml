@@ -2,7 +2,7 @@
   "schema": "living-book.selection/v0",
   "status": "working",
   "frozen": false,
-  "updated": "2026-11-27",
+  "updated": "2026-12-12",
   "source_scope": "corpus-public",
   "edition_identity": "projections/edition-identity.json",
   "chapters": [
@@ -20,6 +20,7 @@
     "projects/capable/manuscript/11-nouveau-contrat-social.md"
   ],
   "magazine": [
+    "projects/capable/magazine/2026-12-12-candidature-et-democratie-assistee.md",
     "projects/capable/magazine/2026-10-28-autonomie-corse.md",
     "projects/capable/magazine/2026-10-28-campagne-du-reel-et-presentations.md",
     "projects/capable/magazine/2026-10-28-energie-et-capacites-territoriales.md",
@@ -56,7 +57,8 @@
     "projects/capable/annexes/2026-11-13-recherches-decisions-et-objections.md",
     "projects/capable/doctrine/nouveau-contrat-social.md",
     "projects/capable/annexes/2026-11-27-college-interlocuteurs-nouveau-contrat-social.md",
-    "projects/capable/annexes/2026-11-27-minitelia-hypotheses-et-epreuves.md"
+    "projects/capable/annexes/2026-11-27-minitelia-hypotheses-et-epreuves.md",
+    "projects/capable/annexes/2026-12-12-senatoriales-qpc-sources.md"
   ],
   "editorial_notes": [
     "projects/capable/editions/2026-10-28-projection-candidate-n1.md"

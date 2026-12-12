@@ -41,3 +41,7 @@ Les annexes conservent les preuves, objections et textes de référence. Elles n
 - [Minitelia — hypothèses et épreuves](2026-11-27-minitelia-hypotheses-et-epreuves.md) : chiffrage, sûreté, pluralisme et coût d'exil.
 
 La [projection publique en préparation](https://jeanhuguesrobert.github.io/barons-Mariani/previews/en-preparation/capable.html) rassemble les textes sélectionnés. Les archives restent corrigibles jusqu'au gel d'une édition, qui doit être conservée et identifiée.
+
+## Sénatoriales 2026 : recours et effectivité
+
+- [Pièces et questions de droit](2026-12-12-senatoriales-qpc-sources.md) : chronologie, textes applicables, deux mémoires et corrigé.

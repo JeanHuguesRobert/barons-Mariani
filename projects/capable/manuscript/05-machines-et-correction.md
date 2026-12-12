@@ -46,6 +46,8 @@ Ce cas relève d'une **proposition à éprouver**, non de la preuve que les alte
 
 ## Révélateur et Stabilisateur
 
+Le Magazine met cette méthode à l’épreuve dans [le dossier sénatorial](../magazine/2026-12-12-candidature-et-democratie-assistee.md) : le cas révèle un obstacle, et le lecteur peut tester par lui-même une manière de le documenter, avec ou sans assistant.
+
 Le Livre Vivant ajoute une méta-boucle. Le **Révélateur** rend visibles écarts, inconnues et erreurs de carte. Le **Stabilisateur** conserve les capacités qui fonctionnent : provenance, procédures, pluralité de routes et possibilités de reprise.
 
 La boucle est : empêchement → révélation → exploration → capacité ouverte → stabilisation → mesure d’effectivité → nouvel écart éventuel → correction.

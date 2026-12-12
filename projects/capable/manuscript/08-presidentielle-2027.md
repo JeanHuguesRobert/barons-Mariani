@@ -1,9 +1,9 @@
 ---
-title: "Présidentielle 2027 — seconde campagne"
+title: "Présidentielle 2027 : faisons aussi campagne pour le droit de faire campagne"
 author: "Jean Hugues Noël Robert"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-10-03"
-last_modified_at: "2026-11-20"
+last_modified_at: "2026-12-12"
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/manuscript/08-presidentielle-2027.md
 status: draft
 language: "fr"
@@ -33,11 +33,13 @@ review:
   reviewed_by: []
 ---
 
-# Présidentielle 2027 — seconde campagne
+# Présidentielle 2027 : faisons aussi campagne pour le droit de faire campagne
 
-Le projet de campagne présidentielle 2027 constitue la **seconde grande campagne envisagée** dans *Capable*, après la Campagne du Réel liée aux Sénatoriales 2026.
+La présidentielle commence bien avant le premier bulletin. Une candidature doit pouvoir se faire entendre, aller à la rencontre des habitants et solliciter les élus habilités à la présenter. **Nous voulons ouvrir ce travail à tous, sans demander à personne de soutenir Capable.**
 
-Ce chapitre examine la portée méthodologique durable de ce changement d'échelle. Les déclarations de lancement, actes accomplis, calendriers et résultats éventuels relèvent du [numéro en préparation](../editions/2026-10-09-en-preparation.md) et doivent être distingués de l'intention initiale.
+Avec la [Marche du Soleil](https://capable.acorsica.org/marche/), chacun peut aider la candidature de son choix. Le **Tract vivant** donne au lecteur une mission : par exemple, aller voir un maire et lui demander s’il envisage de présenter cette candidature. Le même outil est proposé aux autres candidats. Un contact n’est pas une promesse, et une promesse n’est pas une présentation officielle. C’est parce que l’élu décide librement que la distinction compte.
+
+Cette campagne prend la suite de l’expérience des sénatoriales de 2026. La méthode reste la même : rendre les obstacles visibles, proposer des solutions, publier les faits et laisser le Réel répondre. Le [numéro en préparation](../editions/2026-10-09-en-preparation.md) distingue les intentions, les actes accomplis et leurs résultats.
 
 ## Changement d’échelle
 

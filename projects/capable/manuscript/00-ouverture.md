@@ -1,9 +1,9 @@
 ---
-title: "Ouverture — De quoi voulons-nous être capables ?"
+title: "Ouverture — Prenons la République au mot"
 author: "Jean Hugues Noël Robert"
 affiliation: "Mouvement Capable"
 date: "2026-10-03"
-last_modified_at: "2026-11-20"
+last_modified_at: "2026-12-12"
 status: "draft"
 language: "fr"
 license: "CC BY-SA 4.0"
@@ -27,19 +27,17 @@ review:
   reviewed_by: []
 ---
 
-# De quoi voulons-nous être capables ?
+# Prenons la République au mot
 
-Un droit peut exister sans pouvoir être exercé. Une compétence peut être attribuée sans que les moyens de l’utiliser existent. Une institution peut recevoir davantage de pouvoir sans que les personnes concernées disposent elles-mêmes d’une capacité supplémentaire.
+En 1789, on a proclamé deux droits qui engagent encore la République : les citoyens peuvent concourir à la formation de la loi, et la société peut demander des comptes à ceux qui exercent une charge publique. Deux siècles plus tard, l’exercice de ces droits ne devrait pas dépendre de notre aptitude à franchir un guichet.
 
-*Capable* part de cet écart. Ce Livre commence par nommer la capacité, puis examine comment la rendre effective, à différentes échelles, avant de confronter la méthode à des cas et à des campagnes documentées.
+**Nous ne sommes pas là pour réciter la devise de la République. Nous sommes là pour l’exercer. Liberté, Égalité, Fraternité. Pour de vrai.**
 
-> **Qu’est-ce qui est réellement possible, pour qui, dans quelles conditions, avec quels effets et avec quelle possibilité de correction ?**
+« De l’audace, encore de l’audace, toujours de l’audace », disait [Danton en 1792](https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/danton-2-septembre-1792). L’audace que nous revendiquons aujourd’hui est civique : prendre les institutions au mot, contester les règles qui empêchent d’agir et mettre nos propres propositions à l’épreuve. Nous nous inscrivons dans la suite des [articles 6 et 15 de la Déclaration de 1789](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000697056/1789-08-26).
 
-Dans ce Livre, le mot **effectivité** désigne la différence entre un droit annoncé et sa possibilité réelle d'exercice. L’ensemble public de documents et de sources de Capable, conservé sur GitHub, est appelé **le Corpus**. Il décrit l’**écart d’effectivité** comme la distance entre ce qui est formellement ouvert et ce qui devient effectivement praticable.
+Partons d’un cas : aux sénatoriales de Haute-Corse en 2026, une candidature a été écartée faute d’originaux papier. Si la formalité sert à établir un consentement, pourquoi ne pas examiner les éléments qui permettent de le vérifier ? [Le récit et ses pièces](../magazine/2026-12-12-candidature-et-democratie-assistee.md) permettent à chacun de se faire une idée.
 
-Cette question vaut à plusieurs échelles : personne, collectif, commune, territoire, institution, État ou réseau. Le sujet change ; la structure de la question demeure.
-
-Le Livre ne promet pas un résultat. Il propose une méthode : rendre les capacités observables, leurs conditions explicites, leurs obstacles contestables et leurs effets corrigibles.
+C’est cela, l’**effectivité** : pouvoir exercer un droit qui nous est reconnu. Le Livre part d’obstacles concrets, ouvre ses sources à la contradiction et propose des moyens d’agir. **Vérifiez un fait, signalez un obstacle ou essayez une solution.** C’est ainsi que le Livre reste vivant.
 
 ## Le Pacte Républicain d'Effectivité
 

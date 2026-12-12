@@ -3,7 +3,7 @@ title: "Liberté, Égalité, Fraternité effectives"
 author: "Jean Hugues Noël Robert"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-10-03"
-last_modified_at: "2026-11-20"
+last_modified_at: "2026-12-12"
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/manuscript/04-liberte-egalite-fraternite-effectives.md
 status: draft
 language: "fr"
@@ -33,9 +33,13 @@ review:
 
 # Liberté, Égalité, Fraternité effectives
 
-Ce chapitre propose de lire la devise de la République **à partir de ce que les personnes peuvent réellement faire**. Une liberté ne devient pas effective simplement parce qu'un texte la proclame ; l'égalité et la fraternité demandent elles aussi des possibilités concrètes d'agir. Il s'agit d'une proposition politique à discuter, non d'une nouvelle définition juridique déjà adoptée.
+**Liberté, Égalité, Fraternité. Pour de vrai.** Trois mots sur nos mairies. Trois exigences pour juger ce que chacun peut faire.
 
-*Capable* lit la devise républicaine comme trois axes d’effectivité, sans les réduire à un score unique.
+- **Liberté :** pouvoir choisir, refuser et changer d’avis. Une consultation ne vaut guère si la décision est déjà prise.
+- **Égalité :** pouvoir exercer le même droit, y compris quand une formalité est plus difficile à accomplir pour vous que pour d’autres.
+- **Fraternité :** pouvoir trouver à temps une aide qui vous laisse décider. Une personne renvoyée de guichet en guichet n’a pas été aidée.
+
+C’est l’exigence politique de Capable. Elle a trois dimensions : un progrès dans l’une ne justifie pas qu’on efface un recul dans une autre.
 
 ## Liberté effective
 
