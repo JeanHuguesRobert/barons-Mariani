@@ -3,7 +3,7 @@ title: "Capable — Carte doctrinale"
 author: "Jean Hugues Noël Robert"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-09-26"
-last_modified_at: "2026-12-12"
+last_modified_at: '2026-12-12'
 status: "working-paper"
 language: "fr"
 license: "CC BY-SA 4.0"
@@ -58,6 +58,10 @@ Il s'agit d'une **proposition doctrinale contemporaine et d'une hypothèse insti
 **Préserver les solidarités, neutraliser la dépendance captive.** L'entraide entre proches, la confiance et la coopération au sein de réseaux d'appartenance peuvent être précieuses. Le risque apparaît lorsqu'elles déterminent l'accès aux droits, aux ressources communes ou aux décisions publiques, au détriment de ceux qui restent hors de ces réseaux. Cette distinction ouvre une recherche sur la coopération empêchée et le clientélisme ; elle ne constitue ni une caractérisation générale de la société corse, ni un diagnostic empirique déjà établi.
 
 **Portée documentaire.** Cette clarification explicite les liens entre [la théorie de sécurité de la représentation](../../research/security_model_representative_democracy.md), [l'étude sur l'Invidia](../../research/invidia.md), [l'économie morale de la dépense visible](../../research/economie_morale_depense_visible.md) et le [métaprogramme de Capable](doctrine/metaprogramme-politique-generatif.md). Elle ne modifie ni la [proposition de révision de l'article 72](doctrine/revision_constitutionnelle_article_72.md), dont la portée demeure territoriale, ni les proclamations historiques du mouvement.
+
+## Effectivité et crise de représentation — articulation du 12 décembre 2026
+
+La clarification du 16 novembre sur le changement des règles trouve un prolongement dans l'étude des écarts entre engagements publics et résultats. Le [Pacte Républicain d'Effectivité](doctrine/pacte-republicain-effectivite.md#effectivité-confiance-et-représentation--clarification-du-12-décembre-2026) documente l'hypothèse reliant ces écarts à la désillusion, à la défiance et au dégagisme, sans présumer une causalité unique. La [Démocratie capable](../../research/democratie_capable.md) distingue sanction, décision et correction ; la [Responsabilité d'effectivité](../../research/responsabilite_effectivite.md) examine la continuité du réexamen malgré les alternances. Le DALO et l'accessibilité fournissent des cas d'étude ; la confiance demeure une variable empirique distincte. L'article unique proposé le 12 novembre est inchangé.
 
 ## Fonction
 
