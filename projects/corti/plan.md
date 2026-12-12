@@ -28,7 +28,7 @@ review:
 
 # Plan provisoire
 
-Le plan ci-dessous est une proposition originale inspirée des périodes et thèmes des notices M3C de Jean Suberbielle, **pas** la table des matières transcrite de ses ouvrages. Les sommaires détaillés n'ont pas encore été consultés. L'extrait du tome I (voir [sources](sources.md)) confirme une introduction géographique, toponymique et héraldique ; le plan en tient désormais compte. Réviser après consultation du sommaire intégral.
+Le plan ci-dessous est une proposition originale inspirée des périodes et thèmes des notices M3C de Jean Suberbielle, **pas** la table des matières transcrite de ses ouvrages. Les sommaires détaillés n'ont pas encore été consultés. L'extrait du tome I (voir [sources](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/sources.md)) confirme une introduction géographique, toponymique et héraldique ; le plan en tient désormais compte. Réviser après consultation du sommaire intégral.
 
 ## I. La terre et les premières traces (avant le Moyen Âge)
 1. Le site : relief, Tavignanu, Restonica, voies de passage et ressources.

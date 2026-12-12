@@ -4,11 +4,11 @@ slug: corti
 status: working
 language: fr
 visibility: public
-updated: "2026-12-09"
+updated: "2026-12-12"
 source_of_truth: "projects/corti and GitHub issue 165; external references retain their own authority"
 issue: "https://github.com/JeanHuguesRobert/barons-Mariani/issues/165"
 target_identity: "https://corti.acorsica.org"
-target_identity_status: "name adopted; deployment and DNS not verified"
+target_identity_status: "public HTTPS verified 2026-12-10; working projection, not frozen"
 canonical_question: "Comment transmettre une histoire documentée de Corte et de ses habitants, enrichie par leurs contributions ?"
 architecture:
   editorial: projects/corti/README.md

@@ -3,16 +3,16 @@
   "name": "Corti",
   "canonical_base": "https://corti.acorsica.org",
   "kicker": "LIVRE VIVANT · CORTE",
-  "headline": "Histoire et mémoire d'une ville",
-  "lead": "De ses premières traces à nos jours, redécouvrir Corte à travers ses habitants, ses lieux et ses archives.",
-  "introduction": "Corti rassemble l'histoire documentée et les mémoires des habitants. Lisez librement, explorez les lieux et les dates, ou apportez une photographie, une source, un souvenir ou une correction. Le travail de Jean Suberbielle et celui de Corti d’Eri sont des points de départ, non des fonds absorbés par ce projet.",
+  "headline": "Histoire de Corte et de ses habitants",
+  "lead": "Un livre sur Corte et les Cortenais, à lire, à conserver et à transmettre.",
+  "introduction": "Des origines de la ville à nos jours, Corti associe les recherches historiques et les mémoires des habitants. L’ouvrage est en préparation : découvrez les premiers chapitres, explorez les lieux et les dates, et aidez-nous à écrire la suite.",
   "primary_action": {
     "label": "Lire le livre en préparation",
     "href": "book.html"
   },
   "secondary_action": {
-    "label": "Contribuer à l'histoire de Corte",
-    "href": "contribuer.html"
+    "label": "Les éditions et le papier",
+    "href": "parution/index.html"
   },
   "navigation": [
     {
@@ -22,6 +22,10 @@
     {
       "label": "Livre",
       "href": "book.html"
+    },
+    {
+      "label": "Éditions",
+      "href": "parution/index.html"
     },
     {
       "label": "Chronologie",
@@ -68,7 +72,7 @@
   },
   "paths": [
     {
-      "title": "Lire",
+      "title": "Découvrir l’histoire de Corte",
       "description": "Le manuscrit actuel, à télécharger également en PDF ou EPUB.",
       "label": "Ouvrir le livre",
       "href": "book.html"
@@ -77,7 +81,7 @@
       "title": "Explorer les lieux et les dates",
       "description": "Chronologie, atlas historique et inventaire des références de Corti d’Eri.",
       "label": "Explorer les ressources",
-      "href": "ressources/chronologie.html"
+      "href": "ressources/index.html"
     },
     {
       "title": "Avec mon assistant IA",
@@ -99,7 +103,7 @@
     "links": [
       {
         "label": "Plan du livre",
-        "href": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/plan.md"
+        "href": "ressources/plan.html"
       }
     ]
   },
@@ -140,17 +144,21 @@
     {
       "path": "magazine/index.html",
       "eyebrow": "LES NOUVELLES DU LIVRE",
-      "title": "Magazine de Corti",
+      "title": "Magazine de Corti — N°1 en préparation",
       "lead": "Les découvertes, corrections et contributions font évoluer le livre.",
       "sections": [
         {
-          "title": "Premier numéro en préparation",
+          "title": "Écrivons ensemble l’histoire de Corte",
           "paragraphs": [
-            "Le magazine publiera les nouveaux résultats documentés et les appels à contribution. Le manuscrit et les ressources documentaires restent consultables pendant cette préparation."
+            "Le premier numéro présente notre démarche, les travaux de Jean Suberbielle et de Corti d’Eri, les premières recherches et l’appel à la mémoire des habitants."
           ]
         }
       ],
       "reading_links": [
+        {
+          "label": "Lire le premier article",
+          "href": "ressources/magazine-n1.html"
+        },
         {
           "label": "Lire le livre",
           "href": "book.html"
@@ -164,6 +172,78 @@
           "href": "contribuer.html"
         }
       ]
+    },
+    {
+      "path": "parution/index.html",
+      "eyebrow": "LE LIVRE À LIRE ET À TRANSMETTRE",
+      "title": "Les éditions de Corti",
+      "lead": "Première édition en préparation. Le texte est consultable librement ; aucune édition gelée ou offre imprimée n’est encore disponible.",
+      "sections": [
+        {
+          "title": "Le livre et le magazine",
+          "paragraphs": [
+            "Le livre rassemble les connaissances durables. Le magazine présente les nouvelles découvertes et les contributions ; il pourra être imprimé séparément si sa périodicité le justifie."
+          ]
+        },
+        {
+          "title": "Des exemplaires personnalisés",
+          "paragraphs": [
+            "Des formats accessibles et patrimoniaux, avec dédicace, finition ou identité singulière, sont à l’étude avec La Boutique du Musée. Aucun prix, stock ou commande n’est annoncé. Vous pouvez nous faire part de votre intérêt ou proposer une coopération."
+          ]
+        }
+      ],
+      "reading_links": [
+        {
+          "label": "Lire le livre",
+          "href": "book.html"
+        },
+        {
+          "label": "PDF",
+          "href": "book.pdf"
+        },
+        {
+          "label": "EPUB",
+          "href": "book.epub"
+        },
+        {
+          "label": "Plan prévisionnel",
+          "href": "ressources/plan.html"
+        },
+        {
+          "label": "La Boutique du Musée",
+          "href": "https://museum.baronsmariani.org/boutique.html"
+        },
+        {
+          "label": "Nous écrire",
+          "href": "contribuer.html"
+        }
+      ]
+    }
+  ],
+  "focus_panels": [
+    {
+      "id": "edition",
+      "eyebrow": "LE LIVRE IMPRIMÉ",
+      "title": "Une première édition en préparation",
+      "text": "Le manuscrit évolue avant son premier gel. Nous étudions des exemplaires imprimés personnalisables avec La Boutique du Musée Mariani des Possibles. Aucun exemplaire n’est encore proposé à la vente.",
+      "action": {
+        "label": "Découvrir les éditions",
+        "href": "parution/index.html"
+      },
+      "source": {
+        "label": "La Boutique du Musée",
+        "href": "https://museum.baronsmariani.org/boutique.html"
+      }
+    },
+    {
+      "id": "magazine",
+      "eyebrow": "MAGAZINE · N°1 EN PRÉPARATION",
+      "title": "Écrivons ensemble l’histoire de Corte",
+      "text": "Photographies, souvenirs et nouvelles recherches : découvrez notre premier appel à coopération.",
+      "action": {
+        "label": "Lire le Magazine",
+        "href": "magazine/index.html"
+      }
     }
   ]
 }
