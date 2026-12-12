@@ -4,7 +4,7 @@ subtitle: "Reddition de comptes, persistance informée, niveau capable et temps 
 author: "Jean Hugues Noël Robert"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-09-27"
-last_modified_at: '2026-11-12'
+last_modified_at: '2026-12-12'
 version: "0.1-draft"
 status: "working-paper"
 language: "fr"
@@ -428,6 +428,14 @@ Pour un dispositif `P` :
 13. Les effets Liberté–Égalité–Fraternité sont-ils examinés ?
 14. Existe-t-il une alternative moins dommageable ?
 15. Quel nouveau Reality Test suivra la décision ?
+
+## 18 bis. Continuité du réexamen malgré l'alternance — 12 décembre 2026
+
+Un changement de responsable ne fait pas disparaître l'écart connu, ni la question de sa correction. Dans la logique de la persistance informée, l'historique du signal, les réponses, les compétences, les délais et les effets observés doivent rester distinguables à travers les changements de mandat. Il faut réexaminer l'attribution de la capacité de correction lorsque celle-ci change de titulaire.
+
+Distinguer sanction des responsables et correction du mécanisme : l'alternance ou la révocation peut jouer un rôle de contrôle, mais son occurrence ne démontre pas que l'écart a été réduit. L'obligation de réexamen, dans cette proposition doctrinale, ne signifie pas une obligation générale de résultat ni une responsabilité rétroactive du nouveau titulaire pour les actes de son prédécesseur.
+
+Le [Pacte Républicain d'Effectivité](../projects/capable/doctrine/pacte-republicain-effectivite.md#effectivité-confiance-et-représentation--clarification-du-12-décembre-2026) étudie les liens possibles entre ces écarts, la confiance et la représentation. Son protocole distingue l'engagement initial, les actions entreprises, les résultats et le déficit résiduel. Cette continuité documentaire permet d'étudier si la réaction institutionnelle a effectivement eu lieu.
 
 ## 19. Formules courtes
 
