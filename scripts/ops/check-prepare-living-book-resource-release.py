@@ -34,6 +34,11 @@ with tempfile.TemporaryDirectory(prefix="resource-release-test-") as tmp:
     selection.write_text("resources: test\n")
     source = repo / "source.md"
     source.write_text("public source\n")
+    source_site=repo/"projects/test/site"
+    source_site.mkdir()
+    (source_site/"index.html").write_text('<nav><a href="/">Accueil</a></nav><h1>New source home</h1>')
+    (source_site/"new.html").write_text('<h1>New source page</h1>')
+    (source_site/"sitemap.xml").write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n<url><loc>https://test.example/</loc></url>\n<url><loc>https://test.example/new.html</loc></url>\n</urlset>\n')
     git("add", ".")
     git("-c", "user.name=Test", "-c", "user.email=test@example.invalid",
         "commit", "-qm", "Test")
@@ -89,6 +94,21 @@ with tempfile.TemporaryDirectory(prefix="resource-release-test-") as tmp:
     assert unchanged["tree_sha256"] == first["tree_sha256"]
     assert unchanged["outcome"] == "CURRENT_VERIFIED"
     assert len(list(out.iterdir())) == before_count
+    managed = ("index.html", "new.html", "sitemap.xml")
+    updated = release.prepare(repo, rev, "test", "test.example", new/"site", build, out,
+                              new/"receipt.json", managed_site_files=managed)
+    updated_dir = out/updated["release"]
+    assert updated["files"]["book.pdf"] == first["files"]["book.pdf"]
+    assert updated["files"]["manifest.json"] == first["files"]["manifest.json"]
+    assert (updated_dir/"site/new.html").read_bytes() == (source_site/"new.html").read_bytes()
+    assert "New source home" in (updated_dir/"site/index.html").read_text()
+    assert (updated_dir/"site/index.html").read_text().count(release.NAV) == 1
+    assert (updated_dir/"site/sitemap.xml").read_text().count("https://test.example/ressources/a.html") == 1
+    assert "https://test.example/new.html" in (updated_dir/"site/sitemap.xml").read_text()
+    assert release.prepare(repo, rev, "test", "test.example", updated_dir/"site", build, out,
+        updated_dir/"receipt.json", managed_site_files=managed)["outcome"] == "CURRENT_VERIFIED"
+    must_fail(lambda: release.prepare(repo, rev, "test", "test.example", new/"site", build, out,
+        new/"receipt.json", managed_site_files=("book.html",)), "Unsafe managed site file")
     (base / "manifest.json").write_bytes(b'{"shared":false}')
     second = prepare()
     assert second["tree_sha256"] != first["tree_sha256"]

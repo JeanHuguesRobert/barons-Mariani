@@ -32,6 +32,7 @@ profiles_spec.loader.exec_module(profiles_module)
 PROFILES = profiles_module.load_profiles()
 SITES = profiles_module.sites(PROFILES)
 WORKING_LINK_PAGES = {book: tuple(p.get("working_link_pages", ())) for book, p in PROFILES.items()}
+MANAGED_SITE_FILES = {book: tuple(p.get("managed_site_files", ())) for book, p in PROFILES.items()}
 LAYOUTS = {book: {k: p[k] for k in ("home_page", "entry_route", "navigation_container") if k in p}
            for book, p in PROFILES.items()}
 BOOTSTRAP = {book: p["bootstrap_site"] for book, p in PROFILES.items() if "bootstrap_site" in p}
@@ -412,7 +413,7 @@ def consume(repo, revision, artifact, out, previous_dir, run, webroot=Path("/srv
                 r = adapter.prepare(repo, revision, base, build, out, previous)
             else:
                 r = release.prepare(repo, revision, book, host, base, build, out, previous,
-                                    WORKING_LINK_PAGES.get(book, ()), working_date=working_layer.selection_identity(repo, revision, book)[0] if book in WORKING_BOOKS else None, **LAYOUTS.get(book, {}))
+                                    WORKING_LINK_PAGES.get(book, ()), working_date=working_layer.selection_identity(repo, revision, book)[0] if book in WORKING_BOOKS else None, managed_site_files=MANAGED_SITE_FILES.get(book, ()), **LAYOUTS.get(book, {}))
             if current.resolve() != base:
                 raise ValueError("Current changed during assembly: " + book)
         request = activation_request(book, host, current, base, out, r, adapter)

@@ -13,7 +13,7 @@ SLUG = re.compile(r'[a-z0-9][a-z0-9-]*\Z')
 HOST = re.compile(r'(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,}\Z')
 HTML = re.compile(r'(?:[a-z0-9-]+/)*[a-z0-9-]+\.html\Z')
 FIELDS = {'origin_slug', 'canonical_host', 'working_link_pages', 'home_page',
-          'entry_route', 'navigation_container', 'bootstrap_site', 'composition_adapter', 'working_projection'}
+          'entry_route', 'navigation_container', 'bootstrap_site', 'composition_adapter', 'working_projection', 'managed_site_files'}
 ADAPTERS = {'prepare-capable-composed-release'}
 
 
@@ -48,6 +48,14 @@ def load_profiles(path=PROFILE):
         pages = p.get('working_link_pages', [])
         if not isinstance(pages, list) or not all(matches(HTML, x) for x in pages) or len(set(pages)) != len(pages):
             raise ValueError('Invalid managed working pages: ' + book)
+        managed = p.get('managed_site_files', [])
+        if (not isinstance(managed, list) or not all(isinstance(x, str) and
+                re.fullmatch(r'(?:[a-z0-9-]+/)*[a-z0-9-]+\.(?:html|css|json|xml|txt|svg)', x)
+                and x.split('/')[0] not in ('editions', 'ressources', 'tract')
+                and x not in ('book.html', 'book.pdf', 'book.epub', 'receipt.json')
+                for x in managed) or len(set(managed)) != len(managed)
+                or (managed and 'composition_adapter' in p)):
+            raise ValueError('Invalid managed site files: ' + book)
         home = p.get('home_page', 'index.html')
         if not matches(HTML, home) or p.get('entry_route', '/') not in ('/', '/' + home):
             raise ValueError('Invalid homepage layout: ' + book)

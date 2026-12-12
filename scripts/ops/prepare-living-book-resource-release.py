@@ -144,14 +144,14 @@ def tract_layer():
     return module
 
 
-def add_tract_layer(repo,revision,book,host,base,build,inherited,expected,changes,previous,home_page="index.html",navigation_container="nav"):
+def add_tract_layer(repo,revision,book,host,base,build,inherited,expected,changes,previous,home_page="index.html",navigation_container="nav",source_sitemap=False):
     old=json.loads(previous.read_bytes()) if previous else {}
     result=tract_layer().plan(repo,revision,book,host,base,build,inherited,expected,changes,old,home_page,navigation_container)
     if result.get("tract_files"):
         # Keep the new public page discoverable without duplicate ownership.
         data=changes["sitemap.xml"]
         route=tract_layer().ROUTE
-        prior=[route] if old.get("tract_files") else []
+        prior=[route] if old.get("tract_files") and not source_sitemap else []
         data=add_sitemap(data,host,[route],prior)
         changes["sitemap.xml"]=data
         expected["sitemap.xml"]={"sha256":digest(data),"size":len(data)}
@@ -203,9 +203,26 @@ def project_working_links(data, route_map, previous_map, source_page=None):
     return re.sub(r'(<a\b[^>]*?\bhref=")([^"]*)"', replace, data.decode(), flags=re.I).encode()
 
 
+def committed_site_changes(repo, revision, book, names):
+    """Read only explicitly managed, regular committed public site files."""
+    changes = {}
+    for name in names:
+        if (not isinstance(name, str) or not re.fullmatch(r"(?:[a-z0-9-]+/)*[a-z0-9-]+\.(?:html|css|json|xml|txt|svg)", name)
+                or name.split('/')[0] in ('editions', 'ressources', 'tract')
+                or name in ('book.html', 'book.pdf', 'book.epub', 'receipt.json')
+                or name in changes):
+            raise ValueError("Unsafe managed site file")
+        source = f"projects/{book}/site/{name}"
+        entry = git(repo, "ls-tree", revision, "--", source).decode().split()
+        if len(entry) != 4 or entry[0] not in ('100644', '100755') or entry[1] != 'blob' or entry[3] != source:
+            raise ValueError("Missing or nonregular managed site file: " + source)
+        changes[name] = git_bytes(repo, revision, source)
+    return changes
+
+
 def resource_overlay_plan(base, book, host, receipt, resource_files, previous=None,
                           working_link_pages=(), *, home_page="index.html",
-                          entry_route="/", navigation_container="nav"):
+                          entry_route="/", navigation_container="nav", site_changes=None):
     """Plan a resource layer over an already selected working site, without writes."""
     inherited = inventory(base)
     if home_page not in inherited:
@@ -224,15 +241,28 @@ def resource_overlay_plan(base, book, host, receipt, resource_files, previous=No
             raise ValueError("Existing resource namespace differs from prior receipt")
     elif previous is not None:
         raise ValueError("Previous resource receipt without existing resources")
-    homepage = add_navigation((base / home_page).read_bytes(), navigation_container)
+    changes = dict(site_changes or {})
+    if changes and (previous is None or old.get("files") != inherited):
+        raise ValueError("Managed site overlay requires exact prior release receipt")
+    homepage = add_navigation(changes.get(home_page, (base / home_page).read_bytes()), navigation_container)
     sitemap_base = ((base / "sitemap.xml").read_bytes() if "sitemap.xml" in inherited
                     else initial_sitemap(base, host, home_page, entry_route))
+    previous_routes = ["/" + name for name in old_resources]
+    if "sitemap.xml" in changes:
+        def locations(data):
+            return {n.text for n in ET.fromstring(data).findall(".//" + SITEMAP_NS + "loc")}
+        generated = {f"https://{host}{route}" for route in previous_routes}
+        if old.get("tract_files"):
+            generated.add(f"https://{host}" + tract_layer().ROUTE)
+        if not (locations(sitemap_base) - generated) <= locations(changes["sitemap.xml"]):
+            raise ValueError("Managed sitemap would remove existing public URLs")
+        sitemap_base = changes["sitemap.xml"]
+        previous_routes = []
     sitemap = add_sitemap(sitemap_base, host,
-                          ["/" + name for name in resource_files],
-                          ["/" + name for name in old_resources])
+                          ["/" + name for name in resource_files], previous_routes)
     expected = {name: info for name, info in inherited.items() if name not in old_resources}
     expected.update(resource_files)
-    changes = {home_page: homepage, "sitemap.xml": sitemap}
+    changes.update({home_page: homepage, "sitemap.xml": sitemap})
     route_map = {item["source"]: item["route"] for item in receipt["resources"]}
     previous_map = old.get("working_link_routes", {})
     for name in working_link_pages:
@@ -261,7 +291,7 @@ def apply_resource_overlay(site, build, old_resources, expected, changes):
 
 def prepare(repo, revision, book, host, base, build, out, previous=None,
             working_link_pages=(), *, home_page="index.html",
-            entry_route="/", navigation_container="nav", working_date=None, initial=False):
+            entry_route="/", navigation_container="nav", working_date=None, initial=False, managed_site_files=()):
     if not re.fullmatch(r"(?:[a-z0-9-]+/)*[a-z0-9-]+\.html", home_page):
         raise ValueError("Invalid homepage path")
     if entry_route not in ("/", "/" + home_page):
@@ -279,11 +309,12 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
         raise ValueError("Release output must be outside source/build/public trees")
     if initial and previous is not None:
         raise ValueError("Initial release must not have a prior receipt")
+    site_changes = committed_site_changes(repo, revision, book, managed_site_files)
     receipt, receipt_sha, resource_files = verify_resource_build(repo, revision, book, build)
     inherited, old_resources, expected, changes, route_map = resource_overlay_plan(
         base, book, host, receipt, resource_files, previous, working_link_pages,
         home_page=home_page, entry_route=entry_route,
-        navigation_container=navigation_container)
+        navigation_container=navigation_container, site_changes=site_changes)
     working_meta = {}
     if working_date is not None:
         spec = importlib.util.spec_from_file_location("working_layer", Path(__file__).with_name("living-book-working-layer.py"))
@@ -303,7 +334,7 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
             if name in changes: raise ValueError("Working layer conflicts with managed resource page")
             changes[name] = (build / "working/site" / name).read_bytes()
             expected[name] = meta
-    tract_meta=add_tract_layer(repo,revision,book,host,base,build,inherited,expected,changes,previous,home_page,navigation_container)
+    tract_meta=add_tract_layer(repo,revision,book,host,base,build,inherited,expected,changes,previous,home_page,navigation_container,source_sitemap="sitemap.xml" in site_changes)
     tree_sha = digest(canonical(expected))
     dest = out / f"{book}-{'site' if initial else 'resources'}-{tree_sha}"
     result = {
@@ -320,6 +351,8 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
     }
     if initial:
         result["bootstrap_base_tree_sha256"] = digest(canonical(inherited))
+    if site_changes:
+        result["managed_site_inputs"] = {name: {"sha256": digest(data), "size": len(data)} for name,data in site_changes.items()}
     result.update(tract_meta)
     if working_date is not None:
         result.update(working_files=working_meta, working_receipt_sha256=wr_sha)
