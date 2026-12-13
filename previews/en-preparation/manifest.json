@@ -5,7 +5,7 @@
     {
       "id": "capable",
       "page": "capable.html",
-      "source_sha256": "7ec0e16689282dfe949a1a49fde24a90d5a216cecaa93d6eb6843a50cd36d4b6",
+      "source_sha256": "551639357b498689b96b14d70e4bdcf45dee6a3aff0f0fd8bb868d56fa3daade",
       "inputs": [
         {
           "path": "projects/capable/manuscript/00-ouverture.md",
@@ -210,6 +210,12 @@
         {
           "path": "projects/capable/projections/back-cover-qr.svg",
           "sha256": "714029cedd5cf34f8a8b460a4ea901b51667a80e6bc933805277e564130484d3"
+        }
+      ],
+      "editorial_inputs": [
+        {
+          "path": "projects/capable/editions/2026-10-28-projection-candidate-n1.md",
+          "sha256": "a7e31e3e5c0b9ed92481ffbc68f55d7bbca9e2c22518d29f694270e8d1c8515e"
         }
       ],
       "edition_identity": {
