@@ -143,7 +143,14 @@ def main():
         reader = (active / "candidate.html").read_text(encoding="utf-8")
         assert reader.count("<h1>") == 1, "Only one main heading for the reader"
         assert "Le Livre — comprendre Capable" in reader
-        assert "Aucun numéro Capable n'a encore été définitivement arrêté" in reader
+        manifest = json.loads((active / "candidate-manifest.json").read_text())
+        item = next(b for b in manifest["books"] if b["id"] == "capable")
+        assert item["edition_identity"]["state"] == "preparing"
+        assert item["editorial_inputs"]
+        for note in item["editorial_inputs"]:
+            assert note in item["inputs"]
+            anchor = "source-" + hashlib.sha256(note["path"].encode()).hexdigest()[:12]
+            assert anchor not in reader, "Fabrication notes must not enter the reader body"
         assert "Archives de lancement d'octobre" in reader
         assert "<h3>Livre — 00-ouverture</h3>" not in reader
         assert "Les éditions gelées restent distinctes" not in reader
