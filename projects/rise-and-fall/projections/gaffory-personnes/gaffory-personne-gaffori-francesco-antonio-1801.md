@@ -9,6 +9,7 @@ language: "fr"
 document_role: "derived"
 document_kind: "documentary-directory"
 visibility: "public"
+documentary_provenance: {"register_batches": [{"source": "musee-mariani/lieux/couvent-des-capucins/gaffory-register.json", "revision": "4855d97370a240855fef211fb2f8cbf6cca2fc9f", "sha256": "0ce1af2d552a41964b19aec11ed43007afa76a49368d4480e4caaabbb473d7e1", "fractalog_act": "5e48ad39-6f51-46ce-8c0e-ef4a279e2f63"}], "subject_id": "subject:corpus-mariani:gaffori-francesco-antonio-1801"}
 lifecycle_state: "working"
 status: "working-paper"
 canonical_url: "https://riseandfall.baronsmariani.org/ressources/gaffory-personne-gaffori-francesco-antonio-1801.html"
@@ -28,17 +29,13 @@ review:
 
 [Retour à l’annuaire](gaffory-annuaire.md) · [Looking for Gaffory](https://riseandfall.baronsmariani.org/revolutions-lumineuses.html) · [Contribuer à l’enquête](https://riseandfall.baronsmariani.org/contribuer.html)
 
-Identifiant documentaire : `subject:corpus-mariani:gaffori-francesco-antonio-1801`. Représentation historique de travail, non compte utilisateur.
+Autres graphies du nom : François-Antoine Gaffori.
 
-Acte FractaLog d’inscription : `5e48ad39-6f51-46ce-8c0e-ef4a279e2f63` · [Lot documentaire versionné](https://github.com/JeanHuguesRobert/barons-Mariani/blob/4855d97370a240855fef211fb2f8cbf6cca2fc9f/musee-mariani/lieux/couvent-des-capucins/gaffory-register.json).
-
-Variantes rapportées : François-Antoine Gaffori.
-
-## Assertions et sources
+## Informations et sources
 
 - **Identification :** Rôle : père de Maria Vincenza ; À distinguer de : gaffori-francois-antoine. *Lecture de travail d’acte.* Source : [Inventaire et Identités et discordances — signature de 1801 à vérifier](https://github.com/JeanHuguesRobert/barons-Mariani/blob/febef957fbafcbf4e8dc2fbd78e89ab9eb6d2482/musee-mariani/sources/gaffori-mariani-actes-2026-11-26.md).
 
-## Relations documentaires
+## Liens familiaux et parrainages
 
 - Parent proposé ou attesté de [Maria Vincenza Luigia Gafforio](gaffory-personne-gaffori-maria-vincenza-1777.md) — Lecture de travail d’acte. Source : [Baptême et mariage](https://github.com/JeanHuguesRobert/barons-Mariani/blob/febef957fbafcbf4e8dc2fbd78e89ab9eb6d2482/musee-mariani/sources/gaffori-mariani-actes-2026-11-26.md).
 
@@ -46,4 +43,4 @@ Variantes rapportées : François-Antoine Gaffori.
 
 - Contrôler la qualité du signataire de 1801 et retrouver le mariage parental ; ne pas fusionner avec le fils du général.
 
-[Transmettre une contribution](https://riseandfall.baronsmariani.org/contribuer.html) en mentionnant le nom et l’identifiant ci-dessus.
+[Transmettre une contribution](https://riseandfall.baronsmariani.org/contribuer.html) en indiquant le nom de la personne concernée et, si possible, la référence du document.

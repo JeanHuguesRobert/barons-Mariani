@@ -9,6 +9,7 @@ language: "fr"
 document_role: "derived"
 document_kind: "documentary-directory"
 visibility: "public"
+documentary_provenance: {"register_batches": [{"source": "musee-mariani/lieux/couvent-des-capucins/gaffory-register-descendance.json", "revision": "ccbfd14fcf9dd3f2c2bbbe5c585334e4a1c7dd80", "sha256": "0126d34c94be4d846462339aa42251b41daa2e0f11ae80a6bbe739105ff17fc7", "fractalog_act": "3eef5e23-5d8a-4512-b1b6-ce6441160660"}], "subject_id": "subject:corpus-mariani:filippini-marie-madeleine-1811"}
 lifecycle_state: "working"
 status: "working-paper"
 canonical_url: "https://riseandfall.baronsmariani.org/ressources/gaffory-personne-filippini-marie-madeleine-1811.html"
@@ -28,16 +29,12 @@ review:
 
 [Retour à l’annuaire](gaffory-annuaire.md) · [Looking for Gaffory](https://riseandfall.baronsmariani.org/revolutions-lumineuses.html) · [Contribuer à l’enquête](https://riseandfall.baronsmariani.org/contribuer.html)
 
-Identifiant documentaire : `subject:corpus-mariani:filippini-marie-madeleine-1811`. Représentation historique de travail, non compte utilisateur.
-
-Acte FractaLog d’inscription : `3eef5e23-5d8a-4512-b1b6-ce6441160660` · [Lot documentaire versionné](https://github.com/JeanHuguesRobert/barons-Mariani/blob/ccbfd14fcf9dd3f2c2bbbe5c585334e4a1c7dd80/musee-mariani/lieux/couvent-des-capucins/gaffory-register-descendance.json).
-
-## Assertions et sources
+## Informations et sources
 
 - **Naissance :** Année : 1811. *Source secondaire.* Source : [Niveau B — chaîne probable](https://github.com/JeanHuguesRobert/barons-Mariani/blob/4855d97370a240855fef211fb2f8cbf6cca2fc9f/projects/1755/sources/gaffori-descendance-enquete-2026-11-18.md).
 - **Identification :** Rôle : épouse de François-Marie Gaffori. *Source secondaire.* Source : [Niveau B — Tertian et Villa Flore](https://github.com/JeanHuguesRobert/barons-Mariani/blob/4855d97370a240855fef211fb2f8cbf6cca2fc9f/projects/1755/sources/gaffori-descendance-enquete-2026-11-18.md).
 
-## Relations documentaires
+## Liens familiaux et parrainages
 
 - Union avec [François-Marie Gaffori](gaffory-personne-gaffori-francois-marie-1803.md) — Source secondaire ; Date : 1827-04-24 ; Lieu : Corte. Source : [Liste des preuves primaires, point 4](https://github.com/JeanHuguesRobert/barons-Mariani/blob/4855d97370a240855fef211fb2f8cbf6cca2fc9f/projects/1755/sources/gaffori-descendance-enquete-2026-11-18.md).
 - Parent proposé ou attesté de [Ange-Michel Gaffori](gaffory-personne-gaffori-ange-michel-1832.md) — Hypothèse à vérifier. Source : [Niveau B — chaîne probable](https://github.com/JeanHuguesRobert/barons-Mariani/blob/4855d97370a240855fef211fb2f8cbf6cca2fc9f/projects/1755/sources/gaffori-descendance-enquete-2026-11-18.md).
@@ -48,4 +45,4 @@ Acte FractaLog d’inscription : `3eef5e23-5d8a-4512-b1b6-ce6441160660` · [Lot 
 
 - Proposer une référence d’acte, une correction de nom, de date ou de relation, avec sa provenance.
 
-[Transmettre une contribution](https://riseandfall.baronsmariani.org/contribuer.html) en mentionnant le nom et l’identifiant ci-dessus.
+[Transmettre une contribution](https://riseandfall.baronsmariani.org/contribuer.html) en indiquant le nom de la personne concernée et, si possible, la référence du document.

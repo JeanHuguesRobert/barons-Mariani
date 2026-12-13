@@ -133,40 +133,49 @@ def inox_table(people,format="md"):
             raise ValueError("Inox runtime dependency differs from the pinned revision: "+path)
     runner=runtime/"tools/web-table/render.mjs"
     return subprocess.check_output(["node",str(runner),format],input=json.dumps(table_model(people,format),ensure_ascii=False),text=True)
+def documentary_metadata(batches, subject=None):
+    """Machine-readable provenance, excluded from the reader's body."""
+    records=[]
+    for path,sha,ids in batches:
+        if subject is not None and subject not in ids:continue
+        rev,receipt=RECEIPTS[path.name]
+        records.append({"source":path.as_posix(),"revision":rev,"sha256":sha,
+                        "fractalog_act":receipt})
+    metadata={"register_batches":records}
+    if subject is not None:metadata["subject_id"]="subject:corpus-mariani:"+subject
+    return "documentary_provenance: "+json.dumps(metadata,ensure_ascii=False)+"\n"
+
 def generate(root):
     people,edges,batches=read(root)
     out={}
     index="gaffory-annuaire"
     back=f"[Retour à l’annuaire]({index}.md) · [Looking for Gaffory](https://riseandfall.baronsmariani.org/revolutions-lumineuses.html) · [Contribuer à l’enquête](https://riseandfall.baronsmariani.org/contribuer.html)\n\n"
-    body=f"# Looking for Gaffory — annuaire documentaire\n\n{len(people)} personnes historiques, {sum(len(p['assertions']) for p,_ in people.values())} assertions individuelles, {len(edges)} relations documentaires. Carte située de l’enquête, non registre officiel : les sources et contradictions sont conservées. Aucune localisation actuelle de la dépouille n’est établie.\n\n"
+    body=f"# Looking for Gaffory — annuaire documentaire\n\nParcourez les fiches de {len(people)} personnes liées à Jean-Pierre Gaffori, à sa famille et à son histoire. Retrouvez leurs dates, leurs liens familiaux, les sources de notre enquête et les pistes de recherche encore ouvertes. L’une de ces recherches concerne la sépulture de Jean-Pierre Gaffori, dont les restes n’ont pas encore été localisés.\n\n"
     body+="[Consulter le dossier de l’enquête](https://riseandfall.baronsmariani.org/revolutions-lumineuses.html) · [Apporter une source ou une correction](https://riseandfall.baronsmariani.org/contribuer.html)\n\n## Personnes\n\n"
-    body+="Tri initial par patronyme ; les années sont celles rapportées par les sources, non des dates d’état civil certifiées. (?) : date discordante ; (env.) : estimation ; — : non renseigné. Les détails et variantes restent dans les fiches.\n\n"
+    body+="Les personnes sont classées par nom de famille. (?) : date discordante ; (env.) : estimation ; — : non renseigné. Cliquez sur un prénom pour consulter sa fiche.\n\n"
     body+=inox_table(people)
     body+="\n## Pièces recherchées\n\n"
     for i,missions in MISSIONS.items():
         body+=f"- [{text(people[i][0]['name'])}]({route(i)}.md) : "+ " ".join(missions)+"\n"
-    body+="\n## Provenance\n\nProjection déterministe des deux lots publics enregistrés dans le journal COP de John. Les fiches ne constituent pas une nouvelle source indépendante.\n\n"
+    body+="\n## Sources et méthode\n\nLes fiches rassemblent les informations recueillies au cours de notre enquête. Elles renvoient aux sources utilisées et signalent les divergences qui restent à résoudre. Vous pouvez également consulter les données de l’annuaire :\n\n"
     for path,sha,_ in batches:
         rev,receipt=RECEIPTS[path.name]
-        body+=f"- [Registre JSON {path.name}](https://github.com/JeanHuguesRobert/barons-Mariani/blob/{rev}/{path.as_posix()}) — SHA-256 du fichier : `{sha}` ; acte FractaLog : `{receipt}`\n"
+        label="Premières recherches sur Gaffory et sa famille" if path.name=="gaffory-register.json" else "Recherches complémentaires sur la descendance"
+        body+=f"- [{label} — données au format JSON](https://github.com/JeanHuguesRobert/barons-Mariani/blob/{rev}/{path.as_posix()})\n"
     help_topics=[
         {"id":"search","label":"Comment trouver une personne ?","description":"Saisissez un nom, un prénom ou une année dans le champ Rechercher. Cliquez sur un en-tête pour changer l’ordre du tableau. Cliquez sur un prénom pour ouvrir la fiche et ses sources. Si rien ne correspond, essayez une autre graphie du nom."},
         {"id":"dates","label":"Que signifient les dates incertaines ?","description":"(?) signale une divergence documentaire ; (env.) une estimation ; — une donnée non renseignée. Plusieurs années séparées par une barre oblique correspondent aux variantes recensées. Consultez la fiche de la personne pour retrouver les sources et les pièces encore recherchées."},
     ]
-    metadata="visibility: \"public\"\ninteractive_table: true\ncontextual_help: "+json.dumps(help_topics,ensure_ascii=False)+"\n"
+    metadata="visibility: \"public\"\ninteractive_table: true\ncontextual_help: "+json.dumps(help_topics,ensure_ascii=False)+"\n"+documentary_metadata(batches)
     out[index+".md"]=fm("Looking for Gaffory — annuaire des personnes",index).replace("visibility: \"public\"\n",metadata,1)+body
     for i,(p,src) in people.items():
         name=route(i)
-        b=f"# {text(p['name'])}\n\n"+back+f"Identifiant documentaire : `subject:corpus-mariani:{i}`. Représentation historique de travail, non compte utilisateur.\n\n"
-        for path,_,ids in batches:
-            if i in ids:
-                rev,receipt=RECEIPTS[path.name]
-                b+=f"Acte FractaLog d’inscription : `{receipt}` · [Lot documentaire versionné](https://github.com/JeanHuguesRobert/barons-Mariani/blob/{rev}/{path.as_posix()}).\n\n"
-        if p.get("aliases"):b+="Variantes rapportées : "+", ".join(text(x) for x in p["aliases"])+".\n\n"
-        b+="## Assertions et sources\n\n"
+        b=f"# {text(p['name'])}\n\n"+back
+        if p.get("aliases"):b+="Autres graphies du nom : "+", ".join(text(x) for x in p["aliases"])+".\n\n"
+        b+="## Informations et sources\n\n"
         for a in p["assertions"]:
             b+=f"- **{KINDS[a['kind']]} :** {value(a['value'])}. *{STATUS[a['status']]}.* Source : {cite(a,src)}.\n"
-        b+="\n## Relations documentaires\n\n"
+        b+="\n## Liens familiaux et parrainages\n\n"
         for r,rsrc in edges.values():
             if i not in (r["subject"],r["object"]):continue
             direct=i==r["subject"]; other=r["object"] if direct else r["subject"]
@@ -174,8 +183,8 @@ def generate(root):
             b+=f"- {REL[r['kind']][0 if direct else 1]} [{text(people[other][0]['name'])}]({route(other)}.md) — {STATUS[r['status']]}"+(f" ; {value(extra)}" if extra else "")+f". Source : {cite(r,rsrc)}.\n"
         b+="\n## Contribuer à la recherche\n\n"
         for m in MISSIONS.get(i,["Proposer une référence d’acte, une correction de nom, de date ou de relation, avec sa provenance."]):b+="- "+m+"\n"
-        b+="\n[Transmettre une contribution](https://riseandfall.baronsmariani.org/contribuer.html) en mentionnant le nom et l’identifiant ci-dessus.\n"
-        out[name+".md"]=fm(p["name"]+" — Looking for Gaffory",name)+b
+        b+="\n[Transmettre une contribution](https://riseandfall.baronsmariani.org/contribuer.html) en indiquant le nom de la personne concernée et, si possible, la référence du document.\n"
+        out[name+".md"]=fm(p["name"]+" — Looking for Gaffory",name).replace("visibility: \"public\"\n","visibility: \"public\"\n"+documentary_metadata(batches,i),1)+b
     return out
 def main():
     parser=argparse.ArgumentParser();parser.add_argument("--check",action="store_true");args=parser.parse_args()

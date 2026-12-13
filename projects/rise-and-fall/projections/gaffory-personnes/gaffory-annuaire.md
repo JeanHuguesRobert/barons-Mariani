@@ -11,6 +11,7 @@ document_kind: "documentary-directory"
 visibility: "public"
 interactive_table: true
 contextual_help: [{"id": "search", "label": "Comment trouver une personne ?", "description": "Saisissez un nom, un prénom ou une année dans le champ Rechercher. Cliquez sur un en-tête pour changer l’ordre du tableau. Cliquez sur un prénom pour ouvrir la fiche et ses sources. Si rien ne correspond, essayez une autre graphie du nom."}, {"id": "dates", "label": "Que signifient les dates incertaines ?", "description": "(?) signale une divergence documentaire ; (env.) une estimation ; — une donnée non renseignée. Plusieurs années séparées par une barre oblique correspondent aux variantes recensées. Consultez la fiche de la personne pour retrouver les sources et les pièces encore recherchées."}]
+documentary_provenance: {"register_batches": [{"source": "musee-mariani/lieux/couvent-des-capucins/gaffory-register.json", "revision": "4855d97370a240855fef211fb2f8cbf6cca2fc9f", "sha256": "0ce1af2d552a41964b19aec11ed43007afa76a49368d4480e4caaabbb473d7e1", "fractalog_act": "5e48ad39-6f51-46ce-8c0e-ef4a279e2f63"}, {"source": "musee-mariani/lieux/couvent-des-capucins/gaffory-register-descendance.json", "revision": "ccbfd14fcf9dd3f2c2bbbe5c585334e4a1c7dd80", "sha256": "0126d34c94be4d846462339aa42251b41daa2e0f11ae80a6bbe739105ff17fc7", "fractalog_act": "3eef5e23-5d8a-4512-b1b6-ce6441160660"}]}
 lifecycle_state: "working"
 status: "working-paper"
 canonical_url: "https://riseandfall.baronsmariani.org/ressources/gaffory-annuaire.html"
@@ -28,13 +29,13 @@ review:
 
 # Looking for Gaffory — annuaire documentaire
 
-26 personnes historiques, 50 assertions individuelles, 32 relations documentaires. Carte située de l’enquête, non registre officiel : les sources et contradictions sont conservées. Aucune localisation actuelle de la dépouille n’est établie.
+Parcourez les fiches de 26 personnes liées à Jean-Pierre Gaffori, à sa famille et à son histoire. Retrouvez leurs dates, leurs liens familiaux, les sources de notre enquête et les pistes de recherche encore ouvertes. L’une de ces recherches concerne la sépulture de Jean-Pierre Gaffori, dont les restes n’ont pas encore été localisés.
 
 [Consulter le dossier de l’enquête](https://riseandfall.baronsmariani.org/revolutions-lumineuses.html) · [Apporter une source ou une correction](https://riseandfall.baronsmariani.org/contribuer.html)
 
 ## Personnes
 
-Tri initial par patronyme ; les années sont celles rapportées par les sources, non des dates d’état civil certifiées. (?) : date discordante ; (env.) : estimation ; — : non renseigné. Les détails et variantes restent dans les fiches.
+Les personnes sont classées par nom de famille. (?) : date discordante ; (env.) : estimation ; — : non renseigné. Cliquez sur un prénom pour consulter sa fiche.
 
 | Patronyme | Prénoms (fiche) | Naissance | Décès |
 | --- | --- | --- | --- |
@@ -80,9 +81,9 @@ Tri initial par patronyme ; les années sont celles rapportées par les sources,
 - [Maria Vincenza Luigia Gafforio](gaffory-personne-gaffori-maria-vincenza-1777.md) : Collationner les actes de 1777, 1801 et 1833 et préciser les cotes.
 - [Antoine-Dominique Mariani](gaffory-personne-mariani-antoine-dominique.md) : Retrouver l’acte baptismal de Muracciole de 1776.
 
-## Provenance
+## Sources et méthode
 
-Projection déterministe des deux lots publics enregistrés dans le journal COP de John. Les fiches ne constituent pas une nouvelle source indépendante.
+Les fiches rassemblent les informations recueillies au cours de notre enquête. Elles renvoient aux sources utilisées et signalent les divergences qui restent à résoudre. Vous pouvez également consulter les données de l’annuaire :
 
-- [Registre JSON gaffory-register.json](https://github.com/JeanHuguesRobert/barons-Mariani/blob/4855d97370a240855fef211fb2f8cbf6cca2fc9f/musee-mariani/lieux/couvent-des-capucins/gaffory-register.json) — SHA-256 du fichier : `0ce1af2d552a41964b19aec11ed43007afa76a49368d4480e4caaabbb473d7e1` ; acte FractaLog : `5e48ad39-6f51-46ce-8c0e-ef4a279e2f63`
-- [Registre JSON gaffory-register-descendance.json](https://github.com/JeanHuguesRobert/barons-Mariani/blob/ccbfd14fcf9dd3f2c2bbbe5c585334e4a1c7dd80/musee-mariani/lieux/couvent-des-capucins/gaffory-register-descendance.json) — SHA-256 du fichier : `0126d34c94be4d846462339aa42251b41daa2e0f11ae80a6bbe739105ff17fc7` ; acte FractaLog : `3eef5e23-5d8a-4512-b1b6-ce6441160660`
+- [Premières recherches sur Gaffory et sa famille — données au format JSON](https://github.com/JeanHuguesRobert/barons-Mariani/blob/4855d97370a240855fef211fb2f8cbf6cca2fc9f/musee-mariani/lieux/couvent-des-capucins/gaffory-register.json)
+- [Recherches complémentaires sur la descendance — données au format JSON](https://github.com/JeanHuguesRobert/barons-Mariani/blob/ccbfd14fcf9dd3f2c2bbbe5c585334e4a1c7dd80/musee-mariani/lieux/couvent-des-capucins/gaffory-register-descendance.json)
