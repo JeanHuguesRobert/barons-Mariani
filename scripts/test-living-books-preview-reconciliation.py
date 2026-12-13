@@ -49,10 +49,13 @@ with tempfile.TemporaryDirectory(prefix="living-books-selection-test-") as td:
         raise AssertionError("Duplicate JSON key accepted")
 # The count must come from the selection, not the renderer's prose.
 paths = (capable["chapters"] + capable["magazine"] + capable["cases"]
-         + capable["annexes"] + [capable["edition"]])
+         + capable["annexes"])
 page, _, _ = module.render_capable(paths, capable)
 assert f"{len(capable['chapters'])} chapitres pour découvrir" in page
 assert "Onze chapitres" not in page
+assert module.source_anchor(capable["edition"]) not in page
+assert "plan de composition et de navigation vérifiable" not in page
+assert "Sources de cette édition" in page
 with tempfile.TemporaryDirectory(prefix="living-books-recovered-test-") as temporary:
     root = Path(temporary)
     docs = root / "sample"

@@ -171,7 +171,7 @@ def main():
         "Le Livre Vivant en préparation",
         "Les collectivités territoriales ont droit aux adaptations",
         "Le Livre — comprendre Capable",
-        "Aucun numéro Capable n'a encore été définitivement arrêté",
+        "Premier numéro en préparation.",
     )):
         raise ValueError("Working HTML is not the expected reader-facing Capable edition")
     cached = reusable_receipt(item, html)

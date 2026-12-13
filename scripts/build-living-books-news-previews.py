@@ -193,7 +193,7 @@ def chapter_title(source):
 
 
 def render_capable(paths, cfg):
-    """Accessible reading path; archives and editing notes remain available."""
+    """Accessible reading path; fabrication notes remain in the detached manifest."""
     chapter_set = set(cfg["chapters"])
     magazine_set = set(cfg["magazine"])
     case_set = set(cfg["cases"])
@@ -245,7 +245,7 @@ def render_capable(paths, cfg):
         "<a href='#part-magazine'>Le Magazine</a>"
         "<a href='#part-cases'>Cas du Réel</a>"
         "<a href='#part-annexes'>Annexes</a>"
-        "<a href='#part-edition'>Notes éditoriales</a>"
+        "<a href='#part-edition'>Sources de cette édition</a>"
         "</nav>"
     )
     parts = [
@@ -254,8 +254,7 @@ def render_capable(paths, cfg):
         "<p>Comment rendre les droits et les libertés réellement accessibles ? "
         "Ce Livre examine ce que les personnes et les territoires peuvent faire, "
         "ce qui les en empêche et comment vérifier les effets des décisions.</p>"
-        "<p class='meta'>Version publique en préparation, révisable. "
-        "<strong>Aucun numéro Capable n'a encore été définitivement arrêté.</strong></p>"
+        "<p class='meta'>Premier numéro en préparation.</p>"
         "</header>",
         "<div class='reading-guide'><p><strong>Comment lire ?</strong> "
         "Le <em>Livre</em> explique les idées qui doivent durer ; le <em>Magazine</em> "
@@ -290,15 +289,10 @@ def render_capable(paths, cfg):
         + toc(cfg["annexes"]) + "</div>",
         "".join(section(path) for path in cfg["annexes"]),
         "<details id='part-edition' class='editorial'>"
-        "<summary>Note de composition du numéro — notes de fabrication et historique de cette version</summary>"
-        + section(cfg["edition"]) + "</details>",
-        "<footer class='edition-footer'><p>Édition de travail composée à partir de "
-        + str(len(paths)) + " sources versionnées. "
-        "Leur liste, leurs dates et leurs empreintes figurent dans "
-        "<a href='https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/"
-        "previews/en-preparation/manifest.json'>le manifeste public</a>. "
-        "Empreinte de cet assemblage : <code>" + book_digest +
-        "</code>.</p><p><a href='#part-livre'>Revenir au début du Livre</a></p></footer>"
+        "<summary>Sources de cette édition</summary>"
+        "<p><a href='https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/"
+        "previews/en-preparation/manifest.json'>Consulter la liste des textes et leurs références</a>.</p></details>",
+        "<footer class='edition-footer'><p><a href='#part-livre'>Revenir au début du Livre</a></p></footer>"
     ]
     css = """<style>
 *{box-sizing:border-box}body{font:17px/1.7 Georgia,serif;max-width:880px;margin:2rem auto;padding:0 1.5rem;color:#26313c;background:#fff}
@@ -382,10 +376,13 @@ def main():
     index = ["<h1>Livres Vivants — versions publiques en préparation</h1>",
              "<p>Versions évolutives de travail. Aucun gel éditorial n’est déduit de la mise en ligne.</p>"]
     for name, cfg in BOOKS.items():
+        editorial_inputs = []
         if cfg.get("reader_profile") == "capable-reader":
             paths = (cfg["chapters"] + cfg.get("magazine", []) +
-                     cfg.get("cases", []) + cfg.get("annexes", []) + [cfg["edition"]])
+                     cfg.get("cases", []) + cfg.get("annexes", []))
             out, inputs, book_digest = render_capable(paths, cfg)
+            editorial_inputs = [{"path":cfg["edition"],"sha256":digest((ROOT/cfg["edition"]).read_bytes())}]
+            inputs.extend(editorial_inputs)
         else:
             paths = ([cfg["edition"]] + cfg["chapters"] + cfg.get("magazine", []) +
                      cfg.get("cases", []) + cfg.get("annexes", []))
@@ -430,7 +427,7 @@ def main():
         if missing:
             raise ValueError(f"{name}: unresolved local anchors: {missing}")
         (OUT / (name + ".html")).write_text(out, encoding="utf-8")
-        manifest["books"].append({"id": name, "page": name + ".html", "source_sha256": book_digest, "inputs": inputs, **({"edition_identity": identity} if identity else {})})
+        manifest["books"].append({"id": name, "page": name + ".html", "source_sha256": book_digest, "inputs": inputs, **({"editorial_inputs":editorial_inputs} if editorial_inputs else {}), **({"edition_identity": identity} if identity else {})})
         index.append(f"<p><a href='{escape(name)}.html'>{escape(name)} — en préparation</a></p>")
     manifest["related_sources"] = [{"path": p, "sha256": digest((ROOT / p).read_bytes())} for p in COMMON]
     (OUT / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
