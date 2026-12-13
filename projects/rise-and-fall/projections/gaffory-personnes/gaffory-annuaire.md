@@ -10,6 +10,7 @@ document_role: "derived"
 document_kind: "documentary-directory"
 visibility: "public"
 interactive_table: true
+contextual_help: [{"id": "search", "label": "Comment trouver une personne ?", "description": "Saisissez un nom, un prénom ou une année dans le champ Rechercher. Cliquez sur un en-tête pour changer l’ordre du tableau. Cliquez sur un prénom pour ouvrir la fiche et ses sources. Si rien ne correspond, essayez une autre graphie du nom."}, {"id": "dates", "label": "Que signifient les dates incertaines ?", "description": "(?) signale une divergence documentaire ; (env.) une estimation ; — une donnée non renseignée. Plusieurs années séparées par une barre oblique correspondent aux variantes recensées. Consultez la fiche de la personne pour retrouver les sources et les pièces encore recherchées."}]
 lifecycle_state: "working"
 status: "working-paper"
 canonical_url: "https://riseandfall.baronsmariani.org/ressources/gaffory-annuaire.html"

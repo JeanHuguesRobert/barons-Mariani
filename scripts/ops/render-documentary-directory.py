@@ -149,7 +149,12 @@ def generate(root):
     for path,sha,_ in batches:
         rev,receipt=RECEIPTS[path.name]
         body+=f"- [Registre JSON {path.name}](https://github.com/JeanHuguesRobert/barons-Mariani/blob/{rev}/{path.as_posix()}) — SHA-256 du fichier : `{sha}` ; acte FractaLog : `{receipt}`\n"
-    out[index+".md"]=fm("Looking for Gaffory — annuaire des personnes",index).replace("visibility: \"public\"\n","visibility: \"public\"\ninteractive_table: true\n",1)+body
+    help_topics=[
+        {"id":"search","label":"Comment trouver une personne ?","description":"Saisissez un nom, un prénom ou une année dans le champ Rechercher. Cliquez sur un en-tête pour changer l’ordre du tableau. Cliquez sur un prénom pour ouvrir la fiche et ses sources. Si rien ne correspond, essayez une autre graphie du nom."},
+        {"id":"dates","label":"Que signifient les dates incertaines ?","description":"(?) signale une divergence documentaire ; (env.) une estimation ; — une donnée non renseignée. Plusieurs années séparées par une barre oblique correspondent aux variantes recensées. Consultez la fiche de la personne pour retrouver les sources et les pièces encore recherchées."},
+    ]
+    metadata="visibility: \"public\"\ninteractive_table: true\ncontextual_help: "+json.dumps(help_topics,ensure_ascii=False)+"\n"
+    out[index+".md"]=fm("Looking for Gaffory — annuaire des personnes",index).replace("visibility: \"public\"\n",metadata,1)+body
     for i,(p,src) in people.items():
         name=route(i)
         b=f"# {text(p['name'])}\n\n"+back+f"Identifiant documentaire : `subject:corpus-mariani:{i}`. Représentation historique de travail, non compte utilisateur.\n\n"
