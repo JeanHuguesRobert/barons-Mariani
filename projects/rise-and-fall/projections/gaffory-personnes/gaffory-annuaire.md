@@ -9,6 +9,7 @@ language: "fr"
 document_role: "derived"
 document_kind: "documentary-directory"
 visibility: "public"
+interactive_table: true
 lifecycle_state: "working"
 status: "working-paper"
 canonical_url: "https://riseandfall.baronsmariani.org/ressources/gaffory-annuaire.html"
@@ -32,32 +33,36 @@ review:
 
 ## Personnes
 
-- [André Colonna-Ceccaldi](gaffory-personne-colonna-ceccaldi-andre.md)
-- [Ange-Michel Gaffori](gaffory-personne-gaffori-ange-michel-1832.md)
-- [Anne-Marie Madeleine Orenga de Gafforj](gaffory-personne-orenga-anne-marie-madeleine-1924.md)
-- [Antoine-Dominique Mariani](gaffory-personne-mariani-antoine-dominique.md)
-- [Apollonie Gaffori](gaffory-personne-gaffori-apollonie-1837.md)
-- [Etienne-Louis Orenga](gaffory-personne-orenga-etienne-louis-1818.md)
-- [Faustina Matra](gaffory-personne-matra-faustina.md)
-- [Francesco Antonio Gaffori](gaffory-personne-gaffori-francesco-antonio-1801.md)
-- [François-Antoine Gaffori](gaffory-personne-gaffori-francois-antoine.md)
-- [François-Marie Gaffori](gaffory-personne-gaffori-francois-marie-1803.md)
-- [Giovan Pietro Gaffori](gaffory-personne-gaffori-giovan-pietro-1782.md)
-- [Giulia Mattea Gafforj](gaffory-personne-gaffori-giulia-mattea.md)
-- [Hyacinthe Mariani](gaffory-personne-mariani-hyacinthe-1778.md)
-- [Jean François Luisi](gaffory-personne-luisi-jean-francois-1910.md)
-- [Jean Louis Joseph Orenga](gaffory-personne-orenga-joseph-1858.md)
-- [Jean-Pierre Gaffori](gaffory-personne-gaffori-jean-pierre.md)
-- [Louis Orenga de Gafforj](gaffory-personne-orenga-louis-1887.md)
-- [Madeleine de Gaffory](gaffory-personne-gaffori-madeleine-1886.md)
-- [Maria Catarina](gaffory-personne-maria-catarina-1777.md)
-- [Maria Scolastica Mariani](gaffory-personne-mariani-maria-scolastica.md)
-- [Maria Vincenza Luigia Gafforio](gaffory-personne-gaffori-maria-vincenza-1777.md)
-- [Marie-Apollonie Sansonetti](gaffory-personne-sansonetti-marie-apollonie.md)
-- [Marie-Louise Blanc](gaffory-personne-blanc-marie-louise.md)
-- [Marie-Madeleine Filippini](gaffory-personne-filippini-marie-madeleine-1811.md)
-- [Michelangelo Filippini](gaffory-personne-filippini-michelangelo.md)
-- [Nobilia Biguglia](gaffory-personne-biguglia-nobilia.md)
+Tri initial par patronyme ; les années sont celles rapportées par les sources, non des dates d’état civil certifiées. (?) : date discordante ; (env.) : estimation ; — : non renseigné. Les détails et variantes restent dans les fiches.
+
+| Patronyme | Prénoms (fiche) | Naissance | Décès |
+| --- | --- | --- | --- |
+| Biguglia | [Nobilia](gaffory-personne-biguglia-nobilia.md) | — | — |
+| Blanc | [Marie-Louise](gaffory-personne-blanc-marie-louise.md) | — | — |
+| Colonna-Ceccaldi | [André](gaffory-personne-colonna-ceccaldi-andre.md) | — | — |
+| de Gaffory | [Madeleine](gaffory-personne-gaffori-madeleine-1886.md) | — | — |
+| Filippini | [Marie-Madeleine](gaffory-personne-filippini-marie-madeleine-1811.md) | 1811 | — |
+| Filippini | [Michelangelo](gaffory-personne-filippini-michelangelo.md) | 1787 | 1829 |
+| Gaffori | [Ange-Michel](gaffory-personne-gaffori-ange-michel-1832.md) | 1832 | 1910 |
+| Gaffori | [Apollonie](gaffory-personne-gaffori-apollonie-1837.md) | 1837 | — |
+| Gaffori | [Francesco Antonio](gaffory-personne-gaffori-francesco-antonio-1801.md) | — | — |
+| Gaffori | [François-Antoine](gaffory-personne-gaffori-francois-antoine.md) | 1744 (?) | 1796 |
+| Gaffori | [François-Marie](gaffory-personne-gaffori-francois-marie-1803.md) | 1803 (?) | 1895 |
+| Gaffori | [Giovan Pietro](gaffory-personne-gaffori-giovan-pietro-1782.md) | 1782 (env.) | — |
+| Gaffori | [Jean-Pierre](gaffory-personne-gaffori-jean-pierre.md) | 1704 / 1710 (?) | 1753 (?) |
+| Gafforio | [Maria Vincenza Luigia](gaffory-personne-gaffori-maria-vincenza-1777.md) | 1777 | 1833 |
+| Gafforj | [Giulia Mattea](gaffory-personne-gaffori-giulia-mattea.md) | — | — |
+| Luisi | [Jean François](gaffory-personne-luisi-jean-francois-1910.md) | 1910 | 1992 |
+| Mariani | [Antoine-Dominique](gaffory-personne-mariani-antoine-dominique.md) | 1776 | — |
+| Mariani | [Hyacinthe](gaffory-personne-mariani-hyacinthe-1778.md) | 1776 / 1778 (?) | 1854 |
+| Mariani | [Maria Scolastica](gaffory-personne-mariani-maria-scolastica.md) | 1787 | — |
+| Matra | [Faustina](gaffory-personne-matra-faustina.md) | — | — |
+| Orenga | [Etienne-Louis](gaffory-personne-orenga-etienne-louis-1818.md) | 1818 | 1892 |
+| Orenga | [Jean Louis Joseph](gaffory-personne-orenga-joseph-1858.md) | 1858 | 1930 |
+| Orenga de Gafforj | [Anne-Marie Madeleine](gaffory-personne-orenga-anne-marie-madeleine-1924.md) | 1924 (?) | 1995 |
+| Orenga de Gafforj | [Louis](gaffory-personne-orenga-louis-1887.md) | 1887 | 1949 |
+| Sansonetti | [Marie-Apollonie](gaffory-personne-sansonetti-marie-apollonie.md) | — | — |
+| — | [Maria Catarina](gaffory-personne-maria-catarina-1777.md) | — | — |
 
 ## Pièces recherchées
 

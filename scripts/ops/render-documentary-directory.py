@@ -70,6 +70,69 @@ def read(root):
 def cite(a,sources):
     if a["status"] not in STATUS or not a["locator"]:raise ValueError("missing qualification")
     return f"[{text(a['locator'])}]({sources[a['source']]['uri']})"
+# Explicit documentary display-name decomposition, not an identity assertion.
+# Unknown surname is deliberately not inferred from Maria Catarina's given names.
+NAME_PARTS = {
+ "gaffori-jean-pierre":("Gaffori","Jean-Pierre"),
+ "gaffori-francois-antoine":("Gaffori","François-Antoine"),
+ "matra-faustina":("Matra","Faustina"),
+ "sansonetti-marie-apollonie":("Sansonetti","Marie-Apollonie"),
+ "gaffori-francesco-antonio-1801":("Gaffori","Francesco Antonio"),
+ "maria-catarina-1777":("","Maria Catarina"),
+ "gaffori-maria-vincenza-1777":("Gafforio","Maria Vincenza Luigia"),
+ "mariani-hyacinthe-1778":("Mariani","Hyacinthe"),
+ "mariani-antoine-dominique":("Mariani","Antoine-Dominique"),
+ "gaffori-giovan-pietro-1782":("Gaffori","Giovan Pietro"),
+ "biguglia-nobilia":("Biguglia","Nobilia"),
+ "gaffori-francois-marie-1803":("Gaffori","François-Marie"),
+ "filippini-marie-madeleine-1811":("Filippini","Marie-Madeleine"),
+ "gaffori-ange-michel-1832":("Gaffori","Ange-Michel"),
+ "gaffori-apollonie-1837":("Gaffori","Apollonie"),
+ "gaffori-madeleine-1886":("de Gaffory","Madeleine"),
+ "orenga-joseph-1858":("Orenga","Jean Louis Joseph"),
+ "orenga-etienne-louis-1818":("Orenga","Etienne-Louis"),
+ "orenga-louis-1887":("Orenga de Gafforj","Louis"),
+ "blanc-marie-louise":("Blanc","Marie-Louise"),
+ "orenga-anne-marie-madeleine-1924":("Orenga de Gafforj","Anne-Marie Madeleine"),
+ "luisi-jean-francois-1910":("Luisi","Jean François"),
+ "mariani-maria-scolastica":("Mariani","Maria Scolastica"),
+ "filippini-michelangelo":("Filippini","Michelangelo"),
+ "gaffori-giulia-mattea":("Gafforj","Giulia Mattea"),
+ "colonna-ceccaldi-andre":("Colonna-Ceccaldi","André"),
+}
+def dates(p,kind):
+    assertions=[a for a in p["assertions"] if a["kind"] in (kind,kind+"_date_alternative")]
+    years=set()
+    for a in assertions:
+        v=a["value"]
+        if "year" in v: years.add(str(v["year"]))
+        if "date" in v: years.add(v["date"][:4])
+        for d in v.get("dates",[]):years.add(d[:4])
+    if not years:return "—"
+    display=" / ".join(sorted(years))
+    if any(a["value"].get("precision")=="estimated" for a in assertions): display+=" (env.)"
+    if any(a["status"]=="disputed" for a in assertions):display+=" (?)"
+    return display
+def table_model(people,extension="md"):
+    import unicodedata
+    def key(s):return "".join(c for c in unicodedata.normalize("NFD",s.casefold()) if not unicodedata.combining(c))
+    if set(NAME_PARTS)!=set(people):raise ValueError("review explicit name decomposition")
+    rows=[]
+    for i,(p,_) in sorted(people.items(),key=lambda x:(not NAME_PARTS[x[0]][0],key(NAME_PARTS[x[0]][0]),key(NAME_PARTS[x[0]][1]))):
+        surname,given=NAME_PARTS[i]
+        rows.append([surname or "—",{"label":given,"href":route(i)+"."+extension},dates(p,"birth"),dates(p,"death")])
+    return {"columns":["Patronyme","Prénoms (fiche)","Naissance","Décès"],"rows":rows}
+def inox_table(people,format="md"):
+    import os
+    runtime=Path(os.environ.get("INOX_REPO",str(ROOT.parent/"Inox")))
+    if not runtime.is_dir() and "INOX_REPO" not in os.environ:
+        runtime=Path("/srv/cogentia/repos/Inox")
+    revision="f51b88734c1a274adaff38926b5cd734d56d20b7"
+    for path in ("tools/web-table/render.mjs","lib/web-table.nox","experiments/javascript-inox/toy-runner.js"):
+        if (runtime/path).read_bytes()!=subprocess.check_output(["git","-C",str(runtime),"show",revision+":"+path]):
+            raise ValueError("Inox runtime dependency differs from the pinned revision: "+path)
+    runner=runtime/"tools/web-table/render.mjs"
+    return subprocess.check_output(["node",str(runner),format],input=json.dumps(table_model(people,format),ensure_ascii=False),text=True)
 def generate(root):
     people,edges,batches=read(root)
     out={}
@@ -77,8 +140,8 @@ def generate(root):
     back=f"[Retour à l’annuaire]({index}.md) · [Looking for Gaffory](https://riseandfall.baronsmariani.org/revolutions-lumineuses.html) · [Contribuer à l’enquête](https://riseandfall.baronsmariani.org/contribuer.html)\n\n"
     body=f"# Looking for Gaffory — annuaire documentaire\n\n{len(people)} personnes historiques, {sum(len(p['assertions']) for p,_ in people.values())} assertions individuelles, {len(edges)} relations documentaires. Carte située de l’enquête, non registre officiel : les sources et contradictions sont conservées. Aucune localisation actuelle de la dépouille n’est établie.\n\n"
     body+="[Consulter le dossier de l’enquête](https://riseandfall.baronsmariani.org/revolutions-lumineuses.html) · [Apporter une source ou une correction](https://riseandfall.baronsmariani.org/contribuer.html)\n\n## Personnes\n\n"
-    for i,(p,_) in sorted(people.items(),key=lambda x:x[1][0]["name"].casefold()):
-        body+=f"- [{text(p['name'])}]({route(i)}.md)\n"
+    body+="Tri initial par patronyme ; les années sont celles rapportées par les sources, non des dates d’état civil certifiées. (?) : date discordante ; (env.) : estimation ; — : non renseigné. Les détails et variantes restent dans les fiches.\n\n"
+    body+=inox_table(people)
     body+="\n## Pièces recherchées\n\n"
     for i,missions in MISSIONS.items():
         body+=f"- [{text(people[i][0]['name'])}]({route(i)}.md) : "+ " ".join(missions)+"\n"
@@ -86,7 +149,7 @@ def generate(root):
     for path,sha,_ in batches:
         rev,receipt=RECEIPTS[path.name]
         body+=f"- [Registre JSON {path.name}](https://github.com/JeanHuguesRobert/barons-Mariani/blob/{rev}/{path.as_posix()}) — SHA-256 du fichier : `{sha}` ; acte FractaLog : `{receipt}`\n"
-    out[index+".md"]=fm("Looking for Gaffory — annuaire des personnes",index)+body
+    out[index+".md"]=fm("Looking for Gaffory — annuaire des personnes",index).replace("visibility: \"public\"\n","visibility: \"public\"\ninteractive_table: true\n",1)+body
     for i,(p,src) in people.items():
         name=route(i)
         b=f"# {text(p['name'])}\n\n"+back+f"Identifiant documentaire : `subject:corpus-mariani:{i}`. Représentation historique de travail, non compte utilisateur.\n\n"
@@ -127,7 +190,8 @@ def main():
     else:
         dest.mkdir(parents=True,exist_ok=True)
         if set(x.name for x in dest.iterdir())-set(output):raise SystemExit("Unexpected existing output; refusing removal")
-        for k,v in output.items():(dest/k).write_text(v)
+        for k,v in output.items():
+            if not (dest/k).exists() or (dest/k).read_text()!=v:(dest/k).write_text(v)
         p.write_text(new)
     print(f"{len(output)} directory pages verified")
 if __name__=="__main__":main()

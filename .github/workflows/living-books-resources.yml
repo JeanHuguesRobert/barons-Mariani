@@ -36,6 +36,18 @@ jobs:
           python-version: '3.12'
       - name: Install selection parser dependency
         run: python3 -m pip install --disable-pip-version-check PyYAML==6.0.2
+      - name: Checkout pinned Inox table vocabulary and runner
+        uses: actions/checkout@v4
+        with:
+          repository: JeanHuguesRobert/Inox
+          ref: f51b88734c1a274adaff38926b5cd734d56d20b7
+          path: Inox
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Verify the Inox table vocabulary
+        run: node --test Inox/tools/web-table/render.test.mjs
       - name: Test shared publication profiles, transfer and public link audit without network
         run: |
           python3 corpus/scripts/ops/render-documentary-directory.py --check
@@ -51,16 +63,13 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: JeanHuguesRobert/cogentia
-          ref: 1aeb6f3ac2532adf50d765c80fe283674d506184
+          ref: 5a99c60f71da7318e3ef5764dfc8e12c85063c2b
           path: factory
           persist-credentials: false
       - uses: pnpm/action-setup@v4
         with:
           run_install: false
           package_json_file: factory/package.json
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 24
       - name: Install pinned Factory dependencies
         working-directory: factory
         run: pnpm install --frozen-lockfile --ignore-scripts
