@@ -7,7 +7,14 @@
     },
     "suicide-corse": {
       "edition": "projects/suicide-corse/editions/2026-10-09-n4-en-preparation.md",
-      "chapters": []
+      "chapters": [],
+      "magazine": [
+        "projects/suicide-corse/manuscript/magazine-n4/01-rendez-vous-1er-octobre.md",
+        "projects/suicide-corse/manuscript/magazine-n4/02-influence-et-comparaison.md",
+        "projects/suicide-corse/manuscript/magazine-n4/04-du-depot-a-l-instruction.md",
+        "projects/suicide-corse/manuscript/magazine-n4/03-ce-qui-reste-ouvert.md",
+        "projects/suicide-corse/manuscript/magazine-n4/05-autonomie-et-effectivite.md"
+      ]
     },
     "1755": {
       "edition": "projects/1755/editions/2026-10-09-rc1-en-preparation.md",
@@ -17,13 +24,20 @@
       "cases": [
         "projects/1755/cases/case-01-dieta-generale-1755.md",
         "projects/1755/cases/case-02-reception-transnationale-boswell.md"
+      ],
+      "magazine": [
+        "projects/1755/magazine/2026-10-09-une-cote-pour-la-constitution.md"
       ]
     },
     "rise-and-fall": {
       "edition": "projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/README.md",
       "chapters": [
-        "projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/livre.md",
-        "projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/magazine.md",
+        "projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/livre.md"
+      ],
+      "magazine": [
+        "projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/magazine.md"
+      ],
+      "annexes": [
         "projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/annexes.md",
         "projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/passerelles.md"
       ]

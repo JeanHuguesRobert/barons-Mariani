@@ -26,6 +26,7 @@ with tempfile.TemporaryDirectory(prefix="living-books-selection-test-") as td:
     loaded, related = module.load_selections(path)
     assert loaded["new-book"] == extra["books"]["new-book"]
     for change in (
+        {"chapters": []},
         {"chapters": ["../private.md"]},
         {"chapters": ["projects/new-book/editions/working.md"]},
         {"reader_profile": "unknown"},
@@ -56,6 +57,27 @@ assert "Onze chapitres" not in page
 assert module.source_anchor(capable["edition"]) not in page
 assert "plan de composition et de navigation vérifiable" not in page
 assert "Sources de cette édition" in page
+# Check the actual selection and rendered body of all four books.
+with tempfile.TemporaryDirectory(prefix="living-books-reader-separation-") as td:
+    old_out = module.OUT
+    try:
+        module.OUT = Path(td)
+        module.main()
+        manifest = json.loads((module.OUT / "manifest.json").read_text())
+        for entry in manifest["books"]:
+            cfg = module.BOOKS[entry["id"]]
+            expected = [p for key in ("chapters", "magazine", "cases", "annexes") for p in cfg.get(key, [])]
+            assert expected
+            control = entry["editorial_inputs"]
+            assert len(control) == 1 and control[0]["path"] == cfg["edition"]
+            assert control[0] in entry["inputs"]
+            reader = (module.OUT / entry["page"]).read_text()
+            assert module.source_anchor(cfg["edition"]) not in reader
+            assert "Note de composition du numéro" not in reader
+            assert all(module.source_anchor(p) in reader for p in expected)
+            assert [i["path"] for i in entry["inputs"] if i["path"].endswith(".md") and i not in control] == expected
+    finally:
+        module.OUT = old_out
 with tempfile.TemporaryDirectory(prefix="living-books-recovered-test-") as temporary:
     root = Path(temporary)
     docs = root / "sample"
@@ -74,9 +96,21 @@ with tempfile.TemporaryDirectory(prefix="living-books-recovered-test-") as tempo
     page = (module.OUT / "sample.html").read_text(encoding="utf-8")
     assert "&lt;script&gt;" in page and "<script>" not in page
     expected_anchor = module.source_anchor("sample/edition.md")
-    assert ("href=\"#" + expected_anchor + "\"") in page
+    assert expected_anchor not in page
+    assert "Plan de travail" not in page
+    assert "Édition non gelée." not in page
     record = json.loads((module.OUT / "manifest.json").read_text(encoding="utf-8"))
     assert record["status"] == "public-en-preparation-non-gele"
+    entry=record["books"][0]
+    assert entry["editorial_inputs"]==[x for x in entry["inputs"] if x["path"]=="sample/edition.md"]
+    # A change in the note updates provenance, not reader content.
+    (docs / "edition.md").write_text("# Nouvelle directive interne\n", encoding="utf-8")
+    module.main()
+    updated=json.loads((module.OUT/"manifest.json").read_text())["books"][0]
+    assert updated["source_sha256"]==entry["source_sha256"]
+    assert updated["editorial_inputs"]!=entry["editorial_inputs"]
+    assert (module.OUT/"sample.html").read_text()==page
+    record=json.loads((module.OUT/"manifest.json").read_text())
     files = ["sample.html", "manifest.json", "index.html"]
     first = {n: (module.OUT / n).read_bytes() for n in files}
     module.main()

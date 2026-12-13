@@ -65,6 +65,8 @@ def load_selections(path=SELECTIONS):
         chosen = [source(cfg["edition"])]
         for section in sections:
             chosen += sources(cfg.get(section, []))
+        if len(chosen) == 1:
+            raise ValueError("No reader content selected: " + book)
         if len(chosen) != len(set(chosen)):
             raise ValueError("Duplicate source in book selection: " + book)
         profile = cfg.get("reader_profile", "default")
@@ -376,35 +378,34 @@ def main():
     index = ["<h1>Livres Vivants — versions publiques en préparation</h1>",
              "<p>Versions évolutives de travail. Aucun gel éditorial n’est déduit de la mise en ligne.</p>"]
     for name, cfg in BOOKS.items():
-        editorial_inputs = []
+        editorial_inputs = [{"path":cfg["edition"],"sha256":digest((ROOT/cfg["edition"]).read_bytes())}]
         if cfg.get("reader_profile") == "capable-reader":
             paths = (cfg["chapters"] + cfg.get("magazine", []) +
                      cfg.get("cases", []) + cfg.get("annexes", []))
             out, inputs, book_digest = render_capable(paths, cfg)
-            editorial_inputs = [{"path":cfg["edition"],"sha256":digest((ROOT/cfg["edition"]).read_bytes())}]
-            inputs.extend(editorial_inputs)
         else:
-            paths = ([cfg["edition"]] + cfg["chapters"] + cfg.get("magazine", []) +
+            paths = (cfg["chapters"] + cfg.get("magazine", []) +
                      cfg.get("cases", []) + cfg.get("annexes", []))
             sections, inputs = [], []
             included = set(paths)
             for path in paths:
                 data = (ROOT / path).read_bytes()
                 inputs.append({"path": path, "sha256": digest(data)})
-                title = ("Note de composition du numéro" if path == cfg["edition"] else
-                         "Livre — " + Path(path).stem if path in cfg["chapters"] else
-                         "Magazine — " + Path(path).stem if path in cfg.get("magazine", []) else
-                         "Cas du Réel — " + Path(path).stem if path in cfg.get("cases", []) else
-                         "Annexes — " + Path(path).stem if path in cfg.get("annexes", []) else Path(path).stem)
+                title = (("Livre — " if path in cfg["chapters"] else
+                         "Magazine — " if path in cfg.get("magazine", []) else
+                         "Cas du Réel — " if path in cfg.get("cases", []) else "Annexes — ")
+                         + chapter_title(data.decode("utf-8")))
                 sections.append(f"<section id='{source_anchor(path)}'><h2>{escape(title)}</h2>"
                     f"<small><a href='https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/{escape(path)}'>Source versionnée</a></small>"
-                    + to_html(data.decode("utf-8"), path, included) + "</section>")
+                    + to_html(data.decode("utf-8"), path, included, reader_chapter=True) + "</section>")
             css = "<style>body{font:17px/1.65 Georgia,serif;max-width:820px;margin:35px auto;padding:0 20px;color:#202733}*{box-sizing:border-box}nav{display:flex;gap:.8rem;flex-wrap:wrap;padding:.75rem 0}a{overflow-wrap:anywhere}section{scroll-margin-top:1rem}@media(max-width:600px){body{font-size:16px;margin:14px auto;padding:0 14px}h1{font-size:1.65em}h2{font-size:1.28em}pre{font-size:.85em}}h1,h2,h3{font-family:system-ui}h2{margin-top:2em}section{border-top:1px solid #ddd}blockquote{border-left:3px solid #888;padding-left:1em;color:#454545}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f4f4;padding:1em}.table-scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{padding:.4em;border:1px solid #ccc;text-align:left}small,.meta{color:#555}.space{height:.4em}p{overflow-wrap:anywhere}</style>"
             book_digest = digest(json.dumps(inputs, sort_keys=True).encode("utf-8"))
-            body = f"<h1>{escape(name)} — en préparation</h1><p class='meta'>PUBLIC · NON GELÉ · empreinte des sources {book_digest}</p>"
-            body += "<p>Cette page rend le travail éditorial consultable. Elle ne constitue pas une édition définitive. Les sources liées font foi ; les inconnues demeurent ouvertes.</p>"
+            display_name = {"1755":"1755", "suicide-corse":"Suicide Corse — Magazine n°4", "rise-and-fall":"Rise &amp; Fall — Révolutions lumineuses"}.get(name, escape(name))
+            body = f"<h1>{display_name}</h1><p class='meta'>En préparation</p>"
             body += "\n".join(sections)
+            body += "<footer><p><a href='https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/previews/en-preparation/manifest.json'>Sources de cette édition</a></p></footer>"
             out = "<!doctype html><html lang='fr'><meta charset='utf-8'><meta name='viewport' content='width=device-width'><title>"+escape(name)+" — en préparation</title>"+css+"<body>"+body+"</body></html>"
+        inputs.extend(editorial_inputs)
         identity = edition_identity(name)
         if identity:
             identity_path = f"projects/{name}/projections/edition-identity.json"
