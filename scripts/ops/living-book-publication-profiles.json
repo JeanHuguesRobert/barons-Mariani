@@ -41,7 +41,8 @@
       "canonical_host": "school.acorsica.org",
       "managed_site_files": [
         "annexes.html"
-      ]
+      ],
+      "legacy_preview": true
     },
     "commons": {
       "origin_slug": "commons",
@@ -65,7 +66,8 @@
       ],
       "managed_site_files": [
         "annexes.html"
-      ]
+      ],
+      "legacy_preview": true
     },
     "privai": {
       "origin_slug": "privai",
@@ -85,8 +87,21 @@
       "origin_slug": "napoleon",
       "canonical_host": "napoleon.acorsica.org",
       "managed_site_files": [
-        "magazine.html"
-      ]
+        "magazine.html",
+        "index.html",
+        "campagnes.html",
+        "chronologie.html",
+        "controverses.html",
+        "sources.html",
+        "twin.html",
+        "contribuer.html",
+        "guide.html",
+        "guide.js",
+        "mentions.html",
+        "annexes.html",
+        "styles.css"
+      ],
+      "legacy_preview": true
     },
     "village": {
       "origin_slug": "village",
@@ -96,7 +111,8 @@
       ],
       "managed_site_files": [
         "annexes.html"
-      ]
+      ],
+      "legacy_preview": true
     },
     "diaspora": {
       "origin_slug": "diaspora",

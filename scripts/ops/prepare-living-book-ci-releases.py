@@ -33,7 +33,7 @@ PROFILES = profiles_module.load_profiles()
 SITES = profiles_module.sites(PROFILES)
 WORKING_LINK_PAGES = {book: tuple(p.get("working_link_pages", ())) for book, p in PROFILES.items()}
 MANAGED_SITE_FILES = {book: tuple(p.get("managed_site_files", ())) for book, p in PROFILES.items()}
-LAYOUTS = {book: {k: p[k] for k in ("home_page", "entry_route", "navigation_container") if k in p}
+LAYOUTS = {book: {k: p[k] for k in ("home_page", "entry_route", "navigation_container", "legacy_preview") if k in p}
            for book, p in PROFILES.items()}
 BOOTSTRAP = {book: p["bootstrap_site"] for book, p in PROFILES.items() if "bootstrap_site" in p}
 COMPOSERS = {book: p["composition_adapter"] for book, p in PROFILES.items() if "composition_adapter" in p}

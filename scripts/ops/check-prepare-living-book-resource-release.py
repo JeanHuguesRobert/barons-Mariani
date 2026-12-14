@@ -39,6 +39,14 @@ with tempfile.TemporaryDirectory(prefix="resource-release-test-") as tmp:
     (source_site/"index.html").write_text('<nav><a href="/">Accueil</a></nav><h1>New source home</h1>')
     (source_site/"new.html").write_text('<h1>New source page</h1>')
     (source_site/"sitemap.xml").write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n<url><loc>https://test.example/</loc></url>\n<url><loc>https://test.example/new.html</loc></url>\n</urlset>\n')
+    # Verify a legacy working preview can be restored without touching existing book bytes.
+    preview=selection.parent
+    legacy_html=b'<a href="../site/styles.css">CSS</a><a href="../site/index.html">Home</a><a href="preview.pdf">PDF</a><a href="preview.epub">EPUB</a>'
+    formats={}
+    for ext,data in (("html",legacy_html),("pdf",b"%PDF-unchanged"),("epub",b"epub fixture")):
+        (preview/f"preview.{ext}").write_bytes(data)
+        formats[ext]={"path":f"projections/preview.{ext}","sha256":release.digest(data),"size":len(data)}
+    (preview/"preview.yml").write_text(json.dumps({"schema":"living-book.projection/v1","book_id":"test","status":"working","frozen":False,"formats":formats}))
     git("add", ".")
     git("-c", "user.name=Test", "-c", "user.email=test@example.invalid",
         "commit", "-qm", "Test")
@@ -65,6 +73,13 @@ with tempfile.TemporaryDirectory(prefix="resource-release-test-") as tmp:
                       for p, info in release.inventory(build / "site").items()]
     }
     (build / "receipt.json").write_bytes(release.canonical(receipt))
+    fixture=release.inventory(base)
+    fixture["book.epub"]={"sha256":formats["epub"]["sha256"],"size":formats["epub"]["size"]}
+    projected,inputs=release.legacy_preview_projection(repo,rev,"test",fixture)
+    assert len(inputs)==4 and b'href="../book.pdf"' in projected["projections/preview.html"]
+    assert b'href="../styles.css"' in projected["projections/preview.html"]
+    must_fail(lambda:release.legacy_preview_projection(repo,rev,"test",{**fixture,"book.pdf":{"sha256":"wrong","size":1}}),"differs from published")
+    must_fail(lambda:release.legacy_preview_projection(repo,rev,"test",{**fixture,"projections/preview.html":{"sha256":"wrong","size":1}}),"unowned legacy preview")
     before = release.inventory(base)
     prepare = lambda b=base, previous=None: release.prepare(
         repo, rev, "test", "test.example", b, build, out, previous)

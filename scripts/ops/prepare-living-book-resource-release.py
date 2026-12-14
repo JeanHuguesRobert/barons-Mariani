@@ -207,7 +207,7 @@ def committed_site_changes(repo, revision, book, names):
     """Read only explicitly managed, regular committed public site files."""
     changes = {}
     for name in names:
-        if (not isinstance(name, str) or not re.fullmatch(r"(?:[a-z0-9-]+/)*[a-z0-9-]+\.(?:html|css|json|xml|txt|svg)", name)
+        if (not isinstance(name, str) or not (name == "guide.js" or re.fullmatch(r"(?:[a-z0-9-]+/)*[a-z0-9-]+\.(?:html|css|json|xml|txt|svg)", name))
                 or name.split('/')[0] in ('editions', 'ressources', 'tract')
                 or name in ('book.html', 'book.pdf', 'book.epub', 'receipt.json')
                 or name in changes):
@@ -218,6 +218,43 @@ def committed_site_changes(repo, revision, book, names):
             raise ValueError("Missing or nonregular managed site file: " + source)
         changes[name] = git_bytes(repo, revision, source)
     return changes
+
+
+def legacy_preview_projection(repo, revision, book, inherited, previous=None):
+    """Restore a legacy working preview URL, preserving the served book formats."""
+    import yaml
+    prefix=f"projects/{book}/projections/"
+    raw=git_bytes(repo,revision,prefix+"preview.yml")
+    manifest=yaml.safe_load(raw)
+    if (manifest.get("schema"),manifest.get("book_id"),manifest.get("status"),manifest.get("frozen")) != ("living-book.projection/v1",book,"working",False):
+        raise ValueError("Expected unfrozen legacy preview manifest")
+    inputs={prefix+"preview.yml":{"sha256":digest(raw),"size":len(raw)}}
+    for ext in ("html","pdf","epub"):
+        meta=manifest["formats"][ext]
+        name=f"preview.{ext}"
+        if meta["path"]!="projections/"+name:
+            raise ValueError("Unexpected legacy preview source")
+        data=git_bytes(repo,revision,prefix+name)
+        actual={"sha256":digest(data),"size":len(data)}
+        if actual!={"sha256":meta["sha256"],"size":meta["size"]}:
+            raise ValueError("Legacy preview differs from manifest")
+        inputs[prefix+name]=actual
+        if ext=="html": html=data
+        elif inherited.get("book."+ext)!=actual:
+            raise ValueError("Legacy preview differs from published book formats")
+    for old,new in ((b'../site/styles.css',b'../styles.css'),(b'../site/index.html',b'../index.html'),
+                    (b'preview.pdf',b'../book.pdf'),(b'preview.epub',b'../book.epub')):
+        marker=b'href="'+old+b'"'
+        if html.count(marker)!=1:
+            raise ValueError("Unexpected legacy preview navigation")
+        html=html.replace(marker,b'href="'+new+b'"')
+    path="projections/preview.html"
+    meta={"sha256":digest(html),"size":len(html)}
+    if path in inherited and inherited[path]!=meta:
+        prior=json.loads(previous.read_bytes()) if previous else {}
+        if prior.get("legacy_preview_files",{}).get(path)!=inherited[path]:
+            raise ValueError("Refusing to overwrite an unowned legacy preview")
+    return {path:html},inputs
 
 
 def resource_overlay_plan(base, book, host, receipt, resource_files, previous=None,
@@ -291,7 +328,7 @@ def apply_resource_overlay(site, build, old_resources, expected, changes):
 
 def prepare(repo, revision, book, host, base, build, out, previous=None,
             working_link_pages=(), *, home_page="index.html",
-            entry_route="/", navigation_container="nav", working_date=None, initial=False, managed_site_files=()):
+            entry_route="/", navigation_container="nav", working_date=None, initial=False, managed_site_files=(), legacy_preview=False):
     if not re.fullmatch(r"(?:[a-z0-9-]+/)*[a-z0-9-]+\.html", home_page):
         raise ValueError("Invalid homepage path")
     if entry_route not in ("/", "/" + home_page):
@@ -315,6 +352,16 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
         base, book, host, receipt, resource_files, previous, working_link_pages,
         home_page=home_page, entry_route=entry_route,
         navigation_container=navigation_container, site_changes=site_changes)
+    preview_inputs, preview_meta = {}, {}
+    if legacy_preview:
+        if working_date is not None:
+            raise ValueError("Legacy preview conflicts with common working projection")
+        extra,preview_inputs=legacy_preview_projection(repo,revision,book,inherited,previous)
+        for name,data in extra.items():
+            if name in changes:
+                raise ValueError("Legacy preview conflicts with managed surface")
+            changes[name]=data
+            expected[name]=preview_meta[name]={"sha256":digest(data),"size":len(data)}
     working_meta = {}
     if working_date is not None:
         spec = importlib.util.spec_from_file_location("working_layer", Path(__file__).with_name("living-book-working-layer.py"))
@@ -361,6 +408,8 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
     if site_changes:
         result["managed_site_inputs"] = {name: {"sha256": digest(data), "size": len(data)} for name,data in site_changes.items()}
     result.update(tract_meta)
+    if preview_inputs:
+        result.update(legacy_preview_inputs=preview_inputs,legacy_preview_files=preview_meta)
     if working_date is not None:
         result.update(working_files=working_meta, working_receipt_sha256=wr_sha)
     # Do not create a duplicate release when the current site already serves
