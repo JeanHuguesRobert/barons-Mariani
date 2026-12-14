@@ -68,7 +68,8 @@
       ],
       "managed_site_files": [
         "magazine.html",
-        "annexes.html"
+        "annexes.html",
+        "cases.html"
       ]
     },
     "napoleon": {

@@ -41,3 +41,24 @@ resources:
   - id: horizon-robodebt
     route: /ressources/horizon-robodebt.html
     source: projects/privai/magazine/2026-10-05-de-horizon-a-robodebt-lepreuve-du-capable-test.md
+  - id: case-01-migration-tested-twin
+    route: /ressources/case-01-migration-tested-twin.html
+    source: projects/privai/cases/case-01-migration-tested-twin.md
+  - id: case-02-datajust-opacite-administrative
+    route: /ressources/case-02-datajust-opacite-administrative.html
+    source: projects/privai/cases/case-02-datajust-opacite-administrative.md
+  - id: case-03-traceabilite-dilution-decisionnelle
+    route: /ressources/case-03-traceabilite-dilution-decisionnelle.html
+    source: projects/privai/cases/case-03-traceabilite-dilution-decisionnelle.md
+  - id: case-04-kys-profilage-cognitif-borne
+    route: /ressources/case-04-kys-profilage-cognitif-borne.html
+    source: projects/privai/cases/case-04-kys-profilage-cognitif-borne.md
+  - id: case-05-parcoursup-et-la-boite-noire-decisionnelle
+    route: /ressources/case-05-parcoursup-et-la-boite-noire-decisionnelle.html
+    source: projects/privai/cases/case-05-parcoursup-et-la-boite-noire-decisionnelle.md
+  - id: case-06-horizon-presomption-fiabilite-machine
+    route: /ressources/case-06-horizon-presomption-fiabilite-machine.html
+    source: projects/privai/cases/case-06-horizon-presomption-fiabilite-machine.md
+  - id: case-07-robodebt-automatisation-du-soupcon
+    route: /ressources/case-07-robodebt-automatisation-du-soupcon.html
+    source: projects/privai/cases/case-07-robodebt-automatisation-du-soupcon.md

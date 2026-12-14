@@ -17,6 +17,14 @@
       "region": "CURRENT ANNEXES",
       "heading": "Annexes documentaires",
       "list_id": "current-annexes-index"
+    },
+    {
+      "page": "cases.html",
+      "section": "cases",
+      "target": "resource",
+      "region": "CURRENT CASES",
+      "heading": "Dossiers des Cas du Réel",
+      "list_id": "current-cases-index"
     }
   ]
 }
