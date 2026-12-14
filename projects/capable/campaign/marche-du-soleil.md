@@ -4,7 +4,7 @@ description: "Working paper définissant la Marche du Soleil comme dispositif te
 author: "Jean Hugues Noël Robert"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-10-04"
-last_modified_at: "2026-11-27"
+last_modified_at: "2026-12-14"
 status: "working-paper"
 language: "fr"
 license: "CC BY-SA 4.0"
@@ -72,6 +72,16 @@ Pour que la comparaison ait un sens, l'[Observatoire des Présentations 2027](ob
 Le désistement, le soutien et l'adhésion au projet constitutionnel sont **trois décisions distinctes des candidats**. Un éventuel engagement politique doit être attribué, daté, public et vérifiable, sans présumer qu'il sera donné ou honoré. Aucune comparaison de promesses ne saurait être présentée comme un pronostic électoral ou imposer une convergence.
 
 Ce mécanisme envisagé se distingue de la collecte citoyenne des besoins d'Autonomie de Capacité : la Marche n'est subordonnée à aucun candidat, à aucun accord de désistement et à aucune adhésion au Pacte.
+
+## Finalité de représentativité de l'offre — précision du Principal, 14 décembre 2026
+
+Jean Hugues Noël Robert précise que la finalité de la Marche est de contribuer à rendre l'offre électorale plus représentative des aspirations réelles des citoyens, afin de réduire le choix par défaut ou de rejet et l'abstention motivée par l'absence de candidature convenable. Il distingue la représentativité de l'offre (avant le vote), du suffrage (expression des préférences) et de l'action des élus (effectivité des engagements). La relation causale avec l'élargissement de l'offre demeure une hypothèse à éprouver.
+
+Il nomme **Parrainage de Pluralisme** l'engagement volontaire d'un élu dont le motif est de rendre une candidature possible plutôt que d'exprimer ses convictions personnelles. Dans cette logique, une présentation supplémentaire en faveur d'une candidature dont la qualification est déjà assurée n'ajoute pas d'accès au scrutin ; une promesse de plus de 500 ne suffit cependant pas à établir cette qualification, compte tenu des conditions de validité et de répartition territoriale.
+
+La **Primaire Pluraliste** désigne le mécanisme envisagé : non la sélection d'un vainqueur unique, mais la recherche du plus grand nombre de candidatures rendues possibles, par transparence des promesses et éventuels désistements volontaires avant leur transformation en présentations officielles. La gouvernance commune relève des participants à la Marche, et non des appareils politiques ou du seul initiateur. Le candidat conserve sa liberté de se maintenir ou de se retirer ; l'élu conserve sa liberté de présentation. Aucun engagement ne se transfère automatiquement. Les conditions politiques propres au soutien du Baron Mariani, évoquées le 20 novembre, sont distinctes de la gouvernance transpartisane.
+
+Les règles opérationnelles de cette gouvernance restent à définir ; aucun accord inter-candidats ou résultat n'est présumé. Voir l'[étude à double lecture](../magazine/2026-12-14-offre-electorale-et-pluralisme.md) et les [critères probatoires de l'Observatoire](observatoire-presentations-2027.md).
 
 ## Objet textile circulant — piste complémentaire, non acte électoral
 
