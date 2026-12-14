@@ -1,0 +1,22 @@
+{
+  "schema": "living-book.editorial-indexes/v1",
+  "source_selection": "reader",
+  "indexes": [
+    {
+      "page": "magazine.html",
+      "section": "magazine",
+      "target": "resource",
+      "region": "CURRENT MAGAZINE",
+      "heading": "Chroniques du Magazine actuel",
+      "list_id": "current-magazine-index"
+    },
+    {
+      "page": "annexes.html",
+      "section": "annexes",
+      "target": "resource",
+      "region": "CURRENT ANNEXES",
+      "heading": "Annexes documentaires",
+      "list_id": "current-annexes-index"
+    }
+  ]
+}

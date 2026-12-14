@@ -32,4 +32,24 @@ for config in sorted(a.repo.glob("projects/*/site/editorial-indexes.json")):
     changes={name:body.encode() for name,body in pages.items() if not name.startswith("ressources/")}
     assembled=m.release_indexes(a.repo,rev,book,config.parent,build,expected,changes,receipt)
     assert assembled=={name:body.encode() for name,body in out.items()}
-    print("DECLARED_RESOURCE_INDEX_PASS",book,list(out))
+    from html.parser import HTMLParser
+    class Links(HTMLParser):
+        def __init__(self, list_id):
+            super().__init__(); self.list_id=list_id; self.active=False; self.hrefs=[]
+        def handle_starttag(self, tag, attrs):
+            a=dict(attrs)
+            if tag=="ul" and a.get("id")==self.list_id: self.active=True
+            if tag=="a" and self.active: self.hrefs.append(a["href"])
+        def handle_endtag(self, tag):
+            if tag=="ul" and self.active: self.active=False
+    from urllib.parse import urljoin
+    counts={}
+    for i in cfg["indexes"]:
+        links=Links(i["list_id"]); links.feed(out[i["page"]])
+        assert len(links.hrefs)==len(set(links.hrefs))
+        if cfg.get("source_selection")=="resources":
+            directory={"chapters":"manuscript","magazine":"magazine","cases":"cases","annexes":"annexes"}[i["section"]]
+            expected_routes=[route for source,route in routes.items() if source.startswith(f"projects/{book}/{directory}/") and not any(source.startswith(p) for p in i.get("exclude_prefixes",[]))]
+            assert [urljoin("/"+i["page"],href).lstrip("/") for href in links.hrefs]==expected_routes
+        counts[i["page"]]=len(links.hrefs)
+    print("DECLARED_RESOURCE_INDEX_PASS",book,counts)

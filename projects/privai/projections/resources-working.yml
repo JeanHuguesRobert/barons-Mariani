@@ -38,3 +38,6 @@ resources:
   - id: nobles-douze-algorithmiques
     route: /ressources/nobles-douze-algorithmiques.html
     source: projects/privai/magazine/2026-10-04-le-syndrome-des-nobles-douze-algorithmiques.md
+  - id: horizon-robodebt
+    route: /ressources/horizon-robodebt.html
+    source: projects/privai/magazine/2026-10-05-de-horizon-a-robodebt-lepreuve-du-capable-test.md

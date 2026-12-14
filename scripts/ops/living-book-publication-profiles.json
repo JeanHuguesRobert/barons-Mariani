@@ -8,6 +8,11 @@
         "annexes.html",
         "magazine.html",
         "manuscrit.html"
+      ],
+      "managed_site_files": [
+        "magazine.html",
+        "annexes.html",
+        "manuscrit.html"
       ]
     },
     "rise-and-fall": {
@@ -40,6 +45,10 @@
         "annexes.html",
         "sources.html",
         "magazine.html"
+      ],
+      "managed_site_files": [
+        "magazine.html",
+        "annexes.html"
       ]
     },
     "institut": {
@@ -56,6 +65,10 @@
         "annexes.html",
         "sources.html",
         "magazine.html"
+      ],
+      "managed_site_files": [
+        "magazine.html",
+        "annexes.html"
       ]
     },
     "napoleon": {
@@ -87,7 +100,11 @@
       "origin_slug": "orta",
       "canonical_host": "orta.acorsica.org",
       "bootstrap_site": "projects/orta/site",
-      "working_projection": true
+      "working_projection": true,
+      "managed_site_files": [
+        "magazine.html",
+        "annexes.html"
+      ]
     },
     "capable": {
       "origin_slug": "capable",
@@ -126,7 +143,10 @@
       "origin_slug": "2038",
       "canonical_host": "2038.baronsmariani.org",
       "bootstrap_site": "projects/2038/site",
-      "working_projection": true
+      "working_projection": true,
+      "managed_site_files": [
+        "annexes.html"
+      ]
     }
   }
 }

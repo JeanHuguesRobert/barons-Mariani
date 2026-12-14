@@ -28,16 +28,35 @@ def project(repo, revision, book, pages, resources):
         return {}
     import yaml
     cfg = json.loads(read(config_path))
-    manifest_path = prefix+"living-book.yml"
-    if not exists(manifest_path):
-        manifest_path = prefix+"manifest.yml"
-    manifest = yaml.safe_load(read(manifest_path))
-    declared = manifest["projection"]["selection"]
-    if not re.fullmatch(r"(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-]+\.ya?ml", declared):
-        raise ValueError("Invalid editorial selection path")
-    data = yaml.safe_load(read(prefix+declared))
-    if data.get("schema")!="living-book.selection/v0" or data.get("status")!="working" or data.get("frozen") is not False:
-        raise ValueError("Expected explicitly working editorial selection")
+    mode = cfg.pop("source_selection", "reader")
+    if mode == "reader":
+        manifest_path = prefix+"living-book.yml"
+        if not exists(manifest_path):
+            manifest_path = prefix+"manifest.yml"
+        manifest = yaml.safe_load(read(manifest_path))
+        declared = manifest["projection"]["selection"]
+        if not re.fullmatch(r"(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-]+\.ya?ml", declared):
+            raise ValueError("Invalid editorial selection path")
+        data = yaml.safe_load(read(prefix+declared))
+        if data.get("schema")!="living-book.selection/v0" or data.get("status")!="working" or data.get("frozen") is not False:
+            raise ValueError("Expected explicitly working editorial selection")
+    elif mode == "resources":
+        # Legacy books already have an explicit, verified working resource selection.
+        # Derive local editorial sections by their canonical directory, never by
+        # enumerating the filesystem or duplicating the list of admitted sources.
+        admitted = yaml.safe_load(read(prefix+"projections/resources-working.yml"))
+        if admitted.get("schema")!="living-book.selection/v0" or admitted.get("status")!="working" or admitted.get("frozen",False) is not False:
+            raise ValueError("Expected working resource selection")
+        declared_routes = {item["source"]:item["route"].lstrip("/") for item in admitted["resources"]}
+        if len(declared_routes)!=len(admitted["resources"]) or declared_routes!=resources:
+            raise ValueError("Resource selection differs from verified routes")
+        data = {key:[source for source in declared_routes if source.startswith(prefix+directory+"/")]
+                for key,directory in (("chapters","manuscript"),("magazine","magazine"),
+                                      ("cases","cases"),("annexes","annexes"))}
+        if any(item.get("target")!="resource" for item in cfg["indexes"]):
+            raise ValueError("Resource-selected indexes require resource targets")
+    else:
+        raise ValueError("Unknown editorial source selection")
     factory = sibling("factory-site")
     workflow = read(".github/workflows/living-books-resources.yml")
     pins = re.findall(r"repository: JeanHuguesRobert/cogentia\s+ref: ([a-f0-9]{40})\b", workflow)
@@ -73,12 +92,18 @@ def release_indexes(repo, revision, book, base, build, expected, changes, receip
     prefix=f"projects/{book}/site/editorial-indexes.json"
     if not subprocess.check_output(["git","-C",str(repo),"ls-tree",revision,"--",prefix]):
         return {}
+    config=json.loads(subprocess.check_output(["git","-C",str(repo),"show",revision+":"+prefix]))
+    routes={item["source"]:item["route"].lstrip("/") for item in receipt["resources"]}
+    needed={item["page"] for item in config["indexes"]}
+    needed.update(item["reader"] for item in config["indexes"] if item.get("target")=="reader")
+    if any(item.get("target")=="resource" for item in config["indexes"]):
+        needed.update(routes.values())
     pages={}
-    for name in expected:
-        if not name.endswith(".html"): continue
+    for name in sorted(needed):
+        if name not in expected or not name.endswith(".html"):
+            raise ValueError("Declared editorial page missing from composed release: "+name)
         if name in changes: raw=changes[name]
         elif name.startswith("ressources/"): raw=(build/"site"/name).read_bytes()
         else: raw=(base/name).read_bytes()
         pages[name]=raw.decode("utf-8")
-    routes={item["source"]:item["route"].lstrip("/") for item in receipt["resources"]}
     return {name:body.encode("utf-8") for name,body in project(repo,revision,book,pages,routes).items()}

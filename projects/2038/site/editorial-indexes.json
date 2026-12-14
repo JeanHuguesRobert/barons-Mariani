@@ -1,0 +1,14 @@
+{
+  "schema": "living-book.editorial-indexes/v1",
+  "source_selection": "reader",
+  "indexes": [
+    {
+      "page": "annexes.html",
+      "section": "annexes",
+      "target": "resource",
+      "region": "CURRENT ANNEXES",
+      "heading": "Annexes documentaires",
+      "list_id": "current-annexes-index"
+    }
+  ]
+}
