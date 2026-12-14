@@ -1,0 +1,13 @@
+{
+  "schema": "living-book.editorial-indexes/v1",
+  "indexes": [
+    {
+      "page": "magazine/index.html",
+      "section": "magazine",
+      "target": "resource",
+      "region": "CURRENT MAGAZINE",
+      "heading": "Chroniques du Magazine actuel",
+      "list_id": "current-magazine-index"
+    }
+  ]
+}

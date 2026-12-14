@@ -145,20 +145,8 @@
       "path": "magazine/index.html",
       "eyebrow": "LES NOUVELLES DU LIVRE",
       "title": "Magazine de Corti — N°1 en préparation",
-      "lead": "Les découvertes, corrections et contributions font évoluer le livre.",
-      "sections": [
-        {
-          "title": "Écrivons ensemble l’histoire de Corte",
-          "paragraphs": [
-            "Le premier numéro présente notre démarche, les travaux de Jean Suberbielle et de Corti d’Eri, les premières recherches et l’appel à la mémoire des habitants."
-          ]
-        }
-      ],
+      "lead": "Les découvertes, corrections et contributions font évoluer le livre. Le premier numéro présente notre démarche, les travaux de Jean Suberbielle et de Corti d’Eri, les premières recherches et l’appel à la mémoire des habitants.",
       "reading_links": [
-        {
-          "label": "Lire le premier article",
-          "href": "ressources/magazine-n1.html"
-        },
         {
           "label": "Lire le livre",
           "href": "book.html"
@@ -171,6 +159,9 @@
           "label": "Contribuer",
           "href": "contribuer.html"
         }
+      ],
+      "editorial_index_regions": [
+        "CURRENT MAGAZINE"
       ]
     },
     {

@@ -377,11 +377,11 @@ def render_capable_magazine_index(template, cfg, reader):
     factory = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(factory)
     index = factory.load("render-editorial-index.py")
-    paths = [p for p in cfg["magazine"] if "/magazine/historique/" not in p]
-    entries = [(chapter_title((ROOT / path).read_text(encoding="utf-8")),
-                "candidate.html#" + index.source_anchor(path)) for path in paths]
-    return index.render_editorial_index(template, entries, {"candidate.html": reader},
-                                        index_page="magazine.html")
+    declaration = json.loads((ROOT / "projects/capable/site/editorial-indexes.json").read_text())
+    return index.project_declared_indexes(
+        declaration, cfg, lambda path: chapter_title((ROOT / path).read_text(encoding="utf-8")),
+        {"candidate.html": reader, "magazine.html": template})["magazine.html"]
+
 
 
 def sync_capable_magazine_index():

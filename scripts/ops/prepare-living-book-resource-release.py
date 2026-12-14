@@ -334,6 +334,13 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
             if name in changes: raise ValueError("Working layer conflicts with managed resource page")
             changes[name] = (build / "working/site" / name).read_bytes()
             expected[name] = meta
+    index_spec = importlib.util.spec_from_file_location("editorial_indexes", Path(__file__).with_name("editorial-indexes.py"))
+    indexes = importlib.util.module_from_spec(index_spec); index_spec.loader.exec_module(indexes)
+    for name, content in indexes.release_indexes(repo,revision,book,base,build,expected,changes,receipt).items():
+        if name not in expected or name in working_meta or name.startswith(("ressources/","editions/","tract/")):
+            raise ValueError("Editorial index would overwrite an unowned surface")
+        changes[name]=content
+        expected[name]={"sha256":digest(content),"size":len(content)}
     tract_meta=add_tract_layer(repo,revision,book,host,base,build,inherited,expected,changes,previous,home_page,navigation_container,source_sitemap="sitemap.xml" in site_changes)
     tree_sha = digest(canonical(expected))
     dest = out / f"{book}-{'site' if initial else 'resources'}-{tree_sha}"

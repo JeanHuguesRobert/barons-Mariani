@@ -63,7 +63,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: JeanHuguesRobert/cogentia
-          ref: 3a75e8e7411a5d79bbcfba16ce7056cd1705bd04
+          ref: 36014407e6d2f896b3dff44044641a90af4cdfad
           path: factory
           persist-credentials: false
       - uses: pnpm/action-setup@v4
@@ -101,6 +101,8 @@ jobs:
           python3 corpus/scripts/ops/living-books-resource-ci.py finish "$RESOURCE_PLAN" "$RESOURCE_RESULT" "$RESOURCE_CACHE" "$RUNNER_TEMP/lbf-resource-artifacts" "$GITHUB_SHA" "$(git -C factory rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
       - name: Build declared working format layers using the same Factory
         run: python3 corpus/scripts/ops/living-book-working-layer.py --repo corpus --factory factory --artifact "$RUNNER_TEMP/lbf-resource-artifacts"
+      - name: Verify declared editorial indexes against rendered release inputs
+        run: LIVING_BOOK_FACTORY_REPO="$PWD/factory" python3 corpus/scripts/ops/check-editorial-indexes.py --repo corpus --artifact "$RUNNER_TEMP/lbf-resource-artifacts"
       # tract-layer-required/v1
       # tract-biography-required/v1
       - name: Generate the contribution tract of every declared Living Book

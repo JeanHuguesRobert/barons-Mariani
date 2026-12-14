@@ -15,6 +15,7 @@ on:
       - "projects/capable/site/en-preparation.html"
       - "projects/capable/site/cases.html"
       - "projects/capable/site/magazine.html"
+      - "projects/capable/site/editorial-indexes.json"
       - "projects/capable/site/annexes.html"
       - "projects/capable/site/homepage.json"
       - "projects/capable/site/participation.json"
