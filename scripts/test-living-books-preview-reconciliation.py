@@ -57,10 +57,11 @@ assert "Onze chapitres" not in page
 assert module.source_anchor(capable["edition"]) not in page
 assert "plan de composition et de navigation vérifiable" not in page
 assert "Sources de cette édition" in page
-# The public magazine entry page must track the same current selection as the reader.
-template = (module.ROOT / "projects/capable/site/magazine.html").read_text()
-index = module.render_capable_magazine_index(template, capable, page)
-assert module.render_capable_magazine_index(index, capable, page) == index
+# Every declared legacy reader surface derives from exactly the same selection.
+site = module.ROOT / "projects/capable/site"
+decl = json.loads((site / "editorial-indexes.json").read_text())
+outputs = module.render_declared_reader_indexes(site, capable, page)
+assert module.render_declared_reader_indexes(site, capable, page, templates=outputs) == outputs
 from html.parser import HTMLParser
 class IndexLinks(HTMLParser):
     def __init__(self):
@@ -71,24 +72,26 @@ class IndexLinks(HTMLParser):
             href = dict(attrs).get("href", "")
             if href.startswith("candidate.html#source-"):
                 self.links.append(href)
-parser = IndexLinks()
-parser.feed(index)
-expected = ["candidate.html#" + module.source_anchor(p)
-            for p in capable["magazine"] if "/magazine/historique/" not in p]
-assert parser.links == expected
-assert "magazine/historique/2026-10-02" in index
-# Check additions/removals are reflected without hand editing the index.
-reduced = dict(capable, magazine=capable["magazine"][1:])
-changed = module.render_capable_magazine_index(index, reduced, page)
-assert expected[0] not in changed
-try:
-    module.render_capable_magazine_index(index, capable, page.replace(
-        "<section id='" + module.source_anchor(capable["magazine"][0]) + "'", "<section id='missing'", 1))
-except ValueError as error:
-    assert "target missing" in str(error)
-else:
-    raise AssertionError("Missing magazine target accepted")
-print("CAPABLE_MAGAZINE_INDEX_FBF_PASS")
+for item in decl["indexes"]:
+    paths = [p for p in capable[item["section"]] if not any(
+        p.startswith(prefix) for prefix in item.get("exclude_prefixes", []))]
+    expected = ["candidate.html#" + module.source_anchor(p) for p in paths]
+    parser = IndexLinks(); parser.feed(outputs[item["page"]])
+    assert parser.links == expected
+    reduced = dict(capable, **{item["section"]:capable[item["section"]][1:]})
+    changed = module.render_declared_reader_indexes(site, reduced, page, templates=outputs)
+    assert expected[0] not in changed[item["page"]]
+    try:
+        module.render_declared_reader_indexes(site, capable, page.replace(
+            "<section id='" + module.source_anchor(paths[0]) + "'", "<section id='missing'", 1))
+    except ValueError as error:
+        assert "target missing" in str(error)
+    else:
+        raise AssertionError("Missing index target accepted")
+    print("CAPABLE_DECLARED_INDEX_PASS", item["page"], len(expected))
+assert "magazine/historique/2026-10-02" in outputs["magazine.html"]
+assert "historique-cas" in outputs["cases.html"]
+assert "Dossiers de recherche A1" in outputs["annexes.html"]
 # Check the actual selection and rendered body of all four books.
 with tempfile.TemporaryDirectory(prefix="living-books-reader-separation-") as td:
     old_out = module.OUT

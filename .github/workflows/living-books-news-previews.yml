@@ -194,7 +194,8 @@ jobs:
                       set -e
                       git config user.name 'github-actions[bot]'
                       git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-                      git add previews/en-preparation/ projects/capable/site/magazine.html
+                      git add previews/en-preparation/
+                      python3 -c 'import json, re, subprocess; root="projects/capable/site/"; pages=[i["page"] for i in json.load(open(root+"editorial-indexes.json"))["indexes"]]; assert all(re.fullmatch(r"(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-]+[.]html",p) for p in pages); subprocess.run(["git","add","--",*[root+p for p in pages]],check=True)'
                       if git diff --cached --quiet; then
                         echo "Working pages already current"
                       else

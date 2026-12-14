@@ -397,27 +397,33 @@ def add_editorial_edit(page, book, identity, revision, reader_inputs):
     return page.replace("</body></html>", block + "</body></html>", 1)
 
 
-def render_capable_magazine_index(template, cfg, reader):
-    """Adapt the legacy reader to the pinned, shared Factory index primitive."""
+def render_declared_reader_indexes(site, cfg, reader, *, templates=None):
+    """Project all declared surfaces of an integrated legacy reader."""
     import importlib.util
     spec = importlib.util.spec_from_file_location("factory_site", ROOT / "scripts/ops/factory-site.py")
     factory = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(factory)
     index = factory.load("render-editorial-index.py")
-    declaration = json.loads((ROOT / "projects/capable/site/editorial-indexes.json").read_text())
+    declaration = json.loads((site / "editorial-indexes.json").read_text())
+    pages = {}
+    for item in declaration["indexes"]:
+        if item["target"] != "reader":
+            raise ValueError("Legacy reader requires reader targets")
+        name = index.page_path(item["page"])
+        pages[name] = (templates or {}).get(name, (site / name).read_text(encoding="utf-8"))
+        pages[index.page_path(item["reader"])] = reader
     return index.project_declared_indexes(
-        declaration, cfg, lambda path: chapter_title((ROOT / path).read_text(encoding="utf-8")),
-        {"candidate.html": reader, "magazine.html": template})["magazine.html"]
+        declaration, cfg, lambda path: chapter_title((ROOT / path).read_text(encoding="utf-8")), pages)
 
 
-
-def sync_capable_magazine_index():
-    page = ROOT / "projects/capable/site/magazine.html"
-    template = page.read_text(encoding="utf-8")
+def sync_capable_editorial_indexes():
+    site = ROOT / "projects/capable/site"
     reader = (OUT / "capable.html").read_text(encoding="utf-8")
-    result = render_capable_magazine_index(template, BOOKS["capable"], reader)
-    if result != template:
-        page.write_text(result, encoding="utf-8")
+    outputs = render_declared_reader_indexes(site, BOOKS["capable"], reader)
+    for name, result in outputs.items():
+        page = site / name
+        if result != page.read_text(encoding="utf-8"):
+            page.write_text(result, encoding="utf-8")
 
 
 def main():
@@ -490,4 +496,4 @@ def main():
 
 if __name__ == "__main__":
     main()
-    sync_capable_magazine_index()
+    sync_capable_editorial_indexes()
