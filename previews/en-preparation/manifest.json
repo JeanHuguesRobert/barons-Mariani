@@ -5,7 +5,7 @@
     {
       "id": "capable",
       "page": "capable.html",
-      "source_sha256": "7d57229f5bbcdaad1f6718db8c34fcdb8720b41c7d55ab4c196e3edd8c1b5f2a",
+      "source_sha256": "66ae8a5055787e2efd82565e6b3cc612dc71b64228bbca00755da972184645dd",
       "inputs": [
         {
           "path": "projects/capable/manuscript/00-ouverture.md",
@@ -41,7 +41,11 @@
         },
         {
           "path": "projects/capable/manuscript/08-presidentielle-2027.md",
-          "sha256": "ab59f06d680ebc59e2c3896577597d2d88863e1f937c77940c5348419021ea9c"
+          "sha256": "1cb704474a00964318c436b93f853f74d1685c6c81f7cb22178abae126ff36a4"
+        },
+        {
+          "path": "projects/capable/manuscript/12-representativite-offre-electorale.md",
+          "sha256": "347cb81f3b839bef8909d12f8adbc874c1d641db0629de622ad9fd5ef5e4ace1"
         },
         {
           "path": "projects/capable/manuscript/09-communs-et-moyens.md",
@@ -54,6 +58,10 @@
         {
           "path": "projects/capable/manuscript/11-nouveau-contrat-social.md",
           "sha256": "a51ed824e68627017ef413fddeb63f56c2fbbd39e6aa43d78d715e30f7e74fb6"
+        },
+        {
+          "path": "projects/capable/magazine/2026-12-14-offre-electorale-et-pluralisme.md",
+          "sha256": "48ce213327cd1ab33816929f51739934e06682c717dceb4dee2ff5c05fecc2e0"
         },
         {
           "path": "projects/capable/magazine/2026-12-12-candidature-et-democratie-assistee.md",
