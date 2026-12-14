@@ -32,12 +32,16 @@
       ],
       "managed_site_files": [
         "boutique.html",
-        "magazine.html"
+        "magazine.html",
+        "annexes.html"
       ]
     },
     "school": {
       "origin_slug": "school",
-      "canonical_host": "school.acorsica.org"
+      "canonical_host": "school.acorsica.org",
+      "managed_site_files": [
+        "annexes.html"
+      ]
     },
     "commons": {
       "origin_slug": "commons",
@@ -58,6 +62,9 @@
       "canonical_host": "institut.acorsica.org",
       "working_link_pages": [
         "magazine.html"
+      ],
+      "managed_site_files": [
+        "annexes.html"
       ]
     },
     "privai": {
@@ -86,6 +93,9 @@
       "canonical_host": "village.acorsica.org",
       "working_link_pages": [
         "magazine.html"
+      ],
+      "managed_site_files": [
+        "annexes.html"
       ]
     },
     "diaspora": {

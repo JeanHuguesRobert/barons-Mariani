@@ -29,6 +29,10 @@ def audit(root):
             if page in declared: kind="declared"
             elif page=="book.html": kind="reader"
             elif "BEGIN_FEDERATED_FEED" in body: kind="federated"
+            elif 'data-lbf-editorial-directory="resources" href="ressources/index.html"' in body:
+                kind="directory"
+            elif 'data-editorial-surface="authored-evidence"' in body:
+                kind="authored"
             else: kind="review"
             rows.append({"book":book,"page":page,"kind":kind,
                          "federated_region":"BEGIN_FEDERATED_FEED" in body,
