@@ -370,6 +370,38 @@ def back_cover(name, identity):
     return html, path, qr_path
 
 
+def render_capable_magazine_index(template, cfg, reader):
+    """Project the current magazine selection into the static public entry page."""
+    start = "  <!-- BEGIN GENERATED CURRENT MAGAZINE -->"
+    end = "  <!-- END GENERATED CURRENT MAGAZINE -->"
+    if template.count(start) != 1 or template.count(end) != 1:
+        raise ValueError("Expected one generated magazine region")
+    before, _, remaining = template.partition(start)
+    _, sep, after = remaining.partition(end)
+    if not sep:
+        raise ValueError("Invalid generated magazine region order")
+    paths = [p for p in cfg["magazine"] if "/magazine/historique/" not in p]
+    rows = []
+    for path in paths:
+        anchor = source_anchor(path)
+        title = chapter_title((ROOT / path).read_text(encoding="utf-8"))
+        if reader.count(f"<section id='{anchor}'") != 1:
+            raise ValueError("Magazine index target missing or duplicated: " + path)
+        rows.append(f'    <li><a href="candidate.html#{anchor}">{escape(title)}</a></li>')
+    block = "\n".join([start, '  <h2>Chroniques du Magazine actuel</h2>',
+                       '  <ul id="current-magazine-index">', *rows, '  </ul>', end])
+    return before + block + after
+
+
+def sync_capable_magazine_index():
+    page = ROOT / "projects/capable/site/magazine.html"
+    template = page.read_text(encoding="utf-8")
+    reader = (OUT / "capable.html").read_text(encoding="utf-8")
+    result = render_capable_magazine_index(template, BOOKS["capable"], reader)
+    if result != template:
+        page.write_text(result, encoding="utf-8")
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     manifest = {"schema": "living-books.public-working/v1",
@@ -437,3 +469,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    sync_capable_magazine_index()
