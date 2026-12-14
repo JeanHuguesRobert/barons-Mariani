@@ -87,6 +87,18 @@ jobs:
         with:
           # A manual dispatch from a review branch is validation-only below.
           persist-credentials: true
+      - name: Read canonical Factory pin for editorial index
+        if: steps.checkout.outcome == 'success'
+        id: editorial-factory-pin
+        run: echo "revision=$(python3 scripts/ops/factory-site.py --print-pin)" >> "$GITHUB_OUTPUT"
+      - name: Checkout pinned Factory for editorial index
+        if: steps.checkout.outcome == 'success'
+        uses: actions/checkout@v4
+        with:
+          repository: JeanHuguesRobert/cogentia
+          ref: ${{ steps.editorial-factory-pin.outputs.revision }}
+          path: .factory
+          persist-credentials: false
       - name: Execute publication with durable typed receipt
         id: publication
         if: always()

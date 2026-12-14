@@ -371,26 +371,17 @@ def back_cover(name, identity):
 
 
 def render_capable_magazine_index(template, cfg, reader):
-    """Project the current magazine selection into the static public entry page."""
-    start = "  <!-- BEGIN GENERATED CURRENT MAGAZINE -->"
-    end = "  <!-- END GENERATED CURRENT MAGAZINE -->"
-    if template.count(start) != 1 or template.count(end) != 1:
-        raise ValueError("Expected one generated magazine region")
-    before, _, remaining = template.partition(start)
-    _, sep, after = remaining.partition(end)
-    if not sep:
-        raise ValueError("Invalid generated magazine region order")
+    """Adapt the legacy reader to the pinned, shared Factory index primitive."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("factory_site", ROOT / "scripts/ops/factory-site.py")
+    factory = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(factory)
+    index = factory.load("render-editorial-index.py")
     paths = [p for p in cfg["magazine"] if "/magazine/historique/" not in p]
-    rows = []
-    for path in paths:
-        anchor = source_anchor(path)
-        title = chapter_title((ROOT / path).read_text(encoding="utf-8"))
-        if reader.count(f"<section id='{anchor}'") != 1:
-            raise ValueError("Magazine index target missing or duplicated: " + path)
-        rows.append(f'    <li><a href="candidate.html#{anchor}">{escape(title)}</a></li>')
-    block = "\n".join([start, '  <h2>Chroniques du Magazine actuel</h2>',
-                       '  <ul id="current-magazine-index">', *rows, '  </ul>', end])
-    return before + block + after
+    entries = [(chapter_title((ROOT / path).read_text(encoding="utf-8")),
+                "candidate.html#" + index.source_anchor(path)) for path in paths]
+    return index.render_editorial_index(template, entries, {"candidate.html": reader},
+                                        index_page="magazine.html")
 
 
 def sync_capable_magazine_index():
