@@ -1,0 +1,444 @@
+{
+  "schema": "capable.effectivite-pilot/v0.1",
+  "status": "working-paper",
+  "language": "fr",
+  "as_of": "2026-12-14",
+  "provenance": "Recherche assistée, conversation du 14 décembre 2026 ; non revue indépendamment.",
+  "license": "CC BY-SA 4.0",
+  "rules": {
+    "stages": {
+      "E0": "aspiration",
+      "E1": "engagement",
+      "E2": "décision",
+      "E3": "moyens",
+      "E4": "application",
+      "E5": "résultat",
+      "E6": "évaluation",
+      "E7": "correction appliquée et éprouvée"
+    },
+    "non_linear": true,
+    "append_only": "Ajouter une observation identifiée ; une correction référence l'identifiant antérieur via supersedes.",
+    "status": [
+      "OBSERVED",
+      "SUPPORTED",
+      "INFERRED",
+      "UNKNOWN",
+      "CONTESTED"
+    ],
+    "invariants": [
+      "Ne pas assimiler annonce, adoption, application et résultat.",
+      "Ne pas agréger des unités, populations ou périodes incompatibles.",
+      "Une correction proposée ou décidée n'est pas E7.",
+      "Documenter résultats favorables et défavorables, sans score global.",
+      "Un inconnu ne vaut pas zéro."
+    ]
+  },
+  "sources": {
+    "chirac": "https://www.elysee.fr/jacques-chirac/2007/01/17/propos-de-m-jacques-chirac-president-de-la-republique-sur-le-droit-au-logement-opposable-a-paris-le-17-janvier-2007",
+    "dalo_law": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000271094/",
+    "cdc": "https://www.ccomptes.fr/fr/publications/le-droit-au-logement-opposable-dalo",
+    "hclpd": "https://www.hclpd.gouv.fr/publication-du-tableau-de-bord-2025-du-dalo-a339.html",
+    "impact": "https://www.senat.fr/leg/etudes-impact/pjl25-801-ei/pjl25-801-ei.html",
+    "cmp": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-visant-la-relance-et-la-decentralisation-du-logement.html",
+    "insee": "https://www.insee.fr/fr/statistiques/9182850",
+    "erp_law": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000002062943",
+    "ddd": "https://www.defenseurdesdroits.fr/handicap-20-ans-apres-la-loi-de-2005-et-maintenant-811",
+    "fta": "https://www.senat.fr/rap/l24-144-312/l24-144-312_mono.html",
+    "closure": "https://www.ecologie.gouv.fr/politiques-publiques/laccessibilite-etablissements-recevant-du-public-erp",
+    "claim": "https://capable.acorsica.org/en-preparation.html",
+    "html": "https://capable.acorsica.org/candidate.html",
+    "epub": "https://capable.acorsica.org/candidate.epub",
+    "pdf": "https://capable.acorsica.org/candidate.pdf"
+  },
+  "cases": [
+    {
+      "id": "FR-DALO-2007-001",
+      "title": "Droit au logement opposable",
+      "commitment": {
+        "date": "2007-01-17",
+        "actor": "Jacques Chirac",
+        "wording": "L'objectif, c'est de rendre le droit au logement effectif. Pour cela, il doit devenir opposable.",
+        "source": "chirac",
+        "deadline": null,
+        "kind": "objectif de résultat et moyen juridique"
+      },
+      "observations": [
+        {
+          "id": "dalo-01",
+          "date": "2007-03-05",
+          "stage": "E2",
+          "indicator": "loi_adoptee",
+          "value": true,
+          "unit": "booléen",
+          "scope": "France",
+          "source": "dalo_law",
+          "qualifier": "exact",
+          "status": "SUPPORTED"
+        },
+        {
+          "id": "dalo-02",
+          "date": "2008/2020",
+          "stage": "E5",
+          "indicator": "relogements_cumules",
+          "value": 209500,
+          "unit": "ménages",
+          "scope": "DALO logement",
+          "source": "cdc",
+          "qualifier": "exact",
+          "status": "SUPPORTED"
+        },
+        {
+          "id": "dalo-03",
+          "date": "2008/2020",
+          "stage": "E5",
+          "indicator": "part_relogee",
+          "value": 62.8,
+          "unit": "pourcentage",
+          "scope": "ménages reconnus prioritaires DALO logement",
+          "source": "cdc",
+          "qualifier": "exact",
+          "status": "SUPPORTED"
+        },
+        {
+          "id": "dalo-04",
+          "date": "2021-02",
+          "stage": "E5",
+          "indicator": "stock_restant_a_reloger",
+          "value": 78016,
+          "unit": "ménages",
+          "scope": "DALO logement",
+          "source": "cdc",
+          "qualifier": "exact",
+          "status": "SUPPORTED"
+        },
+        {
+          "id": "dalo-05",
+          "date": "2008/2025",
+          "stage": "E4",
+          "indicator": "reconnaissances_cumulees",
+          "value": 517206,
+          "unit": "ménages",
+          "scope": "DALO logement",
+          "source": "hclpd",
+          "qualifier": "exact",
+          "status": "SUPPORTED"
+        },
+        {
+          "id": "dalo-06",
+          "date": "2008/2025",
+          "stage": "E5",
+          "indicator": "relogements_cumules",
+          "value": 335124,
+          "unit": "ménages",
+          "scope": "DALO logement",
+          "source": "hclpd",
+          "qualifier": "exact",
+          "status": "SUPPORTED"
+        },
+        {
+          "id": "dalo-07",
+          "date": "2025",
+          "stage": "E4",
+          "indicator": "nouvelles_reconnaissances",
+          "value": 39444,
+          "unit": "ménages",
+          "scope": "DALO logement",
+          "source": "hclpd",
+          "qualifier": "exact",
+          "status": "SUPPORTED"
+        },
+        {
+          "id": "dalo-08",
+          "date": "2025-05",
+          "stage": "E5",
+          "indicator": "stock_restant_a_reloger",
+          "value": 119000,
+          "unit": "ménages",
+          "scope": "DALO logement",
+          "source": "impact",
+          "qualifier": "less_than",
+          "status": "SUPPORTED"
+        },
+        {
+          "id": "dalo-09",
+          "date": "2026-05",
+          "stage": "E5",
+          "indicator": "stock_restant_a_reloger",
+          "value": 130000,
+          "unit": "ménages",
+          "scope": "cohortes 2008–2025",
+          "source": "impact",
+          "qualifier": "greater_than",
+          "status": "SUPPORTED"
+        },
+        {
+          "id": "dalo-10",
+          "date": "2022-01",
+          "stage": "E6",
+          "indicator": "evaluation_publiee",
+          "value": true,
+          "unit": "booléen",
+          "scope": "DALO",
+          "source": "cdc",
+          "qualifier": "exact",
+          "status": "SUPPORTED"
+        },
+        {
+          "id": "dalo-11",
+          "date": "2026-12-02",
+          "stage": "E2",
+          "indicator": "accord_cmp",
+          "value": false,
+          "unit": "booléen",
+          "scope": "projet de loi relance logement",
+          "source": "cmp",
+          "qualifier": "exact",
+          "status": "SUPPORTED"
+        },
+        {
+          "id": "dalo-12",
+          "date": "2025",
+          "stage": "E5",
+          "indicator": "sans_domicile_contexte",
+          "value": 342700,
+          "unit": "personnes",
+          "scope": "France métropolitaine ; population distincte DALO",
+          "source": "insee",
+          "qualifier": "exact",
+          "status": "SUPPORTED"
+        },
+        {
+          "id": "dalo-13",
+          "date": "2025",
+          "stage": "E5",
+          "indicator": "sans_abri_contexte",
+          "value": 39200,
+          "unit": "personnes",
+          "scope": "agglomérations >= 5000 habitants ; champ Insee",
+          "source": "insee",
+          "qualifier": "exact",
+          "status": "SUPPORTED"
+        }
+      ],
+      "corrections": [
+        {
+          "date": "2022-01",
+          "type": "recommandations",
+          "state": "proposed",
+          "source": "cdc"
+        },
+        {
+          "date": "2026",
+          "type": "délégation de compétences envisagée",
+          "state": "proposed",
+          "source": "cmp"
+        }
+      ],
+      "next_test": "Relogements dans les délais par cohorte, autres sorties, exécution des recommandations et effets territoriaux."
+    },
+    {
+      "id": "FR-ERP-2005-001",
+      "title": "Accessibilité des établissements recevant du public existants",
+      "commitment": {
+        "date": "2005-02-11",
+        "actor": "Législateur français",
+        "wording": "Mise en accessibilité des ERP existants dans un délai maximal de dix ans, sous réserve des dérogations prévues.",
+        "wording_type": "paraphrase",
+        "source": "erp_law",
+        "deadline": "2015",
+        "kind": "obligation légale"
+      },
+      "observations": [
+        {
+          "id": "erp-01",
+          "date": "2005-02-11",
+          "stage": "E2",
+          "indicator": "obligation_legale",
+          "value": true,
+          "unit": "booléen",
+          "scope": "ERP existants",
+          "source": "erp_law",
+          "qualifier": "exact",
+          "status": "SUPPORTED"
+        },
+        {
+          "id": "erp-02",
+          "date": "2015",
+          "stage": "E2",
+          "indicator": "delai_supplementaire_adap",
+          "value": true,
+          "unit": "booléen",
+          "scope": "ERP concernés",
+          "source": "ddd",
+          "qualifier": "exact",
+          "status": "SUPPORTED"
+        },
+        {
+          "id": "erp-03",
+          "date": "2023",
+          "stage": "E1",
+          "indicator": "enveloppe_fta_annoncee",
+          "value": 300000000,
+          "unit": "EUR",
+          "scope": "fonds territorial accessibilité 2023–2028",
+          "source": "fta",
+          "qualifier": "exact",
+          "status": "SUPPORTED"
+        },
+        {
+          "id": "erp-04",
+          "date": "2024-11-21",
+          "stage": "E4",
+          "indicator": "dossiers_fta_deposes",
+          "value": 500,
+          "unit": "dossiers",
+          "scope": "selon données DGE rapportées au Sénat",
+          "source": "fta",
+          "qualifier": "approximate",
+          "status": "SUPPORTED"
+        },
+        {
+          "id": "erp-05",
+          "date": "2024-11-21",
+          "stage": "E4",
+          "indicator": "montant_dossiers_deposes",
+          "value": 1000000,
+          "unit": "EUR",
+          "scope": "montant global dossiers, non dépenses effectives",
+          "source": "fta",
+          "qualifier": "approximate",
+          "status": "SUPPORTED"
+        },
+        {
+          "id": "erp-06",
+          "date": "2025",
+          "stage": "E6",
+          "indicator": "accessibilite_partout",
+          "value": false,
+          "unit": "booléen",
+          "scope": "constat Défenseur des droits ERP",
+          "source": "ddd",
+          "qualifier": "exact",
+          "status": "SUPPORTED"
+        },
+        {
+          "id": "erp-07",
+          "date": "2025",
+          "stage": "E5",
+          "indicator": "taux_national_erp_accessibles",
+          "value": null,
+          "unit": "pourcentage",
+          "scope": "dénominateur exhaustif et comparable non établi par les sources mobilisées",
+          "source": "ddd",
+          "qualifier": "unknown",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "erp-08",
+          "date": "2026-01-07",
+          "stage": "E4",
+          "indicator": "guichet_fta_nouvelles_demandes_ouvert",
+          "value": false,
+          "unit": "booléen",
+          "scope": "fonds territorial accessibilité",
+          "source": "closure",
+          "qualifier": "exact",
+          "status": "SUPPORTED"
+        }
+      ],
+      "corrections": [
+        {
+          "date": "2015",
+          "type": "agenda d'accessibilité programmée",
+          "state": "implemented",
+          "source": "ddd",
+          "effect": "accessibilité encore partielle en 2025"
+        },
+        {
+          "date": "2025",
+          "type": "contrôles et sanctions effectifs",
+          "state": "recommended",
+          "source": "ddd"
+        }
+      ],
+      "next_test": "Inventaire exhaustif des ERP, accessibilité et dérogations ; distinguer dossiers déposés, aides payées et travaux réalisés."
+    },
+    {
+      "id": "CAPABLE-LB-FORMATS-001",
+      "title": "Identité de contenu des formats publics du Livre Vivant",
+      "commitment": {
+        "date": null,
+        "actor": "Capable",
+        "wording": "Ces formats reproduisent le même contenu que la version Web.",
+        "source": "claim",
+        "observed_on": "2026-12-14",
+        "deadline": null,
+        "kind": "affirmation publique vérifiable"
+      },
+      "observations": [
+        {
+          "id": "lb-01",
+          "date": "2026-12-14",
+          "stage": "E5",
+          "indicator": "http_html",
+          "value": 200,
+          "unit": "code HTTP",
+          "scope": "candidate.html",
+          "source": "html",
+          "qualifier": "exact",
+          "status": "OBSERVED"
+        },
+        {
+          "id": "lb-02",
+          "date": "2026-12-14",
+          "stage": "E5",
+          "indicator": "http_epub",
+          "value": 200,
+          "unit": "code HTTP",
+          "scope": "candidate.epub",
+          "source": "epub",
+          "qualifier": "exact",
+          "status": "OBSERVED"
+        },
+        {
+          "id": "lb-03",
+          "date": "2026-12-14",
+          "stage": "E5",
+          "indicator": "http_pdf",
+          "value": 200,
+          "unit": "code HTTP",
+          "scope": "candidate.pdf",
+          "source": "pdf",
+          "qualifier": "exact",
+          "status": "OBSERVED"
+        },
+        {
+          "id": "lb-04",
+          "date": "2026-12-14",
+          "stage": "E5",
+          "indicator": "marqueurs_communs_html_epub",
+          "value": true,
+          "unit": "booléen",
+          "scope": "209 500 ; sanction électorale",
+          "source": "epub",
+          "qualifier": "exact",
+          "status": "OBSERVED"
+        },
+        {
+          "id": "lb-05",
+          "date": "2026-12-14",
+          "stage": "E6",
+          "indicator": "identite_integrale_contenu",
+          "value": null,
+          "unit": "booléen",
+          "scope": "HTML PDF EPUB ; extracteur PDF indisponible sur Fracta2, pas de comparaison exhaustive",
+          "source": "claim",
+          "qualifier": "unknown",
+          "status": "UNKNOWN"
+        }
+      ],
+      "corrections": [],
+      "next_test": "Comparer les contenus textuels normalisés et les identifiants de génération. Probe en lecture seule depuis Fracta2, invocation 0af0753a-04a0-4030-b8a9-d9907ad5c5bf."
+    }
+  ]
+}
