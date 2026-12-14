@@ -2,6 +2,7 @@
 title: "Cas 03 : Les Enclosure Acts parlementaires britanniques"
 movement: "II — Captures et destructions"
 status: "verified-historical"
+visibility: public
 ---
 
 # Cas 03 : Les Enclosure Acts parlementaires britanniques

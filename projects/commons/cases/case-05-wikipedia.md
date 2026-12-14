@@ -2,6 +2,7 @@
 title: "Cas 05 : Wikipédia et la production encyclopédique collaborative"
 movement: "III — Renaissances"
 status: "verified-institutional-technical"
+visibility: public
 ---
 
 # Cas 05 : Wikipédia et la production encyclopédique collaborative

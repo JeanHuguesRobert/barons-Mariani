@@ -2,6 +2,7 @@
 title: "Cas 01 : Communaux pastoraux et forestiers"
 movement: "I — Héritages"
 status: "verified-historical"
+visibility: public
 ---
 
 # Cas 01 : Communaux pastoraux et forestiers

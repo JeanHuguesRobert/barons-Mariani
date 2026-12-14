@@ -26,3 +26,36 @@ resources:
   - id: enclosure-cloud-ia
     route: /ressources/enclosure-cloud-ia.html
     source: projects/commons/magazine/2026-10-04-enclosure-du-cloud-et-ia.md
+  - id: case-method
+    route: /ressources/case-method.html
+    source: projects/commons/cases/README.md
+  - id: case-01-communaux-pastoraux
+    route: /ressources/case-01-communaux-pastoraux.html
+    source: projects/commons/cases/case-01-communaux-pastoraux.md
+  - id: case-02-huertas-valence
+    route: /ressources/case-02-huertas-valence.html
+    source: projects/commons/cases/case-02-huertas-valence.md
+  - id: case-03-enclosures-parlementaires
+    route: /ressources/case-03-enclosures-parlementaires.html
+    source: projects/commons/cases/case-03-enclosures-parlementaires.md
+  - id: case-04-logiciel-libre-gpl
+    route: /ressources/case-04-logiciel-libre-gpl.html
+    source: projects/commons/cases/case-04-logiciel-libre-gpl.md
+  - id: case-05-wikipedia
+    route: /ressources/case-05-wikipedia.html
+    source: projects/commons/cases/case-05-wikipedia.md
+  - id: case-06-energie-fractavolta
+    route: /ressources/case-06-energie-fractavolta.html
+    source: projects/commons/cases/case-06-energie-fractavolta.md
+  - id: case-07-cogentia-commons
+    route: /ressources/case-07-cogentia-commons.html
+    source: projects/commons/cases/case-07-cogentia-commons.md
+  - id: case-08-compute-et-modeles-ia
+    route: /ressources/case-08-compute-et-modeles-ia.html
+    source: projects/commons/cases/case-08-compute-et-modeles-ia.md
+  - id: case-09-protocoles-donnees-souveraines
+    route: /ressources/case-09-protocoles-donnees-souveraines.html
+    source: projects/commons/cases/case-09-protocoles-donnees-souveraines.md
+  - id: case-10-canaux-et-consorzi-eau-corse
+    route: /ressources/case-10-canaux-et-consorzi-eau-corse.html
+    source: projects/commons/cases/case-10-canaux-et-consorzi-eau-corse.md

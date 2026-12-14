@@ -2,6 +2,7 @@
 title: "Cas 04 : Le logiciel libre et la licence GPL"
 movement: "III — Renaissances"
 status: "verified-institutional-technical"
+visibility: public
 ---
 
 # Cas 04 : Le logiciel libre et la licence GPL

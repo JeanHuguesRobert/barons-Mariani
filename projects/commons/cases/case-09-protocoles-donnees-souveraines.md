@@ -2,6 +2,7 @@
 title: "Cas 09 : Protocoles de données souveraines décentralisées (Solid, IPFS, ATProto)"
 movement: "IV — Futurs possibles"
 status: "scenario-hypothesis-prototype"
+visibility: public
 ---
 
 # Cas 09 : Protocoles de données souveraines décentralisées (Solid, IPFS, ATProto)

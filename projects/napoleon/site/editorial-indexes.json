@@ -1,0 +1,14 @@
+{
+  "schema": "living-book.editorial-indexes/v1",
+  "source_selection": "resources",
+  "indexes": [
+    {
+      "page": "magazine.html",
+      "section": "magazine",
+      "target": "resource",
+      "region": "CURRENT MAGAZINE",
+      "heading": "Numéros du Magazine",
+      "list_id": "current-magazine-index"
+    }
+  ]
+}

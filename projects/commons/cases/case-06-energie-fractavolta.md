@@ -2,6 +2,7 @@
 title: "Cas 06 : Énergie distribuée territoriale (FractaVolta / Mare Nostrum)"
 movement: "IV — Futurs possibles"
 status: "scenario-hypothesis-prototype"
+visibility: public
 ---
 
 # Cas 06 : Énergie distribuée territoriale (FractaVolta / Mare Nostrum)

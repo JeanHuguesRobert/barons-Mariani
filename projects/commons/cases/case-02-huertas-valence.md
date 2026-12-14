@@ -2,6 +2,7 @@
 title: "Cas 02 : Tribunal des Eaux des Huertas de Valence"
 movement: "I — Héritages & Ostrom"
 status: "verified-historical-living"
+visibility: public
 ---
 
 # Cas 02 : Tribunal des Eaux des Huertas de Valence

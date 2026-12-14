@@ -2,6 +2,7 @@
 title: "Cas 10 : Canaux d'irrigation et consorzi de l'eau en Méditerranée montagnarde"
 movement: "I — Héritages & Institutions"
 status: "historical-and-living-case"
+visibility: public
 ---
 
 # Cas 10 : Canaux d'irrigation et consorzi de l'eau en Méditerranée montagnarde

@@ -2,6 +2,7 @@
 title: "Cas 07 : Cogentia Commons"
 movement: "IV — Futurs possibles"
 status: "working-paper-architecture"
+visibility: public
 ---
 
 # Cas 07 : Cogentia Commons

@@ -2,6 +2,7 @@
 title: "Cas 08 : Compute mutualisé et modèles d'IA à poids ouverts"
 movement: "IV — Futurs possibles"
 status: "scenario-hypothesis"
+visibility: public
 ---
 
 # Cas 08 : Compute mutualisé et modèles d'IA à poids ouverts
