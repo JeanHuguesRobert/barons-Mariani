@@ -5,7 +5,7 @@
     {
       "id": "capable",
       "page": "capable.html",
-      "source_sha256": "551639357b498689b96b14d70e4bdcf45dee6a3aff0f0fd8bb868d56fa3daade",
+      "source_sha256": "7d57229f5bbcdaad1f6718db8c34fcdb8720b41c7d55ab4c196e3edd8c1b5f2a",
       "inputs": [
         {
           "path": "projects/capable/manuscript/00-ouverture.md",
@@ -161,11 +161,11 @@
         },
         {
           "path": "projects/capable/campaign/marche-du-soleil.md",
-          "sha256": "fecb030d9994500f38e134223bf7c3cb7ba06d8dc541621de0c1aca831a6718e"
+          "sha256": "6125f9eafc0fae3120d103277b988c3e0e430ac7fddf61947c6c90f60cd5b1f0"
         },
         {
           "path": "projects/capable/campaign/observatoire-presentations-2027.md",
-          "sha256": "8a5281b0c840ab0517abdedaf62fd3d43ff4e86efde5054826ff9cf7a379ba02"
+          "sha256": "3b815f3b8ffed7cdfe011717b17839fc5474179268a88d3098488291d9781d24"
         },
         {
           "path": "projects/capable/doctrine/metaprogramme-politique-generatif.md",
