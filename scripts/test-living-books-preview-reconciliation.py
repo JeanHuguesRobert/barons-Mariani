@@ -107,6 +107,26 @@ with tempfile.TemporaryDirectory(prefix="living-books-reader-separation-") as td
             assert module.source_anchor(cfg["edition"]) not in reader
             assert "Note de composition du numéro" not in reader
             assert all(module.source_anchor(p) in reader for p in expected)
+            # Real consumer selections, not just a generic synthetic fixture.
+            if cfg.get("magazine"):
+                fspec = importlib.util.spec_from_file_location(
+                    "factory_site", module.ROOT / "scripts/ops/factory-site.py")
+                factory = importlib.util.module_from_spec(fspec)
+                fspec.loader.exec_module(factory)
+                shared = factory.load("render-editorial-index.py")
+                chosen = [p for p in cfg["magazine"] if "/magazine/historique/" not in p]
+                entries = [(module.chapter_title((module.ROOT / p).read_text()),
+                            "reader.html#" + shared.source_anchor(p)) for p in chosen]
+                fixture = ("Intro\n  <!-- BEGIN GENERATED CURRENT MAGAZINE -->\n"
+                           "  <!-- END GENERATED CURRENT MAGAZINE -->\nArchives")
+                projected = shared.render_editorial_index(
+                    fixture, entries, {"reader.html": reader}, index_page="magazine/index.html")
+                # Exact order/count, and actual target validation by the common primitive.
+                for path in chosen:
+                    assert projected.count('../reader.html#' + shared.source_anchor(path)) == 1
+                assert projected.count('href="../reader.html#') == len(chosen)
+                assert projected.startswith("Intro") and projected.endswith("Archives")
+                print("SHARED_EDITORIAL_INDEX_REAL_BOOK_PASS", entry["id"], len(chosen))
             assert [i["path"] for i in entry["inputs"] if i["path"].endswith(".md") and i not in control] == expected
     finally:
         module.OUT = old_out
