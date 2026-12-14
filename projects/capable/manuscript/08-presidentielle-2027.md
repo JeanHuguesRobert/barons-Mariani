@@ -3,7 +3,7 @@ title: "Présidentielle 2027 : faisons aussi campagne pour le droit de faire cam
 author: "Jean Hugues Noël Robert"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-10-03"
-last_modified_at: "2026-12-12"
+last_modified_at: "2026-12-14"
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/manuscript/08-presidentielle-2027.md
 status: draft
 language: "fr"
@@ -104,6 +104,8 @@ La concession structurante à ce stade est de **conserver intégralement la maî
 La [Marche du Soleil](../campaign/marche-du-soleil.md) permet à chaque participant de solliciter des élus pour **le candidat de son choix**. L'auteur propose en outre une **hypothèse de convergence volontaire** : comparer objectivement les promesses explicites de présentation, distinctes des parrainages validés, puis laisser les candidats décider d'éventuels désistements et soutiens publics.
 
 L'auteur souhaite qu'un soutien issu d'un désistement puisse être conditionné, par le candidat qui se retire, à l'engagement de reprendre sa [proposition constitutionnelle nationale du 12 novembre 2026](../doctrine/revision_constitutionnelle_article_72.md), associée au [Pacte Républicain d'Effectivité](../doctrine/pacte-republicain-effectivite.md). **Aucun transfert de promesses n'est automatique**, aucun candidat n'est déclaré avoir accepté un tel accord et la Marche reste indépendante d'une candidature particulière. Les critères probatoires figurent dans l'[Observatoire des Présentations](../campaign/observatoire-presentations-2027.md).
+
+La finalité plus générale — la représentativité de l’offre électorale et le contrôle du processus commun par ses participants — est développée dans le chapitre suivant : [La liberté de choisir commence avant le vote](12-representativite-offre-electorale.md).
 
 ## Transparence sur les présentations
 

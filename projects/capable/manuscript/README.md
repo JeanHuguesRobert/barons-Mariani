@@ -3,7 +3,7 @@ title: "Capable — Manuscrit du Livre"
 author: "Jean Hugues Noël Robert"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-10-03"
-last_modified_at: '2026-11-12'
+last_modified_at: "2026-12-14"
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/manuscript/README.md
 status: draft
 language: "fr"
@@ -43,9 +43,10 @@ Ce répertoire contient la face **Livre** de *Capable*. Le manuscrit est un prod
 7. [Changer d’échelle sans changer de grammaire](06-fractalite-et-echelles.md)
 8. [Des campagnes comme Reality Tests](07-campagnes-comme-reality-tests.md)
 9. [Présidentielle 2027 : faisons aussi campagne pour le droit de faire campagne](08-presidentielle-2027.md)
-10. [Communs ouverts, moyens partagés et coût marginal](09-communs-et-moyens.md)
-11. [Le Capable Test — Évaluer une règle par ses effets](10-capable-test.md)
-12. [Le Nouveau Contrat Social — rendre capable à l'heure de l'IA](11-nouveau-contrat-social.md) — chapitre candidat, en revue, sélectionné pour la composition en préparation ; voir le manifeste généré pour l’état rendu.
+10. [La liberté de choisir commence avant le vote](12-representativite-offre-electorale.md)
+11. [Communs ouverts, moyens partagés et coût marginal](09-communs-et-moyens.md)
+12. [Le Capable Test — Évaluer une règle par ses effets](10-capable-test.md)
+13. [Le Nouveau Contrat Social — rendre capable à l'heure de l'IA](11-nouveau-contrat-social.md) — chapitre candidat, en revue, sélectionné pour la composition en préparation ; voir le manifeste généré pour l’état rendu.
 
 Le **premier numéro en préparation** documente notamment le projet de campagne présidentielle 2027, les Notes de Campagne et l'actualité de l'autonomie corse. Il distingue les intentions, les actes établis et les suites ouvertes ; il puise dans ces chapitres sans les figer. Voir la [projection candidate du 28 octobre 2026](../editions/2026-10-28-projection-candidate-n1.md), qui reste une version de travail : il n'existe pas d'édition Capable gelée.
 
