@@ -62,6 +62,8 @@ La réponse proposée n'est pas une promesse de victoire. Elle consiste à const
 
 ## 1. Une espérance sans garantie
 
+Dans sa déclaration personnelle [Ma part d'Histoire](../identity/INTENT_KERNEL.md#ma-part-dhistoire), adoptée le 14 décembre 2026, l'auteur relie cette espérance à la responsabilité de participer au devenir commun, sans prétendre en posséder l'avenir.
+
 La modernité a eu de bonnes raisons de cesser de croire à un progrès automatique. La science, la technique, la croissance et l'administration ne conduisent pas mécaniquement à davantage de liberté, de justice ou de dignité. Elles peuvent aussi concentrer le pouvoir, rendre les dépendances plus opaques et donner aux acteurs déjà dominants des moyens d'action disproportionnés.
 
 Mais le rejet de la croyance naïve au progrès peut produire une erreur symétrique : puisque le progrès n'est pas garanti, rien ne mériterait plus d'être tenté. Le scepticisme devient alors cynisme ; le cynisme devient nihilisme ; le nihilisme transforme l'impuissance en posture de lucidité.

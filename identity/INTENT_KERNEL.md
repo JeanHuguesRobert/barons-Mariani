@@ -170,6 +170,18 @@ Voir [Espérer sans promettre](../research/transition_possibiliste_vers_une_demo
 
 ### 2.7. Participer à l'Histoire, prendre sa part de responsabilité — clarification du 14 décembre 2026
 
+#### Ma part d'Histoire
+
+> Je n'ai pas choisi le monde dont j'ai hérité. Mais je participe au monde qui advient.
+>
+> Cette participation fonde ma part de responsabilité, comme elle fonde celle de chacun.
+>
+> Je revendique la liberté d'assumer cette responsabilité avec toute l'ambition dont je suis capable, sans réclamer aucun privilège sur mes semblables.
+>
+> Je ne prétends pas posséder l'avenir. Je prétends participer à sa construction.
+
+— Jean Hugues Noël Robert, baron Mariani, 14 décembre 2026. Formulation proposée dans l'échange avec ChatGPT, reprise et explicitement approuvée par le Principal ; titre également approuvé. Le présent passage est la source canonique de cette déclaration personnelle.
+
 Le Principal rapproche sa liberté revendiquée de donner rendez-vous à l'Histoire d'une pensée d'Albert Camus : nous ne sommes pas les auteurs de tout l'état du monde dont nous héritons, mais notre participation à son devenir nous donne une part de responsabilité. Il s'agit de sa paraphrase, non d'une citation littérale.
 
 Camus écrit dans *L'Homme révolté* (1951), partie « La pensée de midi », section « Mesure et démesure » :

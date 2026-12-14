@@ -1,4 +1,5 @@
 ---
+last_modified_at: '2026-12-14'
 title: "Contre l'Académie — L'indépendance d'esprit d'abord"
 subtitle: Manifeste possibiliste
 author: Jean Hugues Noël Robert
@@ -19,6 +20,12 @@ review:
   reviewed_by: []
 related_documents:
   - research/manifeste_possibiliste_note_analytique.md
+provenance:
+  origin_type: unknown
+  origin_repository: unknown
+  origin_ref: unknown
+  origin_date: unknown
+  derived_from: []
 ---
 
 # CONTRE L'ACADÉMIE
@@ -51,6 +58,10 @@ Nous nous adressons à tous ceux qui cherchent : dans les universités et hors d
 **L'indépendance d'esprit d'abord.**
 
 ### Le présent ne possède pas l'avenir
+
+> Je ne prétends pas posséder l'avenir. Je prétends participer à sa construction.
+
+— Jean Hugues Noël Robert, [Ma part d'Histoire](../identity/INTENT_KERNEL.md#ma-part-dhistoire), 14 décembre 2026.
 
 À chaque époque, des hommes raisonnables ont tenu pour impossibles des choses que leurs successeurs ont accomplies.
 

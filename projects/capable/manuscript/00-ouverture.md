@@ -3,7 +3,7 @@ title: "Ouverture — Prenons la République au mot"
 author: "Jean Hugues Noël Robert"
 affiliation: "Mouvement Capable"
 date: "2026-10-03"
-last_modified_at: "2026-12-12"
+last_modified_at: '2026-12-14'
 status: "draft"
 language: "fr"
 license: "CC BY-SA 4.0"
@@ -25,6 +25,7 @@ provenance:
 review:
   status: unreviewed
   reviewed_by: []
+canonical_url: "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/manuscript/00-ouverture.md"
 ---
 
 # De quoi voulons-nous être capables ?
@@ -56,6 +57,12 @@ Ce projet s'inscrit dans la République et dans ses principes, sans tenir son or
 Ces propositions sont des pistes politiques à discuter, non des institutions déjà mises en place. Le reste du Livre explique progressivement comment elles pourraient être éprouvées.
 
 ## Redonner l'espoir, c'est rendre l'action possible
+
+L'auteur exprime sa motivation personnelle dans [Ma part d'Histoire](../../../identity/INTENT_KERNEL.md#ma-part-dhistoire), déclaration du 14 décembre 2026 :
+
+> Je n'ai pas choisi le monde dont j'ai hérité. Mais je participe au monde qui advient.
+>
+> Cette participation fonde ma part de responsabilité, comme elle fonde celle de chacun.
 
 L'espoir politique ne devrait pas dépendre d'un chef qui prétend posséder les bonnes réponses. Il devrait reposer sur une possibilité plus solide : **nous pouvons nous donner les moyens de chercher les réponses ensemble et de changer ce qui ne fonctionne pas**. Une situation insatisfaisante n'est pas nécessairement une fatalité.
 
