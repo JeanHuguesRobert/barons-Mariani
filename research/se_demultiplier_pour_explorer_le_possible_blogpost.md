@@ -1,4 +1,5 @@
 ---
+last_modified_at: '2026-12-14'
 title: On n’est jamais si bien servi que par soi-même ; demain, cela fera beaucoup de monde
 subtitle: Comment je me démultipie dans l’espace des idées pour explorer rationnellement Le Possible
 author: Jean Hugues Noël Robert, baron Mariani
@@ -253,6 +254,8 @@ Le véritable enjeu n’est donc pas seulement d’avoir « son IA ». Il est de
 ## Demain, cela fera beaucoup de monde
 
 Je ne cherche ni l’immortalité numérique, ni l’omniscience, ni une armée de copies.
+
+*Clarification éditoriale du 14 décembre 2026 (texte de juillet conservé) : l'auteur revendique désormais explicitement une forme d'immortalité par la transmission de ses idées et la continuation possible de son œuvre. L'immortalité ainsi entendue ne signifie pas la survie biologique, l'identité intégrale entre une personne et sa représentation numérique, ni la multiplication de ses droits politiques. Voir le [Noyau d'intention opératoire, § 2.6](../identity/INTENT_KERNEL.md#26-liberté-de-lambition-historique-et-continuation--déclaration-du-principal-14-décembre-2026). Cette clarification précise le sens actuel de l'ambition ; elle ne réécrit pas la publication de juillet.*
 
 Je cherche une manière disciplinée d’explorer davantage sans perdre le chemin du retour, de confier du travail sans céder la décision qui m’engage, et de rendre mes idées plus transmissibles sans les figer.
 

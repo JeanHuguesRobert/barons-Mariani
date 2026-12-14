@@ -24,7 +24,8 @@ provenance:
   origin_ref: unknown
   origin_date: unknown
   derived_from: []
-last_modified_at: '2026-12-10'
+last_modified_at: '2026-12-14'
+canonical_url: "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/identity/INTENT_KERNEL.md"
 ---
 
 
@@ -154,6 +155,18 @@ Le Principal recherche la transparence volontaire dans les affaires communes com
 Pour les mandataires, le principe est inverse : la transparence des actes relevant du mandat et la reddition de comptes aux mandants sont des obligations. Cette asymétrie est fondée sur le rôle et le pouvoir confié, non sur la personne entière. Agent John est lui-même concerné par cette exigence ; il doit rendre ses actes et leurs effets intelligibles au Principal, sans que cela élargisse son mandat.
 
 Voir [La pathologie du secret](../research/pathologie_du_secret.md#171-asymétrie-démocratique-de-la-transparence--clarification-du-principal-10-décembre-2026). Synthèse de l'échange du 10 décembre 2026 validée et précisée par le Principal ; pas une citation littérale.
+
+### 2.6. Liberté de l'ambition historique et continuation — déclaration du Principal, 14 décembre 2026
+
+Le Principal revendique la liberté de donner rendez-vous à l'Histoire, sans réclamer aucune exclusivité à cet égard. Il revendique une forme d'immortalité par les idées qu'il transmet et par la continuation possible de sa démarche. Cette ambition personnelle repose sur le fondement de légitimité exposé au § 2.1, également reconnu à chacun de ses semblables.
+
+**Précisions de sens issues de l'échange :** l'Homme providentiel accidentel désigne une éventualité historique, non une prédestination ou un titre d'autorité. L'éventualité d'exercer un mandat politique est distinguée de la finalité poursuivie : rendre les citoyens capables d'exercer durablement leur propre souveraineté. L'idée de faire prévaloir une idée désigne ici sa libre appropriation, non l'obligation d'y adhérer. « Qui m'aime me suive » exprime la liberté de suivre, de ne pas suivre, de contester, de coopérer autrement et de poursuivre indépendamment une œuvre commune.
+
+La figure du Commandeur de *Don Giovanni* est une analogie littéraire de la continuité d'une interpellation au-delà de la mort physique. Elle ne confère ni fonction de juge, ni autorité surnaturelle, ni mandat sur autrui. Le jumeau numérique peut être conçu comme une continuation cognitive et contributive, distincte de la personne biologique : il ne reçoit pas, du seul fait de cette continuité, un droit politique supplémentaire. La continuité de la contribution et l'autonomie de ses destinataires sont compatibles ; être dispensable n'exige pas de disparaître.
+
+Voir [Espérer sans promettre](../research/transition_possibiliste_vers_une_democratie_augmentee.md), [Pacte Républicain d'Effectivité](../projects/capable/doctrine/pacte-republicain-effectivite.md) et [Pluralisation cognitive sous mandat](../research/pluralisation_cognitive_sous_mandat.md). Les modalités de gouvernance posthume demeurent un objet de recherche distinct.
+
+*Provenance : déclarations directes du Principal dans l'échange du 14 décembre 2026 avec ChatGPT et synthèse éditoriale des distinctions discutées, dont l'inscription et la propagation ont été demandées. Ce paragraphe ne constitue ni une citation littérale intégrale ni une nouvelle autorisation opérationnelle.*
 
 ## 3. Principe directeur
 

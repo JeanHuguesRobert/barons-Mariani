@@ -1,4 +1,5 @@
 ---
+last_modified_at: '2026-12-14'
 classification_source: "cogentia.js"
 classification_version: "1"
 classification_rule: "research-paper"
@@ -28,6 +29,18 @@ related_documents:
   - "https://github.com/JeanHuguesRobert/marenostrum/blob/main/research/DHITL.md"
   - "https://github.com/JeanHuguesRobert/marenostrum/blob/main/research/DHITL-COVENANT.md"
   - "https://github.com/JeanHuguesRobert/cogentia/blob/main/research/ia_pour_tous_ia_pour_chacun.md"
+language: fr
+update_policy: UP-DEFAULT-REVIEWED
+provenance:
+  origin_type: conversation
+  origin_repository: unknown
+  origin_ref: unknown
+  origin_date: unknown
+  derived_from: []
+review:
+  status: unreviewed
+  reviewed_by: []
+---
 
 # Espérer sans promettre
 
@@ -204,6 +217,8 @@ Elle ne doit pas signifier : « le fondateur décide pour tous ». Elle signifie
 > **Je commence là où je peux agir légitimement ; je publie les mandats, les méthodes, les erreurs et les résultats ; personne n'est obligé de me suivre ; chacun peut contester, reprendre, adapter, quitter ou fédérer.**
 
 Les résultats ne parlent d'eux-mêmes que si l'état initial, les actes, les ressources, les objections, les corrections et les capacités gagnées restent lisibles.
+
+**Articulation avec le noyau d'intention — 14 décembre 2026.** La liberté de prendre une initiative historique n'est pas réservée au fondateur. Le Principal la revendique pour lui-même comme pour chacun. La continuation de son œuvre, y compris au moyen d'un jumeau numérique, est distincte de la continuation d'une autorité sur les participants : l'autonomie du collectif se mesure à son absence de dépendance envers le fondateur, non à la disparition de celui-ci. Les règles communes restent contestables et révisables par les personnes compétentes pour en décider. Voir [Noyau d'intention, § 2.6](../identity/INTENT_KERNEL.md#26-liberté-de-lambition-historique-et-continuation--déclaration-du-principal-14-décembre-2026).
 
 ---
 

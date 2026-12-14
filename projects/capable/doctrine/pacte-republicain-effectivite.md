@@ -5,7 +5,7 @@ author: "Jean Hugues Noël Robert"
 affiliation: "Mouvement Capable"
 publisher: "Mouvement Capable"
 date: "2026-11-20"
-last_modified_at: '2026-12-12'
+last_modified_at: '2026-12-14'
 language: fr
 license: "CC BY-SA 4.0"
 status: working-paper
@@ -69,6 +69,12 @@ Deux cas empiriques justifient l'examen : le bilan du DALO publié par la [Cour 
 Protocole d'étude : conserver la formulation exacte, l'auteur, la date, la nature et l'échéance de chaque engagement ; distinguer mesures adoptées, moyens mobilisés, accès réel, résultats et effets non attendus ; comparer à périmètre constant, documenter aussi les engagements tenus et les causes alternatives de la défiance. Examiner la capacité de correction et son délai, sans assimiler toute insuffisance de résultat à une faute individuelle. La confiance et la représentativité perçue sont des variables à mesurer, non des résultats présumés.
 
 Cette clarification ne crée ni engagement électoral nouveau ni modification de l'article unique du 12 novembre.
+
+## Ambition personnelle et autonomie collective — articulation du 14 décembre 2026
+
+Le [Noyau d'intention, § 2.6](../../../identity/INTENT_KERNEL.md#26-liberté-de-lambition-historique-et-continuation--déclaration-du-principal-14-décembre-2026) distingue la liberté universelle d'initiative, l'hypothèse personnelle de l'Homme providentiel accidentel et l'autorité attachée à un mandat démocratique. Le Pacte est une proposition institutionnelle dont l'effectivité doit pouvoir être examinée indépendamment de la personne qui la porte. La continuité d'une contribution intellectuelle, y compris sous forme de jumeau numérique, ne vaut pas continuité d'un mandat public.
+
+Cette articulation concerne la motivation de l'auteur et l'intelligibilité de la proposition, non une modification de l'article unique du 12 novembre ni l'introduction d'un dispositif constitutionnel supplémentaire.
 
 ## Hypothèse de travail : l'autonomie latente à toutes les échelles
 

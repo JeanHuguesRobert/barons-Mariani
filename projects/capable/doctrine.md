@@ -3,7 +3,7 @@ title: "Capable — Carte doctrinale"
 author: "Jean Hugues Noël Robert"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-09-26"
-last_modified_at: '2026-12-12'
+last_modified_at: '2026-12-14'
 status: "working-paper"
 language: "fr"
 license: "CC BY-SA 4.0"
@@ -27,6 +27,7 @@ provenance:
   origin_branch: main
   origin_date: "2026-09-25"
   derived_from: []
+canonical_url: "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/doctrine.md"
 ---
 
 # Capable — Carte doctrinale
@@ -34,6 +35,8 @@ provenance:
 ## Fondement moral et finalité politique — clarification validée le 10 décembre 2026
 
 La [Fraternité effective](../../research/fraternite_effective.md) donne son fondement moral à la recherche de la Liberté et de l'Égalité effectives d'autrui. Cette primauté dans l'ordre des motivations ne vaut pas hiérarchie juridique automatique. La proposition politique vise à rendre les personnes capables de construire ensemble leur société ; les mécanismes démocratiques et informatiques sont des moyens, non des finalités autonomes. Voir le [Pacte Républicain d'Effectivité](doctrine/pacte-republicain-effectivite.md#fondement-moral-et-finalité-politique--clarification-du-10-décembre-2026), le [noyau d'intention](../../identity/INTENT_KERNEL.md) et les [tensions entre les trois axes](../../research/tensions_liberte_egalite_fraternite_effectives.md).
+
+**Initiative personnelle et libre adhésion — articulation du 14 décembre 2026.** Voir le [Noyau d'intention, § 2.6](../../identity/INTENT_KERNEL.md#26-liberté-de-lambition-historique-et-continuation--déclaration-du-principal-14-décembre-2026) pour la distinction entre ambition historique personnelle, légitimité universelle d'initiative, libre adhésion et autorité institutionnelle ; voir aussi [Espérer sans promettre](../../research/transition_possibiliste_vers_une_democratie_augmentee.md) et le [Pacte Républicain d'Effectivité](doctrine/pacte-republicain-effectivite.md). Ces distinctions explicitent l'intention de l'auteur sans créer de nouvelle proposition normative.
 
 ## Position républicaine de l'auteur (29 octobre 2026)
 
