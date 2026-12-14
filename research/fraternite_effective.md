@@ -1,4 +1,5 @@
 ---
+last_modified_at: '2026-12-14'
 title: "Fraternité effective — Ne pas abandonner, rendre capable"
 author: "Jean Hugues Noël Robert"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
@@ -35,6 +36,7 @@ related_documents:
   - "research/autonomia/assistance_non_directive_capacitaire.md"
   - "research/ecole_mariani_autonomie.md"
   - "projects/capable/capable-test.md"
+canonical_url: "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/fraternite_effective.md"
 ---
 
 # Fraternité effective
@@ -52,6 +54,8 @@ Cette primauté morale ne constitue pas une règle de priorité juridique automa
 L'enjeu de l'assistance informatique est notamment de rendre les êtres humains plus capables de coopérer entre eux, et non de remplacer leur coopération par une dépendance commune aux machines. La capacité collective ainsi créée doit préserver la liberté de chacun.
 
 *Provenance : explicitation de l'interprétation soumise au Principal et reconnue exacte par lui dans cet échange, avec demande expresse d'inscription au Corpus. La clarification ne tranche pas une éventuelle priorité en cas de conflit irréductible.*
+
+**Participation et responsabilité (14 décembre 2026).** Le rapprochement proposé par le Principal avec Camus distingue la responsabilité de l'état hérité du monde et celle de sa propre participation à son devenir. La solidarité motive une contribution dont les modalités restent librement choisies ; elle ne présuppose ni culpabilité pour les actes d'autrui ni mandat universel de représentation. Voir le [Noyau d'intention, § 2.7](../identity/INTENT_KERNEL.md#27-participer-à-lhistoire-prendre-sa-part-de-responsabilité--clarification-du-14-décembre-2026) et [Rendre capable](noyau_doctrinal_rendre_capable.md).
 
 ## 1. Formule
 

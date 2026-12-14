@@ -1,5 +1,5 @@
 ---
-last_modified_at: '2026-12-09'
+last_modified_at: '2026-12-14'
 title: Rendre capable — noyau doctrinal provisoire
 subtitle: Possibilisme, autonomie de capacité, packetisation, trace, mandat, continuations et corpus vivant
 author: Jean Hugues Noël Robert
@@ -93,6 +93,7 @@ provenance:
   origin_ref: unknown
   origin_date: unknown
   derived_from: []
+canonical_url: "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/noyau_doctrinal_rendre_capable.md"
 ---
 
 
@@ -206,6 +207,8 @@ Rapprochements : [Ordre, liberté et sécurité](autonomia/marianisme_ame_corse_
 **Neutralité métaphysique.** Ce cadre ne tranche ni l'existence ni l'inexistence du libre arbitre ; il n'a pas besoin de le faire. « Liberté » désigne ici un concept *opérationnel*, non la propriété métaphysique d'une volonté sans causes. Voir [Réalité opérationnelle et réflexivité](realite_operationnelle_et_reflexivite.md).
 
 **Symétrie avec la responsabilité, sans équivalence.** La liberté examine les possibilités réellement ouvertes à un sujet ; la responsabilité examine ce qui peut légitimement lui être imputé à raison de ses actes ou omissions, dans les limites de ses capacités, connaissances, contraintes, rôles, mandats et possibilités de prévention ou de correction. L'imputation n'est ni automatique ni nécessairement punitive. Il faut distinguer responsabilité causale, responsabilité morale, responsabilité juridique et responsabilité institutionnelle : leurs critères ne sont pas identiques. On ne déduit pas une culpabilité du seul constat d'un effet dommageable.
+
+**Responsabilité de participation — rapprochement avec Camus, 14 décembre 2026.** Le Principal distingue l'état du monde dont nous héritons et notre part de responsabilité dans le devenir auquel nous participons. Cette responsabilité prospective ne suppose pas d'être la cause des situations antérieures. L'égalité de la légitimité humaine à prendre des initiatives ne rend pas les responsabilités identiques : leur portée dépend notamment des actes, connaissances, possibilités effectives et mandats. Voir la référence à *L'Homme révolté* et la provenance dans le [Noyau d'intention, § 2.7](../identity/INTENT_KERNEL.md#27-participer-à-lhistoire-prendre-sa-part-de-responsabilité--clarification-du-14-décembre-2026). Cette articulation n'assimile pas responsabilité morale, imputabilité juridique et obligation de résultat.
 
 La formulation de la **liberté effective** reste multidimensionnelle : l'ensemble des options ne suffit pas à lui seul à apprécier leur accessibilité, leur qualité, la réalité du choix, la réversibilité ou l'horizon temporel.
 

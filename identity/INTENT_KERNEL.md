@@ -168,6 +168,20 @@ Voir [Espérer sans promettre](../research/transition_possibiliste_vers_une_demo
 
 *Provenance : déclarations directes du Principal dans l'échange du 14 décembre 2026 avec ChatGPT et synthèse éditoriale des distinctions discutées, dont l'inscription et la propagation ont été demandées. Ce paragraphe ne constitue ni une citation littérale intégrale ni une nouvelle autorisation opérationnelle.*
 
+### 2.7. Participer à l'Histoire, prendre sa part de responsabilité — clarification du 14 décembre 2026
+
+Le Principal rapproche sa liberté revendiquée de donner rendez-vous à l'Histoire d'une pensée d'Albert Camus : nous ne sommes pas les auteurs de tout l'état du monde dont nous héritons, mais notre participation à son devenir nous donne une part de responsabilité. Il s'agit de sa paraphrase, non d'une citation littérale.
+
+Camus écrit dans *L'Homme révolté* (1951), partie « La pensée de midi », section « Mesure et démesure » :
+
+> L'homme enfin n'est pas entièrement coupable, il n'a pas commencé l'histoire ; ni tout à fait innocent puisqu'il la continue.
+
+Source : [texte de L'Homme révolté, passage correspondant à la page 366 de l'édition reproduite](https://djvu.online/file/JDSJNOtif1KDS) ; attribution confirmée par la [Société des Études camusiennes](https://www.etudes-camusiennes.fr/category/camus/citations/).
+
+**Articulation éditoriale :** la solidarité humaine fonde la légitimité d'initiative ; la participation au monde motive la prise de responsabilité ; les capacités effectives, les connaissances, les contraintes et les mandats en déterminent la portée. L'égalité des légitimités n'implique pas l'égalité des responsabilités causales, morales, institutionnelles ou juridiques. La responsabilité de contribuer au devenir commun n'est ni une culpabilité collective automatique ni une obligation individuelle de réussir à transformer le monde entier. On peut contribuer sans mandat pour décider à la place d'autrui.
+
+Voir [Rendre capable — liberté, volonté et responsabilité](../research/noyau_doctrinal_rendre_capable.md) ; [Responsabilité d'effectivité](../research/responsabilite_effectivite.md) ; [Fraternité effective](../research/fraternite_effective.md). Provenance : rapprochement explicite du Principal avec Camus dans l'échange du 14 décembre 2026 ; explicitation éditoriale des distinctions déjà présentes dans le Corpus.
+
 ## 3. Principe directeur
 
 Le principe directeur est :

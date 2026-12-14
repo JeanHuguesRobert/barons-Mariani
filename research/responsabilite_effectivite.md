@@ -4,7 +4,7 @@ subtitle: "Reddition de comptes, persistance informée, niveau capable et temps 
 author: "Jean Hugues Noël Robert"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-09-27"
-last_modified_at: '2026-12-12'
+last_modified_at: '2026-12-14'
 version: "0.1-draft"
 status: "working-paper"
 language: "fr"
@@ -41,6 +41,7 @@ related_documents:
   - "research/autonomia/amendement_effectivite_article_72-5.md"
   - "projects/capable/capable-test.md"
   - "projects/capable/doctrine.md"
+canonical_url: "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/responsabilite_effectivite.md"
 ---
 
 # Responsabilité d’effectivité
@@ -172,6 +173,8 @@ effet constaté
 ```
 
 > **Pas d’obligation sans capacité de correction ; pas de capacité de correction sans obligation de répondre des effets connus.**
+
+**Portée du principe (clarification du 14 décembre 2026).** La formule précédente concerne l'obligation institutionnelle de correction et de réexamen dans le périmètre d'une compétence ; elle ne fait pas de la détention d'un pouvoir de fait une source automatique d'obligation juridique. L'absence de capacité de corriger seul n'exclut pas les responsabilités distinctes d'observation, de signalement ou de transmission lorsqu'elles relèvent du rôle et des possibilités de l'acteur. Inversement, l'autorité capable de corriger un état de fait peut avoir à répondre de son traitement sans en avoir causé l'origine. Cette distinction rejoint le rapprochement du Principal avec Camus sur la participation au devenir du monde, sans assimiler responsabilité morale et institutionnelle. Voir [Noyau d'intention, § 2.7](../identity/INTENT_KERNEL.md#27-participer-à-lhistoire-prendre-sa-part-de-responsabilité--clarification-du-14-décembre-2026).
 
 Ce principe évite deux erreurs symétriques :
 
