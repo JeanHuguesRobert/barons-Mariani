@@ -5,7 +5,7 @@
     {
       "id": "capable",
       "page": "capable.html",
-      "source_sha256": "afc44dbe967c2296b800548f7971a6dc4327a1ae37f944f61cb22d69b927033e",
+      "source_sha256": "00b98196b8a99a145a67a4981c0c8a385d8adfc778337f905edaef6a4424173d",
       "inputs": [
         {
           "path": "projects/capable/manuscript/00-ouverture.md",
@@ -125,7 +125,7 @@
         },
         {
           "path": "projects/capable/cases/README.md",
-          "sha256": "0934e4872f2be565fb201561a7fd89406fd8671525dde86580068a74ca493d2a"
+          "sha256": "11d7c4de12b76caf3fc89dfd25553f8402bc6b742a3bc83fd5ccd724e2e0f2b3"
         },
         {
           "path": "projects/capable/cases/case-01-kouchner-acces-dossier-medical.md",
@@ -161,7 +161,7 @@
         },
         {
           "path": "projects/capable/doctrine/pacte-republicain-effectivite.md",
-          "sha256": "82fd10751b9143c077aac195259f20ba5afd3d531f1d2c73fd95075ed3fe8747"
+          "sha256": "6bc0ed6ce18cdeeba9f36c697ce46052ae03b68a4656fe6e963866ca218b7d00"
         },
         {
           "path": "research/devise_republicaine/etat_chantier_2026-11-20.md",
