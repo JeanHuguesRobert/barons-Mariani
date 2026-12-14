@@ -5,7 +5,7 @@
     {
       "id": "capable",
       "page": "capable.html",
-      "source_sha256": "66ae8a5055787e2efd82565e6b3cc612dc71b64228bbca00755da972184645dd",
+      "source_sha256": "afc44dbe967c2296b800548f7971a6dc4327a1ae37f944f61cb22d69b927033e",
       "inputs": [
         {
           "path": "projects/capable/manuscript/00-ouverture.md",
@@ -137,7 +137,7 @@
         },
         {
           "path": "projects/capable/cases/case-03-dalo-droit-au-logement-sans-toit.md",
-          "sha256": "d4da439907680a60751a1e94c4697cb271c2780895c875346475dcaf85fb4837"
+          "sha256": "b31216abc9bcf78625b73951557d6dc8badafb083816bab8bd77c6517b8a4d71"
         },
         {
           "path": "projects/capable/cases/case-04-consignation-radars-automatiques.md",
