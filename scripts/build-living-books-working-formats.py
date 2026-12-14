@@ -32,6 +32,8 @@ def zipwrite(z, name, data, compression=ZIP_DEFLATED):
 
 def xhtml_from_preview(html):
     assert html.startswith("<!doctype html><html lang='fr'>")
+    # The optional browser editing surface is not reader copy.
+    html = re.sub(r"<!-- BEGIN LBF WEB EDIT -->.*?<!-- END LBF WEB EDIT -->", "", html, flags=re.S)
     doc = html.replace("<!doctype html>", "", 1)
     doc = doc.replace(
         "<html lang='fr'>",

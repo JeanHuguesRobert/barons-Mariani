@@ -17,7 +17,7 @@ ROOT=Path(__file__).resolve().parents[2]
 WORKFLOW=ROOT/".github/workflows/living-books-resources.yml"
 PREFIX="scripts/lib/living-book-factory/site/"
 NAMES=("render-living-book-homepage.py","render-living-book-participation.py",
-       "living-book-homepage.css","render-site.py","render-editorial-index.py")
+       "living-book-homepage.css","render-site.py","render-editorial-index.py","editorial-edit.js")
 _bundle=None
 
 def pin():

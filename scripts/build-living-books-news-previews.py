@@ -370,6 +370,33 @@ def back_cover(name, identity):
     return html, path, qr_path
 
 
+def add_editorial_edit(page, book, identity, revision, reader_inputs):
+    """Opt-in Web-only surface, using the same immutable Factory pin."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("factory_site", ROOT / "scripts/ops/factory-site.py")
+    factory = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(factory)
+    source = (factory.bundle() / "editorial-edit.js").read_text(encoding="utf-8")
+    if "</script" in source.lower():
+        raise ValueError("Unexpected inline script boundary")
+    config = {
+        "book": book,
+        "edition": identity["edition_id"] if identity else "working",
+        "revision": revision,
+        "sources": {source_anchor(item["path"]): {
+            "url": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/" + item["path"],
+            "path": item["path"], "sha256": item["sha256"]
+        } for item in reader_inputs}
+    }
+    encoded = json.dumps(config, ensure_ascii=True).replace("<", "\\u003c")
+    block = ("<!-- BEGIN LBF WEB EDIT -->" + "<script>" + source +
+             "\nif(new URLSearchParams(location.search).get('edit')==='1')"
+             "window.__lbfEditorialEdit.install(" + encoded + ");"
+             "</script><!-- END LBF WEB EDIT -->")
+    assert page.count("</body></html>") == 1
+    return page.replace("</body></html>", block + "</body></html>", 1)
+
+
 def render_capable_magazine_index(template, cfg, reader):
     """Adapt the legacy reader to the pinned, shared Factory index primitive."""
     import importlib.util
@@ -428,8 +455,11 @@ def main():
             body += "\n".join(sections)
             body += "<footer><p><a href='https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/previews/en-preparation/manifest.json'>Sources de cette édition</a></p></footer>"
             out = "<!doctype html><html lang='fr'><meta charset='utf-8'><meta name='viewport' content='width=device-width'><title>"+escape(name)+" — en préparation</title>"+css+"<body>"+body+"</body></html>"
+        reader_inputs = list(inputs)
         inputs.extend(editorial_inputs)
         identity = edition_identity(name)
+        if name == "capable":
+            out = add_editorial_edit(out, name, identity, book_digest, reader_inputs)
         if identity:
             identity_path = f"projects/{name}/projections/edition-identity.json"
             inputs.append({"path": identity_path, "sha256": digest((ROOT / identity_path).read_bytes())})

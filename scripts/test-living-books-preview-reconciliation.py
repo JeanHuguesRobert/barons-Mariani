@@ -104,6 +104,27 @@ with tempfile.TemporaryDirectory(prefix="living-books-reader-separation-") as td
             assert len(control) == 1 and control[0]["path"] == cfg["edition"]
             assert control[0] in entry["inputs"]
             reader = (module.OUT / entry["page"]).read_text()
+            if entry["id"] == "capable":
+                assert reader.count("<!-- BEGIN LBF WEB EDIT -->") == 1
+                assert reader.count("<!-- END LBF WEB EDIT -->") == 1
+                import re
+                match = re.search(r"window\.__lbfEditorialEdit\.install\((\{[^\n]*\})\);", reader)
+                assert match, "Missing editorial identity"
+                edit = json.loads(match.group(1))
+                assert edit["book"] == "capable"
+                assert edit["revision"] == entry["source_sha256"]
+                assert edit["edition"] == entry["edition_identity"]["edition_id"]
+                assert set(edit["sources"]) == {module.source_anchor(p) for p in expected}
+                for path in expected:
+                    ref = edit["sources"][module.source_anchor(path)]
+                    assert ref["path"] == path and ref["sha256"] == module.digest((module.ROOT / path).read_bytes())
+                fmt_spec = importlib.util.spec_from_file_location("working_formats", module.ROOT / "scripts/build-living-books-working-formats.py")
+                fmt = importlib.util.module_from_spec(fmt_spec)
+                fmt_spec.loader.exec_module(fmt)
+                xhtml = fmt.xhtml_from_preview(reader)
+                assert b"__lbfEditorialEdit" not in xhtml and b"LBF WEB EDIT" not in xhtml
+            else:
+                assert "LBF WEB EDIT" not in reader
             assert module.source_anchor(cfg["edition"]) not in reader
             assert "Note de composition du numéro" not in reader
             assert all(module.source_anchor(p) in reader for p in expected)
