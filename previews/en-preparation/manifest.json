@@ -5,11 +5,11 @@
     {
       "id": "capable",
       "page": "capable.html",
-      "source_sha256": "00b98196b8a99a145a67a4981c0c8a385d8adfc778337f905edaef6a4424173d",
+      "source_sha256": "91313a35596f622e639d165bbdd22b79a2ad655ae35c2394d857ffd492c46688",
       "inputs": [
         {
           "path": "projects/capable/manuscript/00-ouverture.md",
-          "sha256": "fbd9afb55881e64d01ebb24f2775a152d86f947d07f783218fa4751c44f95def"
+          "sha256": "16578d345714232a9868a41342db5dd895d33b3461e4a882bd940154e0c6e6bd"
         },
         {
           "path": "projects/capable/manuscript/01-capable-est-un-adjectif.md",
