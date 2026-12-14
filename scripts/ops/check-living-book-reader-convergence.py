@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import importlib.util
 import json
+import os
 from html.parser import HTMLParser
 from pathlib import Path
 import re
@@ -29,6 +30,8 @@ def main():
     parser.add_argument('--out',type=Path,required=True)
     a=parser.parse_args()
     repo=a.repo.resolve();factory=a.factory.resolve();out=a.out.resolve()
+    # The legacy reader also consumes the pinned Factory (Edit and indexes).
+    os.environ["LIVING_BOOK_FACTORY_REPO"]=str(factory)
     out.mkdir()
     project=repo/'projects/capable'
     spec=importlib.util.spec_from_file_location('legacy',repo/'scripts/build-living-books-news-previews.py')
