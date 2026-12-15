@@ -5,7 +5,7 @@
     {
       "id": "capable",
       "page": "capable.html",
-      "source_sha256": "91313a35596f622e639d165bbdd22b79a2ad655ae35c2394d857ffd492c46688",
+      "source_sha256": "08a7454b38ecdb7292dff08f62cdb5cad0dcea5e95d4cca473d81b37c93adc24",
       "inputs": [
         {
           "path": "projects/capable/manuscript/00-ouverture.md",
@@ -37,7 +37,7 @@
         },
         {
           "path": "projects/capable/manuscript/07-campagnes-comme-reality-tests.md",
-          "sha256": "7875db403791965ce59ddc5bdddf1d5da411ad117d98bd56511e52444c8014c8"
+          "sha256": "11ada640ea5e6d4ed8cd43b95a7ea9a356e378a6d924a6014781f7e7116d08e7"
         },
         {
           "path": "projects/capable/manuscript/08-presidentielle-2027.md",
@@ -205,7 +205,7 @@
         },
         {
           "path": "projects/capable/editions/2026-10-28-projection-candidate-n1.md",
-          "sha256": "a7e31e3e5c0b9ed92481ffbc68f55d7bbca9e2c22518d29f694270e8d1c8515e"
+          "sha256": "4a8f81ccc7287939887145dd11cfa0be12eda8d885e6e286d255288bd608182a"
         },
         {
           "path": "projects/capable/projections/edition-identity.json",
@@ -223,7 +223,7 @@
       "editorial_inputs": [
         {
           "path": "projects/capable/editions/2026-10-28-projection-candidate-n1.md",
-          "sha256": "a7e31e3e5c0b9ed92481ffbc68f55d7bbca9e2c22518d29f694270e8d1c8515e"
+          "sha256": "4a8f81ccc7287939887145dd11cfa0be12eda8d885e6e286d255288bd608182a"
         }
       ],
       "edition_identity": {
