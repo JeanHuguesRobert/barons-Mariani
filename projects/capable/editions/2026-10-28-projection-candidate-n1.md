@@ -14,7 +14,7 @@ visibility: public
 lifecycle_state: working
 language: fr
 source_as_of: "2026-11-27"
-last_modified_at: "2026-11-27"
+last_modified_at: "2026-12-15"
 source_documents:
   - "projects/capable/manuscript/11-nouveau-contrat-social.md"
   - "projects/capable/doctrine/nouveau-contrat-social.md"
@@ -124,7 +124,7 @@ Le Magazine suit séparément les événements politiques datés : rejet sénato
 5. [Liberté, Égalité, Fraternité effectives](../manuscript/04-liberte-egalite-fraternite-effectives.md)
 6. [Trois Machines, une boucle de correction](../manuscript/05-machines-et-correction.md)
 7. [Changer d'échelle sans changer de grammaire](../manuscript/06-fractalite-et-echelles.md)
-8. [Des campagnes comme Reality Tests](../manuscript/07-campagnes-comme-reality-tests.md)
+8. [Ce que nous croyons ne pas pouvoir faire](../manuscript/07-campagnes-comme-reality-tests.md)
 9. [Présidentielle 2027 — seconde campagne envisagée](../manuscript/08-presidentielle-2027.md)
 10. [Communs ouverts, moyens partagés et coût marginal](../manuscript/09-communs-et-moyens.md)
 11. [Le Capable Test — Évaluer une règle par ses effets](../manuscript/10-capable-test.md)
