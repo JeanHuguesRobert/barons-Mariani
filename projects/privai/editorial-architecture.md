@@ -4,7 +4,7 @@ description: 'Architecture éditoriale du Livre Vivant PrivAI : livre, magazine,
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-10-04'
-last_modified_at: '2026-10-04'
+last_modified_at: '2026-12-16'
 version: '0.1'
 status: working-paper
 license: CC BY-SA 4.0
@@ -79,6 +79,10 @@ Le Magazine accueille :
 - incidents et cas de capture ;
 - critiques de la doctrine PrivAI ;
 - réponses du Réel aux prototypes.
+
+### Observatoire contributif
+
+Rubrique du Magazine ouverte aux lecteurs, aux développeurs et aux fournisseurs. Elle recueille autant les succès que les restrictions, avec preuves publiables, droit de réponse et corrections. Le [protocole de contribution](magazine/2026-12-16-observatoire-liberte-cognitive.md) réutilise les canaux du Livre. Le registre d'origine et le dossier juridique conservent leur autonomie ; les observations sont une matière pour l'enquête et les futurs critères d'assurance, non des verdicts.
 
 ### Annexes
 

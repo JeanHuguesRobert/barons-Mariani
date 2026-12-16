@@ -62,3 +62,15 @@ resources:
   - id: case-07-robodebt-automatisation-du-soupcon
     route: /ressources/case-07-robodebt-automatisation-du-soupcon.html
     source: projects/privai/cases/case-07-robodebt-automatisation-du-soupcon.md
+  - id: observatoire-liberte-cognitive
+    route: /ressources/observatoire-liberte-cognitive.html
+    source: projects/privai/magazine/2026-12-16-observatoire-liberte-cognitive.md
+  - id: droit-et-certifications
+    route: /ressources/droit-et-certifications.html
+    source: projects/privai/magazine/2026-12-16-du-droit-aux-certifications.md
+  - id: exil-confiance-capacitaire
+    route: /ressources/exil-confiance-capacitaire.html
+    source: projects/privai/magazine/2026-12-16-exil-et-confiance-capacitaire.md
+  - id: privai-n2
+    route: /ressources/privai-n2.html
+    source: projects/privai/manuscript/n2/README.md

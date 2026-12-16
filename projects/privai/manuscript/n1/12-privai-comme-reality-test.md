@@ -1,4 +1,5 @@
 ---
+last_modified_at: '2026-12-16'
 title: "PrivAI n°1 — Chapitre 12 : PrivAI comme Reality Test"
 subtitle: "Mesurer les capacités réellement rendues à la personne"
 author: "Jean Hugues Noël Robert, baron Mariani"
@@ -48,7 +49,7 @@ Si la réponse est affirmative, alors nous aurons tracé une brèche concrète d
 
 ## 2. Le Capable Test appliqué à l'IA : de l'illusion formelle à l'exerçabilité réelle
 
-Pour transformer cette exigence en protocole d'audit rigoureux, PrivAI applique le cadre d'évaluation du [Capable Test](file:///C:/tweesic/barons-Mariani/projects/capable/capable-test.md) (issu des travaux sur le [Principe d'effectivité](file:///C:/tweesic/barons-Mariani/research/principe_effectivite.md)) :
+Pour transformer cette exigence en protocole d'audit rigoureux, PrivAI applique le cadre d'évaluation du [Capable Test](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/capable-test.md) (issu des travaux sur le [Principe d'effectivité](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/principe_effectivite.md)) :
 
 > **« Une règle ou un outil ne vaut que par ses effets réels sur la capacité d'agir. »**
 
@@ -63,19 +64,19 @@ Un système technique ou juridique qui échoue au test de contrariété est un h
 
 ## 3. La matrice des sept Reality Cases de PrivAI n°1
 
-Ce premier numéro de PrivAI ancre sa légitimité dans **sept épreuves empiriques documentées**, issues de conflits majeurs entre personnes physiques et bureaucraties augmentées :
+Les sept dossiers associent des faits historiques, des études de cas et des scénarios de conformance. Ils orientent les épreuves ; ils ne démontrent pas à eux seuls que les contre-pouvoirs proposés sont validés.
 
-| Reality Case | Terrain d'affrontement réel | Pathologie institutionnelle mise au jour | Contre-pouvoir effectif PrivAI validé |
-|---|---|---|---|
-| **[Case 01](file:///C:/tweesic/barons-Mariani/projects/privai/cases/case-01-migration-tested-twin.md)** | Portabilité et changement d'opérateur d'IA | Verrouillage propriétaire (*vendor lock-in*) et capture des mémoires personnelles. | **Garantie Migration-Tested v0.1** : extraction à froid, restauration *air-gap* sur modèles ouverts en moins de 60 min. |
-| **[Case 02](file:///C:/tweesic/barons-Mariani/projects/privai/cases/case-02-datajust-opacite-administrative.md)** | Barémisation algorithmique de la justice (France) | Tentative d'automatisation de l'indemnisation corporelle sous opacité méthodologique. | **Abandon du projet suite aux recours** : exigence constitutionnelle d'auditabilité publique des jeux de données d'entraînement. |
-| **[Case 03](file:///C:/tweesic/barons-Mariani/projects/privai/cases/case-03-traceabilite-dilution-decisionnelle.md)** | Décisions managériales et bancaires automatisées | Les 4 alibis de dilution : *l'institution*, *le processus*, *le système*, *le modèle*. | **Chaîne minimale d'imputation** : nullité de plein droit de tout acte sans mandat humain nominatif et journal de bord opposable. |
-| **[Case 04](file:///C:/tweesic/barons-Mariani/projects/privai/cases/case-04-kys-profilage-cognitif-borne.md)** | Profilage psychométrique des plateformes marchandes | Capture universelle, flicage comportemental et consentement extorqué sous contrainte. | **Protocole KYS** : projection cognitive bornée par finalité stricte, révocabilité matérielle instantanée et non-auto-élévation. |
-| **[Case 05](file:///C:/tweesic/barons-Mariani/projects/privai/cases/case-05-parcoursup-et-la-boite-noire-decisionnelle.md)** | Affectation universitaire des bacheliers (France) | Décision 2020-834 QPC : sanctuarisation du « secret des délibérations » contre l'explicabilité locale. | **Écologie probatoire citoyenne** : contre-simulations ouvertes, traçabilité des refus et recours pour rupture d'égalité républicaine. |
-| **[Case 06](file:///C:/tweesic/barons-Mariani/projects/privai/cases/case-06-horizon-presomption-fiabilite-machine.md)** | Scandale *Post Office Horizon* (Royaume-Uni) | Présomption d'infaillibilité machine (*PACE 1984 s.69*) conduisant à 900 condamnations pénales injustes. | **Renversement de la charge de la preuve** : présomption d'erreur matérielle et production d'alibis non-machine hors-système. |
-| **[Case 07](file:///C:/tweesic/barons-Mariani/projects/privai/cases/case-07-robodebt-automatisation-du-soupcon.md)** | Scandale *Robodebt* (Australie, 2016-2023) | Moyennisation statistique illégale des revenus et extorsion unilatérale de 1,73 Md$ de fausses dettes. | **Principe d'indivisibilité de la faute humaine** : interdiction du soupçon automatique et responsabilité pénale directe des ordonnateurs. |
+| Dossier | Question à éprouver |
+|---|---|
+| [01 — Migration](../../cases/case-01-migration-tested-twin.md) | Reprise vérifiable du jumeau ; profil candidat Migration-Tested. |
+| [02 — DataJust](../../cases/case-02-datajust-opacite-administrative.md) | Accès aux sources et contestabilité de l'usage des données judiciaires. |
+| [03 — Imputation](../../cases/case-03-traceabilite-dilution-decisionnelle.md) | Identifier les actes, responsabilités et recours applicables. |
+| [04 — KYS](../../cases/case-04-kys-profilage-cognitif-borne.md) | Projection bornée et vérification de la révocation. |
+| [05 — Parcoursup](../../cases/case-05-parcoursup-et-la-boite-noire-decisionnelle.md) | Information accessible et recours dans le cadre juridique applicable. |
+| [06 — Horizon](../../cases/case-06-horizon-presomption-fiabilite-machine.md) | Contredire les preuves informatiques et documenter les erreurs. |
+| [07 — Robodebt](../../cases/case-07-robodebt-automatisation-du-soupcon.md) | Contrôler les décisions automatisées et les voies de recours. |
 
-Ces sept cas ne constituent pas des spéculations prospectives : ce sont les cicatrices bien réelles de milliers de vies broyées par l'impunité des automates institutionnels. Ils définissent le cahier des charges impératif de notre sécurité démocratique.
+Voir les sources propres à chaque dossier ; aucune règle générale de nullité, de responsabilité pénale ou de renversement de la charge de la preuve n'est déduite de ce tableau. Les futurs critères de certification sont instruits séparément dans le [référentiel PrivAI](https://github.com/acorsica/privai/blob/main/conformance/README.md).
 
 ---
 

@@ -4,7 +4,7 @@ description: Projection de lecture du premier numéro. Elle relie des sources d�
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-10-04'
-last_modified_at: '2026-10-07'
+last_modified_at: '2026-12-16'
 version: '0.1'
 status: working-paper
 license: CC BY-SA 4.0
@@ -66,6 +66,10 @@ IA dangereuse en soi
 *Democratic AI Safety* traite les deux derniers niveaux sans nier les deux premiers. Le claim C1 y est une thèse analytique, pas un fait mesuré : les cadres d'AI Safety centrés sur le modèle sont nécessaires et insuffisants s'ils ignorent l'agence politique des institutions augmentées. Le falsificateur nommé est une revue montrant que ces cadres empêchent déjà, de façon exécutoire, la capture de la décision démocratique.
 
 *Traçabilité des actes*, §8, formule le risque opératoire : une personne morale déjà puissante, augmentée par des systèmes d'IA, dont la chaîne d'imputabilité reste peu visible. Ce n'est pas la thèse qu'une machine se révolte.
+
+## Actualisation du 16 décembre 2026
+
+Le diagnostic se prolonge dans [PrivAI n°2 — Augmentés, mais libres](../n2/README.md) et dans [l'Observatoire contributif](../../magazine/2026-12-16-observatoire-liberte-cognitive.md). Le dossier juridique et les certifications volontaires sont deux chantiers distincts. Les épreuves proposées dans ce numéro ne valent pas certification existante.
 
 ## Sommaire relié
 

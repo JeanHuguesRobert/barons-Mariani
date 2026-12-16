@@ -4,7 +4,7 @@ description: Carte des sources déjà publiées. Cette page pointe. Elle ne reco
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-10-04'
-last_modified_at: '2026-10-04'
+last_modified_at: '2026-12-16'
 version: '0.1'
 status: working-paper
 license: CC BY-SA 4.0
@@ -48,6 +48,20 @@ Les fichiers de ce dossier ne sont pas des sources primaires. Ce tableau dit où
 | Séparation, ce dépôt | `research/acorsica-institut-mariani.md` | Les liens documentaires, y compris PrivAI, ne valent pas portage juridique automatique. Le portage transitoire nommé dans cette note concerne la préfiguration du fonds Barons Mariani, pas une PrivAI Foundation. |
 | Séparation, Cogentia | [cogentia/research/acorsica-institut-mariani.md](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/acorsica-institut-mariani.md) | Les liens ne valent pas portage juridique. |
 | Institut Mariani | [acorsica/institut-mariani/mission.md](https://github.com/acorsica/institut-mariani/blob/main/mission.md) | Émanation fonctionnelle R&D de C.O.R.S.I.C.A. chargée de la préfiguration institutionnelle de structures destinées à acquérir leur propre personnalité juridique. |
+
+## Actualisation des sources — décembre 2026
+
+| Source | Apport au Livre |
+|---|---|
+| [Charte PrivAI](https://github.com/acorsica/privai/blob/main/charte.md) | Sept missions de préfiguration |
+| [Liberté instrumentale](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/principal_instrumental_freedom.md) | Choix des outils et capacité effective |
+| [Dossier juridique](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/right_to_computer_assisted_capabilities.md) | Obligations opposables, restrictions et recours |
+| [Registre des observations](https://github.com/JeanHuguesRobert/operium/issues/75) | Pièces des incidents et résultats |
+| [Exile-Tested](https://github.com/acorsica/privai/blob/main/conformance/exile_tested.md) | Sortie et accueil indépendants |
+| [Contrat de confiance capacitaire](https://github.com/acorsica/privai/blob/main/contracts/contrat_confiance_capacitaire.md) | Cadre de confiance en étude |
+| [Conformance PrivAI](https://github.com/acorsica/privai/blob/main/conformance/README.md) | Critères volontaires à établir |
+| [Nouveau Contrat Social](../../capable/doctrine/nouveau-contrat-social.md) | Droits d'exil et d'asile proposés |
+| [Noyau d'intention](../../../identity/INTENT_KERNEL.md) | Transmission et continuité cognitive |
 
 ## Ce qui reste ouvert
 

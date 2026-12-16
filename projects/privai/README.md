@@ -4,7 +4,7 @@ description: 'Point d''entrée du Livre Vivant PrivAI : AI Safety, souveraineté
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-10-04'
-last_modified_at: '2026-12-09'
+last_modified_at: '2026-12-16'
 version: '0.1'
 status: working-paper
 license: CC BY-SA 4.0
@@ -96,6 +96,10 @@ PrivAI couvre notamment :
 Le [Nouveau Contrat Social du 27 novembre](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/doctrine/nouveau-contrat-social.md) étend la question aux infrastructures cognitives universelles et aux institutions qui les gouvernent. Il propose les droits d'exil et d'asile cognitifs : pouvoir quitter un opérateur sans perte dissuasive de capacité et retrouver un accueil indépendant. Le [réalignement documentaire](https://github.com/acorsica/privai/issues/2) organise sept missions de préfiguration : protection, liberté, souveraineté et équité cognitives, exil et asile, sûreté démocratique et assurance indépendante. La future fondation doit pouvoir évaluer Cogentia et les autres solutions sur les mêmes critères ouverts.
 
 Ces orientations sont à documenter, éprouver et contredire dans le Livre Vivant ; elles ne constituent pas une adoption automatique de chaque proposition normative ni un engagement juridique ou politique. La distinction entre souveraineté humaine et exécution sous mandat est essentielle : l'agent peut augmenter la capacité d'agir d'un Principal sans acquérir sa souveraineté.
+
+## Actualisation éditoriale — 16 décembre 2026
+
+Le [Magazine](magazine/README.md) ouvre un [Observatoire contributif de la liberté cognitive](magazine/2026-12-16-observatoire-liberte-cognitive.md). Le [numéro 2 — Augmentés, mais libres](manuscript/n2/README.md) est en préparation. Le [dossier juridique](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/right_to_computer_assisted_capabilities.md) et le [référentiel volontaire](https://github.com/acorsica/privai/blob/main/conformance/README.md) restent distincts.
 
 ## Statut institutionnel
 

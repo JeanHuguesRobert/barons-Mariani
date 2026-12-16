@@ -1,4 +1,5 @@
 ---
+last_modified_at: '2026-12-16'
 title: "PrivAI n°1 — Chapitre 10 : L'infrastructure est l'AI Safety"
 subtitle: "Compute, données, énergie, modèles et dépendances"
 author: "Jean Hugues Noël Robert, baron Mariani"
@@ -67,7 +68,7 @@ La ligne de défense de la souveraineté humaine repose sur le développement vi
 
 1. **L'émancipation du modèle local :** L'optimisation algorithmique, la quantification (4-bit, 2-bit) et les progrès des puces grand public permettent désormais d'exécuter des modèles de plusieurs dizaines de milliards de paramètres sur des ordinateurs individuels ou des serveurs locaux associatifs.
 2. **L'immunité contre la censure et la coupure :** Un modèle tournant en local sur une station de travail hors-ligne ne peut être ni désactivé à distance, ni censuré par une mise à jour silencieuse de conditions d'utilisation, ni soumis à une coupure de réseau ordonnée par une puissance étrangère.
-3. **La transparence intégrale des poids :** Seuls les modèles dont les poids sont publics et inspectables permettent de certifier l'absence de portes dérobées, de filtres d'influence idéologique clandestins ou de télémétrie extractive.
+3. **La transparence intégrale des poids :** Les poids publics facilitent l'inspection indépendante, mais ne prouvent pas à eux seuls l'absence de portes dérobées, de comportements indésirables ou de télémétrie extractive. L'ensemble du système et ses dépendances doivent être éprouvés.
 
 La souveraineté cognitive n'est pas un slogan : c'est un poste de calcul personnel, relié à une énergie maîtrisée, exécutant un modèle inspectable, au service d'un esprit libre.
 

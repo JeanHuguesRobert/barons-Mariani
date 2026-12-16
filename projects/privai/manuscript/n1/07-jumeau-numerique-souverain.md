@@ -1,4 +1,5 @@
 ---
+last_modified_at: '2026-12-16'
 title: "PrivAI n°1 — Chapitre 7 : Le jumeau numérique souverain"
 subtitle: "Mémoire et continuité au service de la personne, non à sa place"
 author: "Jean Hugues Noël Robert, baron Mariani"
@@ -63,7 +64,7 @@ Le jumeau prépare le citoyen à voter avec discernement face au matraquage de l
 
 Une liberté technique qui disparaît dès qu'on change de fournisseur est une illusion commerciale. 
 
-Comme l'établit le *Reality Case 01* de PrivAI ([Case 01](file:///C:/tweesic/barons-Mariani/projects/privai/cases/case-01-migration-tested-twin.md)), un jumeau numérique ne mérite le qualificatif de « souverain » que s'il satisfait rigoureusement à l'épreuve de **Migration-Tested** :
+Comme l'établit le *Reality Case 01* de PrivAI ([Case 01](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/privai/cases/case-01-migration-tested-twin.md)), un jumeau numérique ne mérite le qualificatif de « souverain » que s'il satisfait rigoureusement à l'épreuve de **Migration-Tested** :
 1. **L'indépendance du modèle de fondation :** La mémoire, la structure de pensée, les mandats et les préférences du jumeau doivent pouvoir être extraits d'un modèle d'inférence A (par exemple un modèle commercial propriétaire) et réinstanciés sans perte de sens sur un modèle B (un modèle open-weights tournant sur une machine locale isolée).
 2. **L'intégrité de la chaîne de mandat :** Lors de la migration, les droits d'accès conférés à des tiers, les révocations d'autorisation et l'historique des vérifications cryptographiques doivent être conservés intacts.
 3. **Le format ouvert non-propriétaire :** Les représentations cognitives ne doivent dépendre d'aucune base de données opaque, mais de spécifications ouvertes, inspectables par tout développeur indépendant.

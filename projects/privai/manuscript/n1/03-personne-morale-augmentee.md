@@ -1,4 +1,5 @@
 ---
+last_modified_at: '2026-12-16'
 title: "PrivAI n°1 — Chapitre 3 : La personne morale augmentée"
 subtitle: "De l'assistance à l'autonomisation fonctionnelle"
 author: "Jean Hugues Noël Robert, baron Mariani"
@@ -89,7 +90,7 @@ Mais à l'ère de l'agentique cognitive, cette fiction subit un dévoiement radi
 
 ## 5. Les huit dimensions du gouffre capacitaire
 
-L'inégalité entre l'individu et l'institution augmentée ne se réduit pas à une question d'accès à l'information ; elle traverse l'ensemble des conditions matérielles et juridiques de l'existence. La matrice analytique développée par PrivAI ([Annexe 01](file:///C:/tweesic/barons-Mariani/projects/privai/annexes/matrice-asymetries-personnes-morales.md)) identifie **huit dimensions d'asymétrie structurelle** :
+L'inégalité entre l'individu et l'institution augmentée ne se réduit pas à une question d'accès à l'information ; elle traverse l'ensemble des conditions matérielles et juridiques de l'existence. La matrice analytique développée par PrivAI ([Annexe 01](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/privai/annexes/matrice-asymetries-personnes-morales.md)) identifie **huit dimensions d'asymétrie structurelle** :
 
 1. **Mémoire et contexte :** L'individu est doté d'une mémoire biologique sélective, soumise à l'oubli et à la fragmentation. La personne morale dispose de lacs de données séculaires, d'une rétention exhaustive des traces transactionnelles et de graphes de connaissances unifiés.
 2. **Puissance de calcul :** La cognition humaine opère à une enveloppe métabolique fixe d'environ 20 watts en traitement séquentiel lent. L'institution aligne des fermes de serveurs consommant des mégawatts, capables de tester en parallèle des millions de trajectoires contentieuses ou commerciales.

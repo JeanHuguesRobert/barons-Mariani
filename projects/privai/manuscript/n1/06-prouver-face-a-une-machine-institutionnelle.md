@@ -1,4 +1,5 @@
 ---
+last_modified_at: '2026-12-16'
 title: "PrivAI n°1 — Chapitre 6 : Prouver face à une machine institutionnelle"
 subtitle: "Traces, chronologie, conservation, provenance et reconstruction"
 author: "Jean Hugues Noël Robert, baron Mariani"
@@ -109,7 +110,7 @@ Tant que l'individu est contraint d'accepter les « Événements » décrétés 
 
 ## 5. Renverser la présomption de fiabilité machine
 
-Le cœur juridique de l'oppression algorithmique réside dans ce que la jurisprudence anglo-saxonne a cruellement mis en lumière lors du scandale *Post Office Horizon* ([Case 06](file:///C:/tweesic/barons-Mariani/projects/privai/cases/case-06-horizon-presomption-fiabilite-machine.md)) : la **présomption d'infaillibilité de l'ordinateur** (*presumption of computer reliability*).
+Le cœur juridique de l'oppression algorithmique réside dans ce que la jurisprudence anglo-saxonne a cruellement mis en lumière lors du scandale *Post Office Horizon* ([Case 06](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/privai/cases/case-06-horizon-presomption-fiabilite-machine.md)) : la **présomption d'infaillibilité de l'ordinateur** (*presumption of computer reliability*).
 
 Depuis l'abrogation en 1999 de la section 69 du *Police and Criminal Evidence Act* au Royaume-Uni, le droit commun postule qu'un système informatique fonctionne correctement en l'absence de preuve explicite du contraire. Transposée à l'âge des réseaux neuronaux profonds et des boucles agentiques autonomes, cette présomption constitue une monstruosité juridique :
 - Elle fait peser sur la personne physique la charge d'une *probatio diabolica* : l'administré ou l'employé doit démontrer la présence d'un bug dans un code source de plusieurs millions de lignes ou dans des matrices de milliards de poids synaptiques protégés par le secret des affaires et des serveurs distants !
@@ -125,7 +126,7 @@ PrivAI réclame le **renversement absolu de la présomption de fiabilité** dans
 
 Pour que le droit à un procès équitable et l'égalité des armes (consacrés par l'article 6 de la Convention européenne des droits de l'homme) cessent d'être des voeux pieux face aux automates corporatifs, chaque citoyen doit pouvoir déployer sa propre **écologie probatoire personnelle**.
 
-Cette écologie ne dépend pas du bon vouloir des plateformes. Elle s'incarne matériellement dans le [Jumeau numérique souverain](file:///C:/tweesic/barons-Mariani/projects/privai/manuscript/n1/07-jumeau-numerique-souverain.md) :
+Cette écologie ne dépend pas du bon vouloir des plateformes. Elle s'incarne matériellement dans le [Jumeau numérique souverain](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/privai/manuscript/n1/07-jumeau-numerique-souverain.md) :
 1. **Le contre-journal local indépendant :** Chaque échange de paquets, chaque soumission de formulaire, chaque promesse contractuelle et chaque délai fait l'objet d'un reçu cryptographique horodaté localement, signé avec la clé privée de l'utilisateur et consigné hors de portée des serveurs institutionnels.
 2. **L'alibi non-machine :** La préservation systématique d'indices contextuels issus du monde physique (géolocalisation matérielle indépendante, signatures croisées, témoins tiers, reçus matériels) permettant de démentir les hallucinations d'un algorithme de conformité.
 3. **Le séquestre contradictoire des preuves :** En cas de différend naissant, le protocole impose le dépôt automatisé des traces brutes des deux parties auprès d'un tiers neutre ou dans un coffre décentralisé inviolable, interdisant à la personne morale de purger discrètement ses serveurs de diagnostic sous couvert de « maintenance de routine ».

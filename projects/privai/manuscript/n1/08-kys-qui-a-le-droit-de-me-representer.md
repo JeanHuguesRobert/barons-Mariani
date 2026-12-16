@@ -1,4 +1,5 @@
 ---
+last_modified_at: '2026-12-16'
 title: "PrivAI n°1 — Chapitre 8 : KYS : qui a le droit de me représenter ?"
 subtitle: "Consentement, correction, révocation et usages autorisés"
 author: "Jean Hugues Noël Robert, baron Mariani"
@@ -43,7 +44,7 @@ Face à cette expropriation continue de la conscience, le cadre réglementaire c
 
 ## 2. Le principe KYS : Know Your Sources / Know Your Self
 
-Pour restaurer le gouvernement de soi face aux machines institutionnelles, PrivAI et l'architecture Cogentia ont forgé le protocole **KYS** (*Know Your Sources / Know Your Self*), analysé dans le *Reality Case 04* ([Case 04](file:///C:/tweesic/barons-Mariani/projects/privai/cases/case-04-kys-profilage-cognitif-borne.md)) :
+Pour restaurer le gouvernement de soi face aux machines institutionnelles, PrivAI et l'architecture Cogentia ont forgé le protocole **KYS** (*Know Your Sources / Know Your Self*), analysé dans le *Reality Case 04* ([Case 04](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/privai/cases/case-04-kys-profilage-cognitif-borne.md)) :
 
 ```text
 La personne physique décide souverainement :

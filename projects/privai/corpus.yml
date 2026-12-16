@@ -4,11 +4,11 @@ slug: privai
 status: working
 language: fr
 visibility: public
-updated: "2026-10-04"
+updated: "2026-12-16"
 source_of_truth: "repository files under projects/privai, GitHub issue 107, and the referenced sources; this manifest points at them and does not replace them"
 issue: "https://github.com/JeanHuguesRobert/barons-Mariani/issues/107"
 target_identity: "https://privai.acorsica.org"
-target_identity_status: "prepared name only; workstation DNS check on 2026-10-04 did not resolve privai.acorsica.org; not a deployment and not a frozen edition"
+target_identity_status: "Site public accessible en HTTPS le 16 décembre 2026 ; projection de travail, non gelée."
 initiative_repository: "https://github.com/acorsica/privai"
 initiative_repository_checkpoint: "f7fe0c03e718bef1deb6c6f8beb2b3af84e39e55"
 
@@ -24,6 +24,8 @@ architecture:
   magazine: projects/privai/magazine/
   journals: projects/privai/journals/
   sources: projects/privai/sources/README.md
+  manuscript_n2: projects/privai/manuscript/n2/README.md
+  observatory: projects/privai/magazine/2026-12-16-observatoire-liberte-cognitive.md
   manuscript_n1: projects/privai/manuscript/n1/00-qui-restera-souverain.md
   guide_profile: projects/privai/guide-profile.yml
   deploy: projects/privai/deploy/README.md
@@ -39,8 +41,8 @@ realities:
     status: consolidated
     statement: "PrivAI is developed in the prefiguration perimeter of Institut Mariani (R&D emanation of C.O.R.S.I.C.A.) without commercial carriage or person confusion, preparing a future independent PrivAI Foundation."
   - id: public-host
-    status: prepared
-    statement: "On 2026-10-04 the name privai.acorsica.org did not resolve. Deployment architecture is documented in projects/privai/deploy/README.md (Cloudflare CNAME to fracta.fractavolta.com -> Fracta2 origin). DNS and server activation stay with Operium."
+    status: observed
+    statement: "HTTPS 200 sur accueil, magazine, cas et guide le 16 décembre 2026. Activation des releases par Operium."
   - id: guide-profile
     status: registered
     statement: "Profile id privai is registered in cogentia scripts/lib/public-guide-profiles.js. It allows projects/privai/ plus exact paths from this manifest, refuses other Barons paths, and prepares drafts without sending them. The live cogentia.fractavolta.com process serves the profile only after that cogentia commit is loaded."
@@ -109,3 +111,19 @@ sources:
     role: constitutional-sovereignty-lineage
     required: false
     note: "La filiation historique de la souveraineté constituante et du Sindacato face aux pouvoirs abusifs."
+  - id: legal-capabilities
+    path: "https://github.com/JeanHuguesRobert/cogentia/blob/main/research/right_to_computer_assisted_capabilities.md"
+    role: reference
+    required: false
+  - id: privai-conformance
+    path: "https://github.com/acorsica/privai/blob/main/conformance/README.md"
+    role: reference
+    required: false
+  - id: exile-tested
+    path: "https://github.com/acorsica/privai/blob/main/conformance/exile_tested.md"
+    role: reference
+    required: false
+  - id: capacity-trust-contract
+    path: "https://github.com/acorsica/privai/blob/main/contracts/contrat_confiance_capacitaire.md"
+    role: reference
+    required: false
