@@ -72,6 +72,8 @@
     "privai": {
       "origin_slug": "privai",
       "canonical_host": "privai.acorsica.org",
+      "working_projection": true,
+      "legacy_working_revision": "be8b57f71066fbbb083c0889b50021cedd5dcf1b",
       "working_link_pages": [
         "annexes.html",
         "sources.html",

@@ -326,9 +326,56 @@ def apply_resource_overlay(site, build, old_resources, expected, changes):
         raise ValueError("Assembled release differs from complete byte manifest")
 
 
+def legacy_working_ownership(repo, revision, book, host, inherited, previous, legacy_revision):
+    """Adopt only the exact root reader trio from a historical unfrozen projection."""
+    import yaml
+    names = {"book.html", "book.pdf", "book.epub"}
+    if not legacy_revision or not re.fullmatch(r"[0-9a-f]{40}", legacy_revision):
+        raise ValueError("Unowned book formats require declared historical working revision")
+    if previous is None or previous.is_symlink():
+        raise ValueError("Working migration requires exact prior receipt")
+    raw = previous.read_bytes()
+    old = json.loads(raw)
+    tree = digest(canonical(inherited))
+    if (old.get("schema") not in ("living-book.resource-release/v1", "living-book.initial-site-release/v1")
+            or old.get("book_id") != book or old.get("canonical_host") != host
+            or old.get("status") != "working-non-frozen" or old.get("files") != inherited
+            or old.get("tree_sha256") != tree
+            or old.get("release") != book + ("-site-" if old["schema"] == "living-book.initial-site-release/v1" else "-resources-") + tree
+            or old.get("working_files")):
+        raise ValueError("Working migration prior receipt mismatch")
+    if subprocess.run(["git", "-C", str(repo), "merge-base", "--is-ancestor", legacy_revision, revision],
+                      stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode:
+        raise ValueError("Historical working revision is not published ancestry")
+    prefix = f"projects/{book}/"
+    manifest = yaml.safe_load(git_bytes(repo, legacy_revision, prefix + "projections/preview.yml"))
+    if (manifest.get("schema"), manifest.get("book_id"), manifest.get("status"), manifest.get("frozen")) != (
+            "living-book.projection/v1", book, "working", False):
+        raise ValueError("Historical projection is not explicitly unfrozen")
+    proven = {}
+    for name in sorted(names):
+        source = prefix + "site/" + name
+        entry = git(repo, "ls-tree", legacy_revision, "--", source).decode().split()
+        if len(entry) != 4 or entry[0] not in ("100644", "100755") or entry[1] != "blob" or entry[3] != source:
+            raise ValueError("Missing historical regular reader file")
+        data = git_bytes(repo, legacy_revision, source)
+        meta = {"sha256": digest(data), "size": len(data)}
+        if inherited.get(name) != meta:
+            raise ValueError("Historical working file differs from live receipt: " + name)
+        ext = name.rsplit(".", 1)[1]
+        # The HTML site wrapper is distinct from the integral preview.
+        if ext != "html":
+            fmt = manifest["formats"][ext]
+            if fmt.get("path") != "projections/preview." + ext or {"sha256": fmt.get("sha256"), "size": fmt.get("size")} != meta:
+                raise ValueError("Historical reader differs from unfrozen preview")
+        proven[name] = meta
+    return {"source_revision": legacy_revision, "previous_receipt_sha256": digest(raw),
+            "previous_files": proven}
+
+
 def prepare(repo, revision, book, host, base, build, out, previous=None,
             working_link_pages=(), *, home_page="index.html",
-            entry_route="/", navigation_container="nav", working_date=None, initial=False, managed_site_files=(), legacy_preview=False):
+            entry_route="/", navigation_container="nav", working_date=None, initial=False, managed_site_files=(), legacy_preview=False, legacy_working_revision=None):
     if not re.fullmatch(r"(?:[a-z0-9-]+/)*[a-z0-9-]+\.html", home_page):
         raise ValueError("Invalid homepage path")
     if entry_route not in ("/", "/" + home_page):
@@ -362,7 +409,7 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
                 raise ValueError("Legacy preview conflicts with managed surface")
             changes[name]=data
             expected[name]=preview_meta[name]={"sha256":digest(data),"size":len(data)}
-    working_meta = {}
+    working_meta, migration = {}, None
     if working_date is not None:
         spec = importlib.util.spec_from_file_location("working_layer", Path(__file__).with_name("living-book-working-layer.py"))
         layer = importlib.util.module_from_spec(spec); spec.loader.exec_module(layer)
@@ -372,8 +419,10 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
         if prior_working and any(inherited.get(n) != m for n,m in prior_working.items()):
             raise ValueError("Existing working projection differs from previous receipt")
         if not prior_working and any(n in inherited for n in ("book.pdf", "book.epub")):
-            raise ValueError("Refusing to overwrite unowned book formats")
-        if "book.html" in inherited and not prior_working:
+            if not legacy_working_revision:
+                raise ValueError("Refusing to overwrite unowned book formats")
+            migration = legacy_working_ownership(repo, revision, book, host, inherited, previous, legacy_working_revision)
+        if "book.html" in inherited and not prior_working and migration is None:
             committed = git_bytes(repo, revision, f"projects/{book}/site/book.html")
             if digest(committed) != inherited["book.html"]["sha256"]:
                 raise ValueError("Refusing to replace noncanonical existing book HTML")
@@ -412,6 +461,10 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
         result.update(legacy_preview_inputs=preview_inputs,legacy_preview_files=preview_meta)
     if working_date is not None:
         result.update(working_files=working_meta, working_receipt_sha256=wr_sha)
+    if migration is not None:
+        result["legacy_working_migration"] = migration
+        if expected == inherited:
+            raise ValueError("Ownership migration requires a distinct verified working projection")
     # Do not create a duplicate release when the current site already serves
     # exactly the requested bytes. Verify ownership and all inputs above first.
     if not initial and expected == inherited:

@@ -47,6 +47,8 @@ with tempfile.TemporaryDirectory(prefix="resource-release-test-") as tmp:
         (preview/f"preview.{ext}").write_bytes(data)
         formats[ext]={"path":f"projections/preview.{ext}","sha256":release.digest(data),"size":len(data)}
     (preview/"preview.yml").write_text(json.dumps({"schema":"living-book.projection/v1","book_id":"test","status":"working","frozen":False,"formats":formats}))
+    for ext, data in (("html", b"legacy wrapper"), ("pdf", b"%PDF-unchanged"), ("epub", b"epub fixture")):
+        (source_site / ("book." + ext)).write_bytes(data)
     git("add", ".")
     git("-c", "user.name=Test", "-c", "user.email=test@example.invalid",
         "commit", "-qm", "Test")
@@ -80,6 +82,37 @@ with tempfile.TemporaryDirectory(prefix="resource-release-test-") as tmp:
     assert b'href="../styles.css"' in projected["projections/preview.html"]
     must_fail(lambda:release.legacy_preview_projection(repo,rev,"test",{**fixture,"book.pdf":{"sha256":"wrong","size":1}}),"differs from published")
     must_fail(lambda:release.legacy_preview_projection(repo,rev,"test",{**fixture,"projections/preview.html":{"sha256":"wrong","size":1}}),"unowned legacy preview")
+    # Explicit adoption: a full receipt plus exact historical unfrozen bytes,
+    # never merely the presence of files called book.pdf or book.epub.
+    legacy_files = {n: {"sha256": release.digest((source_site/n).read_bytes()),
+                         "size": (source_site/n).stat().st_size}
+                    for n in ("book.html","book.pdf","book.epub")}
+    baseline = {**release.inventory(base), **legacy_files}
+    tree = release.digest(release.canonical(baseline))
+    prior = root/"legacy-receipt.json"
+    old = {"schema":"living-book.resource-release/v1","book_id":"test",
+           "canonical_host":"test.example","status":"working-non-frozen",
+           "files":baseline,"tree_sha256":tree,"release":"test-resources-"+tree}
+    prior.write_bytes(release.canonical(old))
+    adopted = release.legacy_working_ownership(repo,rev,"test","test.example",baseline,prior,rev)
+    assert adopted["previous_files"] == legacy_files
+    must_fail(lambda:release.legacy_working_ownership(repo,rev,"test","test.example",baseline,None,rev),"prior receipt")
+    must_fail(lambda:release.legacy_working_ownership(repo,rev,"test","test.example",baseline,prior,None),"historical working revision")
+    altered = {**baseline,"book.pdf":{"sha256":"0"*64,"size":1}}
+    must_fail(lambda:release.legacy_working_ownership(repo,rev,"test","test.example",altered,prior,rev),"prior receipt mismatch")
+    altered_tree = release.digest(release.canonical(altered))
+    prior.write_bytes(release.canonical({**old,"files":altered,"tree_sha256":altered_tree,"release":"test-resources-"+altered_tree}))
+    must_fail(lambda:release.legacy_working_ownership(repo,rev,"test","test.example",altered,prior,rev),"Historical working file differs")
+    prior.write_bytes(release.canonical({**old,"status":"frozen"}))
+    must_fail(lambda:release.legacy_working_ownership(repo,rev,"test","test.example",baseline,prior,rev),"prior receipt mismatch")
+    prior.write_bytes(release.canonical(old))
+    # Verify a historically frozen preview cannot be adopted even with exact bytes.
+    (preview/"preview.yml").write_text(json.dumps({"schema":"living-book.projection/v1","book_id":"test","status":"frozen","frozen":True,"formats":formats}))
+    git("add", str(preview/"preview.yml"))
+    git("-c","user.name=Test","-c","user.email=test@example.invalid","commit","-qm","Frozen fixture")
+    frozen_rev=git("rev-parse","HEAD")
+    must_fail(lambda:release.legacy_working_ownership(repo,frozen_rev,"test","test.example",baseline,prior,frozen_rev),"not explicitly unfrozen")
+    git("reset","--hard",rev)
     before = release.inventory(base)
     prepare = lambda b=base, previous=None: release.prepare(
         repo, rev, "test", "test.example", b, build, out, previous)
