@@ -76,4 +76,4 @@ resources:
     source: projects/privai/manuscript/n1/13-augmentes-mais-libres.md
   - id: rectification-numero
     route: /ressources/privai-n2.html
-    source: projects/privai/annexes/rectification-numero-2026-12-16.md
+    source: projects/privai/magazine/2026-12-16-consolider-le-livre.md

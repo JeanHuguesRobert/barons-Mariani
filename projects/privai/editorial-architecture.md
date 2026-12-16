@@ -80,6 +80,10 @@ Le Magazine accueille :
 - critiques de la doctrine PrivAI ;
 - réponses du Réel aux prototypes.
 
+### Consolidation et histoire éditoriale
+
+Le Livre intègre les acquis à leur place dans un récit cohérent. Le Magazine documente aussi les évolutions du Livre lui-même, leurs raisons et les corrections significatives. Les annexes donnent accès aux preuves et aux sources, et le Corpus conserve la provenance. Voir la [définition commune du Livre Vivant](../../research/livre_vivant.md#31-corps-principal).
+
 ### Observatoire contributif
 
 Rubrique du Magazine ouverte aux lecteurs, aux développeurs et aux fournisseurs. Elle recueille autant les succès que les restrictions, avec preuves publiables, droit de réponse et corrections. Le [protocole de contribution](magazine/2026-12-16-observatoire-liberte-cognitive.md) réutilise les canaux du Livre. Le registre d'origine et le dossier juridique conservent leur autonomie ; les observations sont une matière pour l'enquête et les futurs critères d'assurance, non des verdicts.

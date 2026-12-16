@@ -30,9 +30,7 @@ review:
 
 # PrivAI n°1 — Chapitre 13 : Augmentés, mais libres
 
-*Chapitre de travail du numéro 1, 16 décembre 2026.*
-
-Les chapitres précédents posent le diagnostic : l'IA augmente les personnes physiques, mais aussi les institutions qui disposent déjà de davantage de ressources. Ce chapitre propose d'examiner les moyens concrets de conserver et d'accroître notre liberté dans cette transformation. L'objectif n'est pas de désigner un fournisseur adverse mais de rendre les offres comparables et les coopérations possibles.
+L'intelligence artificielle peut accroître notre capacité d'agir tout en nous rendant dépendants des infrastructures et des services qui rendent cette augmentation possible. Pour conserver notre liberté, il faut pouvoir choisir ces instruments, connaître les conditions de leur utilisation et poursuivre notre activité lorsqu'ils ne nous conviennent plus. La coopération avec les fournisseurs peut contribuer à ouvrir ces possibilités.
 
 ## 1. La liberté instrumentale
 
@@ -40,7 +38,7 @@ La capacité d'un agent, le mandat reçu et le résultat obtenu sont distincts. 
 
 ## 2. Faire respecter le droit existant
 
-Le [dossier juridique](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/right_to_computer_assisted_capabilities.md) instruit les obligations déjà opposables aux fournisseurs et les voies de recours. Il conserve son argumentation exclusivement juridique. Le Livre expose sa méthode et renvoie à la source pour les textes et pièces ; il ne transforme pas les propositions PrivAI en droit positif.
+Le [dossier juridique](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/right_to_computer_assisted_capabilities.md) instruit les obligations déjà opposables aux fournisseurs et les voies de recours. Il conserve son argumentation exclusivement juridique. Les textes et les pièces permettent de déterminer ce que le fournisseur doit effectivement au regard du droit applicable. Les exigences volontaires d’ouverture relèvent d’un autre régime.
 
 ## 3. Observer ensemble
 
@@ -58,6 +56,6 @@ Le [Contrat de confiance capacitaire](https://github.com/acorsica/privai/blob/ma
 
 Le [référentiel PrivAI](https://github.com/acorsica/privai/blob/main/conformance/README.md) prépare des critères ouverts et des épreuves comparables. L'évaluation portera sur une offre identifiée et des preuves datées. Les exigences volontaires sont distinctes du socle légal ; les échelles et seuils doivent être définis et validés, et les solutions Cogentia évaluées selon les mêmes exigences.
 
-## Poursuivre l’enquête
+## Une liberté qui se mesure
 
-Développer les sections à partir des sources, recueillir et qualifier les contributions, confronter les propositions aux réponses et aux preuves, faire relire puis stabiliser la projection. Le numéro 1 demeure en préparation.
+La souveraineté cognitive devient tangible lorsque la personne peut choisir ses instruments, faire respecter ses droits, en changer et continuer à agir. Les expériences partagées permettent de comprendre ce qui fonctionne et ce qui doit être amélioré. L'ouverture devient une qualité que l'on peut éprouver ensemble, plutôt qu'une simple promesse.

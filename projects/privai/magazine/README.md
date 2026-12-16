@@ -28,6 +28,8 @@ Le Magazine accueille le delta vivant entre la doctrine et l'actualité technolo
 
 ## Articles publiés
 
+- **2026-12-16** — [Consolider le Livre — une correction éditoriale](2026-12-16-consolider-le-livre.md)
+
 - **2026-12-16** — [L'Observatoire de la liberté cognitive — contribuer](2026-12-16-observatoire-liberte-cognitive.md)
 - **2026-12-16** — [Du droit applicable à la certification volontaire](2026-12-16-du-droit-aux-certifications.md)
 - **2026-12-16** — [Pouvoir partir, pouvoir continuer](2026-12-16-exil-et-confiance-capacitaire.md)

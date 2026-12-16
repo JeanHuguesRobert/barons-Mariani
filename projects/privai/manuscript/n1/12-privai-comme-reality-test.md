@@ -80,7 +80,7 @@ Voir les sources propres à chaque dossier ; aucune règle générale de nullit�
 
 ---
 
-## 4. Conclusion du numéro 1 : L'appel au contre-pouvoir cognitif
+## 4. L’appel au contre-pouvoir cognitif
 
 À la question inaugurale de ce premier numéro :
 
@@ -95,7 +95,5 @@ Mais une autre voie est ouverte.
 Elle commence par le refus de l'alibi algorithmique. Elle passe par l'appropriation méthodique de nos propres infrastructures de calcul, de nos modèles ouverts et de nos chaînes de preuve locales. Elle s'accomplit dans l'alliance lucide d'individus capables, solidaires au sein de communs démocratiques inaliénables.
 
 **La machine n'est pas le maître. L'institution n'est pas un dieu. L'humain reste le seul sujet de droit, de souffrance, de parole et d'espérance.**
-
-Ce premier numéro de PrivAI n'est pas un monument figé dans le marbre : c'est un **Livre Vivant en travail permanent** (`frozen: false`, `status: working`). Il continuera de s'enrichir au gré des luttes judiciaires, des avancées du calcul frugal et des contributions du peuple souverain.
 
 C'est à cette souveraineté conquise et défendue pied à pied que cette œuvre est dédiée.

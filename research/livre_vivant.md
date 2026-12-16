@@ -354,6 +354,8 @@ Il ne cherche pas à reproduire le Corpus.
 
 > **Le corps principal raconte et rend intelligible.**
 
+**Consolidation éditoriale — clarification du Principal, 16 décembre 2026.** Le corps principal de l'édition en préparation est une œuvre cohérente, révisée et consolidée, non le journal de sa conception. Intégrer les acquisitions et corrections à leur place logique : réécrire les passages concernés plutôt qu'empiler des actualisations, décisions de rédaction et états intermédiaires. Le Magazine documente les évolutions significatives du Livre lui-même ; les annexes documentent les sources, preuves et méthodes ; le Corpus conserve la provenance et l'historique de travail. Cette séparation préserve les dates nécessaires à la compréhension des faits et les incertitudes substantielles. Elle ne modifie pas rétroactivement les éditions gelées.
+
 ### 3.2. Annexes
 
 Les annexes donnent accès à la profondeur documentaire utile à la compréhension et à la vérification :
@@ -396,7 +398,7 @@ Il peut présenter :
 - l'état courant des enquêtes ;
 - les conséquences observées des publications précédentes.
 
-Le Magazine est donc orienté vers le **delta temporel**.
+Le Magazine est donc orienté vers le **delta temporel**, y compris celui du Livre lui-même : il rend intelligibles les raisons d'une évolution doctrinale ou éditoriale, les expériences qui y conduisent, les corrections et leurs conséquences. Il documente le chemin parcouru ; le corps principal en intègre les acquis. Les traces de fabrication sans intérêt pour le lecteur restent dans le Corpus. Une chronique peut accompagner une consolidation sans attendre le gel du numéro courant.
 
 ```text
 Livre
