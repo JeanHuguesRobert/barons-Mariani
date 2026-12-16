@@ -1,5 +1,5 @@
 ---
-title: PrivAI n°1 — Chapitre 13 : Augmentés, mais libres
+title: "PrivAI n°1 — Chapitre 13 : Augmentés, mais libres"
 author: Jean Hugues Noël Robert — orientation ; rédaction assistée
 affiliation: Institut Mariani / C.O.R.S.I.C.A.
 date: '2026-12-16'
