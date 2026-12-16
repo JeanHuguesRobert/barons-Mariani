@@ -424,17 +424,57 @@ def consume(repo, revision, artifact, out, previous_dir, run, webroot=Path("/srv
             "publication": "not_attempted", "delivery": delivery, "books": results}
 
 
+PUBLICATION_INBOX = Path("/var/lib/cogentia-publication/inbox")
+
+
+def publish_prepared(result, out, *, run=subprocess.run):
+    """Submit exact prepared ordinary releases to the existing owner broker."""
+    if out.resolve(strict=True) != PUBLICATION_INBOX:
+        raise ValueError("Publication requires the dedicated owner-enrolled inbox")
+    client = Path("/srv/cogentia/repos/operium/scripts/ops/publish-living-book-client.py")
+    outcomes = []
+    for item in result["books"]:
+        if item["outcome"] == "CURRENT_VERIFIED":
+            outcomes.append({"book_id":item["book_id"],"status":"CURRENT_VERIFIED","ok":True})
+            continue
+        request = item.get("activation_request", {})
+        if (request.get("status") != "PREPARED_NOT_AUTHORIZED" or
+                request.get("expected_current") in (None,"@absent") or
+                request.get("candidate") != str(out/item["release"])):
+            outcomes.append({"book_id":item["book_id"],"status":"OWNER_ROUTE_NOT_SUPPORTED","ok":False})
+            continue
+        args = ["/usr/bin/python3","-B",str(client),"--book",item["book_id"],
+                "--release",item["release"],"--expected-current",request["expected_current"],
+                "--receipt-sha256",request["receipt_sha256"]]
+        try:
+            completed = run(args,capture_output=True,text=True,timeout=155)
+            lines = completed.stdout.splitlines()
+            response = json.loads(lines[0]) if lines else {}
+            ok = completed.returncode == 0 and response.get("ok") is True
+            outcomes.append({"book_id":item["book_id"],"ok":ok,"broker":response,
+                             "staging_cleaned":"STAGING_CLEANED" in lines})
+        except (OSError,ValueError,subprocess.SubprocessError):
+            outcomes.append({"book_id":item["book_id"],"ok":False,"status":"PUBLICATION_OUTCOME_UNKNOWN"})
+    return outcomes
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repo", type=Path, required=True)
     parser.add_argument("--run", type=int, required=True)
-    parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--out", type=Path)
+    parser.add_argument("--publish", action="store_true", help="Submit selected existing working publications to their enrolled owner route")
     parser.add_argument("--previous-receipts", type=Path,
                         default=Path("/var/lib/cogentia/state/living-book-resource-receipts"),
                         help="Durable live-verification receipt store (override for tests or other origins); do not retain temporary release trees as a receipt store")
     parser.add_argument("--book", action="append", choices=sorted(SITES),
                         help="Prepare selected books after verifying the complete CI artifact")
     args = parser.parse_args()
+    if args.publish:
+        if not args.book:parser.error("--publish requires an explicit --book")
+        if args.out is None:args.out=PUBLICATION_INBOX
+        if args.out.resolve()!=PUBLICATION_INBOX:parser.error("--publish requires the dedicated publication inbox")
+    elif args.out is None:parser.error("--out required for preparation without publication")
     repo = args.repo.resolve(strict=True)
     revision = release.git(repo, "rev-parse", "origin/main").decode().strip()
     run = json.loads(subprocess.check_output(
@@ -448,7 +488,12 @@ def main():
         result["delivery"]["transport"] = transport
     result["ci_run_id"] = args.run
     result["ci_run_attempt"] = run["run_attempt"]
+    if args.publish:
+        result["publication_attempts"] = publish_prepared(result,args.out)
+        result["publication"] = "attempted"
     print(json.dumps(result, ensure_ascii=False, indent=2))
+    if args.publish and not all(x["ok"] for x in result["publication_attempts"]):
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

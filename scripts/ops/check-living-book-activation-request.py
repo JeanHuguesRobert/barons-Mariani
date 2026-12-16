@@ -39,3 +39,34 @@ with tempfile.TemporaryDirectory() as td:
     except ValueError: pass
     else: raise AssertionError('Accepted changed receipt')
 print('LIVING_BOOK_ACTIVATION_REQUEST_TEST_PASS')
+
+# Explicit publish opt-in: the exact handoff reaches the fixed client, not sudo.
+with tempfile.TemporaryDirectory() as td:
+    inbox=Path(td).resolve()
+    old_inbox=m.PUBLICATION_INBOX
+    m.PUBLICATION_INBOX=inbox
+    try:
+        release_name='test-resources-'+'a'*64
+        handoff={'status':'PREPARED_NOT_AUTHORIZED','expected_current':'old',
+                 'candidate':str(inbox/release_name),'receipt_sha256':'b'*64}
+        item={'book_id':'test','release':release_name,'outcome':'RELEASE_PREPARED',
+              'activation_request':handoff}
+        calls=[]
+        from types import SimpleNamespace
+        def fake(args,**kw):
+            calls.append(args)
+            return SimpleNamespace(returncode=0,stdout='{"ok":true}\nSTAGING_CLEANED\n')
+        results=m.publish_prepared({'books':[item]},inbox,run=fake)
+        assert results[0]['ok'] and results[0]['staging_cleaned']
+        assert calls[0][-6:]==['--release',release_name,'--expected-current','old','--receipt-sha256','b'*64]
+        calls.clear()
+        for bad in ({**handoff,'expected_current':'@absent'},
+                    {**handoff,'status':'EXISTING_OWNER_REQUIRED'},
+                    {**handoff,'candidate':'/tmp/other'}):
+            assert not m.publish_prepared({'books':[{**item,'activation_request':bad}]},inbox,run=fake)[0]['ok']
+        assert not calls
+        assert m.publish_prepared({'books':[{'book_id':'test','outcome':'CURRENT_VERIFIED'}]},inbox,run=fake)[0]['ok']
+        assert not calls
+    finally:
+        m.PUBLICATION_INBOX=old_inbox
+print('LIVING_BOOK_OWNER_ROUTE_TEST_PASS')
