@@ -429,7 +429,9 @@ def main():
     parser.add_argument("--repo", type=Path, required=True)
     parser.add_argument("--run", type=int, required=True)
     parser.add_argument("--out", type=Path, required=True)
-    parser.add_argument("--previous-receipts", type=Path, required=True)
+    parser.add_argument("--previous-receipts", type=Path,
+                        default=Path("/var/lib/cogentia/state/living-book-resource-receipts"),
+                        help="Durable live-verification receipt store (override for tests or other origins); do not retain temporary release trees as a receipt store")
     parser.add_argument("--book", action="append", choices=sorted(SITES),
                         help="Prepare selected books after verifying the complete CI artifact")
     args = parser.parse_args()
