@@ -5,7 +5,7 @@ description: "Définition source du concept de Livre Vivant : cinq faces complé
 author: "Jean Hugues Noël Robert, baron Mariani"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-10-02"
-last_modified_at: "2026-12-04"
+last_modified_at: "2026-12-16"
 version: "0.6"
 status: "working-paper"
 license: "CC BY-SA 4.0"
@@ -676,6 +676,8 @@ Un 3Code déjà réservé peut être enregistré par email ou directement sur le
 ### Identité et cycle de vie des éditions — décision du 4 décembre 2026
 
 Une édition reçoit son identité permanente et son 3Code dès sa naissance en état « en préparation ». Les révisions successives de cette édition et sa version gelée partagent cette identité et ce 3Code ; le gel change son état, non son identité. À l'occasion du gel, créer l'édition suivante en préparation avec une nouvelle identité et un nouveau 3Code. La transition doit être atomique et idempotente dans le registre pérenne : un retry du gel ne doit pas créer plusieurs successeurs. Conserver les références des révisions et du contenu gelé, la filiation des éditions et la distinction entre 3Code d'édition et 3Codes des exemplaires singuliers. Les liens vers une édition précise continuent à la désigner après son gel ; l'appel à contribuer à la prochaine édition est une destination dynamique distincte.
+
+**Règle opérationnelle explicite — clarification du 16 décembre 2026.** Un seul numéro courant en préparation par Livre : tant que N n'est pas gelé, les nouveaux sujets, corrections et contributions enrichissent N (Livre, Magazine, annexes). Une réorientation thématique, une nouvelle partie ou une révision du contenu n'est pas un changement d'édition. Avant d'annoncer N+1, vérifier le gel de N et la transition d'identité dans le registre ; ne jamais déduire une nouvelle édition de la seule évolution du Corpus. Le gel est un acte éditorial autorisé distinct de la génération ou de la publication d'une projection de travail. Cette clarification explicite la décision du 4 décembre ; elle n'introduit pas de nouveau cycle.
 
 ### Persistance opérationnelle — décision du 4 décembre 2026
 

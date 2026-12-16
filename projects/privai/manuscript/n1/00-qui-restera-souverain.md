@@ -69,7 +69,7 @@ IA dangereuse en soi
 
 ## Actualisation du 16 décembre 2026
 
-Le diagnostic se prolonge dans [PrivAI n°2 — Augmentés, mais libres](../n2/README.md) et dans [l'Observatoire contributif](../../magazine/2026-12-16-observatoire-liberte-cognitive.md). Le dossier juridique et les certifications volontaires sont deux chantiers distincts. Les épreuves proposées dans ce numéro ne valent pas certification existante.
+Le diagnostic se prolonge dans [le chapitre 13 — Augmentés, mais libres](13-augmentes-mais-libres.md) et dans [l'Observatoire contributif](../../magazine/2026-12-16-observatoire-liberte-cognitive.md). Le dossier juridique et les certifications volontaires sont deux chantiers distincts. Les épreuves proposées dans ce numéro ne valent pas certification existante.
 
 ## Sommaire relié
 

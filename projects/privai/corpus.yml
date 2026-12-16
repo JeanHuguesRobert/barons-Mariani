@@ -24,7 +24,6 @@ architecture:
   magazine: projects/privai/magazine/
   journals: projects/privai/journals/
   sources: projects/privai/sources/README.md
-  manuscript_n2: projects/privai/manuscript/n2/README.md
   observatory: projects/privai/magazine/2026-12-16-observatoire-liberte-cognitive.md
   manuscript_n1: projects/privai/manuscript/n1/00-qui-restera-souverain.md
   guide_profile: projects/privai/guide-profile.yml

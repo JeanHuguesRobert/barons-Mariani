@@ -35,4 +35,4 @@ Le [Nouveau Contrat Social](../../capable/doctrine/nouveau-contrat-social.md) du
 
 La question pratique est mesurable : pour une tâche identifiée, que peut-on emporter, restaurer, exercer ailleurs, et à quel coût ? L'Observatoire invite à rapporter les migrations réussies autant que les pertes de continuité. Le choix du fournisseur doit pouvoir être une décision renouvelable, et la coopération avec les fournisseurs peut améliorer les conditions de cette liberté.
 
-Ces propositions alimentent le [référentiel PrivAI](https://github.com/acorsica/privai/blob/main/conformance/README.md) et le futur numéro 2, « Augmentés, mais libres ».
+Ces propositions alimentent le [référentiel PrivAI](https://github.com/acorsica/privai/blob/main/conformance/README.md) et le [chapitre « Augmentés, mais libres » du numéro 1](../manuscript/n1/13-augmentes-mais-libres.md).

@@ -1,15 +1,15 @@
 ---
-title: PrivAI n°2 — Augmentés, mais libres
+title: PrivAI n°1 — Chapitre 13 : Augmentés, mais libres
 author: Jean Hugues Noël Robert — orientation ; rédaction assistée
 affiliation: Institut Mariani / C.O.R.S.I.C.A.
 date: '2026-12-16'
 last_modified_at: '2026-12-16'
 language: fr
 license: CC BY-SA 4.0
-canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/privai/manuscript/n2/README.md
+canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/privai/manuscript/n1/13-augmentes-mais-libres.md
 status: working-paper
 document_role: derived
-document_kind: manuscript-outline
+document_kind: manuscript-chapter
 visibility: public
 lifecycle_state: working
 update_policy: UP-DEFAULT-REVIEWED
@@ -28,11 +28,11 @@ review:
   reviewed_by: []
 ---
 
-# PrivAI n°2 — Augmentés, mais libres
+# PrivAI n°1 — Chapitre 13 : Augmentés, mais libres
 
-*Manuscrit en préparation — plan éditorial et premiers éléments de rédaction, 16 décembre 2026.*
+*Chapitre de travail du numéro 1, 16 décembre 2026.*
 
-Le premier numéro pose le diagnostic : l'IA augmente les personnes physiques, mais aussi les institutions qui disposent déjà de davantage de ressources. Ce deuxième numéro propose d'examiner les moyens concrets de conserver et d'accroître notre liberté dans cette transformation. L'objectif n'est pas de désigner un fournisseur adverse mais de rendre les offres comparables et les coopérations possibles.
+Les chapitres précédents posent le diagnostic : l'IA augmente les personnes physiques, mais aussi les institutions qui disposent déjà de davantage de ressources. Ce chapitre propose d'examiner les moyens concrets de conserver et d'accroître notre liberté dans cette transformation. L'objectif n'est pas de désigner un fournisseur adverse mais de rendre les offres comparables et les coopérations possibles.
 
 ## 1. La liberté instrumentale
 
@@ -58,6 +58,6 @@ Le [Contrat de confiance capacitaire](https://github.com/acorsica/privai/blob/ma
 
 Le [référentiel PrivAI](https://github.com/acorsica/privai/blob/main/conformance/README.md) prépare des critères ouverts et des épreuves comparables. L'évaluation portera sur une offre identifiée et des preuves datées. Les exigences volontaires sont distinctes du socle légal ; les échelles et seuils doivent être définis et validés, et les solutions Cogentia évaluées selon les mêmes exigences.
 
-## Travail éditorial restant
+## Poursuivre l’enquête
 
-Développer les chapitres à partir des sources, recueillir et qualifier les contributions, confronter les propositions aux réponses et aux preuves, faire relire puis stabiliser la projection. Le n°2 n'est pas une édition gelée.
+Développer les sections à partir des sources, recueillir et qualifier les contributions, confronter les propositions aux réponses et aux preuves, faire relire puis stabiliser la projection. Le numéro 1 demeure en préparation.
