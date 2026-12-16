@@ -92,9 +92,6 @@ La projection de lecture, reliée aux sources et distincte de ce plan, est [`00-
 12. [**PrivAI comme Reality Test**](12-privai-comme-reality-test.md)  
     Mesurer les capacités réellement rendues à la personne.
 
-13. [**Augmentés, mais libres**](13-augmentes-mais-libres.md)
-    Liberté instrumentale, droit applicable, Observatoire, exil cognitif, confiance et certifications volontaires.
-
 ## Cas et annexes candidates déjà présentes dans le Corpus
 
 - Democratic AI Safety ;

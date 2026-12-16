@@ -1,5 +1,5 @@
 ---
-last_modified_at: '2026-12-16'
+last_modified_at: "2026-12-16"
 title: "PrivAI n°1 — Chapitre 12 : PrivAI comme Reality Test"
 subtitle: "Mesurer les capacités réellement rendues à la personne"
 author: "Jean Hugues Noël Robert, baron Mariani"
@@ -80,7 +80,17 @@ Voir les sources propres à chaque dossier ; aucune règle générale de nullit�
 
 ---
 
-## 4. L’appel au contre-pouvoir cognitif
+## 4. Éprouver et certifier l'ouverture
+
+L'instruction des obligations légales précède l'établissement d'exigences volontaires d'ouverture. Les deux démarches ont des objets distincts : faire respecter le droit applicable, puis permettre aux fournisseurs volontaires de démontrer des qualités supplémentaires.
+
+Le [référentiel PrivAI](https://github.com/acorsica/privai/blob/main/conformance/README.md) prépare des critères publics et des épreuves comparables. L'interopérabilité, la portabilité fonctionnelle, la possibilité de quitter un service, l'usage parallèle, la transparence des restrictions et leur contestabilité constituent des axes d'évaluation. La preuve porte sur une offre identifiée, dans des conditions et à une date déterminées. Les résultats de l'Observatoire peuvent éclairer ces critères ; les degrés et seuils de certification restent à élaborer. Cogentia et les autres solutions candidates doivent être appréciées selon les mêmes exigences.
+
+La souveraineté cognitive devient tangible lorsque la personne peut choisir ses instruments, faire respecter ses droits, changer d'opérateur et continuer à agir. L'ouverture est ainsi une qualité susceptible d'être éprouvée collectivement.
+
+---
+
+## 5. L’appel au contre-pouvoir cognitif
 
 À la question inaugurale de ce premier numéro :
 

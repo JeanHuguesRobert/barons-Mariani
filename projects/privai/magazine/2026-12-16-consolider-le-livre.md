@@ -29,11 +29,11 @@ review:
 
 La rédaction a annoncé par erreur un numéro 2 avant le gel du numéro 1. Le texte « Augmentés, mais libres » fait désormais partie du numéro 1 en préparation, conformément au cycle de publication du Livre Vivant. Aucun numéro 2 n’a été ouvert dans le registre. Ce lien ancien est conservé pour permettre aux lecteurs de retrouver le texte.
 
-[Lire le chapitre 13 — Augmentés, mais libres](https://privai.acorsica.org/ressources/augmentes-mais-libres.html).
+[Lire le numéro 1 consolidé](https://privai.acorsica.org/book.html).
 
 
 ## Ce que cette correction nous apprend
 
 Le Livre Vivant ne change pas de numéro à chaque enrichissement : les acquis nouveaux rejoignent l'édition courante jusqu'à son gel. Le Magazine, lui, documente les évolutions du Livre, leurs raisons et les expériences qui les éclairent. C'est pourquoi la présente rectification est une chronique du Magazine, et non un chapitre du Livre.
 
-L'ouverture du numéro 1 a été consolidée pour présenter directement sa question de fond ; le chapitre « Augmentés, mais libres » intègre la liberté instrumentale, les droits opposables, l'Observatoire, l'exil cognitif, la confiance et les certifications volontaires. Les travaux éditoriaux intermédiaires demeurent dans [l'historique du Corpus](https://github.com/JeanHuguesRobert/barons-Mariani/commits/main/projects/privai). Le lecteur dispose ainsi d'un texte cohérent et, s'il le souhaite, d'une histoire de sa formation.
+L'ouverture du numéro 1 a été consolidée pour présenter directement sa question de fond ; le texte de travail « Augmentés, mais libres » a été réparti entre les chapitres 4, 7, 8, 11 et 12, selon leur objet. Cette seconde consolidation supprime le chapitre additionnel et son mouvement séparé. Les travaux éditoriaux intermédiaires demeurent dans [l'historique du Corpus](https://github.com/JeanHuguesRobert/barons-Mariani/commits/main/projects/privai). Le lecteur dispose ainsi d'un texte cohérent et, s'il le souhaite, d'une histoire de sa formation.

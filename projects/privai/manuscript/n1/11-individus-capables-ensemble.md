@@ -1,4 +1,5 @@
 ---
+last_modified_at: "2026-12-16"
 title: "PrivAI n°1 — Chapitre 11 : Des individus capables ensemble"
 subtitle: "Articulation avec les communs cognitifs sans capture collective"
 author: "Jean Hugues Noël Robert, baron Mariani"
@@ -107,6 +108,10 @@ La réponse réside dans la **coopération stigmergique** (*Stigmergie sans limi
 - D'autres agents et humains s'emparent de ces traces pour bâtir des recours collectifs, affiner les modèles frugaux ou alerter la presse. 
 
 La coordination s'opère par la richesse et l'exactitude des traces partagées, non par la soumission à une chaîne de commandement hiérarchique.
+
+---
+
+L'[Observatoire de la liberté cognitive](../../magazine/2026-12-16-observatoire-liberte-cognitive.md) donne une application concrète à cette coopération. Usagers, développeurs et fournisseurs peuvent documenter des tâches réussies aussi bien que des restrictions : offre, canal, capacité attendue, résultat, coût éventuel, preuves et réponses. Une observation est distinguée d'une épreuve reproduite ou d'une qualification juridique ; elle peut être contredite et corrigée. La connaissance collective naît de cette confrontation des traces, y compris lorsque les résultats contredisent nos attentes.
 
 ---
 

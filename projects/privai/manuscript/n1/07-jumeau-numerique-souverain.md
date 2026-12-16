@@ -1,5 +1,5 @@
 ---
-last_modified_at: '2026-12-16'
+last_modified_at: "2026-12-16"
 title: "PrivAI n°1 — Chapitre 7 : Le jumeau numérique souverain"
 subtitle: "Mémoire et continuité au service de la personne, non à sa place"
 author: "Jean Hugues Noël Robert, baron Mariani"
@@ -73,6 +73,12 @@ La souveraineté numérique ne se décrète pas dans des manifestes : elle se me
 
 ---
 
+La migration ordinaire ne suffit pas lorsque l'opérateur quitté ne coopère plus. Le profil [Exile-Tested](https://github.com/acorsica/privai/blob/main/conformance/exile_tested.md) propose d'éprouver la sortie sans assistance ultérieure du fournisseur, l'accueil indépendant et la faculté de repartir. Exporter des données, reprendre une activité avec ses sources et mandats, et pouvoir exercer les mêmes capacités ailleurs sont des résultats distincts. Le coût et les pertes de continuité doivent être mesurés.
+
+Ces épreuves donnent un contenu pratique aux droits d'exil et d'asile cognitifs proposés dans le [Nouveau Contrat Social](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/doctrine/nouveau-contrat-social.md).
+
+---
+
 ## 4. L'architecture tripolaire : TwinRoot, AgentInstance, AgentExecution
 
 Pour empêcher que le jumeau ne devienne lui-même une boîte noire incontrôlable pour son utilisateur, PrivAI structure la prothèse cognitive selon une **architecture tripolaire stricte** (issue de la doctrine *La personne numérique mandatée*) :
@@ -108,6 +114,10 @@ La vérification pratique de l'autonomie ne tolère aucune complaisance techniqu
 4. **Validation de reprise cognitive :** L'agent doit répondre avec exactitude aux questions complexes sur les engagements passés du titulaire, formuler des contestations juridiques conformes à ses principes et générer les clés de preuve sans envoyer le moindre octet vers l'extérieur (*zéro télémétrie*).
 
 Si un jumeau échoue à ce test ou exige une clé de licence propriétaire distante pour redémarrer, il est disqualifié et déclaré « avatar captif ».
+
+---
+
+La continuité du jumeau concerne également la transmission des connaissances et capacités au-delà de la vie biologique de son Principal. La continuation d'une œuvre n'est pas la continuation automatique de l'autorité de la personne décédée. Elle appelle des mandats et des règles propres, distincts de la conservation des traces et de la capacité technique de les exploiter. Le [noyau d'intention](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/identity/INTENT_KERNEL.md) distingue cette aspiration de toute substitution politique.
 
 ---
 

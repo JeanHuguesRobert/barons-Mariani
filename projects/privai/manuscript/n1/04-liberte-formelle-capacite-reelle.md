@@ -1,4 +1,5 @@
 ---
+last_modified_at: "2026-12-16"
 title: "PrivAI n°1 — Chapitre 4 : Liberté formelle, capacité réelle"
 subtitle: "L'Autonomie de Capacité appliquée à l'IA"
 author: "Jean Hugues Noël Robert, baron Mariani"
@@ -18,6 +19,8 @@ ai_assisted_by:
 provenance:
   origin_type: "corpus-derivation"
   origin_repository: "JeanHuguesRobert/barons-Mariani"
+  derived_from:
+    - "https://github.com/JeanHuguesRobert/barons-Mariani/blob/2f8ac41695f77c257f172837559d370f9a1f4bf1/projects/privai/manuscript/n1/13-augmentes-mais-libres.md"
   origin_ref: "research/autonomia/grammaire_autonomie_de_capacite.md"
   origin_date: "2026-05-18"
 ---
@@ -39,7 +42,13 @@ Les règlements européens (RGPD, DSA, DMA, AI Act) égrènent une longue litani
 Mais qu'advient-il lorsque le citoyen tente d'exercer ces droits face à une plateforme transnationale ou à une bureaucratie étatique ?
 Il se heurte à un fichier JSON illisible de dix gigaoctets sans logiciel pour le lire, à une clause d'arbitrage forcé rédigée en droit californien, ou à une réponse automatique générée par un bot affirmant que la décision a respecté les protocoles internes. 
 
-Le droit existe en théorie ; la capacité réelle d'agir, de comprendre et de riposter est nulle.
+Le droit peut exister sans que la personne dispose des moyens nécessaires pour le faire valoir.
+
+---
+
+La première démarche est de rendre exerçables les droits déjà reconnus. Le [dossier juridique sur les capacités assistées par ordinateur](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/right_to_computer_assisted_capabilities.md) examine, pour chaque restriction, la prestation due, les obligations opposables au fournisseur, la preuve et les recours. Une limite technique n'est pas à elle seule une violation du droit. L'objet est d'établir juridiquement les obligations applicables et d'obtenir leur respect, indépendamment de toute adhésion du fournisseur à PrivAI.
+
+La liberté cognitive ne consiste donc pas seulement à disposer d'un droit d'usage. Elle implique la [liberté instrumentale du Principal](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/principal_instrumental_freedom.md) : choisir et mobiliser les instruments de son action. La capacité technique d'un agent, le mandat qu'il reçoit et le résultat qu'il obtient sont distincts. Une restriction se juge d'abord par sa portée effective ; son éventuelle illégalité relève de l'instruction juridique.
 
 ---
 
@@ -66,12 +75,12 @@ Appliquer l'Autonomie de Capacité à l'intelligence artificielle est le geste p
 
 C'est à cette aune capacitaire qu'il convient de juger les initiatives réglementaires contemporaines, au premier rang desquelles l'**AI Act européen**.
 
-En adoptant une approche par les risques couplée à des obligations procédurales titanesques (analyses d'impact, marquages CE, audits de conformité par des tiers notifiés), le législateur européen a cru réguler la puissance des géants de l'IA. En réalité, il a organisé une immense **capture réglementaire** :
-- Seuls les oligopoles transnationaux et les cabinets d'audit internationaux disposent des millions d'euros et des armées d'avocats nécessaires pour absorber le coût de la conformité réglementaire.
-- L'écosystème des logiciels libres, des modèles ouverts (*open-weights*) et des initiatives civiques locales se retrouve étranglé sous des contraintes bureaucratiques pensées pour des multinationales.
-- Pour le citoyen individuel, l'AI Act ne change strictement rien : il ne lui confère aucun outil de calcul autonome, aucun moyen matériel d'inspecter un modèle, aucune capacité de riposte face à sa banque ou à son administration.
+En adoptant une approche par les risques couplée à des obligations procédurales titanesques (analyses d'impact, marquages CE, audits de conformité par des tiers notifiés), le législateur européen a cru réguler la puissance des géants de l'IA. La question est de savoir si le coût de la conformité peut produire un effet de **capture réglementaire** :
+- Les grands groupes disposent de ressources juridiques et financières que des acteurs de moindre taille ne peuvent mobiliser dans les mêmes proportions.
+- Il importe de mesurer l'effet des obligations applicables sur les logiciels libres, les modèles ouverts et les initiatives civiques locales.
+- La protection réglementaire ne fournit pas nécessairement au citoyen les moyens matériels de calcul, d'inspection et de contestation dont il a besoin.
 
-L'AI Act produit une **autonomie de papier** pour les citoyens, et une rente de situation pour les personnes morales dominantes. L'Autonomie de Capacité refuse ce leurre : le citoyen n'a pas besoin de règlements de cinq cents pages que personne ne peut actionner ; il a besoin de **son propre jumeau numérique**, de **poids ouverts tournant sur son silicium local**, et de **protocoles cryptographiques de mandat** qui lui rendent la mainmise sur ses données.
+L'Autonomie de Capacité invite à examiner l'effectivité de ces dispositions : une réglementation peut contribuer à protéger la personne sans lui procurer à elle seule les instruments matériels dont elle a besoin. L'accès à un jumeau numérique souverain, à des modèles ouverts et à des protocoles de mandat peut compléter les droits opposables. La question de l'effet concurrentiel des coûts de conformité relève d'une enquête distincte.
 
 ---
 

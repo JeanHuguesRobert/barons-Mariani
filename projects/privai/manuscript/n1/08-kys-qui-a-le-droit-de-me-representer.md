@@ -1,5 +1,5 @@
 ---
-last_modified_at: '2026-12-16'
+last_modified_at: "2026-12-16"
 title: "PrivAI n°1 — Chapitre 8 : KYS : qui a le droit de me représenter ?"
 subtitle: "Consentement, correction, révocation et usages autorisés"
 author: "Jean Hugues Noël Robert, baron Mariani"
@@ -92,6 +92,10 @@ Un agent peut démultiplier la vitesse à laquelle une personne rédige ses cour
 - la puissance apparente n'est qu'une délégation aliénante où le mandant devient l'otage de son propre mandataire.
 
 Une capacité n'est souveraine que dans la mesure où le mandant conserve les moyens matériels de la comprendre, de la contredire, de s'en passer et de la migrer librement vers un environnement indépendant.
+
+---
+
+La confiance peut être organisée autour d'engagements explicites concernant les capacités effectivement fournies et les conditions de leur exercice. Le [Contrat de confiance capacitaire](https://github.com/acorsica/privai/blob/main/contracts/contrat_confiance_capacitaire.md), les profils KYS et les mandats traçables proposent des instruments complémentaires : rendre lisible ce qui est confié, ce qui est permis et ce qui peut être vérifié. La confiance n'exige pas l'abandon de la faculté de contrôler, de contester ou de choisir un autre instrument.
 
 ---
 

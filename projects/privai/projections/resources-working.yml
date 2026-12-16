@@ -73,7 +73,7 @@ resources:
     source: projects/privai/magazine/2026-12-16-exil-et-confiance-capacitaire.md
   - id: augmentes-mais-libres
     route: /ressources/augmentes-mais-libres.html
-    source: projects/privai/manuscript/n1/13-augmentes-mais-libres.md
+    source: projects/privai/magazine/repere-augmentes-mais-libres.md
   - id: rectification-numero
     route: /ressources/privai-n2.html
     source: projects/privai/magazine/2026-12-16-consolider-le-livre.md

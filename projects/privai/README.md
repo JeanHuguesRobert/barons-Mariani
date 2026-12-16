@@ -99,7 +99,7 @@ Ces orientations sont à documenter, éprouver et contredire dans le Livre Vivan
 
 ## Actualisation éditoriale — 16 décembre 2026
 
-Le [Magazine](magazine/README.md) ouvre un [Observatoire contributif de la liberté cognitive](magazine/2026-12-16-observatoire-liberte-cognitive.md). Le [chapitre 13 — Augmentés, mais libres](manuscript/n1/13-augmentes-mais-libres.md) enrichit le numéro 1 en préparation. Le [dossier juridique](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/right_to_computer_assisted_capabilities.md) et le [référentiel volontaire](https://github.com/acorsica/privai/blob/main/conformance/README.md) restent distincts.
+Le [Magazine](magazine/README.md) ouvre un [Observatoire contributif de la liberté cognitive](magazine/2026-12-16-observatoire-liberte-cognitive.md). La liberté instrumentale, les droits opposables, l’exil cognitif, la confiance et les certifications volontaires sont intégrés aux chapitres correspondants du numéro 1. Le [dossier juridique](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/right_to_computer_assisted_capabilities.md) et le [référentiel volontaire](https://github.com/acorsica/privai/blob/main/conformance/README.md) restent distincts.
 
 ## Statut institutionnel
 
