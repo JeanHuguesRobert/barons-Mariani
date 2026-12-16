@@ -80,7 +80,10 @@
       "managed_site_files": [
         "magazine.html",
         "annexes.html",
-        "cases.html"
+        "cases.html",
+        "index.html",
+        "contribuer.html",
+        "n1.html"
       ]
     },
     "napoleon": {

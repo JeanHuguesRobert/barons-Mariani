@@ -60,7 +60,7 @@ Le jumeau prépare le citoyen à voter avec discernement face au matraquage de l
 
 ---
 
-## 3. L'épreuve de migration : la garantie Migration-Tested v0.1
+## 3. L'épreuve de migration : le profil candidat Migration-Tested v0.1
 
 Une liberté technique qui disparaît dès qu'on change de fournisseur est une illusion commerciale. 
 

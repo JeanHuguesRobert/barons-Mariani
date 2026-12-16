@@ -34,7 +34,7 @@ L'Observatoire de la liberté cognitive ouvre cette enquête à toutes les perso
 
 ## Contribuer en cinq minutes
 
-Choisissez une expérience précise. Que vouliez-vous accomplir, et qu'est-il effectivement arrivé ? Vous pouvez [adresser une observation par courriel](mailto:jhr@baronsmariani.org?subject=PrivAI%20-%20Observation%20libert%C3%A9%20cognitive) ou [proposer un signalement public dans le fil du Livre](https://github.com/JeanHuguesRobert/barons-Mariani/issues/107). Le Guide du Livre peut aider à préparer le texte ; l'envoi reste votre décision.
+Choisissez une expérience précise. Que vouliez-vous accomplir, et qu'est-il effectivement arrivé ? Vous pouvez adresser une observation par courriel à **jhr@baronsmariani.org**, avec pour objet « PrivAI — Observation liberté cognitive » ou [proposer un signalement public dans le fil du Livre](https://github.com/JeanHuguesRobert/barons-Mariani/issues/107). Le Guide du Livre peut aider à préparer le texte ; l'envoi reste votre décision.
 
 Copiez ce modèle :
 
