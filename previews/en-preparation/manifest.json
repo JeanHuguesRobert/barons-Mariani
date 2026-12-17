@@ -277,11 +277,11 @@
     {
       "id": "1755",
       "page": "1755.html",
-      "source_sha256": "8c98a164677b250482277b6575ff153637696e87e05fd6b734df0923b0ee2cfe",
+      "source_sha256": "042029f8b5c5cf8a90df07bb11254ed22941c3efd633b9360241bfb2367cc76b",
       "inputs": [
         {
           "path": "projects/1755/manuscript/n1/05-epilogue-lheritage-et-les-possibles-contemporains.md",
-          "sha256": "c6356fae9599661cb219636be4a1fa55d76e81c65b0be8038d446a433d086fa2"
+          "sha256": "bd9beb76586aef1c65d7b2d03cb4c4cf9077707a5f7b3d592eb4d9dbe433eeb9"
         },
         {
           "path": "projects/1755/magazine/2026-10-09-une-cote-pour-la-constitution.md",
@@ -310,11 +310,11 @@
     {
       "id": "rise-and-fall",
       "page": "rise-and-fall.html",
-      "source_sha256": "8a01b0c28fd6e2069fe9507bc66ea701f61a9c38e0efc954fc686730d5eaa6ce",
+      "source_sha256": "f53479a6f8827bc16b4cf2583ed3ced693bfdd1acb9b7642329e0b2b89b3ca31",
       "inputs": [
         {
           "path": "projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/livre.md",
-          "sha256": "e5fc6c2b66655ddb43ec9da03b924e1d9c3a0249088e58b3ba12f5ee12b5ea95"
+          "sha256": "3e2fafc13dc59beb9bb73701c47a78220688cdb46de3664a64ad651784853beb"
         },
         {
           "path": "projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/magazine.md",
@@ -322,7 +322,7 @@
         },
         {
           "path": "projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/annexes.md",
-          "sha256": "149575d0a6df72c62d403d9e784277b14658055619a5f915a3ce1901cd7dd7d3"
+          "sha256": "ee69a09e534a86b3bc27534c0f6ff8e74ce549460ecfb18b03699df54dbe1134"
         },
         {
           "path": "projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/passerelles.md",
