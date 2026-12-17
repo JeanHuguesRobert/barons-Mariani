@@ -17,6 +17,10 @@ Réutiliser les catégories **DOC** (primaire effectivement consultée), **SEC**
 
 Le Corpus scientifique source reste souverain ; ces annexes sont une projection référencée, corrigible et traçable.
 
+## La Sincère Amitié en 1778
+
+Michel Vergé-Franceschi place l'ouverture de la loge à Bastia et y donne à François-Antoine Gaffori la fonction de second surveillant. Le *Journal de la Corse* et *Alpina* situent la loge à Corte. Un autre récit signale une visite de ses membres à La Parfaite Union de Bastia. L'orient de la loge et le rôle de Joseph Marie Mariani restent à établir. Le tableau des officiers, la correspondance bastiaise et l'acte de baptême du futur baron sont les premières pièces à rechercher. [Dossier critique et références](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/rise-and-fall/manuscript/annexes/revolutions-lumineuses-dossier-sources.md#la-sincère-amitié-en-1778).
+
 ## Questions falsifiables et contrôle de provenance
 
 | Proposition à éprouver | Pièce ou contrôle attendu | État |

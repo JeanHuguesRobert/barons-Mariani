@@ -25,6 +25,8 @@ Face au débarquement des troupes royales françaises commandées par Chauvelin 
 
 Mais le déséquilibre des forces est insurmontable. Les 8 et 9 mai 1769, sur les rives du Golo au pont de Ponte Novu, l'armée de Paoli est brisée par l'artillerie et la supériorité numérique des régiments français. Le 13 juin 1769, Pascal Paoli s'embarque à Porto-Vecchio pour un long exil en Grande-Bretagne. La République de Corse cesse d'exister.
 
+Après 1769, les trajectoires des familles engagées dans les révolutions corses se poursuivent sous d'autres institutions. En 1778, Michel Vergé-Franceschi donne **François-Antoine Gaffori**, fils de Jean-Pierre, comme second surveillant de **La Sincère Amitié**. Les récits divergent sur l'orient de la loge, Corte ou Bastia. Cette piste appartient à l'histoire des sociabilités de l'après-Ponte Novu. [Enquête et références dans *Rise & Fall*](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/rise-and-fall/manuscript/annexes/revolutions-lumineuses-dossier-sources.md#la-sincère-amitié-en-1778).
+
 ## 2. Le paradoxe Paoli–Napoléon : l'écriture du droit
 
 Trois mois après la défaite de Ponte Novu, le 15 août 1769, naît à Ajaccio un enfant dont le père, Carlo Bonaparte, était l'un des secrétaires et légistes les plus proches de Pascal Paoli : **Napoléon Bonaparte**.

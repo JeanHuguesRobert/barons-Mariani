@@ -32,6 +32,8 @@ Puis vient **1755** et la Constitution associée au gouvernement de Pascal Paoli
 
 À Corte et ailleurs, les familles croisent les régimes successifs. Les Arrighi de Casanova, les Bonaparte, les Saliceti et les Mariani n'ont ni une histoire unique ni une position immuable. Les alliances se font, les carrières se déplacent, les fidélités sont éprouvées. La conquête française, la Révolution, le Consulat, l'Empire et la Restauration redistribuent pouvoirs, titres, charges et patrimoines.
 
+Un quart de siècle après la mort de Jean-Pierre, son fils **François-Antoine Gaffori** apparaît dans une autre histoire. Michel Vergé-Franceschi le donne comme second surveillant de **La Sincère Amitié** en 1778. Deux ans plus tôt, le général Gaffori et son épouse auraient été les parrains du futur baron Antoine-Dominique Mariani, selon la notice familiale reproduite par Meurgey. Le prénom du parrain n'y figure pas, mais François-Antoine est l'identification la plus vraisemblable. Le père de l'enfant, **Joseph Marie Mariani**, devient ainsi le premier Mariani à rechercher dans les archives de la loge. [Sources et vérifications](annexes.md).
+
 La biographie de Gaffori doit donc être racontée deux fois : d'abord parmi les vivants de son époque, ensuite dans les usages que les siècles suivants font de son nom.
 
 ## II — 1830–1930 : ce que les vivants font des lieux
