@@ -3,7 +3,7 @@ title: "Capable"
 author: "Jean Hugues Noël Robert"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-09-27"
-last_modified_at: '2026-11-13'
+last_modified_at: '2026-12-17'
 status: "working-paper"
 language: "fr"
 license: "CC BY-SA 4.0"
@@ -31,6 +31,12 @@ provenance:
 
 
 # Capable
+
+**Plus capables. Plus libres. Plus responsables.**
+
+Que pouvons-nous réellement faire des libertés qui nous sont reconnues ? Le Mouvement Capable part de cette question concrète. Un droit n’est pleinement effectif que si nous disposons des moyens de l’exercer. Il s’agit d’élargir nos capacités individuelles et collectives, de conserver le choix de les mobiliser et de répondre de nos actes. Les outils informatiques, dont l’IA, peuvent y contribuer sans décider à notre place.
+
+[Comprendre la distinction entre capacité et liberté proclamée](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/noyau_doctrinal_rendre_capable.md#capable-avant-la-liberté-proclamée--décision-du-17-décembre-2026).
 
 **Accéder au Livre Vivant :** [Capable — site public](https://capable.acorsica.org/).
 

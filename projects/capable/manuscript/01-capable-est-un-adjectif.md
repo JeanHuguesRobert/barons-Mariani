@@ -3,7 +3,7 @@ title: "Capable est un adjectif"
 author: "Jean Hugues Noël Robert"
 affiliation: "Mouvement Capable"
 date: "2026-10-03"
-last_modified_at: "2026-11-13"
+last_modified_at: '2026-12-17'
 status: "working-paper"
 language: "fr"
 license: "CC BY-SA 4.0"
@@ -29,6 +29,10 @@ review:
 ---
 
 # Capable est un adjectif
+
+**Plus capables. Plus libres. Plus responsables.**
+
+Capable ne se contente pas d’invoquer la liberté : il part de ce que chacun peut effectivement faire. La liberté est l’étendue de mes capacités, parmi lesquelles je choisis d’en mobiliser certaines. La capacité est donc le point de départ ; le choix et la responsabilité en sont les prolongements. [Décision doctrinale du 17 décembre 2026](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/noyau_doctrinal_rendre_capable.md#capable-avant-la-liberté-proclamée--décision-du-17-décembre-2026).
 
 *Capable* est d’abord un adjectif. Il n’est pas réservé à une organisation, un parti, une campagne ou une personne.
 

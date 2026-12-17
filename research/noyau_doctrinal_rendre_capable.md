@@ -1,9 +1,9 @@
 ---
-last_modified_at: '2026-12-14'
+last_modified_at: '2026-12-17'
 title: Rendre capable — noyau doctrinal provisoire
 subtitle: Possibilisme, autonomie de capacité, packetisation, trace, mandat, continuations et corpus vivant
 author: Jean Hugues Noël Robert
-status: working_draft
+status: working-paper
 version: "0.5.11"
 date: '2026-09-27'
 review_status: v0.5.8 stabilizes Fraternité effective as non-abandon capacitaire without capture; constructive review remains welcome
@@ -98,6 +98,18 @@ canonical_url: "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/res
 
 
 # Rendre capable — noyau doctrinal provisoire
+
+## Capable avant la liberté proclamée — décision du 17 décembre 2026
+
+**Plus capables. Plus libres. Plus responsables.**
+
+Le Principal retient cette devise pour relier Capable, l’Autonomie de Capacité et l’assistance informatique, y compris l’IA. Capable reste le concept premier : la capacité n’est pas un synonyme de liberté mais le point de départ opérationnel de son effectivité.
+
+Définition opérationnelle du Principal (formulation orthographiquement normalisée) : « La liberté est l’étendue de mes capacités, parmi lesquelles je choisis d’en mobiliser certaines. » La liberté inclut le non-usage et le choix de coopérer. La puissance désigne les moyens mobilisables ; la capacité, ce que leur mobilisation permet effectivement de faire dans une situation ; la responsabilité, ce dont chacun répond au titre de ses choix, actes et mandats. Accroître la puissance ne suffit donc pas à accroître la liberté si la personne ne maîtrise pas ses choix. La responsabilité ne se réduit pas à une multiplication des obligations.
+
+Le Mouvement Capable part des capacités concrètes plutôt que de la seule proclamation de libertés : capable de quoi, pour qui, avec quels moyens, dans quelles conditions, et comment le vérifier ? Un droit d’accès à un service, par exemple, n’est effectif que si son titulaire peut réellement l’utiliser, en comprendre les décisions et les contester. L’assistance informatique est un moyen de développer ces capacités, pas une finalité ni un transfert de souveraineté. Cette orientation ne modifie aucun engagement institutionnel ou texte normatif existant.
+
+La devise exprime une progression, non trois synonymes : développer les capacités, préserver le choix de les mobiliser et permettre l’exercice responsable de ce choix. La grille métacognitive correspondante relève de [FractaCognition](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/fractacognition_principles.md).
 
 ## République d'effectivité — proposition institutionnelle (29 octobre 2026)
 
