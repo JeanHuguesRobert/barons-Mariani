@@ -5,7 +5,7 @@
     {
       "id": "capable",
       "page": "capable.html",
-      "source_sha256": "08a7454b38ecdb7292dff08f62cdb5cad0dcea5e95d4cca473d81b37c93adc24",
+      "source_sha256": "ae03914820c541a0d18c0f52d628b9ecad176c1077c1ee96baaca090ce686cff",
       "inputs": [
         {
           "path": "projects/capable/manuscript/00-ouverture.md",
@@ -13,7 +13,7 @@
         },
         {
           "path": "projects/capable/manuscript/01-capable-est-un-adjectif.md",
-          "sha256": "fa72b8f04983a0839d579e2fc77da7ce91173d871d91472d414134c2dbbcc1e1"
+          "sha256": "81f106df066c8af0e549dfb29422106e679a163511b6a01061917846c3ec5264"
         },
         {
           "path": "projects/capable/manuscript/02-subsidiarite-rendue-effective.md",
@@ -356,7 +356,7 @@
     },
     {
       "path": "research/noyau_doctrinal_rendre_capable.md",
-      "sha256": "581747b355b4b651900c0bcfb0178200d942d2ab8395619442ac725cbea8c6d1"
+      "sha256": "02fe188a582689225e6cf26ef49d00b8e4dfbc353bae0e811fbd9d070e82bb54"
     }
   ]
 }
