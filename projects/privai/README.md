@@ -4,7 +4,7 @@ description: 'Point d''entrée du Livre Vivant PrivAI : AI Safety, souveraineté
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-10-04'
-last_modified_at: '2026-12-16'
+last_modified_at: '2026-12-17'
 version: '0.1'
 status: working-paper
 license: CC BY-SA 4.0
@@ -48,6 +48,8 @@ changelog:
 ---
 
 # PrivAI
+
+**Plus capables. Plus libres. Plus responsables.** PrivAI étudie aussi la possibilité de construire et conserver tout au long de la vie son [Patrimoine Cognitif Personnel](https://github.com/acorsica/privai/blob/main/research/patrimoine_cognitif_personnel.md), sans dépendre d’un employeur ou fournisseur unique. Voir [le chapitre du Livre](manuscript/n1/07b-patrimoine-cognitif-personnel.md).
 
 **Accéder au Livre Vivant :** [PrivAI — site public](https://privai.acorsica.org/).
 

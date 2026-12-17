@@ -4,7 +4,7 @@ description: Plan de travail du premier numéro de PrivAI sur les personnes mora
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-10-04'
-last_modified_at: '2026-10-04'
+last_modified_at: '2026-12-17'
 version: '0.1'
 status: working-paper
 license: CC BY-SA 4.0
@@ -76,6 +76,8 @@ La projection de lecture, reliée aux sources et distincte de ce plan, est [`00-
 
 7. [**Le jumeau numérique souverain**](07-jumeau-numerique-souverain.md)  
    Mémoire et continuité au service de la personne, non à sa place.
+
+   Complément : [Le patrimoine cognitif personnel](07b-patrimoine-cognitif-personnel.md), de l’éducation à la transmission.
 
 8. [**KYS : qui a le droit de me représenter ?**](08-kys-qui-a-le-droit-de-me-representer.md)  
    Consentement, correction, révocation et usages autorisés.

@@ -1,7 +1,7 @@
 schema: living-book.selection/v0
 status: working
 frozen: false
-updated: '2026-12-16'
+updated: '2026-12-17'
 chapters:
 - manuscript/n1/00-qui-restera-souverain.md
 - manuscript/n1/01-mauvais-scenario-science-fiction.md
@@ -11,6 +11,7 @@ chapters:
 - manuscript/n1/05-pathologie-du-secret.md
 - manuscript/n1/06-prouver-face-a-une-machine-institutionnelle.md
 - manuscript/n1/07-jumeau-numerique-souverain.md
+- manuscript/n1/07b-patrimoine-cognitif-personnel.md
 - manuscript/n1/08-kys-qui-a-le-droit-de-me-representer.md
 - manuscript/n1/09-democratic-humans-in-the-loop.md
 - manuscript/n1/10-infrastructure-est-ai-safety.md

@@ -5,7 +5,7 @@ description: "Livre Vivant consacré à la Mariani School of Autonomy (École Ma
 author: "Jean Hugues Noël Robert, baron Mariani"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-10-04"
-last_modified_at: '2026-11-13'
+last_modified_at: '2026-12-17'
 version: "0.1"
 status: "working-paper"
 license: "CC BY-SA 4.0"
@@ -28,6 +28,8 @@ review:
 ---
 
 # Mariani School of Autonomy
+
+**Apprendre à éduquer sa prothèse cognitive.** Le [Patrimoine Cognitif Personnel](https://github.com/acorsica/privai/blob/main/research/patrimoine_cognitif_personnel.md) ouvre un chantier pédagogique : instruire, corriger, vérifier, déléguer, transmettre et savoir agir sans assistant. Le curriculum et ses épreuves sont coordonnés par [PrivAI #6](https://github.com/acorsica/privai/issues/6).
 
 **Accéder au Livre Vivant :** [Mariani School of Autonomy — site public](https://school.acorsica.org/).
 

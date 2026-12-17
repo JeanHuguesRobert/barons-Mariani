@@ -1,7 +1,7 @@
 ---
 title: "Le Nouveau Contrat Social — autonomie cognitive, Nature et patrimoine commun"
 date: '2026-11-27'
-last_modified_at: '2026-11-27'
+last_modified_at: '2026-12-17'
 author: "Jean Hugues Noël Robert (orientations exprimées) ; rédaction assistée par IA, en revue"
 status: working-paper
 language: fr
@@ -48,6 +48,8 @@ Les économies attendues ne sont pas seulement matérielles : à grande échelle
 **Principe : mutualiser les similitudes pour mieux cultiver les différences.** La rareté statistique d'un besoin ne le rend pas moins légitime. Les économies libérées doivent pouvoir financer les singularités, les langues, les recherches minoritaires et l'exploration indépendante. Le conformisme peut émerger par optimisation économique, même sans intention autoritaire. Tester l'accès effectif aux alternatives, et pas seulement le coût moyen ou la satisfaction majoritaire.
 
 ## 3. Fonds Cognitif Souverain fractal et Dividende Cognitif Universel
+
+**Prolongement de recherche du 17 décembre 2026.** Le [Patrimoine Cognitif Personnel](https://github.com/acorsica/privai/blob/main/research/patrimoine_cognitif_personnel.md) conduit à étudier les dotations personnelles de calcul, formation et assistance, y compris financées par un employeur ou des communs. Distinguer financement, maîtrise, portabilité et confidentialité ; inclure les personnes hors emploi. Le financement ne confère pas maîtrise de la capacité personnelle. Les modalités et épreuves relèvent de [PrivAI #7](https://github.com/acorsica/privai/issues/7), sans modification des droits positifs ou engagements existants.
 
 L'auteur reconnaît un glissement des structures présentes vers des structures capacitaires : revenu universel → Dividende Cognitif Universel ; fonds souverain → Fonds Cognitif Souverain ; patrimoine national → patrimoine cognitif collectif. Le dividende de capacité ne remplace pas mécaniquement les revenus matériels. Son objet est de rendre accessibles des moyens d'agir, de comprendre, de créer et de coopérer.
 
