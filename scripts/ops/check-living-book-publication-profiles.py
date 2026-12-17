@@ -41,3 +41,24 @@ with tempfile.TemporaryDirectory() as td:
     except ValueError: pass
     else: raise AssertionError('Accepted duplicate key')
 print('LIVING_BOOK_PUBLICATION_PROFILES_TEST_PASS')
+
+# Enrollment is a projection of profiles, not an authority grant.
+import os
+spec = importlib.util.spec_from_file_location('enrollment',Path(__file__).with_name('plan-living-book-owner-enrollment.py'))
+enrollment=importlib.util.module_from_spec(spec);spec.loader.exec_module(enrollment)
+with tempfile.TemporaryDirectory() as td:
+    root=Path(td);web=root/'www';receipts=root/'receipts'
+    profile={'origin_slug':'different-slug','canonical_host':'new.example'}
+    site=web/profile['origin_slug'];release='new-book-resources-'+'a'*64
+    active=site/'releases'/release;active.mkdir(parents=True)
+    (site/'current').symlink_to(active)
+    r=receipts/release;r.mkdir(parents=True)
+    (r/'receipt.json').write_text(json.dumps({'book_id':'new-book','canonical_host':'new.example','release':release,'status':'working-non-frozen','schema':'living-book.resource-release/v1','outcome':'RELEASE_PREPARED'}))
+    assert enrollment.classify('new-book',profile,web,receipts,os.getuid())=='ELIGIBLE'
+    assert enrollment.classify('new-book',profile,web,receipts,os.getuid()+1)=='OWNER_MIGRATION_REQUIRED'
+    assert enrollment.classify('new-book',{**profile,'composition_adapter':'custom'},web,receipts,os.getuid())=='COMPOSITION_ADAPTER'
+    assert enrollment.plan({'new-book':profile},['new-book'],{'new-book':'ELIGIBLE'})['books']=={'new-book':profile}
+    try:enrollment.plan({'new-book':profile},['new-book'],{'new-book':'OWNER_MIGRATION_REQUIRED'})
+    except ValueError:pass
+    else:raise AssertionError('Migration not explicit')
+print('LIVING_BOOK_ENROLLMENT_PLAN_TEST_PASS')
