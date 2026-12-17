@@ -3,7 +3,7 @@ title: "N°1 — Ateliers et expériences"
 author: "Jean Hugues Noël Robert, baron Mariani"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-11-15"
-last_modified_at: "2026-11-15"
+last_modified_at: "2026-12-17"
 status: working-paper
 language: fr
 license: CC BY-SA 4.0
@@ -21,6 +21,7 @@ provenance:
   derived_from:
     - "musee-mariani/methodes/template_fiche_possible.md"
     - "musee-mariani/ateliers/ble_minesteggio_2019_2027.md"
+    - "projects/rise-and-fall/manuscript/annexes/revolutions-lumineuses-dossier-sources.md"
 review:
   status: unreviewed
   reviewed_by: []
@@ -45,6 +46,16 @@ La culture, la récolte et les transformations peuvent produire des démonstrati
 ## Abeilles, miel et autres ateliers
 
 L'apiculture et les thèmes voisins élargissent l'étude aux savoirs vivants, aux saisons et à l'écologie du territoire. La [fiche miel](../../../../musee-mariani/ateliers/atelier_miel.md) décrit des possibles à instruire ; elle ne prouve pas l'ouverture d'un atelier au public. D'autres expériences restent possibles selon les capacités disponibles.
+
+## La Sincère Amitié, hier et demain
+
+Le Musée propose une exposition-atelier autour de **La Sincère Amitié**, l'une des premières loges maçonniques de Corse. Le visiteur entre par une enquête historique et peut prendre part à une expérience contemporaine de discussion et de coopération.
+
+**Hier.** Une carte relierait Corte et Bastia, que les sources citent l'une et l'autre à propos de la loge en 1778. Quelques pièces permettraient de suivre François-Antoine Gaffori, fils de Jean-Pierre, présenté par Michel Vergé-Franceschi comme second surveillant et probablement parrain du futur baron Antoine-Dominique Mariani. Le rôle éventuel de Joseph Marie Mariani, père du baron, demeure une piste. Les visiteurs pourraient comparer deux récits, lire une transcription et proposer une correction. [Dossier critique dans Rise & Fall](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/rise-and-fall/manuscript/annexes/revolutions-lumineuses-dossier-sources.md#la-sincère-amitié-en-1778).
+
+**Demain.** Autour d'une table, des personnes qui se connaissent peu examineraient ensemble une question. Chacun pourrait exposer son jugement, reformuler loyalement un désaccord et dire ce qui lui ferait changer d'avis. Une IA pourrait comparer deux lectures d'une pièce ou faire apparaître une objection. Le groupe vérifierait son apport et déciderait de la suite. Les règles, mandats et actes collectifs seraient publics. Les participants garderaient la maîtrise de leur parole personnelle et la participation ne conférerait aucun droit de préférence.
+
+Une première séance à Minesteggio pourrait prendre **l'enquête sur la loge elle-même** pour objet. À partir de deux récits divergents, les participants choisiraient une pièce à retrouver, par exemple un tableau des officiers ou une mention de visite dans les archives de La Parfaite Union de Bastia. La séance suivante examinerait le résultat. La trace publique préciserait ce qui a été appris, ce que l'IA a apporté et ce qui reste à vérifier, pour que d'autres visiteurs puissent reprendre l'enquête.
 
 ## Mesurer ce qui fonctionne
 
