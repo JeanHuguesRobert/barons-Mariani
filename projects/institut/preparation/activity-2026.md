@@ -5,7 +5,7 @@ description: "Registre préparatoire des activités 2026 dans le périmètre C.O
 author: "Jean Hugues Noël Robert, baron Mariani"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-10-04"
-last_modified_at: "2026-10-04"
+last_modified_at: "2026-12-17"
 version: "0.1"
 status: "working-paper — preparatory"
 license: "CC BY-SA 4.0"
@@ -127,3 +127,10 @@ Cette v0.1 est volontairement un **registre de départ**, pas un inventaire comp
 Les prochains passages devront explorer les historiques GitHub au-delà des 100 traces les plus récentes par dépôt, identifier les autres dépôts publics pertinents, rapprocher les issues et journaux de projet, puis intégrer les traces privées nécessaires au rapport annuel sans les publier brutes.
 
 La densité 2026 rend plausible une automatisation substantielle de ce travail : c’est précisément un Reality Test de l’investissement d’outillage de l’Institut.
+## Complément du 17 décembre 2026 — La Sincère Amitié, hier et demain
+
+L'appel à contributions du Musée Mariani des Possibles a été publié sur la page Facebook de l'Institut Mariani et relayé sur le profil personnel de Jean Hugues Noël Robert. Il invite à proposer des sources sur la loge historique, à débattre d'une forme contemporaine de coopération et à manifester son intérêt pour une première table de travail au 1 cours Paoli, à Corte. La tenue de cette rencontre dépend des retours.
+
+- [Publication de l’Institut Mariani](https://www.facebook.com/institutmariani/posts/pfbid02hh3ZLDYnonWo4PQ2c7rTAniiRuWDGAAJBrhj63FqjUJ2AsGBPKH1ruJXqeUzG6Wzl)
+- [Relais sur le profil personnel](https://www.facebook.com/jeanhuguesrobert/posts/pfbid0248XD9Q6XhDEMBFpC8eWeKxZQskMiet9WPKpnKLLEnY2z1RMCTcnzJRRv2UU2p7mbl)
+- [Projet dans le Livre Vivant du Musée](https://museum.baronsmariani.org/book.html#chapitre-3)
