@@ -488,7 +488,13 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
     staging = Path(tempfile.mkdtemp(prefix=".resource-release-", dir=out))
     try:
         site = staging / "site"
-        shutil.copytree(base, site, symlinks=True)
+        # copytree restores source directory modes and can clear the setgid
+        # inherited from the inbox before the overlay creates new files.
+        site.mkdir()
+        for name in inherited:
+            target = site / name
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(base / name, target, follow_symlinks=False)
         if inventory(site) != inherited or inventory(base) != inherited:
             raise ValueError("Base changed during release assembly")
         apply_resource_overlay(site, build, old_resources, expected, changes)
