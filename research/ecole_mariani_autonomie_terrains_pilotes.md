@@ -3,7 +3,7 @@ title: École Mariani de l’Autonomie — terrains pilotes
 subtitle: Quatre cas d’usage pour former des coachs d’autonomie augmentée par IA
 author: Jean Hugues Noël Robert
 status: draft
-version: '0.3'
+version: '0.4'
 date: '2026-06-20'
 type: source_note
 language: fr
@@ -80,6 +80,11 @@ provenance:
   origin_ref: unknown
   origin_date: unknown
   derived_from: []
+last_modified_at: '2026-12-17'
+canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/ecole_mariani_autonomie_terrains_pilotes.md
+last_stamped_at: unknown
+changelog:
+  - "v0.4 (2026-12-17) — articulation avec le projet éducatif à l’ère de l’IA ; historique antérieur dans Git."
 ---
 
 
@@ -536,6 +541,12 @@ Deux modes doivent être documentés : **R1** intervention réversible au début
 Détails : [OpenPowerHub — interposition, by-pass et droit de sortie](openpowerhub_48v_rattachement_corpus.md).
 
 ---
+
+## 10 sexies. Épreuve pédagogique transversale : éducation des prothèses cognitives
+
+Le [projet éducatif à l’ère de l’IA](eduquer_ses_protheses_cognitives.md) propose d’ajouter aux terrains existants une mesure du gain cognitif. Sur un cas de consommation énergétique ou de dimensionnement simulé, le participant explique une méthode, la transmet à un assistant sous forme portable, construit des cas de contrôle, corrige les erreurs puis éprouve la méthode sur un autre terrain et avec un autre assistant.
+
+Grille commune : compréhension personnelle avant/après ; exactitude sur cas nouveaux ; délai et coût de résolution ; erreurs détectées et corrigées ; réutilisation différée ; transfert effectif des données et méthodes ; aptitude à poursuivre en mode dégradé sans assistant. Comparer à une résolution sans IA et à une assistance ponctuelle sans capitalisation, avec tâches comparables et temps observé. Un résultat immédiat supérieur ne suffit pas à démontrer une autonomie accrue. Les activités proposées aux mineurs restent adaptées à leur âge et ne comportent pas de gestes techniques dangereux. Aucun essai ni résultat n’est attesté par cette proposition.
 
 ## 11. Conclusion provisoire
 

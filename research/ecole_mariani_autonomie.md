@@ -3,7 +3,7 @@ title: École Mariani de l’Autonomie
 subtitle: Former des coachs d’autonomie augmentée par IA
 author: Jean Hugues Noël Robert
 status: draft
-version: '0.3'
+version: '0.4'
 date: '2026-07-13'
 type: source_note
 language: fr
@@ -91,6 +91,11 @@ provenance:
   origin_ref: unknown
   origin_date: unknown
   derived_from: []
+last_modified_at: '2026-12-17'
+canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/ecole_mariani_autonomie.md
+last_stamped_at: unknown
+changelog:
+  - "v0.4 (2026-12-17) — articulation avec le projet éducatif à l’ère de l’IA ; historique antérieur dans Git."
 ---
 
 
@@ -268,6 +273,14 @@ KYS matérialise ainsi une thèse centrale de The Mariani School of Autonomy :
 > Une personne n’est pas autonome face à l’intelligence artificielle parce qu’elle peut l’utiliser. Elle devient autonome lorsqu’elle peut comprendre, gouverner, contester, quitter et transmettre la relation qu’elle construit avec elle.
 
 ---
+
+### 4.2 Éduquer ses prothèses cognitives : prolongement vers l’éducation initiale
+
+Le projet [Éduquer ses prothèses cognitives — How to Train Your Dragon](eduquer_ses_protheses_cognitives.md) propose de généraliser la pédagogie de l’École à la formation initiale : apprendre non seulement à exercer ses capacités, mais à constituer, éduquer, tester et gouverner ses extensions cognitives personnelles. Le Jumeau Numérique désigne ici un patrimoine évolutif de connaissances, méthodes et capacités déléguées, non une imitation de la personne.
+
+La boucle proposée prolonge le modèle existant : je découvre, je pratique, je transmets une méthode à mon assistant, je vérifie son effectivité sur des cas nouveaux, je mobilise la capacité ainsi constituée pour apprendre davantage. Le facilitateur accompagne ce processus sans confisquer la décision. Le parcours KYS d’inspection du contexte personnel constitue une entrée possible ; le transfert entre assistants et la capacité à agir sans assistance constituent des épreuves de maîtrise.
+
+Ce prolongement est une hypothèse pédagogique à expérimenter, non l’annonce d’un établissement scolaire ou d’une formation déjà dispensée. Il complète la mission de formation des coachs et les trois dimensions matérielle, cognitive et civique de l’autonomie.
 
 ## 5. Autonomie au sens large
 

@@ -2,8 +2,8 @@
 title: École Mariani de l’Autonomie — terminologie des parcours et des rôles
 subtitle: Vocabulaire français, anglais et grec pour nommer celles et ceux qui apprennent, pratiquent, accompagnent et gardent les communs
 author: Jean Hugues Noël Robert
-status: working
-version: '0.1'
+status: working-paper
+version: '0.2'
 date: '2026-07-13'
 type: source_note
 language: fr
@@ -60,6 +60,11 @@ provenance:
   origin_ref: unknown
   origin_date: unknown
   derived_from: []
+last_modified_at: '2026-12-17'
+canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/ecole_mariani_autonomie_terminologie.md
+last_stamped_at: unknown
+changelog:
+  - "v0.2 (2026-12-17) — articulation avec le projet éducatif à l’ère de l’IA ; historique antérieur dans Git."
 ---
 
 
@@ -317,6 +322,10 @@ visitor
 Cette séquence n’est pas nécessairement linéaire ni obligatoire. Une personne peut être praticienne dans un domaine, apprenante dans un autre, facilitatrice dans un troisième et steward d’un commun particulier.
 
 Les rôles décrivent des capacités et des responsabilités situées. Ils ne doivent pas devenir une hiérarchie sociale figée.
+
+## 9 bis. Application à l’éducation des prothèses cognitives
+
+Le [projet éducatif à l’ère de l’IA](eduquer_ses_protheses_cognitives.md) ne requiert pas une nouvelle hiérarchie. L’autonomy learner apprend à transmettre des méthodes à son assistant ; le practitioner en vérifie la mobilisation et la transférabilité dans des situations réelles ; le facilitator aide autrui à acquérir cette capacité ; le Fellow contribue aux méthodes communes ; le steward veille à leur conservation et à leur gouvernance. Ces rôles restent situés et non obligatoires. L’expression « éducateur de ses prothèses cognitives » décrit une activité transversale, pas un titre ou un grade.
 
 ## 10. Principe final
 
