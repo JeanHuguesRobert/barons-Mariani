@@ -5,8 +5,8 @@ description: "Socle historique préparatoire du Livre Vivant Institut, centré s
 author: "Jean Hugues Noël Robert, baron Mariani"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-10-05"
-last_modified_at: "2026-10-05"
-version: "0.1"
+last_modified_at: "2026-12-17"
+version: "0.2"
 status: "working-paper — preparatory"
 license: "CC BY-SA 4.0"
 language: "fr"
@@ -26,7 +26,8 @@ related_documents:
   - "projects/institut/sources/statuts-corsica-1995-transcription.md"
   - "projects/institut/sources/declaration-jo-corsica-1995-1996-transcription.md"
 provenance:
-  origin_type: "historical-consolidation"
+  # Consolidation historique à partir des sources du dépôt.
+  origin_type: "repository"
   origin_repository: "JeanHuguesRobert/barons-Mariani"
   origin_ref: "unknown"
   origin_date: "2026-10-05"
@@ -122,6 +123,18 @@ Le Livre devra distinguer finement activité de C.O.R.S.I.C.A., activité person
 ## 8. 2011–2013 — lieu, accueil et outils distribués
 
 Les traces montrent la continuité de Casa Mariani / Minesteggio, de l'accueil scout, de HelpX, de Virteal et de SimpliWiki.
+
+### Les Cafés Philo de Corte, du Majestic au Café Riche
+
+Jean Hugues Noël Robert, baron Mariani, compte parmi les fondateurs et animateurs des Cafés Philo de Corte, selon son témoignage. Les archives retrouvées attestent que le collectif est déjà actif en septembre 2012. Un bulletin annonce le rendez-vous du 9 octobre au Majestic, cours Paoli, près de la place Padoue, et signale que la page Facebook du Café Philo est déjà en ligne. Les bulletins de remerciements de l’hiver 2012–2013 documentent des rencontres effectivement tenues.
+
+En avril 2013, à la suite d’un passage de relais au sein de l’équipe, Jean Hugues Noël Robert reprend le suivi de la page Facebook et de la messagerie. Le 21 avril, il crée une boîte dédiée pour prendre le relais de l’adresse utilisée jusque-là. La liste de diffusion et la page Facebook servent à annoncer les rencontres. En 2015, les échanges d’organisation mentionnent aussi les annonces dans Corse-Matin et les affiches à l’université.
+
+Au Café Riche, cours Paoli, le rendez-vous se tient habituellement le deuxième mardi du mois, de 18 h 30 à 20 h 30. Les annonces conservées donnent une idée de l’éventail des sujets, de la vérité comme source de conflit à la possibilité d’abolir le hasard. En janvier 2016, deux questions sont proposées au vote des personnes présentes, le regard d’autrui et la normalité, avec la possibilité de proposer un autre sujet. Les annonces de séances se prolongent au moins jusqu’au printemps 2016. La page Facebook est encore mentionnée par un rappel de la plateforme en novembre 2019.
+
+Ce chapitre documente une pratique locale de la discussion collective dans le parcours d’un des fondateurs de C.O.R.S.I.C.A. La date de la première séance, celle de la dernière et le rôle institutionnel éventuel de l’association dans l’organisation restent à établir.
+
+*Sources contemporaines conservées dans la correspondance de Jean Hugues Noël Robert* — bulletin du 21 septembre 2012, remerciements du 13 février 2013, échanges de passation des 18–21 avril 2013, annonces des 10 août et 9 septembre 2013 et du 10 mars 2014, correspondance d’organisation du 27 août 2015, annonce du 9 janvier 2016, rappel de calendrier du 3 mai 2016 et rappel Facebook du 16 novembre 2019.
 
 ## 9. 2013–2014 — structures distribuées
 
