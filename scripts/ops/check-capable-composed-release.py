@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Nonprivileged composition regression test, using an actual verified build."""
 import argparse
+from html.parser import HTMLParser
 import importlib.util
 import json
 from pathlib import Path
@@ -44,11 +45,25 @@ def check(repo, revision, build, base):
             if name in ("contribuer.html","mentions.html","matrix.html","acteurs.html","chronologie.html","sources.html"):
                 assert (site/name).read_bytes()==m.owner.git_blob(repo,revision,"projects/capable/site/"+name), name
         assert "/ressources/index.html" in (site / "index.html").read_text()
-        assert "/ressources/pacte-republicain-effectivite.html" in (site / "annexes.html").read_text()
+        # Current editorial navigation points to the integrated reader,
+        # rather than requiring the same passage to have a separate page.
+        class Links(HTMLParser):
+            def __init__(self):
+                super().__init__();self.ids=set();self.hrefs=[]
+            def handle_starttag(self,tag,attrs):
+                a=dict(attrs)
+                if a.get('id'):self.ids.add(a['id'])
+                if tag=='a' and a.get('href'):self.hrefs.append(a['href'])
+        reader=Links();reader.feed((site/'candidate.html').read_text())
+        pact='source-'+m.resource.digest(b'projects/capable/doctrine/pacte-republicain-effectivite.md')[:12]
+        assert pact in reader.ids
+        annexes=Links();annexes.feed((site/'annexes.html').read_text())
+        assert 'candidate.html#'+pact in annexes.hrefs
+        assert all(h.split('#',1)[1] in reader.ids for h in annexes.hrefs if h.startswith('candidate.html#'))
         for name in ("index.html", "en-preparation.html"):
             page = (site / name).read_text()
-            assert 'href="/ressources/pacte-republicain-effectivite.html"' in page, name
             assert 'href="pacte.html"' not in page, name
+        assert (site/'ressources/pacte-republicain-effectivite.html').is_file()
         for name in ("book.html", "book.pdf", "book.epub"):
             assert original[name] == actual[name]
         assert all(original[n] == actual[n] for n in original if n.startswith("editions/"))

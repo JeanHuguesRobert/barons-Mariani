@@ -314,11 +314,21 @@ def resource_overlay_plan(base, book, host, receipt, resource_files, previous=No
     return inherited, old_resources, expected, changes, route_map
 
 
+def copy_public_inventory(source,destination,files):
+    """Copy verified regular files while retaining the destination group."""
+    destination.mkdir()
+    for name in files:
+        target=destination/name
+        target.parent.mkdir(parents=True,exist_ok=True)
+        shutil.copyfile(source/name,target,follow_symlinks=False)
+
+
 def apply_resource_overlay(site, build, old_resources, expected, changes):
     """Apply a verified plan only to a caller-owned staging tree."""
     if old_resources:
         shutil.rmtree(site / "ressources")
-    shutil.copytree(build / "site" / "ressources", site / "ressources")
+    source=build/"site"/"ressources"
+    copy_public_inventory(source,site/"ressources",inventory(source))
     for name, content in changes.items():
         (site / name).parent.mkdir(parents=True, exist_ok=True)
         (site / name).write_bytes(content)
@@ -490,11 +500,7 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
         site = staging / "site"
         # copytree restores source directory modes and can clear the setgid
         # inherited from the inbox before the overlay creates new files.
-        site.mkdir()
-        for name in inherited:
-            target = site / name
-            target.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(base / name, target, follow_symlinks=False)
+        copy_public_inventory(base,site,inherited)
         if inventory(site) != inherited or inventory(base) != inherited:
             raise ValueError("Base changed during release assembly")
         apply_resource_overlay(site, build, old_resources, expected, changes)

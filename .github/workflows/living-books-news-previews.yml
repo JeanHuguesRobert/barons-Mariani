@@ -304,7 +304,8 @@ jobs:
   deploy-capable-canonical:
     # Existing preview publication is always public on GitHub Pages.
     # Canonical Fracta2 deployment is enabled once, after the owner configures
-    # a scoped SSH identity and a root-owned fixed-purpose deploy command.
+    # a scoped SSH identity and a fixed-purpose publication trigger. After
+    # owner cutover, the trigger uses the common Living Book broker.
     needs: [publish-working, validate-capable-canonical-deployer]
     if: ${{ github.ref == 'refs/heads/main' && needs.publish-working.outputs.outcome == 'success' && needs.validate-capable-canonical-deployer.result == 'success' && vars.CAPABLE_CANONICAL_AUTODEPLOY == 'true' }}
     runs-on: ubuntu-latest
@@ -335,7 +336,7 @@ jobs:
           chmod 600 "$keyfile"
           # The deployment key has an SSH forced command, installed by the
           # site's owner. The runner cannot request an arbitrary host command.
-          # The trigger fetches origin/main and calls one root-owned deployer.
+          # The trigger fetches origin/main and uses the enrolled publication route.
           ssh -i "$keyfile" -o BatchMode=yes -o IdentitiesOnly=yes \
             -o StrictHostKeyChecking=yes \
             "$DEPLOY_USER@$DEPLOY_HOST" \

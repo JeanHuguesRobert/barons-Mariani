@@ -365,11 +365,8 @@ def activation_request(book, host, current, base, out, result, adapter):
             "expected_current": "@absent" if initial else base.name, "candidate": str(candidate),
             "receipt_sha256": release.digest(raw), "tree_sha256": result["tree_sha256"],
             "site_owner_uid": (current.parent.parent if initial else current.parent).stat().st_uid, "grants_authority": False}
-    if book == "capable" and adapter is not None:
-        request["owner_entrypoint"] = "/usr/local/sbin/deploy-capable-working"
-        request["owner_arguments"] = ["--composed-candidate", str(candidate),
-                                      "--expected-current", base.name,
-                                      "--receipt-sha256", request["receipt_sha256"], "--apply"]
+    if adapter is not None and COMPOSERS.get(book):
+        request["composition_adapter"] = COMPOSERS[book]
     return request
 
 
@@ -438,7 +435,11 @@ def publish_prepared(result, out, *, run=subprocess.run):
             outcomes.append({"book_id":item["book_id"],"status":"CURRENT_VERIFIED","ok":True})
             continue
         request = item.get("activation_request", {})
-        if (request.get("status") != "PREPARED_NOT_AUTHORIZED" or
+        admitted=(request.get("status")=="PREPARED_NOT_AUTHORIZED" or
+                  (request.get("status")=="EXISTING_OWNER_REQUIRED"
+                   and item["book_id"] in COMPOSERS
+                   and request.get("composition_adapter")==COMPOSERS[item["book_id"]]))
+        if (not admitted or
                 request.get("expected_current") in (None,"@absent") or
                 request.get("candidate") != str(out/item["release"])):
             outcomes.append({"book_id":item["book_id"],"status":"OWNER_ROUTE_NOT_SUPPORTED","ok":False})
@@ -458,10 +459,36 @@ def publish_prepared(result, out, *, run=subprocess.run):
     return outcomes
 
 
+def latest_successful_run(repo,revision):
+    """Discover the latest ancestor CI, waiting only for an already active run.
+    The existing verifier still proves exact or equivalent inputs."""
+    rows=json.loads(subprocess.check_output(
+        ["gh","run","list","-R",REPO,"--workflow",Path(WORKFLOW).name,
+         "--branch","main","--limit","10","--json","databaseId,headSha,status,conclusion"]))
+    for row in rows:
+        head=row.get("headSha")
+        if (type(row.get("databaseId")) is not int or not isinstance(head,str)
+                or not re.fullmatch(r"[a-f0-9]{40}",head)):
+            raise ValueError("Invalid canonical CI listing")
+        if subprocess.run(["git","-C",str(repo),"merge-base","--is-ancestor",head,revision],
+                          stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode:
+            continue
+        if row.get("status")!="completed":
+            import sys
+            subprocess.run(["gh","run","watch",str(row["databaseId"]),"-R",REPO,
+                            "--exit-status","--interval","5"],check=True,timeout=120,stdout=sys.stderr)
+        elif row.get("conclusion")!="success":
+            raise ValueError("Latest applicable canonical resource CI failed")
+        return row["databaseId"]
+    raise ValueError("No applicable canonical resource CI run")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repo", type=Path, required=True)
-    parser.add_argument("--run", type=int, required=True)
+    source=parser.add_mutually_exclusive_group(required=True)
+    source.add_argument("--run", type=int)
+    source.add_argument("--latest-successful",action="store_true",help="Discover a successful canonical CI run and verify its current dependencies")
     parser.add_argument("--out", type=Path)
     parser.add_argument("--publish", action="store_true", help="Submit selected existing working publications to their enrolled owner route")
     parser.add_argument("--previous-receipts", type=Path,
@@ -477,6 +504,7 @@ def main():
     elif args.out is None:parser.error("--out required for preparation without publication")
     repo = args.repo.resolve(strict=True)
     revision = release.git(repo, "rev-parse", "origin/main").decode().strip()
+    if args.latest_successful:args.run=latest_successful_run(repo,revision)
     run = json.loads(subprocess.check_output(
         ["gh", "api", f"repos/{REPO}/actions/runs/{args.run}"]))
     verify_run(run, repo, revision)

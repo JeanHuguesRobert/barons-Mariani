@@ -105,7 +105,7 @@ def prepare(repo, revision, base, build, out, previous=None):
     work = Path(tempfile.mkdtemp(prefix=".capable-composed-", dir=out))
     try:
         site = work / "site"
-        shutil.copytree(base, site)
+        resource.copy_public_inventory(base,site,original)
         if resource.inventory(site) != original or resource.inventory(base) != original:
             raise ValueError("Base changed during staging")
         if (site / PUBLIC_RECEIPT).exists():

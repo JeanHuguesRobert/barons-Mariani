@@ -18,9 +18,8 @@ with tempfile.TemporaryDirectory() as td:
     assert composed['candidate']==request['candidate'] and composed['receipt_sha256']==request['receipt_sha256']
     assert composed['expected_current']==request['expected_current'] and composed['grants_authority'] is False
     capable=m.activation_request('capable','capable.acorsica.org',current,base,out,result,object())
-    assert capable['owner_entrypoint']=='/usr/local/sbin/deploy-capable-working'
-    assert capable['owner_arguments']==['--composed-candidate',str(candidate),
-        '--expected-current','old','--receipt-sha256',request['receipt_sha256'],'--apply']
+    assert capable['composition_adapter']==m.COMPOSERS['capable']
+    assert 'owner_entrypoint' not in capable and 'owner_arguments' not in capable
     assert m.activation_request(*args[:5],{'outcome':'CURRENT_VERIFIED'},None) is None
     fresh=root/'fresh'/'current'
     initial={**result,'schema':'living-book.initial-site-release/v1','release':'fresh-site-'+'a'*64}
@@ -65,6 +64,11 @@ with tempfile.TemporaryDirectory() as td:
                     {**handoff,'candidate':'/tmp/other'}):
             assert not m.publish_prepared({'books':[{**item,'activation_request':bad}]},inbox,run=fake)[0]['ok']
         assert not calls
+        composed={**item,'book_id':'capable','activation_request':{**handoff,
+                  'status':'EXISTING_OWNER_REQUIRED','composition_adapter':m.COMPOSERS['capable']}}
+        assert m.publish_prepared({'books':[composed]},inbox,run=fake)[0]['ok']
+        assert calls[0][3:5]==['--book','capable']
+        calls.clear()
         assert m.publish_prepared({'books':[{'book_id':'test','outcome':'CURRENT_VERIFIED'}]},inbox,run=fake)[0]['ok']
         assert not calls
     finally:
