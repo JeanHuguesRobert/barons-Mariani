@@ -22,6 +22,10 @@ La période fait se rencontrer les Gaffori, Pascal Paoli, les Arrighi de Casanov
 
 La Constitution corse de 1755 est notre première passerelle vers [*Autonomia*](../../../../research/autonomia.md) et le [Livre Vivant *1755*](../../../1755/README.md). Il ne s'agit pas de reproduire une constitution historique mais de se demander comment une promesse politique devient une capacité effective de décider et d'agir.
 
+### François-Antoine Gaffori et La Sincère Amitié
+
+**François-Antoine Gaffori** (1744–1796), fils de Jean-Pierre Gaffori et de Faustine Matra, est donné comme second surveillant de **La Sincère Amitié** en 1778 par Michel Vergé-Franceschi. Il est aussi le parrain probable du futur baron Antoine-Dominique Mariani, d'après le témoignage familial imprimé par Meurgey. La fonction maçonnique et le parrainage donnent deux points d'entrée pour étudier les relations entre ces familles à la génération qui suit la mort de Jean-Pierre. [Dossier de sources](../annexes/revolutions-lumineuses-dossier-sources.md#la-sincère-amitié-en-1778) et [note sur le baptême](02-antoine-dominique-et-titre-1813.md#note-critique--le-baptême-de-1776-et-les-gaffori).
+
 ## 1830–1930 : propriétaires, transmissions, usages
 
 Les sources municipales situent une vente du couvent au duc de Padoue le 28 février 1845. La presse évoque son acquisition par la famille Bertrand au début du XXe siècle. Une éventuelle vente par Pierre Mariani autour de 1920 reste **une hypothèse non démontrée** : la chaîne d'actes manque. Vers 1930, la chapelle devient cinéma. L'histoire des murs ne remplace pas celle de la sépulture, mais elle explique les conditions de préservation et d'oubli des traces.

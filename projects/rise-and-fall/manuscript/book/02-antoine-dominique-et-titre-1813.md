@@ -100,4 +100,6 @@ La notice biographique d'Antoine-Dominique Mariani reproduite par Jacques Meurge
 
 L'identification du parrain avec **François Antoine Gaffori**, fils du général révolutionnaire Jean-Pierre Gaffori, est forte au regard de la chronologie, mais le prénom n'est pas imprimé à cet endroit. L'identification de son épouse avec Marie Apollonie Sansonetti reste secondaire. Le baptême de Muracciole en septembre 1776, ainsi que la parenté antérieure, restent à établir par actes. Ce parrainage éclaire un réseau de relations entre familles cortenaises, **sans impliquer une identité constante d'engagements politiques**.
 
+Deux ans après la naissance du futur baron, une source historique situe son probable parrain parmi les officiers de **La Sincère Amitié**. En 1778, le futur baron a moins de deux ans. Son père, **Joseph Marie Mariani**, est la première piste familiale à examiner pour une éventuelle participation ou fondation. [Sources et pièces à rechercher](../annexes/revolutions-lumineuses-dossier-sources.md#la-sincère-amitié-en-1778).
+
 Source, précautions et suivi : [enquête critique Gaffori–Mariani–Capucins](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/musee-mariani/sources/meurgey-1933/apparatus/gaffori-mariani-capucins-enquete-2026-10.md).
