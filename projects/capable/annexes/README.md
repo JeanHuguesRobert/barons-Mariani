@@ -4,7 +4,7 @@ description: "Index des annexes des éditions de travail et de leurs sources sou
 author: "Jean Hugues Noël Robert"
 affiliation: "Mouvement Capable"
 date: "2026-11-13"
-last_modified_at: "2026-11-27"
+last_modified_at: '2026-12-17'
 language: fr
 license: "CC BY-SA 4.0"
 status: working-paper
@@ -41,6 +41,8 @@ Les annexes conservent les preuves, objections et textes de référence. Elles n
 - [Minitelia — hypothèses et épreuves](2026-11-27-minitelia-hypotheses-et-epreuves.md) : chiffrage, sûreté, pluralisme et coût d'exil.
 
 La [projection publique en préparation](https://jeanhuguesrobert.github.io/barons-Mariani/previews/en-preparation/capable.html) rassemble les textes sélectionnés. Les archives restent corrigibles jusqu'au gel d'une édition, qui doit être conservée et identifiée.
+
+- [Liberté, capacités et assistance informatique — sources et épreuves](2026-12-17-liberte-capacites-et-ia.md).
 
 ## Sénatoriales 2026 : recours et effectivité
 

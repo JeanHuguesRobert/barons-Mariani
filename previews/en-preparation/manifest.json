@@ -5,7 +5,7 @@
     {
       "id": "capable",
       "page": "capable.html",
-      "source_sha256": "ae03914820c541a0d18c0f52d628b9ecad176c1077c1ee96baaca090ce686cff",
+      "source_sha256": "b4ff6f328a6c646e8c2f3923abc30d558d8b2fa30668851dcdb0cec58e946a97",
       "inputs": [
         {
           "path": "projects/capable/manuscript/00-ouverture.md",
@@ -14,6 +14,10 @@
         {
           "path": "projects/capable/manuscript/01-capable-est-un-adjectif.md",
           "sha256": "81f106df066c8af0e549dfb29422106e679a163511b6a01061917846c3ec5264"
+        },
+        {
+          "path": "projects/capable/manuscript/13-liberte-capacite-effective.md",
+          "sha256": "260c0326f229fb2d1360f9092d14f92c33846960d4e624de5074c46ab27a57e9"
         },
         {
           "path": "projects/capable/manuscript/02-subsidiarite-rendue-effective.md",
@@ -204,8 +208,12 @@
           "sha256": "b1a4ede76bc56835f1048a2f805449222620f36c25d02e60fa512ce1acf16a5d"
         },
         {
+          "path": "projects/capable/annexes/2026-12-17-liberte-capacites-et-ia.md",
+          "sha256": "df74bb95b4b5fd1850e2d4d4f194410081f5e1c84884067e5d83311fae328dd5"
+        },
+        {
           "path": "projects/capable/editions/2026-10-28-projection-candidate-n1.md",
-          "sha256": "4a8f81ccc7287939887145dd11cfa0be12eda8d885e6e286d255288bd608182a"
+          "sha256": "bd4514bc996b744ea249d27101d563be4c1421c156d44204809c2ac912374667"
         },
         {
           "path": "projects/capable/projections/edition-identity.json",
@@ -223,7 +231,7 @@
       "editorial_inputs": [
         {
           "path": "projects/capable/editions/2026-10-28-projection-candidate-n1.md",
-          "sha256": "4a8f81ccc7287939887145dd11cfa0be12eda8d885e6e286d255288bd608182a"
+          "sha256": "bd4514bc996b744ea249d27101d563be4c1421c156d44204809c2ac912374667"
         }
       ],
       "edition_identity": {
