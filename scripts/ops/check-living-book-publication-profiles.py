@@ -55,9 +55,13 @@ with tempfile.TemporaryDirectory() as td:
     r=receipts/release;r.mkdir(parents=True)
     (r/'receipt.json').write_text(json.dumps({'book_id':'new-book','canonical_host':'new.example','release':release,'status':'working-non-frozen','schema':'living-book.resource-release/v1','outcome':'RELEASE_PREPARED'}))
     assert enrollment.classify('new-book',profile,web,receipts,os.getuid())=='ELIGIBLE'
-    assert enrollment.classify('new-book',profile,web,receipts,os.getuid()+1)=='OWNER_MIGRATION_REQUIRED'
+    assert enrollment.classify('new-book',profile,web,receipts,os.getuid()+1)==('OWNER_MIGRATION_REQUIRED' if os.getuid()==0 else 'UNEXPECTED_DIRECTORY')
     assert enrollment.classify('new-book',{**profile,'composition_adapter':'custom'},web,receipts,os.getuid())=='COMPOSITION_ADAPTER'
     assert enrollment.plan({'new-book':profile},['new-book'],{'new-book':'ELIGIBLE'})['books']=={'new-book':profile}
+    proof={'expected_current':release,'receipt_sha256':'b'*64}
+    migrated=enrollment.plan({'new-book':profile},['new-book'],{'new-book':'OWNER_MIGRATION_REQUIRED'},migrations={'new-book':proof})
+    assert migrated['schema']=='living-book.owner-enrollment-plan/v2' and migrated['owner_migrations']=={'new-book':proof}
+
     try:enrollment.plan({'new-book':profile},['new-book'],{'new-book':'OWNER_MIGRATION_REQUIRED'})
     except ValueError:pass
     else:raise AssertionError('Migration not explicit')
