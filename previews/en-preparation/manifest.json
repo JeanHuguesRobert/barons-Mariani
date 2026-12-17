@@ -5,7 +5,7 @@
     {
       "id": "capable",
       "page": "capable.html",
-      "source_sha256": "b4ff6f328a6c646e8c2f3923abc30d558d8b2fa30668851dcdb0cec58e946a97",
+      "source_sha256": "8b757c5882bc3892ec97b3e042a6768cd52ddadc23b136e5e94f4d99b0f31989",
       "inputs": [
         {
           "path": "projects/capable/manuscript/00-ouverture.md",
@@ -193,7 +193,7 @@
         },
         {
           "path": "projects/capable/doctrine/nouveau-contrat-social.md",
-          "sha256": "78f156b61a350dca4b90ce860402b751280b867b561e6d45dd17948f64b37849"
+          "sha256": "69e750ab509b4862fe168108956ba335015751f7db5ce59e6e6f4ea87a7cd231"
         },
         {
           "path": "projects/capable/annexes/2026-11-27-college-interlocuteurs-nouveau-contrat-social.md",
