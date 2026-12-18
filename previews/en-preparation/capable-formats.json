@@ -13,11 +13,11 @@
     "registry_revision": 1,
     "canonical_url": "https://capable.acorsica.org"
   },
-  "html_sha256": "bcad267f4ba8b112a6dfc35c195e76d2e505276f5928b471096d3297d3a922b2",
+  "html_sha256": "b57baa8ea41fa02f8bd42e8fc29841719bf2dc745e2d5747ff9d8af78f812307",
   "renderer_sha256": "2e75cca75dd0f3affd77fbc303d924623165eb73d0317409b3928b635ac7f9eb",
   "pdf": {
     "path": "capable.pdf",
-    "sha256": "4ba62abacd46b5f9cfae3778ab435fb56c37dbf2d641e574709a8eaf7e5541e8",
+    "sha256": "24adc5ef887b1a8fabdfabf9467f5ce63b94b6d7e24190938f4c8687d0fec6b4",
     "bytes": 1887047
   },
   "epub": {
