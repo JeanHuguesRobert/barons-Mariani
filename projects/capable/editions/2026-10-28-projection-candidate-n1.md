@@ -138,6 +138,7 @@ Les études de cas issues des Notes de Campagne ont été **sédimentées** dans
 ## II. Magazine — le Réel daté et sa discussion
 
 **Chroniques effectivement disponibles dans le Corpus :**
+- [Éducation et IA — invitation au débat du 18 décembre](../magazine/2026-12-18-education-heure-ia.md) : publication Facebook et sources du chapitre éducatif.
 - [Autonomie corse — 26–28 octobre 2026](../magazine/2026-10-28-autonomie-corse.md) : rejet du texte sénatorial, publication de la Note du 27 octobre, reprise de concertation annoncée. Chronique de travail à enrichir, non texte gelé.
 - [La Corse selon E. Macron : autopsie d'une manœuvre avortée](../../../research/corse_selon_macron_autopsie_manoeuvre_avortee.md) : **analyse politique signée**, source intégrale et non compte rendu neutre du scrutin. [Version Substack publiée](https://jeanhugues.substack.com/p/la-corse-selon-e-macron-autopsie).
 - [Des Notes de Campagne au Livre : six terrains pour éprouver Capable](../magazine/2026-10-28-retrospective-notes-de-campagne.md) : chronique rédigée conservant l'argument des sources, complétée par [l'inventaire de provenance](../editorial/inventaire-notes-campagne-2026-10-28.md).

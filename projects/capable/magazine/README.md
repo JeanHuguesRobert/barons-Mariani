@@ -1,7 +1,10 @@
 ---
 title: "Capable — Magazine vivant"
 date: "2026-10-27"
-status: "working-index — non gelé"
+author: unknown
+affiliation: "Institut Mariani / Mouvement Capable"
+last_modified_at: "2026-12-18"
+status: "working-paper — index non gelé"
 document_role: adapted
 document_kind: living-book-magazine-index
 visibility: public
@@ -9,6 +12,15 @@ lifecycle_state: working
 language: fr
 license: CC BY-SA 4.0
 update_policy: UP-DEFAULT-REVIEWED
+provenance:
+  origin_type: repository
+  origin_repository: JeanHuguesRobert/barons-Mariani
+  origin_ref: unknown
+  origin_date: "2026-10-27"
+  derived_from: []
+review:
+  status: unreviewed
+  reviewed_by: []
 ---
 
 # Capable — Magazine vivant
@@ -16,6 +28,8 @@ update_policy: UP-DEFAULT-REVIEWED
 **Fonction éditoriale :** suivre les changements du Réel, les vérifications, objections, corrections et le devenir des propositions. Le **Livre** porte le raisonnement durable ; le **Magazine** rapporte des observations datées ; les **Annexes** présentent les éléments de preuve. Ce répertoire est une surface éditoriale du Corpus, **non** une copie souveraine des événements ni une édition gelée.
 
 ## Chroniques et entrées documentaires
+
+- **18 décembre 2026 — Éducation et IA.** [C’est les vacances ! À l’heure de l’IA, étudier, ça veut dire quoi ?](2026-12-18-education-heure-ia.md) : invitation au débat publiée sur Facebook, lien vers le nouveau chapitre et l’étude académique.
 
 - **14 décembre 2026 — Offre électorale et pluralisme.** [Voter par défaut : la représentativité commence avant le premier tour](2026-12-14-offre-electorale-et-pluralisme.md) : étude à double lecture, données Ipsos, CEVIPOF et résultats officiels ; finalité et hypothèse de la Marche du Soleil.
 
