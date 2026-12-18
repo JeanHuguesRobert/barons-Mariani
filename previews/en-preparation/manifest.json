@@ -5,7 +5,7 @@
     {
       "id": "capable",
       "page": "capable.html",
-      "source_sha256": "7f27fa2e572bfcafe3d024e954b4104c0a3ae99c07be9c28826053c2c5edc381",
+      "source_sha256": "df86d8507de5de58c2c2e568029cf361b9f4c13ffd515884d497deeff1920f67",
       "inputs": [
         {
           "path": "projects/capable/manuscript/00-ouverture.md",
@@ -66,6 +66,10 @@
         {
           "path": "projects/capable/manuscript/11-nouveau-contrat-social.md",
           "sha256": "a51ed824e68627017ef413fddeb63f56c2fbbd39e6aa43d78d715e30f7e74fb6"
+        },
+        {
+          "path": "projects/capable/magazine/2026-12-18-education-heure-ia.md",
+          "sha256": "af9cd31e57c4477a7566dbdb55997a5be8f04bf7dac70e8a13fd0232b1a279fc"
         },
         {
           "path": "projects/capable/magazine/2026-12-14-offre-electorale-et-pluralisme.md",
@@ -221,7 +225,7 @@
         },
         {
           "path": "projects/capable/editions/2026-10-28-projection-candidate-n1.md",
-          "sha256": "d4b3b56f9861cc00aa9968984f6f83e82baa5935384929eea4eb29cb1779451e"
+          "sha256": "b9c491a379ee4892f4ca0ebabcc19134a08decebeb3706235179502b2d2f010d"
         },
         {
           "path": "projects/capable/projections/edition-identity.json",
@@ -239,7 +243,7 @@
       "editorial_inputs": [
         {
           "path": "projects/capable/editions/2026-10-28-projection-candidate-n1.md",
-          "sha256": "d4b3b56f9861cc00aa9968984f6f83e82baa5935384929eea4eb29cb1779451e"
+          "sha256": "b9c491a379ee4892f4ca0ebabcc19134a08decebeb3706235179502b2d2f010d"
         }
       ],
       "edition_identity": {
