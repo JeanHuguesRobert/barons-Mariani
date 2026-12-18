@@ -20,6 +20,9 @@
       "canonical_host": "riseandfall.baronsmariani.org",
       "working_link_pages": [
         "revolutions-lumineuses.html"
+      ],
+      "editorial_readers": [
+        "/ressources/gaffory-annuaire.html"
       ]
     },
     "musee": {
@@ -86,6 +89,9 @@
         "index.html",
         "contribuer.html",
         "n1.html"
+      ],
+      "editorial_readers": [
+        "/book.html"
       ]
     },
     "napoleon": {
@@ -154,6 +160,9 @@
         "magazine.html",
         "assistants.html",
         "marche/index.html"
+      ],
+      "editorial_readers": [
+        "/candidate.html"
       ]
     },
     "corti": {

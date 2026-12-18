@@ -128,11 +128,19 @@ def inox_table(people,format="md"):
     if not runtime.is_dir() and "INOX_REPO" not in os.environ:
         runtime=Path("/srv/cogentia/repos/Inox")
     revision="f51b88734c1a274adaff38926b5cd734d56d20b7"
-    for path in ("tools/web-table/render.mjs","lib/web-table.nox","experiments/javascript-inox/toy-runner.js"):
-        if (runtime/path).read_bytes()!=subprocess.check_output(["git","-C",str(runtime),"show",revision+":"+path]):
-            raise ValueError("Inox runtime dependency differs from the pinned revision: "+path)
-    runner=runtime/"tools/web-table/render.mjs"
-    return subprocess.check_output(["node",str(runner),format],input=json.dumps(table_model(people,format),ensure_ascii=False),text=True)
+    # Like factory-site.py, consume the declared Git revision rather than
+    # forcing an independently evolving canonical checkout to stay pinned.
+    # This is a bounded dependency bundle, removed immediately after rendering.
+    import tempfile
+    paths=("tools/web-table/render.mjs","lib/web-table.nox","experiments/javascript-inox/toy-runner.js","package.json")
+    with tempfile.TemporaryDirectory(prefix="inox-table-") as td:
+        bundle=Path(td)
+        for name in paths:
+            target=bundle/name;target.parent.mkdir(parents=True,exist_ok=True)
+            target.write_bytes(subprocess.check_output(["git","-C",str(runtime),"show",revision+":"+name]))
+        runner=bundle/"tools/web-table/render.mjs"
+        return subprocess.check_output(["node",str(runner),format],input=json.dumps(table_model(people,format),ensure_ascii=False),text=True)
+
 def documentary_metadata(batches, subject=None):
     """Machine-readable provenance, excluded from the reader's body."""
     records=[]
@@ -194,6 +202,7 @@ def main():
     for filename in output:
         stem=filename[:-3]
         entries+=f"  - id: {stem}\n    route: /ressources/{stem}.html\n    source: {OUT.as_posix()}/{filename}\n"
+        if stem=="gaffory-annuaire":entries+="    editorial_edit: true\n"
     entries+=end
     p=ROOT/SELECTION;old=p.read_text()
     if start in old:

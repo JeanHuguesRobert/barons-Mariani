@@ -13,7 +13,7 @@ SLUG = re.compile(r'[a-z0-9][a-z0-9-]*\Z')
 HOST = re.compile(r'(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,}\Z')
 HTML = re.compile(r'(?:[a-z0-9-]+/)*[a-z0-9-]+\.html\Z')
 FIELDS = {'origin_slug', 'canonical_host', 'working_link_pages', 'home_page',
-          'entry_route', 'navigation_container', 'bootstrap_site', 'composition_adapter', 'working_projection', 'managed_site_files', 'legacy_preview', 'legacy_working_revision'}
+          'entry_route', 'navigation_container', 'bootstrap_site', 'composition_adapter', 'working_projection', 'managed_site_files', 'legacy_preview', 'legacy_working_revision', 'editorial_readers'}
 ADAPTERS = {'prepare-capable-composed-release'}
 
 
@@ -48,6 +48,10 @@ def load_profiles(path=PROFILE):
         pages = p.get('working_link_pages', [])
         if not isinstance(pages, list) or not all(matches(HTML, x) for x in pages) or len(set(pages)) != len(pages):
             raise ValueError('Invalid managed working pages: ' + book)
+        readers=p.get('editorial_readers',[])
+        if (not isinstance(readers,list) or not all(isinstance(x,str) and x.startswith('/') and matches(HTML,x[1:]) and not x.startswith('/editions/') for x in readers)
+                or len(set(readers))!=len(readers)):
+            raise ValueError('Invalid EDIT reader routes: '+book)
         managed = p.get('managed_site_files', [])
         if (not isinstance(managed, list) or not all(isinstance(x, str) and
                 (x == 'guide.js' or re.fullmatch(r'(?:[a-z0-9-]+/)*[a-z0-9-]+\.(?:html|css|json|xml|txt|svg)', x))

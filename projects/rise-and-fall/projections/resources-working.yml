@@ -5,6 +5,7 @@ resources:
   - id: gaffory-annuaire
     route: /ressources/gaffory-annuaire.html
     source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-annuaire.md
+    editorial_edit: true
   - id: gaffory-personne-gaffori-jean-pierre
     route: /ressources/gaffory-personne-gaffori-jean-pierre.html
     source: projects/rise-and-fall/projections/gaffory-personnes/gaffory-personne-gaffori-jean-pierre.md
