@@ -1,27 +1,24 @@
 ---
-title: "Projet éducatif à l'heure de l'intelligence artificielle"
-subtitle: "Éduquer ses prothèses cognitives — How to Train Your Dragon"
-author: "Jean Hugues Noël Robert, baron Mariani"
-affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
+title: Projet éducatif à l'heure de l'intelligence artificielle
+subtitle: Éduquer ses prothèses cognitives — How to Train Your Dragon
+author: Jean Hugues Noël Robert, baron Mariani
+affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-12-17'
-last_modified_at: '2026-12-17'
-version: '0.4'
+last_modified_at: '2026-12-18'
+version: '0.6'
 license: CC BY-SA 4.0
 language: fr
-status: "working-paper — soumis à validation de l'auteur"
-description: "Proposition de redéfinition de la finalité scolaire autour de l'éducation des prothèses cognitives personnelles et de l'autonomie de capacité."
+status: working-paper — version validée par l’auteur pour publication
+description: Proposition de redéfinition de la finalité scolaire autour de l'éducation des prothèses cognitives personnelles et de l'autonomie de capacité.
 document_role: source
 document_kind: working-paper
 lifecycle_state: working
-visibility: public
-target_scene: academic
-document_function: research
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/eduquer_ses_protheses_cognitives.md
 last_stamped_at: unknown
 update_policy: UP-DEFAULT-REVIEWED
 ai_assisted_by:
-  - ChatGPT (GPT-6.2), rédaction et autocorrection interne
-target_audience: "Enseignants, chercheurs, responsables éducatifs et lecteurs non spécialistes de l'informatique"
+- 'ChatGPT (GPT-6.2) : rédaction et intégration des revues, v0.2–v0.6'
+target_audience: Enseignants, chercheurs, responsables éducatifs et lecteurs non spécialistes de l'informatique
 provenance:
   origin_type: conversation
   origin_repository: unknown
@@ -32,15 +29,25 @@ review:
   status: unreviewed
   reviewed_by: []
   previous_reviews:
-    - "Vibe (GLM, infrastructure Mistral), Reviewer v0.5, 2026-12-17, cible v0.2 ; décorrélation d’exécuteur et de contexte déclarée, présupposés communs possibles ; dispositions intégrées en v0.4."
+  - Vibe (GLM, infrastructure Mistral), Reviewer v0.5, 2026-12-17, cible v0.2, décorrélation déclarée d’exécuteur et de contexte.
+  - Claude Sonnet 5.5 (identification déclarée par le reviewer), Reviewer v0.5, 2026-12-18, cible v0.4 e7dea4b5, décorrélation faible à moyenne ; revue intégrée, v0.5 non revue.
 changelog:
-  - "v0.1 (2026-12-17) — première formulation de la proposition éducative dans la conversation avec l'auteur."
-  - "v0.2 (2026-12-17) — refonte autonome, définitions opérationnelles, ancrage dans les agents enseignables, critères de réfutation et frontmatter canonique."
-  - "v0.3 (2026-12-17) — articulation avec l’École Mariani, parcours et épreuve de transférabilité."
-  - "v0.4 (2026-12-17) — intégration de la revue Vibe, état de l’art contemporain, communs cognitifs, maintenance, équité et expérimentation minimale."
-tags: [education, intelligence-artificielle, cognition-etendue, jumeau-numerique, metacognition]
+- v0.1 (2026-12-17) — première formulation de la proposition éducative dans la conversation avec l'auteur.
+- v0.2 (2026-12-17) — refonte autonome, définitions opérationnelles, ancrage dans les agents enseignables, critères de réfutation et frontmatter canonique.
+- v0.3 — articulation avec la Mariani School of Autonomy.
+- v0.4 — intégration de Vibe, communs, maintenance et équité.
+- v0.5 (2026-12-18) — intégration critique de Claude, distinction des mécanismes, protocole discriminant, gouvernance et formats portables.
+- v0.6 (2026-12-18) — version 0.5 validée par l’auteur ; suppression de l’annexe éditoriale et déplacement de la première mention du dragon après la présentation du film.
+tags:
+- education
+- intelligence-artificielle
+- cognition-etendue
+- jumeau-numerique
+- metacognition
+visibility: public
+target_scene: academic
+document_function: research
 ---
-
 # Projet éducatif à l'heure de l'intelligence artificielle
 
 ## Éduquer ses prothèses cognitives — *How to Train Your Dragon*
@@ -48,6 +55,7 @@ tags: [education, intelligence-artificielle, cognition-etendue, jumeau-numerique
 **Il ne s'agit plus d'éduquer les jeunes comme si leurs capacités futures devaient se limiter à celles qu'ils auront personnellement acquises à l'école. Il s'agit de leur apprendre à éduquer leur futur Jumeau Numérique.**
 
 Jean Hugues Noël Robert — Institut Mariani
+
 Document de recherche et de proposition, décembre 2026.
 
 ## Résumé
@@ -60,11 +68,15 @@ Cette proposition prolonge les recherches sur l'augmentation de l'intellect, la 
 
 **Mots-clés :** éducation, intelligence artificielle, cognition étendue, métacognition, apprentissage par l'enseignement, Jumeau Numérique, autonomie de capacité.
 
+**Statut de la proposition.** Les formulations programmatiques de l'ouverture et de la conclusion expriment un choix de finalité éducative. Elles ne constituent pas une annonce de résultats scientifiques. L'hypothèse portant sur les bénéfices de la persistance du patrimoine est déterminante et demeure ouverte.
+
 ## 1. Une crise de finalité, plutôt qu'une crise de moyens
 
 L'arrivée de l'intelligence artificielle générative dans les établissements scolaires suscite des interrogations sur la fraude, les devoirs, l'évaluation, les méthodes pédagogiques et le rôle de l'enseignant. Le cadre français de juin 2025 en témoigne [1]. Ces interrogations sont légitimes. Mais elles sont généralement formulées à l'intérieur d'une représentation préexistante de ce que l'école doit accomplir.
 
 Nous formulons l'hypothèse que l'institution scolaire se trouve dans une situation de sidération : elle doit simultanément gérer les effets immédiats d'une transformation technique et réexaminer les finalités qui organisent son activité. Les résistances et la sous-estimation de la vitesse de transformation constituent des hypothèses explicatives à étudier, non des caractéristiques que nous attribuons indistinctement à tous les enseignants ou à tous les systèmes éducatifs. L'UNESCO propose déjà, en 2024, de former les élèves à devenir des cocréateurs de systèmes d'IA [2]. L'institution n'est donc pas immobile.
+
+En France, le parcours Pix consacré à l'IA est généralisé à partir de janvier 2026 en quatrième, seconde et première année de CAP [3]. Le cadre OCDE–Commission européenne du 18 juin 2026 [4] distingue notamment interagir avec l'IA, créer avec elle, la gérer et la façonner. Il existe donc des convergences institutionnelles réelles : notre proposition ne part pas d'une école immobile. Elle met l'accent sur la continuité d'un patrimoine personnel, la vérification des capacités et la possibilité de les transférer hors d'un fournisseur. Cette continuité ne se déduit pas de la seule littératie en IA.
 
 La question que nous souhaitons poser est différente. Même si tous les établissements disposaient demain d'excellents assistants pédagogiques, auraient-ils pour autant défini ce que signifie être éduqué dans un monde où les moyens de penser et d'agir peuvent évoluer durant toute une vie ?
 
@@ -84,7 +96,9 @@ Ce changement d'objet permet de penser une éducation qui ne court pas perpétue
 
 L'être humain n'a jamais pensé exclusivement avec son cerveau. Il s'appuie sur le langage, les inscriptions, les instruments, les bibliothèques et les autres êtres humains. L'écriture externalise une partie de la mémoire ; le calcul mécanique externalise certaines opérations ; l'informatique externalise des procédures de plus en plus complexes.
 
-Douglas Engelbart [3] envisageait dès 1962 l'augmentation de l'intellect comme une transformation conjointe des instruments, des méthodes et de l'organisation du travail intellectuel. Seymour Papert [4] a placé la construction d'objets informatiques au cœur d'une pédagogie dans laquelle l'apprenant construit ses propres connaissances. Edwin Hutchins [5] a étudié la distribution de la cognition entre personnes et artefacts. Andy Clark et David Chalmers [6] ont proposé que, sous certaines conditions, des éléments extérieurs à l'organisme participent constitutivement à la cognition.
+Douglas Engelbart [5] envisageait dès 1962 l'augmentation de l'intellect comme une transformation conjointe des instruments, des méthodes et de l'organisation du travail intellectuel. Seymour Papert [6] a placé la construction d'objets informatiques au cœur d'une pédagogie dans laquelle l'apprenant construit ses propres connaissances. Edwin Hutchins [7] a étudié la distribution de la cognition entre personnes et artefacts. Andy Clark et David Chalmers [8] ont proposé que, sous certaines conditions, des éléments extérieurs à l'organisme participent constitutivement à la cognition.
+
+Ivan Illich, dans *La convivialité* (1973) [9], invite à considérer les outils à partir de la capacité des personnes à les maîtriser plutôt qu'à partir de leur seule puissance. La question du monopole radical éclaire le risque de dépendance à des infrastructures qui rendent d'autres formes d'action difficiles. Bernard Stiegler, dans *La technique et le temps* [10], fournit un autre cadre philosophique pour penser l'inscription de la mémoire dans des supports techniques et l'ambivalence de cette extériorisation. Ces rapprochements sont des pistes de lecture, non des résultats empiriques ni une exégèse exhaustive. La cognition étendue est ici un cadre heuristique : le simple accès occasionnel à un modèle hébergé n'établit pas à lui seul un couplage cognitif fiable.
 
 L'intelligence artificielle prolonge cette histoire. Ce qui nous intéresse particulièrement est la possibilité de disposer d'instruments qui interprètent des instructions, interrogent des ressources, proposent des méthodes et, dans certaines configurations, réalisent des actions. Certains peuvent conserver des informations et des règles personnalisées au-delà d'une interaction.
 
@@ -104,6 +118,15 @@ Nous distinguons cinq notions.
 
 **Un Jumeau Numérique personnel** est l'organisation évolutive de ce patrimoine et des prothèses qui le mobilisent, sous la gouvernance de la personne concernée. Le terme ne désigne ici ni un simulateur industriel, ni un avatar destiné à imiter une personnalité, ni nécessairement une IA unique. Il désigne un système de coopération cognitive susceptible de persister au-delà du remplacement de ses composants techniques.
 
+| Dispositif | Objet principal |
+|---|---|
+| Jumeau Numérique au sens présent | Organisation évolutive de capacités et méthodes personnelles, sous gouvernance humaine |
+| Jumeau industriel | Représentation d'un système physique ou d'un processus |
+| Compagnon conversationnel | Interaction et assistance personnalisées |
+| Environnement personnel d'apprentissage ou portfolio | Organisation des ressources, activités et productions d'un apprenant |
+
+Ces catégories peuvent se recouvrir. Le patrimoine est entendu comme un corpus personnel de méthodes et de ressources utilisables, non comme une qualification juridique de propriété ni comme un dossier exhaustif de personnalité. Les environnements personnels d'apprentissage et les portfolios constituent des précédents dont il faut étudier la continuité, l'adoption et la maintenance ; une bibliothèque d'instructions ne résout pas automatiquement ces problèmes.
+
 Un tel système n'a pas besoin de posséder une conscience ou de reproduire intégralement son utilisateur. Il doit pouvoir servir ses intentions, préserver ce qu'il lui a transmis et évoluer sous sa conduite.
 
 ### 4.1. Que signifie « éduquer » une machine ?
@@ -114,21 +137,21 @@ Cette modification peut prendre plusieurs formes : enrichir ses connaissances, �
 
 Un élève qui obtient une bonne réponse n'a pas nécessairement éduqué son assistant. Un élève qui identifie pourquoi une réponse est erronée, formalise une correction, la conserve et vérifie que celle-ci permet de traiter des situations nouvelles a commencé à le faire.
 
-La durabilité n'est pas une permanence garantie : elle dépend de la conservation des artefacts et de la capacité du substrat à les interpréter. Une mise à jour du modèle, d'un outil ou de ses règles peut introduire une régression sans modifier le patrimoine lui-même. Une batterie de cas témoins, rejouée périodiquement et lors d'un changement de composant, doit signaler la nécessité d'une correction. Apprendre à éduquer son dragon implique d'apprendre à détecter quand il a désappris.
+La durabilité dépend à la fois de la conservation des artefacts et de la capacité du substrat à les interpréter. Une mise à jour du modèle peut introduire une régression sans modifier le patrimoine. Des cas témoins, dont certains conçus hors de la boucle élève-assistant, doivent être rejoués après changement et à intervalles définis.
 
-Une fiche contenant une procédure, ses sources, ses cas de contrôle et ses contre-exemples constitue un patrimoine intelligible ; un historique brut de conversations ne garantit ni la compréhension ni la réutilisation de la méthode.
+Une fiche explicite de procédure, sources, exemples, contre-exemples et tests est un patrimoine intelligible ; un historique brut de conversations ne garantit pas cette propriété. Distinguer une aide temporaire, retirée progressivement pour exercer une compétence, d'une prothèse dont la disponibilité durable est nécessaire à la personne : le retrait n'est pas une fin en soi.
 
 ## 5. How to Train Your Dragon
 
-Le film *How to Train Your Dragon* (*Dragons*, Chris Sanders et Dean DeBlois, 2010) fournit une métaphore de cette transformation.
+Le film *How to Train Your Dragon* (*Dragons*, Chris Sanders et Dean DeBlois, 2010) [11] fournit une métaphore de cette transformation.
 
 Dans le monde de cette fiction, la puissance des dragons conduit les hommes à chercher principalement à s'en protéger. Harold découvre une autre possibilité : construire une relation dans laquelle la coopération rend accessibles des actions que chacun ne pourrait accomplir seul.
 
 Ce qui importe dans cette métaphore n'est pas de supposer une équivalence entre un animal et une intelligence artificielle. C'est le changement de représentation du problème : passer de la confrontation avec une puissance extérieure à l'exploration des capacités rendues possibles par une association.
 
-Apprendre à éduquer son dragon ne signifie pas apprendre à lui obéir, ni apprendre à lui abandonner toute tâche difficile. Cela signifie apprendre à connaître ses capacités, à comprendre ses comportements, à orienter ses actions et à développer avec lui des possibilités nouvelles.
+Apprendre à éduquer son dragon ne signifie pas apprendre à lui obéir, ni apprendre à lui abandonner toute tâche difficile. Cela signifie apprendre à connaître ses capacités, à comprendre ses comportements, à orienter ses actions et à développer avec lui des possibilités nouvelles. Apprendre à éduquer son dragon implique d'apprendre à détecter quand il a désappris.
 
-Le mot anglais *train* pourrait suggérer un dressage à sens unique. Or la fiction montre une transformation réciproque de Harold et Krokmou, qui modifie aussi les possibilités de leur communauté. La métaphore désigne donc ici une coéducation plutôt qu'une soumission, sans supposer que la machine possède la subjectivité d'un animal ou que les responsabilités soient symétriques.
+Le mot *train* pourrait suggérer un dressage à sens unique. La fiction montre au contraire une transformation réciproque qui modifie aussi les possibilités de la communauté. L'interdépendance peut être une condition de l'autonomie plutôt que sa négation. La métaphore ne suppose ni conscience de la machine, ni symétrie des responsabilités.
 
 La question scolaire devient alors : comment former les futurs éducateurs de ces dragons ?
 
@@ -149,23 +172,35 @@ L'élève devient simultanément apprenant, éducateur et bénéficiaire de son 
 
 La récursivité n'implique pas que la boucle soit nécessairement vertueuse. Une erreur peut également être renforcée, notamment lorsque le système confirme systématiquement les intuitions de son utilisateur. L'interrogation du réel, l'examen critique par d'autres personnes et les tests indépendants permettent de distinguer amélioration et simple renforcement mutuel des croyances.
 
-L'enjeu est une extension de la métacognition, entendue classiquement comme la connaissance et la régulation de ses propres processus cognitifs [7]. Il s'agit désormais aussi d'apprendre à réguler et à améliorer les processus cognitifs auxquels participent des dispositifs extérieurs.
+L'enjeu est une extension de la métacognition, entendue classiquement comme la connaissance et la régulation de ses propres processus cognitifs [12]. Il s'agit désormais aussi d'apprendre à réguler et à améliorer les processus cognitifs auxquels participent des dispositifs extérieurs.
 
-## 7. Apprendre en enseignant : un fondement expérimental
+Il faut distinguer les tests de l'apprenant, utiles à la correction quotidienne, des épreuves de validation conçues par un enseignant, une banque externe ou un autre groupe qui n'a pas participé à la construction de la méthode. La décorrélation n'assure pas l'absence d'erreurs, mais réduit le risque de reproduire les mêmes angles morts.
 
-L'idée d'apprendre en éduquant un système informatique dispose déjà d'un ancrage scientifique. Dans les travaux de Gautam Biswas et de ses collaborateurs sur les *teachable agents*, l'élève enseigne à un agent nommé Betty des relations entre concepts, puis examine le raisonnement et les résultats de cet agent [8]. L'activité d'enseignement constitue elle-même un moyen d'apprendre.
+La régulation hybride humain-IA étudiée par Molenaar [13] fournit un cadre de réflexion sur le transfert de contrôle. Dans la boucle proposée, l'anticipation (choix du but et de la méthode), l'exécution (surveillance et correction), puis la réflexion (évaluation et conservation) doivent chacune rendre visible ce que décide la personne et ce qu'elle délègue. L'étayage peut être retiré lorsque le jugement personnel le permet, sans retirer arbitrairement une aide d'accessibilité nécessaire.
 
-Cette convergence est particulièrement importante : elle permet d'imaginer un projet éducatif qui ne repose pas sur la seule promesse d'une future intelligence artificielle.
+## 7. Trois mécanismes pédagogiques et leur état de preuve
 
-Les travaux récents permettent de préciser cette piste. Chen et al. [13] étudient un agent enseignable fondé sur ChatGPT dans l'apprentissage de la programmation. Love et al. [14] examinent l'apprentissage et l'engagement lorsque l'apprenant enseigne à un agent conversationnel en langage naturel. Xing et al. [15] étudient les relations temporelles entre les interactions, l'agentivité des élèves et l'autorité attribuée à l'IA. Ces recherches rendent la qualité de l'interaction elle-même mesurable, et non le seul résultat final.
+Les travaux de Gautam Biswas et de ses collaborateurs sur les agents enseignables [14] proposent que l'élève enseigne à Betty des relations entre concepts et examine le raisonnement produit. Ils constituent un point de départ pour l'apprentissage par l'enseignement, non une preuve de l'efficacité d'un patrimoine personnel persistant.
 
-À l'EPFL, Wang et al. [16] ont déployé Explique pendant onze semaines dans un cours d'algorithmique réunissant 546 étudiants, analysant 3 809 dialogues. Les explications développées et la présentation de raisonnements sont associées à moins de tentatives incorrectes aux questionnaires ; la reprise de contenus externes est associée à davantage de tentatives. L'écart avec une activité de lecture est modeste et le temps consacré aux tâches diffère. L'étude ne démontre donc pas une supériorité causale générale. Elle invite à distinguer enseignement authentique, copie d'une explication et temps de pratique. Ces équipes constituent des interlocuteurs possibles pour une expérimentation commune.
+Trois mécanismes doivent être distingués :
 
-Notre proposition déplace cependant l'objet de l'expérience. Au lieu de limiter la relation à un agent pédagogique construit pour une discipline ou une séquence, nous proposons d'explorer la continuité d'un patrimoine cognitif personnel à travers les disciplines, les établissements et les périodes de la vie.
+| Mécanisme | Activité | Résultat recherché |
+|---|---|---|
+| Tutorat | L'assistant guide l'apprenant | Acquisition personnelle |
+| Apprentissage par l'enseignement | L'apprenant explique à un agent novice, qui questionne et se trompe de façon plausible | Compréhension et explicitation |
+| Construction d'instruments cognitifs | L'apprenant formalise, conserve, spécifie et teste une méthode pour un assistant, même déjà compétent | Capacité externalisée réutilisable et capacité personnelle à en construire |
 
-L'élève ne termine pas nécessairement son travail avec la fin de l'exercice. Il conserve les méthodes qu'il a construites, apprend à les transférer et les mobilise dans de nouveaux projets. Le système est au service d'un parcours plutôt que d'une seule activité pédagogique.
+Le deuxième mécanisme ne se confond pas avec le troisième. Un agent très compétent peut rendre l'effort d'explication inutile ; un agent novice conçu pour apprendre peut, inversement, ne pas devenir un instrument durable. Jin et al. [15] étudient précisément la conception d'agents enseignables à base de modèles de langage en programmation. Il s'agit d'une piste de conception, non d'une preuve qu'un assistant personnel s'éduque spontanément par le dialogue.
 
-Cette continuité constitue une hypothèse de recherche distincte : les résultats obtenus avec des agents enseignables ne démontrent pas à eux seuls les bénéfices d'un Jumeau Numérique durable.
+| Recherche | Population, activité et comparateur | Portée et limite |
+|---|---|---|
+| Chen et al. [16] | Programmation ; agent enseignable ChatGPT comparé à des vidéos | Résultats favorables sur certains apprentissages, mais comparateur passif ; correction d'erreurs et exactitude du code non établies ici comme bénéfices. |
+| Love et al. [17] | Classification de roches ; enseignement en langage naturel à un agent conversationnel, non LLM | Perception et engagement ne sont pas synonymes de gain ; pas de différence de gain rapportée par la revue Claude. Population et comparateur exact à confirmer sur texte intégral. |
+| Xing et al. [18] | Interactions entre élèves et agent enseignable génératif | Pertinent pour la répartition de l'agentivité ; aucune conclusion quantitative mobilisée, notice complète à vérifier. |
+| Wang et al. [19] | Explique, EPFL, 546 étudiants, onze semaines, 3 809 dialogues ; activités de lecture en comparaison | Raisonnements développés associés à moins de tentatives incorrectes ; temps de pratique différent, étude ne démontrant pas de causalité générale. |
+| Kestin et al. [20] | Physique universitaire, essai randomisé croisé, 194 étudiants éligibles ; tutorat structuré comparé à l'apprentissage actif en classe | Gains à court terme favorables au tutorat dans ce dispositif ; comparateur actif sérieux, ni preuve de persistance ni généralisation au lycée. |
+
+Les recherches existantes éclairent surtout le tutorat, l'effet d'apprendre en enseignant et les conditions de conception de ces dispositifs. Notre proposition porte sur une question supplémentaire : la construction d'une méthode qui survit à la séance, à la discipline et au changement de modèle. Ce bénéfice est une hypothèse **porteuse de la thèse empirique**, qui ne peut être considéré comme acquis. Il faut mesurer séparément l'apprentissage personnel, la persistance effective des artefacts et la capacité à en créer d'autres. La recherche d'une coopération avec ces équipes est une continuation naturelle.
 
 ## 8. Un exemple : apprendre les mathématiques autrement
 
@@ -199,13 +234,13 @@ Cette dernière propriété est une capacité génératrice de capacités. Elle 
 
 La distinction importe particulièrement lorsque l'environnement change : une compétence ponctuelle peut devenir obsolète, alors qu'une méthode efficace d'acquisition et de vérification de nouvelles capacités permet de faire face à des circonstances imprévues.
 
-Pour éviter une régression indéfinie dans les niveaux d'abstraction, l'épreuve porte sur un niveau observable : construire une méthode pour une famille de problèmes inconnue lors de la formation. Au premier niveau, l'élève apprend à construire et tester une méthode de proportionnalité ; à un niveau plus avancé, il construit une méthode d'analyse de sources dans un domaine nouveau. La propriété génératrice est appréciée par ce transfert, non par une affirmation de compétence générale.
+La propriété génératrice sera évaluée au premier niveau observable : construire et éprouver une méthode pour une famille de problèmes non entraînée, et non seulement réutiliser une règle sur un cas inédit de la même famille. Le premier exercice peut porter sur la proportionnalité ; une épreuve de transfert peut demander une démarche nouvelle d'estimation ou de critique de sources. Les connaissances nécessaires à cette épreuve doivent être accessibles de manière comparable à tous les participants.
 
 ## 10. L'Autonomie de Capacité
 
 Nous appelons **Autonomie de Capacité** la possibilité effective, pour une personne, d'élargir l'ensemble des capacités parmi lesquelles elle peut choisir celles qu'elle mobilisera, et de conserver la maîtrise des moyens dont elles dépendent.
 
-Cette formulation dialogue avec l'approche des capabilités d'Amartya Sen [9], qui distingue les ressources dont dispose une personne des possibilités réelles qu'elles lui ouvrent. Notre accent porte sur les procédures et les instruments permettant de développer ces possibilités dans le temps.
+Cette formulation dialogue avec l'approche des capabilités d'Amartya Sen [21], qui distingue les ressources dont dispose une personne des possibilités réelles qu'elles lui ouvrent. Notre accent porte sur les procédures et les instruments permettant de développer ces possibilités dans le temps.
 
 Il ne suffit pas d'affirmer que l'individu est libre. Encore faut-il examiner ce qu'il est effectivement capable de faire, ce qu'il peut apprendre à faire et ce qui lui permet de choisir ses propres fins.
 
@@ -221,13 +256,24 @@ Pour éduquer une prothèse, il faut disposer de capacités suffisantes pour for
 
 La maîtrise de la langue, du raisonnement, des nombres, de l'observation et de la critique conserve ainsi une importance centrale. Les connaissances disciplinaires ne sont pas seulement des informations que l'on pourrait retrouver à la demande : elles contribuent à la formation du jugement nécessaire pour savoir ce qu'il faut demander et comment apprécier la réponse.
 
-Une étude menée auprès de lycéens en mathématiques par Bastani et ses collaborateurs [10] montre précisément que l'amélioration des résultats pendant une activité assistée ne garantit pas l'amélioration de l'apprentissage évalué ensuite sans assistance. Elle ne réfute pas notre proposition ; elle impose de distinguer explicitement ces deux résultats.
+Une étude menée auprès de lycéens en mathématiques par Bastani et ses collaborateurs [22] montre précisément que l'amélioration des résultats pendant une activité assistée ne garantit pas l'amélioration de l'apprentissage évalué ensuite sans assistance. Elle ne réfute pas notre proposition ; elle impose de distinguer explicitement ces deux résultats.
 
-La psychologie du *cognitive offloading* fournit un cadre complémentaire : Risko et Gilbert [17] étudient les mécanismes de l'externalisation et ses conséquences cognitives. Dunn et Risko [18] montrent que les croyances métacognitives sur l'effort et la performance influencent le recours aux ressources extérieures. Le choix de déléguer ne doit donc pas être tenu pour optimal du seul fait qu'il est spontané. L'évaluation doit comparer effort, rétention, qualité du jugement et capacité de reprise.
+La psychologie de l'externalisation cognitive [23, 24] étudie les conséquences de la délégation et les croyances métacognitives qui la déterminent. Fan et al. [25], dans une expérience sur 117 étudiants universitaires réalisant une activité d'écriture, rapportent une amélioration de l'essai avec ChatGPT sans différence significative de gain de connaissances ni de transfert. La qualité de production n'est donc pas un substitut à l'apprentissage. L'ordre des activités (essai autonome avant assistance, ou assistance avant essai autonome) reste une variable à tester, et non une règle universelle établie.
 
-Les aides techniques offrent également une tradition utile : le rapport mondial OMS-UNICEF [19] et le programme de formation TAP [20] mettent l'accent sur l'accès, l'adaptation des produits et les compétences nécessaires à leur fourniture. Par analogie, une pédagogie des prothèses cognitives doit considérer l'ajustement à la personne, la formation à l'usage, la maintenance et le suivi. Cette transposition est une piste de recherche, non une validation clinique ou pédagogique du Jumeau Numérique.
+Les aides techniques constituent également une tradition de formation à la maîtrise des dispositifs : rapport OMS-UNICEF [26] et formation TAP [27]. L'analogie suggère ajustement, apprentissage, maintenance et suivi ; elle ne constitue pas une validation du Jumeau Numérique.
 
 L'école doit donc apprendre à l'élève à choisir ce qu'il intériorise, ce qu'il externalise et ce qu'il doit pouvoir vérifier sans assistance. Cette distribution n'est pas identique pour toutes les tâches, tous les âges ou tous les individus.
+
+### 11.1. Une règle de répartition évolutive
+
+| Question | Critère de choix proposé |
+|---|---|
+| Que dois-je intérioriser ? | Ce qui permet de choisir mes fins, comprendre les représentations et exercer un jugement suffisant. |
+| Que puis-je externaliser ? | Ce qui offre un gain réel, vérifiable, pour un coût et un risque acceptables. |
+| Que dois-je vérifier ? | Les conclusions dont dépend une décision ; proportionner le contrôle aux conséquences et à l'incertitude. |
+| Que dois-je pouvoir reconstruire ? | Les capacités essentielles dont la disparition me rendrait impuissant, personnellement ou avec des moyens alternatifs. |
+
+Un novice peut ne pas disposer du discernement nécessaire à la vérification : l'enseignant fournit alors des exemples, des critères et des épreuves extérieures. On peut expérimenter l'ordre « essai personnel, aide guidée, reprise autonome », comparer avec l'ordre inverse, et adapter l'étayage. La règle n'impose pas de se passer d'aides nécessaires à l'accessibilité.
 
 ## 12. L'enseignant comme éducateur d'éducateurs
 
@@ -241,7 +287,7 @@ L'enseignant ne devient pas un simple formateur à l'utilisation d'un logiciel. 
 
 Il faut également préserver la dimension collective de l'école. La confrontation à d'autres élèves, à des enseignants et à des expériences communes constitue une source de découvertes, de contradictions et de coopération que la seule relation avec un système personnalisé ne remplace pas. Le patrimoine individuel peut s'enrichir de méthodes partagées et contribuer en retour à des ressources communes.
 
-Un commun cognitif de classe pourrait contenir des méthodes validées, exercices, contre-exemples et tests, auxquels les élèves contribueraient et dont ils bénéficieraient. Le patrimoine personnel resterait distinct : chacun choisirait ce qu'il partage, sans mutualiser par défaut ses données intimes. Les méthodes communes peuvent être reprises et adaptées dans un environnement individuel. Cette organisation pourrait réduire le coût d'acquisition des premières capacités et favoriser la confrontation des raisonnements ; son effet égalisateur reste à mesurer.
+Un commun cognitif de classe pourrait contenir des méthodes validées, exercices, contre-exemples et tests. Sa gouvernance proposée comporte cinq règles : admission volontaire et séparation des données personnelles ; validation humaine avec cas témoins externes ; versions identifiables et retrait des versions défectueuses ; licence explicite pour les contributions que l'on peut partager ; signalement des erreurs et notification aux personnes qui ont repris une méthode. Le départ d'un élève ne doit pas l'obliger à céder son corpus privé. La réutilisation de contributions déjà partagées dépend des droits accordés. Le commun est une variante à tester, pas une condition imposée.
 
 ## 13. Le risque d'être éduqué par son dragon
 
@@ -259,11 +305,45 @@ Une éducation orientée vers l'autonomie devrait donc intégrer des propriété
 - la conservation de traces suffisamment intelligibles pour comprendre et corriger les actions significatives ;
 - la possibilité de changer de système sans recommencer toute son éducation.
 
-Dans le cadre scolaire, la protection des mineurs et de leurs données impose une mise en œuvre progressive : des environnements pédagogiques adaptés, des données minimales, aucun mandat d'action externe par défaut et la possibilité d'effacer des contenus. Un patrimoine de méthodes n'exige pas l'enregistrement exhaustif de l'intimité d'un enfant. Les recommandations de la CNIL [11] constituent un point d'appui pour concevoir cette expérimentation.
+Dans le cadre scolaire, la protection des mineurs et de leurs données impose une mise en œuvre progressive : des environnements pédagogiques adaptés, des données minimales, aucun mandat d'action externe par défaut et la possibilité d'effacer des contenus. Un patrimoine de méthodes n'exige pas l'enregistrement exhaustif de l'intimité d'un enfant. Les recommandations de la CNIL [28] constituent un point d'appui pour concevoir cette expérimentation.
 
-L'Autonomie de Capacité constitue la finalité ; la souveraineté cognitive est une condition de sa conservation. Trois questions permettent de tester celle-ci : qui peut consulter et corriger le patrimoine ? Qui peut l'exporter et le réutiliser ? Qui peut suspendre ou révoquer les délégations ? Un assistant scolaire dont l'export est verrouillé échoue à la deuxième épreuve ; un hébergement tiers réversible peut la réussir si le transfert est effectivement vérifié. Le taux de méthodes récupérées et encore fonctionnelles sur un autre système constitue un indicateur, non une mesure exhaustive de l'autonomie.
+L'Autonomie de Capacité est la finalité ; la souveraineté cognitive est une condition de sa conservation. Trois tests : qui peut consulter et corriger ? Qui peut exporter et réutiliser ? Qui peut suspendre ou révoquer les délégations ? Un environnement scolaire dont l'export est verrouillé échoue au deuxième ; un hébergement tiers réversible peut le réussir si la reprise est vérifiée.
 
-Des architectures contemporaines permettent d'examiner ces distinctions. Mem0 documente une API d'export des mémoires [21] ; Open WebUI décrit des mémoires personnelles stockées dans sa base et utilisées comme contexte [22] ; Letta a proposé le format ouvert Agent File pour sérialiser des agents [23], mais sa documentation actuelle indique que Letta Code et Letta Cloud ne prennent plus en charge l'import-export de ce format [24]. Ces exemples documentaires, non testés ici, montrent pourquoi exporter des données, transférer un agent et retrouver ses capacités sont trois épreuves distinctes. Un format ouvert n'assure pas à lui seul la continuité d'un service.
+La portabilité peut aussi faciliter une divulgation contrainte. Il faut distinguer emporter ses ressources, les garder confidentielles, montrer volontairement certains résultats et gouverner les accès. La démonstration d'une capacité n'exige pas la remise intégrale du corpus. L'approche PrivAI désigne ici ce principe de protection contre la capture des capacités et des données par les plateformes ou d'autres tiers.
+
+| Demandeur | Contrôle proposé dans le dispositif expérimental |
+|---|---|
+| Établissement d'origine | Accès aux seules productions nécessaires à l'évaluation ; pas de collecte systématique des conversations. |
+| Établissement d'accueil | Démonstration ou portfolio sélectionné ; pas d'export global exigé. |
+| Employeur | Présentation volontaire d'une méthode ou d'un résultat ; séparation du patrimoine privé. |
+| Fournisseur | Données minimales, export contrôlé, suppression et révocation selon le service. |
+| Famille | Accompagnement adapté à l'âge et protection de l'intimité ; modalités à définir avec l'établissement et les représentants légaux. |
+
+Ce modèle de menace exprime des exigences de conception, pas une attribution de droits juridiques. L'évaluation du patrimoine reste humaine dans l'essai ; la qualification réglementaire d'un éventuel système automatisé de notation devra être examinée avant sa mise en œuvre. Aucun calendrier non vérifié de l'AI Act n'est repris.
+
+| Âge | Élève | Enseignant / établissement | Représentants légaux |
+|---|---|---|---|
+| Primaire | Consulter et corriger les exercices sous accompagnement | Gérer l'environnement, sélectionner les traces nécessaires | Accompagnement et accès selon règles applicables ; pas de corpus intime obligatoire |
+| Collège | Choisir les méthodes à conserver ou partager ; exercer le retrait accompagné | Encadrer les usages et les permissions, vérifier les exports | Modalités d'accès, d'effacement et d'autorisation à déterminer selon contexte |
+| Lycée | Exercer progressivement export, révocation, correction et choix de partage | Évaluation ciblée, séparation des traces institutionnelles | Modalités d'exercice des droits à déterminer selon âge et contexte |
+| Adulte | Gouverner, exporter et révoquer directement | Accès limité au périmètre de formation | Aucun rôle par défaut |
+
+La gouvernance effective doit être testée avec les participants ; le tableau décrit une progression souhaitée, non un transfert automatique de droits légaux.
+
+### 13.1. Un patrimoine de capacités portable
+
+Les documentations Mem0 [29], Open WebUI [30] et Letta [31, 32] illustrent trois niveaux distincts : exporter des éléments mémorisés, transporter une configuration et retrouver une capacité réellement mobilisable. Un export Mem0 n'est pas présumé restaurable. La documentation de Letta Code signale la dépréciation d'Agent File ; le statut de Letta Cloud est contradictoire dans les sources examinées et aucune conclusion n'est formulée à son sujet. Les URL sont vivantes : aucune capture immuable n'a été obtenue pour ces quatre références ; elles ne servent pas à prouver une fonctionnalité actuelle non testée.
+
+Des formats plus indépendants sont proposés : Agent Skills [33] définit une structure de dossier contenant un fichier SKILL.md, des instructions et des ressources ; AGENTS.md [34] documente des consignes de travail, et MCP [35] permet l'accès à des outils ou ressources externes. Ce sont des briques complémentaires, pas une garantie d'interopérabilité sémantique ou d'efficacité pédagogique. On peut constituer une bibliothèque de fiches lisibles par les humains et les assistants, avec tests indépendants, puis éprouver la reprise sur un autre modèle.
+
+Exemple de fiche pédagogique minimale, inspirée de ces formats :
+
+```yaml
+name: verifier-proportionnalite
+description: Identifier les situations proportionnelles et vérifier les calculs.
+```
+
+La fiche décrit ensuite la règle, une situation de cahiers à prix unitaire constant, le contre-exemple du carré, les sources et les critères de réussite. Les tests de validation sont conservés séparément. L'assistant ne doit pas disposer de ces tests avant l'épreuve. Un outil externe éventuel est autorisé séparément. Ce format est une proposition didactique, non une conformité certifiée au standard Agent Skills.
 
 L'école devrait préparer à la souveraineté cognitive, non à la fidélisation à une plateforme.
 
@@ -279,7 +359,9 @@ Le chef-d'œuvre ne serait pas la sophistication technique du système, mais la 
 
 L'égalité des chances acquiert alors une dimension supplémentaire. Si certains enfants peuvent constituer dès leur jeunesse un patrimoine cognitif cumulatif et d'autres non, les écarts pourraient croître au fil du temps. L'école publique pourrait garantir un accès commun à la formation nécessaire et à des ressources techniques suffisantes, indépendamment du milieu familial.
 
-L'égalité d'accès ne suffit cependant pas. À équipement identique, les élèves disposant déjà de connaissances plus solides pourraient mieux identifier les erreurs, formaliser les méthodes et contrôler les réponses, amplifiant les écarts initiaux (effet Matthew). Inversement, des méthodes partagées et un accompagnement différencié pourraient permettre un rattrapage capacitaire. Ces deux trajectoires sont des hypothèses concurrentes ; il faut mesurer les gains par niveau initial plutôt que seulement la moyenne. L'objectif de l'École est de rendre davantage capables ceux qui disposent initialement du moins de moyens, sans présumer du résultat.
+L'égalité d'accès ne suffit pas : les élèves initialement les plus compétents peuvent mieux corriger leur assistant (effet Matthew). Les communs et un accompagnement différencié pourraient au contraire favoriser le rattrapage. Ces hypothèses concurrentes doivent être évaluées par strate de niveau initial.
+
+Le chef-d'œuvre doit pouvoir être présenté par démonstration choisie, sans livrer les traces privées accumulées durant l'enfance. La voie professionnelle française emploie déjà les termes chef-d'œuvre et projet [36] : il ne s'agit pas d'en modifier ici les règles, mais d'explorer avec des enseignants si une méthode transmissible peut constituer un objet pédagogique dans les créneaux existants.
 
 Cette fonction d'égalisation constitue une proposition institutionnelle, dont les moyens et les coûts restent à examiner.
 
@@ -296,11 +378,11 @@ Les objectifs doivent être adaptés au développement de l'élève plutôt qu'�
 
 Ces étapes illustrent une progression possible et ne constituent pas une prescription curriculaire validée. Les premières activités peuvent être réalisées sans modèle génératif ou compte personnel, avec des systèmes simples dont l'enseignant contrôle les comportements.
 
-Au primaire, expliquer une règle ne devient une éducation du système que si une correction est conservée et que son effet est vérifié sur un exemple nouveau ; une simple réponse correcte demeure une activité d'utilisation. La progression n'exige pas de comptes personnels ni d'accès autonome à un service d'IA.
+Au primaire, expliquer une règle ne devient une éducation du dispositif que si une correction est conservée et que son effet est testé sur un exemple nouveau. L'école peut proposer cet exercice avec un système simple, sans compte personnel.
 
 ## 16. Évaluer ce qui a réellement été acquis
 
-L'évaluation scolaire devrait distinguer trois objets : la compétence intrinsèque, la performance obtenue avec assistance et la capacité à améliorer durablement le système de coopération.
+L'évaluation distingue trois objets : compétence intrinsèque, performance assistée et capacité à améliorer le système de coopération. Six épreuves les renseignent : les deux premières mesurent respectivement les deux premiers objets ; les quatre suivantes documentent le troisième, sans présumer qu'elles forment une seule dimension.
 
 | Objet | Exemple de mesure |
 | --- | --- |
@@ -315,41 +397,65 @@ Un résultat spectaculaire obtenu avec un modèle coûteux ne devrait pas être 
 
 ## 17. Un programme de recherche réfutable
 
-Nous proposons une première expérimentation de huit à douze semaines, dans une discipline où des tâches comparables et des tests différés sont possibles, par exemple les mathématiques au lycée. La durée et le niveau sont des choix exploratoires, non des résultats de recherche.
+### 17.1. Une première épreuve minimale
 
-Trois modalités de travail pourraient être comparées :
+Une séance, un groupe, une fiche de correction et une épreuve différée à deux semaines suffisent pour vérifier la faisabilité d'un mécanisme. On commence de préférence auprès d'adultes volontaires de l'École Mariani. Une activité existante (atelier, puis éventuellement parcours Pix IA ou projet professionnel avec accord des équipes) évite de créer un curriculum avant d'en éprouver la valeur.
 
-1. Un enseignement usuel avec ses instruments ordinaires.
-2. Un enseignement assisté par IA, dont l'usage est principalement ponctuel.
-3. Un enseignement dans lequel les élèves apprennent à constituer, tester, corriger et conserver un patrimoine cognitif réutilisable.
+1. Pré-test personnel sur une notion et mesure du comportement initial de l'assistant.
+2. Construction d'une fiche de méthode avec exemples et contre-exemples. Un autre enseignant prépare des cas inédits hors de la boucle de construction.
+3. Rejouer ces cas en sessions isolées avec ou sans fiche, à paramètres identiques, en alternant l'ordre et en répétant les essais pour limiter l'effet de stochasticité.
+4. Deux semaines plus tard : reprise du test personnel et épreuve de transfert sur un autre assistant.
 
-Les groupes devraient bénéficier d'un temps de travail comparable, d'objectifs disciplinaires communs et, pour les deux modalités assistées, de moyens techniques comparables. L'attribution aléatoire serait préférable lorsqu'elle est praticable ; sinon, les différences initiales et les effets de classe devraient être documentés. Les enseignants et les élèves devraient participer à la conception de l'expérience.
+| Épreuve | Unité mesurée | Instrument |
+|---|---|---|
+| Assistant seul, sans fiche | Modèle de référence | Cas inédits, sessions isolées |
+| Assistant seul, avec fiche | Gain externalisé | Même banque équilibrée de cas, barème externe |
+| Élève seul, sans assistance | Apprentissage intrinsèque | Pré-test et post-test différé, formes parallèles |
+| Élève avec autre assistant et fiche | Transférabilité de la capacité | Cas inédits et vérification humaine |
 
-Le critère principal proposé est la capacité à améliorer un système puis à réutiliser cette amélioration sur des problèmes nouveaux. Il serait mesuré à partir de cas non vus au cours de la préparation. Les critères complémentaires porteraient sur la compréhension sans assistance, la rétention différée, la performance assistée, le temps nécessaire, la transférabilité et le degré d'autonomie dans le contrôle du patrimoine.
+La comparaison des deux premières lignes mesure l'effet de rendre la fiche disponible, non le bénéfice éducatif de sa construction. Celui-ci demande une comparaison entre apprenants. Une variante exploratoire à temps et contenu égaux compare l'explication à un agent novice contraint et la rédaction de fiches et tests pour un assistant compétent. Une autre compare l'ordre d'introduction de l'aide. On n'empile pas toutes ces variantes dans une petite cohorte.
 
-La troisième modalité constitue un faisceau associant enseignement à l'agent, métacognition, persistance et pratique de correction. La comparaison initiale estime l'effet de cet ensemble, pas celui de chaque composant. Le critère principal, proche des opérations entraînées, doit être complété par des épreuves communes de transfert disciplinaire sans entraînement spécifique, administrées selon la même procédure dans tous les groupes. Une phase suivante pourra isoler la persistance en comparant deux groupes qui enseignent et corrigent selon les mêmes consignes, mais dont un seul conserve les fiches entre séances. L'analyse examinera les gains selon les compétences initiales, le temps consacré et les ressources disponibles ; un échantillon trop petit ne permettra que des observations exploratoires de ces écarts.
+Budget-temps proposé pour la première séance (hypothèse à vérifier) : 10 min de pré-test, 25 min de construction, 15 min de tests et 10 min de retour ; 15 min d'évaluation différée. L'enseignant journalise séparément préparation, assistance par élève, notation et maintenance ; aucun temps économisé n'est présumé. Une séance de 60 min n'est pas équivalente à un parcours Pix : les objectifs et temps doivent être comparés explicitement.
 
-Un test particulièrement discriminant consisterait à remplacer le modèle utilisé pendant l'apprentissage par un autre modèle compatible, et à observer dans quelle mesure les acquis restent mobilisables. Ce test distinguerait les capacités effectivement constituées d'une dépendance à un fournisseur.
+### 17.2. Essai comparatif de huit à douze semaines
 
-L'hypothèse serait affaiblie si la troisième modalité n'améliorait pas la capacité à développer de nouvelles capacités par rapport à la deuxième, ou si cette amélioration s'accompagnait d'une détérioration substantielle de la compréhension personnelle. Elle serait également affaiblie si le coût cognitif de l'éducation du système absorbait durablement les bénéfices obtenus.
+Quatre modalités candidates, à moyens et temps comparables : A, enseignement usuel avec ses instruments ordinaires ; B, assistance ponctuelle ; C, tutorat pédagogique structuré à garde-fous ; D, constitution, correction, validation et conservation d'un patrimoine réutilisable. Le bras C est le comparateur actif prioritaire. Une étude d'ablation ultérieure compare des apprenants effectuant les mêmes corrections avec ou sans conservation des fiches entre séances. Une variante collective peut examiner la contribution d'un commun de classe.
 
-Avant une expérimentation à grande échelle, il faudrait définir les instruments de mesure, les seuils de différence substantielle, le plan d'analyse, les conditions de protection des élèves et les modalités d'accès aux ressources. Aucune efficacité du projet dans son ensemble n'est affirmée en l'absence de ces résultats.
+La modalité D associe plusieurs mécanismes. Son effet total ne permet pas de les attribuer séparément. L'amélioration du système sur des cas voisins est un contrôle de manipulation : elle montre que l'activité attendue a bien eu lieu, pas que la finalité est atteinte.
 
-### 17.1. Première épreuve minimale
+**Critère principal :** une épreuve commune de transfert vers une famille de problèmes non entraînée, conçue et notée hors de la boucle par des évaluateurs indépendants de la rédaction des fiches. Chaque élève reçoit un socle identique de ressources et peut employer les outils qu'il a appris à constituer selon le bras ; une mesure complémentaire sans assistance est administrée à tous. Le transfert lointain exige la construction d'une nouvelle méthode, pas seulement la réapplication d'une règle connue. Le pré-test, les compétences initiales, les conditions d'accès, le temps et les effets de classe sont documentés. Une attribution aléatoire est recherchée lorsque praticable.
 
-Avant l'essai de huit à douze semaines, un atelier de deux semaines peut tester un seul mécanisme : la réutilisation de fiches de correction. Jour 1 : mesure initiale ; jours 2 à 5 : construction de méthodes et de tests ; jours 6 à 9 : application à des problèmes nouveaux, avec comparaison entre corrections conservées et corrections non conservées ; jour 10 : transfert vers un autre assistant et exercice sans assistance ; puis mesure différée. Les tâches, le temps et le modèle sont autant que possible comparables. La mesure porte sur l'exactitude, les erreurs corrigées, le temps, la rétention et la réutilisation. Une première cohorte adulte de l'École peut éprouver la faisabilité avant toute expérimentation scolaire. Un commun de méthodes peut ensuite être testé comme variante distincte. Un résultat positif local ne validerait pas la thèse entière.
+| Hypothèse à éprouver | Comparateur et instrument | Condition d'affaiblissement |
+|---|---|---|
+| Gain générateur | D contre C et B ; transfert lointain commun, tous bras | Pas de gain substantiel prédéfini ou résultats suffisamment précis incompatibles avec ce gain |
+| Préservation du jugement | D contre C et A ; épreuve sans assistance différée, tous bras | Dégradation dépassant une marge de non-infériorité prédéfinie |
+| Persistance | Même modèle avec/sans fiche, cas inédits ; ablation entre apprenants | Aucun bénéfice de disponibilité de la fiche ou bénéfice non durable |
+| Équité | Gains par niveau initial, tous bras | Écart initial amplifié au-delà du seuil retenu |
+| Coût | Temps et coûts élèves/enseignants, tous bras | Coût supplémentaire incompatible avec le bénéfice retenu |
 
-## 18 bis. Un laboratoire pédagogique : la Mariani School of Autonomy
+Les seuils, marges, taille d'échantillon, plan d'analyse, traitement des abandons et barème doivent être arrêtés avant observation des résultats. L'absence de significativité dans un petit échantillon ne vaut pas preuve d'absence. Une expérimentation exploratoire peut estimer les paramètres du futur essai, sans conclure prématurément.
 
-L’École Mariani de l’Autonomie est un projet de formation à la maîtrise des dépendances concrètes, matérielles, cognitives et civiques. Son principe est que l’autonomie ne s’installe pas : elle s’apprend. Le facilitateur accompagne la personne pour qu’elle comprenne, vérifie, décide, agisse, maintienne et transmette, plutôt que de réaliser durablement le travail à sa place. La proposition présentée ici prolonge ce programme vers l’éducation initiale ; elle ne suppose ni établissement scolaire déjà ouvert ni résultat expérimental acquis.
+### 17.3. Épreuve de continuité
 
-Le parcours commence par un exercice d’inspection et de correction du contexte personnel de l’assistant (Know Your Self, ou KYS dans le texte fondateur). Il se poursuit par l’enseignement d’une méthode explicite, sa vérification sur des cas nouveaux, la maîtrise des permissions et le transfert du patrimoine cognitif vers un autre système. Le diagnostic des dépendances d’un habitat, également désigné KYS (Know Your System) dans le manuscrit, est un exercice distinct mais complémentaire.
+Choisir avant l'essai un modèle de la même famille que le modèle initial, un modèle d'une autre famille et un modèle plus petit, tous capables de lire le format de fiche et d'utiliser les ressources nécessaires. Les noms et versions précis, disponibilité, budget, modalités d'injection et critères de compatibilité restent à arrêter lors du pré-enregistrement ; ne pas sélectionner après coup le modèle qui réussit. Tester aussi la dérive au sein d'un même service. Rapporter séparément les pertes de méthodes, l'effort de reprise et les résultats des tests ; aucune réussite de portabilité n'est revendiquée avant essai.
 
-Un terrain concret, tel que l’étude énergétique du domaine de Minesteggio en Corse, peut réunir physique, mathématiques, économie et expression écrite : mesurer les consommations, calculer des ordres de grandeur, comparer des solutions, expliciter les incertitudes, puis apprendre à l’assistant à reproduire cette démarche sur un autre lieu. Les gestes techniques à risque restent confiés aux personnes compétentes. Le résultat pédagogique recherché est double : une compréhension personnelle vérifiable et une méthode externalisée, corrigible et transférable. Un essai avec un autre assistant et une épreuve sans assistance distinguent gain durable et simple dépendance.
+La thèse empirique reste ouverte : même un succès de cette expérimentation ne prouverait pas la valeur d'un patrimoine conservé durant douze années. Le projet normatif ne dispense pas de mesurer les coûts et les conséquences de ses moyens.
 
-Le cadre institutionnel et les terrains proposés sont documentés dans [École Mariani de l’Autonomie](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/ecole_mariani_autonomie.md), [Terrains pilotes](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/ecole_mariani_autonomie_terrains_pilotes.md) et le [Livre Vivant](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/school/README.md). Ces références prolongent l’étude ; elles ne sont pas nécessaires pour comprendre sa thèse.
+## 18. Un laboratoire pédagogique : la Mariani School of Autonomy
 
-## 18. Conclusion : éduquer des éducateurs
+L'École Mariani de l'Autonomie est un projet de formation à la maîtrise des dépendances matérielles, cognitives et civiques. Son principe est que l'autonomie ne s'installe pas : elle s'apprend. Le facilitateur accompagne la personne pour qu'elle comprenne, vérifie, décide, agisse, maintienne et transmette. Ce projet prolonge ce programme vers l'éducation initiale ; il ne présume ni établissement scolaire déjà ouvert ni résultat acquis.
+
+Un premier exercice, *Know Your Self*, consiste à demander à un assistant ce qu'il croit savoir de la personne, à distinguer faits, inférences, erreurs et inconnus, puis à corriger ce contexte et décider de ce qu'il convient de conserver. Un autre exercice, *Know Your System*, consiste à cartographier les flux et dépendances d'un dispositif matériel, par exemple un habitat. Les deux activités sont distinctes et complémentaires. On évite leur sigle homonyme dans les supports adressés aux jeunes, en raison de sa connotation injurieuse dans certains usages en ligne.
+
+À Minesteggio, une étude énergétique peut réunir physique, mathématiques, économie et expression : mesurer les consommations, calculer des ordres de grandeur, comparer des solutions, expliciter les incertitudes, puis apprendre à l'assistant à reproduire la démarche sur un autre lieu. L'enquête et la simulation sont distinctes des travaux techniques risqués, confiés aux personnes compétentes. Le résultat recherché est une compréhension personnelle vérifiable et une méthode externalisée transférable.
+
+Les sources institutionnelles sont [École Mariani de l'Autonomie](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/ecole_mariani_autonomie.md), [Terrains pilotes](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/ecole_mariani_autonomie_terrains_pilotes.md) et [manuscrit, formation des coachs](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/school/manuscript/02-formation-coachs-autonomie-augmentee-ia.md). Elles donnent le contexte sans être indispensables à la compréhension de ce chapitre.
+
+### 18.1. Coopérations possibles
+
+Les équipes de l'EPFL travaillant sur Explique, celles de Jin sur la conception d'agents enseignables, et les chercheurs en régulation hybride constituent des interlocuteurs pour isoler les mécanismes expérimentaux. La Chaire UNESCO RELIA de Nantes [37] est une piste pour les ressources ouvertes et les communs ; l'Université de Corse, Pix et les équipes éducatives locales sont des partenaires potentiels pour une première épreuve. Ces rapprochements ne supposent aucun accord ni disponibilité vérifiée.
+
+## 19. Conclusion : éduquer des éducateurs
 
 L'école a longtemps préparé les jeunes êtres humains à mobiliser des facultés qu'ils devaient principalement acquérir en eux-mêmes. Elle doit désormais envisager un monde dans lequel une part croissante de leurs capacités pourra être constituée, entretenue et développée à l'extérieur d'eux-mêmes.
 
@@ -361,88 +467,45 @@ L'élève ne serait plus seulement celui que l'on éduque. Il deviendrait celui 
 
 **Il ne s'agit plus d'éduquer les jeunes pour un monde dont nous prétendrions connaître à l'avance toutes les compétences nécessaires. Il s'agit de leur apprendre à éduquer leurs futurs Jumeaux Numériques, afin qu'ils puissent eux-mêmes continuer à devenir capables.**
 
+
 ## Références
 
 1. Ministère de l'Éducation nationale (2025). [Cadre d'usage de l'IA en éducation](https://www.education.gouv.fr/cadre-d-usage-de-l-ia-en-education-450647), juin 2025.
 2. Miao, F., Shiohira, K. et Lao, N. (2024). [AI Competency Framework for Students](https://www.unesco.org/en/articles/ai-competency-framework-students). UNESCO.
-3. Engelbart, D. C. (1962). *Augmenting Human Intellect: A Conceptual Framework*. Stanford Research Institute.
-4. Papert, S. (1980). *Mindstorms: Children, Computers, and Powerful Ideas*. Basic Books.
-5. Hutchins, E. (1995). *Cognition in the Wild*. MIT Press.
-6. Clark, A. et Chalmers, D. (1998). The Extended Mind. *Analysis*, 58(1), 7–19. https://doi.org/10.1093/analys/58.1.7
-7. Flavell, J. H. (1979). Metacognition and cognitive monitoring: A new area of cognitive–developmental inquiry. *American Psychologist*, 34(10), 906–911. https://doi.org/10.1037/0003-066X.34.10.906
-8. Biswas, G. et al. (2005). [Learning by Teaching: A New Agent Paradigm for Educational Software](https://doi.org/10.1080/08839510590910200). *Applied Artificial Intelligence*, 19(3–4).
-9. Sen, A. (1999). *Development as Freedom*. Oxford University Press.
-10. Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö. et Mariman, R. (2025). [Generative AI without guardrails can harm learning: Evidence from high school mathematics](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/). *Proceedings of the National Academy of Sciences*, 122(26), e2422633122. https://doi.org/10.1073/pnas.2422633122
-11. CNIL (2025). [Enseignant : comment utiliser un système d'IA dans le cadre de vos missions ?](https://www.cnil.fr/fr/enseignant-usage-systeme-ia), 20 juin 2025 ; [Responsable de traitement : comment mettre en place des systèmes d'IA dans l'éducation ?](https://www.cnil.fr/fr/education-mise-en-place-systeme-ia), 20 juin 2025.
-12. Sanders, C. et DeBlois, D. (réal.) (2010). *How to Train Your Dragon*. DreamWorks Animation.
+3. Éduscol. Évaluer, développer et certifier les compétences numériques. https://eduscol.education.gouv.fr/5520/evaluer-developper-et-certifier-les-competences-numeriques (consulté le 18 décembre 2026).
+4. OCDE et Commission européenne (2026). Empowering Learners for the Age of AI: An AI Literacy Framework for Primary and Secondary Education. https://doi.org/10.1787/65cd27d4-en
+5. Engelbart, D. C. (1962). *Augmenting Human Intellect: A Conceptual Framework*. Stanford Research Institute.
+6. Papert, S. (1980). *Mindstorms: Children, Computers, and Powerful Ideas*. Basic Books.
+7. Hutchins, E. (1995). *Cognition in the Wild*. MIT Press.
+8. Clark, A. et Chalmers, D. (1998). The Extended Mind. *Analysis*, 58(1), 7–19. https://doi.org/10.1093/analys/58.1.7
+9. Illich, I. (1973). La convivialité. Seuil. Repère philosophique, non relu intégralement.
+10. Stiegler, B. (1994). La technique et le temps, 1. La faute d’Épiméthée. Galilée. Repère philosophique, non relu intégralement.
+11. Sanders, C. et DeBlois, D. (réal.) (2010). *How to Train Your Dragon*. DreamWorks Animation.
+12. Flavell, J. H. (1979). Metacognition and cognitive monitoring: A new area of cognitive–developmental inquiry. *American Psychologist*, 34(10), 906–911. https://doi.org/10.1037/0003-066X.34.10.906
+13. Molenaar, I. (2022). Towards hybrid human-AI learning technologies. *European Journal of Education*. https://doi.org/10.1111/ejed.12527
+14. Biswas, G. et al. (2005). [Learning by Teaching: A New Agent Paradigm for Educational Software](https://doi.org/10.1080/08839510590910200). *Applied Artificial Intelligence*, 19(3–4).
+15. Jin, H., Lee, S., Shin, H. et Kim, J. (2024). Teach AI How to Code: Using Large Language Models as Teachable Agents for Programming Education. *CHI*. https://arxiv.org/abs/2309.14534
+16. Chen, A., Wei, Y., Le, H. et Zhang, Y. (2026). Learning by teaching with ChatGPT: The effect of teachable ChatGPT agent on programming education. *BJET*, 57, 163–184. https://arxiv.org/abs/2412.15226
+17. Love, R. et al. (2025). Teaching a Conversational Agent using Natural Language: Effect on Learning and Engagement. *IJAIED*, 35, 2078–2116. https://doi.org/10.1007/s40593-025-00461-1
+18. Xing et al. (2026). Unveiling interaction patterns between students and generative AI teachable agent: Focusing on students’ agency and AI agents’ authority. *BJET*. [unverified: liste complète des auteurs, DOI bjet.70038 et pagination à confirmer ; aucun résultat mobilisé].
+19. Wang, C. et al. (2026). Turning 500+ Students into Teachers: A Semester-Long Study of an AI Teachable Agent in an Undergraduate Algorithms Course. *ACM Learning @ Scale*. https://doi.org/10.1145/3774398.3811623
+20. Kestin, G. et al. (2025). AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting. *Scientific Reports*, 15, 17458. https://doi.org/10.1038/s41598-025-97652-6
+21. Sen, A. (1999). *Development as Freedom*. Oxford University Press.
+22. Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö. et Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *PNAS*, 122(26), e2422633122. https://doi.org/10.1073/pnas.2422633122
+23. Risko, E. F. et Gilbert, S. J. (2016). Cognitive Offloading. *Trends in Cognitive Sciences*, 20(9), 676–688. https://doi.org/10.1016/j.tics.2016.07.002
+24. Dunn, T. L. et Risko, E. F. (2016). Toward a Metacognitive Account of Cognitive Offloading. *Cognitive Science*, 40(5), 1080–1127. https://doi.org/10.1111/cogs.12273
+25. Fan, Y. et al. (2025). Beware of Metacognitive Laziness: Effects of Generative Artificial Intelligence on Learning Motivation, Processes, and Performance. *BJET*. https://doi.org/10.1111/bjet.13544
+26. OMS et UNICEF (2022). Global Report on Assistive Technology. https://www.who.int/publications/i/item/9789240049451
+27. OMS (2022). WHO launches training in assistive products. https://www.who.int/news/item/10-11-2022-who-launches-training-in-assistive-products
+28. CNIL (2025). [Enseignant : comment utiliser un système d'IA dans le cadre de vos missions ?](https://www.cnil.fr/fr/enseignant-usage-systeme-ia), 20 juin 2025 ; [Responsable de traitement : comment mettre en place des systèmes d'IA dans l'éducation ?](https://www.cnil.fr/fr/education-mise-en-place-systeme-ia), 20 juin 2025.
+29. Mem0. Memory export. https://docs.mem0.ai/platform/features/memory-export.md (URL vivante ; consultation antérieure v0.4, revue Claude 18 décembre 2026).
+30. Open WebUI. Memory. https://docs.openwebui.com/features/memory/ (URL vivante, consultation antérieure v0.4 ; non revérifiée).
+31. Letta. Agent File. https://github.com/letta-ai/agent-file (URL vivante, consultation antérieure v0.4).
+32. Letta Code. https://github.com/letta-ai/letta-code ; documentation Agent File https://docs.letta.com/guides/agents/agent-file (URL vivantes ; divergence signalée par Claude, 18 décembre 2026).
+33. Agent Skills. Specification. https://agentskills.io/ (format ouvert, documentation évolutive).
+34. AGENTS.md. https://agents.md/ (documentation évolutive).
+35. Model Context Protocol. https://modelcontextprotocol.io/ (documentation évolutive).
+36. Ministère de l’Éducation nationale. Exprimer ses talents avec le chef-d’œuvre et le projet. https://www.education.gouv.fr/reussir-au-lycee/exprimer-ses-talents-avec-le-chef-d-oeuvre-et-le-projet-324401
+37. Chaire UNESCO RELIA. Nantes Université. https://chaireunescorelia.univ-nantes.fr/ (piste de coopération signalée par Claude).
 
-13. Chen, A., Wei, Y., Le, H. et Zhang, Y. (2026). Learning by teaching with ChatGPT: The effect of teachable ChatGPT agent on programming education. *British Journal of Educational Technology*, 57, 163–184. https://doi.org/10.1111/bjet.70001
-14. Love, R. et al. (2025). Teaching a Conversational Agent using Natural Language: Effect on Learning and Engagement. *International Journal of Artificial Intelligence in Education*, 35, 2078–2116. https://doi.org/10.1007/s40593-025-00461-1
-15. Xing et al. (2026). Unveiling interaction patterns between students and generative AI teachable agent: Focusing on students' agency and AI agents' authority. *British Journal of Educational Technology*, 57, 896–923. https://doi.org/10.1111/bjet.70038
-16. Wang, C., George, A., Stouras, M., Petrie, C. G., Ettlin, N., Mejia-Domenzain, P., Swamy, V., Käser, T. et Svensson, O. (2026). Turning 500+ Students into Teachers: A Semester-Long Study of an AI Teachable Agent in an Undergraduate Algorithms Course. *ACM Learning @ Scale*, 29 juin. https://doi.org/10.1145/3774398.3811623
-17. Risko, E. F. et Gilbert, S. J. (2016). Cognitive Offloading. *Trends in Cognitive Sciences*, 20(9), 676–688. https://doi.org/10.1016/j.tics.2016.07.002
-18. Dunn, T. L. et Risko, E. F. (2016). Toward a Metacognitive Account of Cognitive Offloading. *Cognitive Science*, 40(5), 1080–1127. https://doi.org/10.1111/cogs.12273
-19. OMS et UNICEF (2022). [Global Report on Assistive Technology](https://www.who.int/publications/i/item/9789240049451).
-20. OMS (2022). [WHO launches training in assistive products](https://www.who.int/news/item/10-11-2022-who-launches-training-in-assistive-products).
-21. Mem0. [Memory export](https://github.com/mem0ai/mem0/blob/main/docs/platform/features/memory-export.mdx), documentation consultée le 17 décembre 2026.
-22. Open WebUI. [Memory](https://docs.openwebui.com/features/memory/), documentation consultée le 17 décembre 2026.
-23. Letta. [Agent File](https://github.com/letta-ai/agent-file), dépôt consulté le 17 décembre 2026.
-24. Letta. [AgentFile — retired V1 API](https://docs.letta.com/v1-sdk/concepts/agent-file), documentation consultée le 17 décembre 2026.
-
-
-Les références contemporaines [1], [2], [8], [10] et [11] ont fait l'objet d'une consultation de leurs notices ou pages accessibles lors de cette révision. Les autres références sont des repères bibliographiques classiques ; leur lecture intégrale n'est pas revendiquée. Cette bibliographie constitue un point de départ pour la discussion scientifique, non une revue systématique.
-
-Complément v0.4 : les notices, résumés et pages documentaires [13–24] ont été consultés le 17 décembre 2026 (recherches ciblées sur agents enseignables 2024–2026, externalisation cognitive, aides techniques et mémoire persistante). La lecture intégrale des articles et un test des architectures techniques ne sont pas revendiqués. Le rapport de l'UNESCO confirme les trois auteurs de [2].
-
-## Annexe éditoriale — État du document et préparation de la revue
-
-Cette annexe ne fait pas partie de l'argument scientifique. Elle permet de transmettre le document à un autre rédacteur ou reviewer sans lui transmettre la conversation d'origine.
-
-### Mandat et arbitrage
-
-Le point de départ est la proposition formulée par Jean Hugues Noël Robert le 17 décembre 2026 : déplacer la mission scolaire vers l'apprentissage de l'éducation du futur Jumeau Numérique de l'élève, sous la métaphore *How to Train Your Dragon*. Le texte est une proposition de formulation soumise à l'auteur ; il ne constitue pas une doctrine institutionnelle validée. L'attribution de l'affiliation et de la licence reprend les conventions documentaires du Corpus, à confirmer lors de la validation humaine.
-
-### Résultat de la révision interne
-
-Le même agent a rédigé et relu le document dans le même contexte. Il n'y a pas de décorrélation. Les autocorrections ont été incorporées directement, conformément au contrat Redactor ; elles ne constituent pas une revue indépendante ni une succession artificielle de changements de rôle.
-
-Les modifications substantielles concernent l'autonomie de lecture (définition de tous les concepts nécessaires), le sens technique d'éduquer un système, l'ancrage dans les agents enseignables, la distinction entre performance assistée et apprentissage, la délimitation de la mission scolaire et la construction d'un protocole susceptible d'affaiblir l'hypothèse.
-
-La principale limite ouverte est empirique et porte sur la thèse elle-même : l'avantage durable d'une coéducation organisée autour d'un patrimoine personnel reste à établir. Le diagnostic international de sidération nécessite également une enquête comparative ; il est présenté comme hypothèse et non comme fait démontré.
-
-Le risque de corrélation tient notamment au cadre favorable à l'augmentation cognitive partagé par le rédacteur et le projet. Une revue ultérieure gagnerait à examiner les effets développementaux de la délégation cognitive, l'économie de l'attention et la faisabilité scolaire avec des cadres théoriques différents. Elle devrait également rechercher les expérimentations contemporaines proches et les possibilités de coopération.
-
-### Références méthodologiques du Corpus
-
-Conventions consultées dans le dépôt `JeanHuguesRobert/cogentia`, état local observé sur Fracta2 : `a28b4748074e401dbab75f4251ef8fdaf1b46b60`.
-
-- [Constitution commune des agents](https://github.com/JeanHuguesRobert/cogentia/blob/a28b4748074e401dbab75f4251ef8fdaf1b46b60/instructions/AGENTS.shared.md)
-- [Politique épistémique et frontmatter agile](https://github.com/JeanHuguesRobert/cogentia/blob/a28b4748074e401dbab75f4251ef8fdaf1b46b60/instructions/AGENTS.policy-epistemics.md)
-- [Schéma du frontmatter](https://github.com/JeanHuguesRobert/cogentia/blob/a28b4748074e401dbab75f4251ef8fdaf1b46b60/docs/frontmatter-schema.md)
-- [Redactor v0.5](https://github.com/JeanHuguesRobert/cogentia/blob/a28b4748074e401dbab75f4251ef8fdaf1b46b60/prompts/redactor.md)
-- [Reviewer](https://github.com/JeanHuguesRobert/cogentia/blob/a28b4748074e401dbab75f4251ef8fdaf1b46b60/prompts/reviewer.md)
-
-### Dispositions de la revue Vibe (GLM sur infrastructure Mistral)
-
-Revue du 17 décembre 2026, contrat Reviewer v0.5, cible v0.2. Le reviewer déclare une session et un exécuteur distincts, sans exposition à la conversation de rédaction, mais un cadre favorable à l'augmentation cognitive et aux protocoles réfutatoires potentiellement partagé. La version 0.4 intègre ses apports ; elle n'a pas elle-même fait l'objet d'une revue décorrélée. La revue originale n'est pas archivée ici, conformément à la décision de l'auteur.
-
-| Observation | Disposition | Effet |
-|---|---|---|
-| E1 fascicule PNAS | corrected | Notice vérifiée, référence [10] corrigée. |
-| Auteur Lao [2] | corrected | Incertitude levée par la notice UNESCO ; attribution initiale conservée. |
-| O1 faisceau expérimental | integrated | Limite d'attribution, épreuve commune, ablation de persistance proposée. |
-| O2 effet Matthew | integrated | Hypothèses concurrentes et analyse par niveau initial. |
-| O3 dérive fournisseur | integrated | Tests de régression et maintenance. |
-| Concepts fragiles et dérives | integrated | Gouvernance, souveraineté, critère générateur, exemple de patrimoine, distinction usage/éducation. |
-| Concessions évaluées | integrated | Limites empiriques préservées ; inégalité de bénéfice explicitée. |
-| Unité collective | integrated | Commun de classe et distinction privé/commun. |
-| Métaphore | integrated | Titre conservé, réciprocité explicitée ; orientation acceptée pour la révision, validation de la formulation encore ouverte. |
-| Booster | integrated | Atelier minimal de deux semaines. |
-| B1 agents enseignables | integrated | Quatre travaux récents, dont Explique. |
-| B2 offloading | integrated | Deux références de psychologie cognitive. |
-| B3 aides techniques | integrated | Ancrage OMS ; transposition pédagogique à éprouver. |
-| B4 mémoire persistante | integrated | Trois architectures documentées ; tests de transfert encore ouverts. |
-| Frontmatter | integrated | Visibilité, scène et fonction explicitées. |
-| Produits dérivés | piste | Note enseignants, brief expérimental et présentation ; non produits ici. |
-
-Rendement métacognitif : vérifier les capacités après changement de substrat ; mesurer la distribution des gains ; explorer les variantes collectives ; distinguer recherche documentaire et épreuve technique. Une revue ultérieure de v0.4 devrait notamment examiner l'éthique du care, les effets développementaux et les conditions réelles d'enseignement. Le statut reste `unreviewed` pour cette version, la revue antérieure étant qualifiée dans les métadonnées.
+Les références historiques sont des repères, non des lectures intégrales revendiquées. Les notices OCDE–Commission, Éduscol, Jin, Kestin, Fan et Molenaar ont été reconsultées le 18 décembre 2026 ; les résultats des autres travaux reprennent les vérifications documentées en v0.4 et la revue Claude, avec les limites explicites ci-dessus. Il ne s’agit pas d’une revue systématique.
