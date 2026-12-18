@@ -4,7 +4,7 @@ description: Why AI Safety must protect human sovereignty against AI-augmented l
 layout: default
 nav_order: 7
 version: draft-0.5
-last_modified_at: 2026-05-18T00:00:00.000Z
+last_modified_at: '2026-12-18'
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani — C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 license: CC BY-SA 4.0
@@ -636,6 +636,26 @@ A democratic AI Safety system should ensure that:
 5. public knowledge remains criticizable;
 6. private cognition remains protected;
 7. technical alignment remains subordinate to democratic legitimacy.
+
+---
+
+### 12.4 Incentives, capability exclusion and cognitive capture
+
+*Research extension, 18 December 2026 — Principal's questions and ChatGPT's proposed articulation; not an adopted new institutional protocol.*
+
+Technical alignment, economic incentives and the user's effective autonomy are different variables. Subscription, usage-based billing, advertising, transaction commissions and enterprise sales can reward different outcomes. A provider need not issue explicit instructions to favor a commercial interest for profit-sensitive selection among product configurations to create indirect pressures. This is a structural risk hypothesis, not a claim that any specific provider covertly modifies answers for advertisers. Neither conspiracy nor a finding of bad intent is necessary to study the mechanism.
+
+AI may narrow some task-performance disparities (Noy and Zhang, [Science, 2023](https://doi.org/10.1126/science.adh2586); Brynjolfsson, Li and Raymond, [QJE, 2025](https://doi.org/10.1093/qje/qjae044)). But access, effective use, transferable skills and relative capability gains are distinct. If organizational capacity grows faster than individual capacity, an absolute gain for the individual can coexist with greater relative dependence. Fear-driven non-use may compound that asymmetry; this proposed feedback loop needs evidence separating causal effects of framing, access, education, trust and actual outcomes. Safety and broad access to emancipatory uses are complementary objectives, not mutually exclusive.
+
+**Candidate Capture Blocker.** Explore the personal agent as a user-governed intermediary, beyond visible ad filtering: compare providers, flag material conflicts of interest, inspect omitted free or portable alternatives, preserve the user's ability to switch or bypass the intermediary, and help the user understand and verify decisions. The intermediary must itself be subject to the same tests. This is an application of existing PrivAI and personal-twin architecture, not a new product or implementation mandate.
+
+Candidate Reality Tests: blinded repeated comparison of matched queries across providers and configurations; document commercial affiliations where verifiable; measure recommendation quality, alternatives, total user cost, portability, retained knowledge, time to independent completion and relative capacity gains. A behavioral difference alone cannot establish its cause. Compare assisted and unassisted performance and measure whether exit remains practically available. No monitoring of private conversations beyond the user's legitimate authorization is implied.
+
+### 12.5 AI Safety as a Revealer of institutional corrigibility
+
+The Principal identifies a tension between demanding safeguards of artificial agents and not applying analogous safeguards to human delegates. The [security model of representative democracy](security_model_representative_democracy.md#11-pourquoi-lia-change-la-situation) already formulates the underlying symmetry. Auditability, contestability, revocation and prevention of privilege escalation should be compared by function and delegated power, not by treating human and artificial agents as legally identical. Human oversight must itself remain accountable to the legitimate humans concerned.
+
+The [Procedural Stabilizer](debord_stabilisateur_procedural.md#51-la-procédure-au-service-de-léthique) translates ethical commitments into inspectable mechanisms. Their adoption is a separate collective-action problem: those who can authorize oversight may lose discretionary power by doing so. Common constraints can sometimes protect participants reciprocally; institutional symmetry and actual access to remedies must be tested rather than asserted. See [game theory](theorie_des_jeux_corpus.md#111-coopération-réitérée-réparation-et-échelles). This is a research bridge between AI Safety, PrivAI and Kudocracy; it does not change mandates, voting rights or constitutional commitments.
 
 ---
 
