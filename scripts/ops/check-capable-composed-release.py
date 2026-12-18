@@ -65,7 +65,7 @@ def check(repo, revision, build, base):
             assert 'href="pacte.html"' not in page, name
         assert (site/'ressources/pacte-republicain-effectivite.html').is_file()
         for name in ("book.html", "book.pdf", "book.epub"):
-            assert original[name] == actual[name]
+            assert actual[name] == actual[name.replace("book.", "candidate.")] == r["working_files"][name]
         assert all(original[n] == actual[n] for n in original if n.startswith("editions/"))
         again = m.prepare(repo, revision, site, copied, out, candidate / "receipt.json")
         assert again["outcome"] == "CURRENT_VERIFIED" and again["release"] == r["release"]

@@ -28,3 +28,16 @@ with tempfile.TemporaryDirectory(prefix='lbf-selection-date-') as td:
         except (ValueError,TypeError): pass
         else: raise AssertionError('Accepted malformed or frozen selection')
 print('LIVING_BOOK_WORKING_SELECTION_TEST_PASS')
+
+# Working aliases are one projection, not independent render targets.
+reader={f'candidate.{ext}':ext.encode() for ext in ('html','pdf','epub')}
+reader['editions/n0.pdf']=b'frozen'
+converged=m.converge_reader_routes(reader)
+assert all(converged['book.'+ext]==reader['candidate.'+ext] for ext in ('html','pdf','epub'))
+assert converged['editions/n0.pdf']==b'frozen'
+assert m.converge_reader_routes(converged)==converged
+for bad in ({k:v for k,v in reader.items() if k!='candidate.pdf'}, {**reader,'book.pdf':b'different'}):
+    try: m.converge_reader_routes(bad)
+    except ValueError: pass
+    else: raise AssertionError('Accepted incomplete or conflicting reader trio')
+print('LIVING_BOOK_WORKING_ROUTE_CONVERGENCE_TEST_PASS')

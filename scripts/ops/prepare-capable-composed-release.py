@@ -55,7 +55,7 @@ def working_layer(repo, revision):
             raise ValueError("Unsafe managed working page: "+name)
         if name not in payload:
             payload[name]=owner.git_blob(repo,revision,"projects/capable/site/"+name)
-    return payload, item, files
+    return sibling("living-book-working-layer").converge_reader_routes(payload), item, files
 
 
 def public_receipt(site, item, files, resource_files, revision, previous_public):
@@ -144,6 +144,7 @@ def prepare(repo, revision, base, build, out, previous=None):
             "canonical_host": HOST, "status": "working-non-frozen",
             "outcome": "RELEASE_PREPARED", "publication": "not_attempted",
             "deployment_owner": "capable canonical working deployer",
+            "working_files": {n: complete[n] for n in ("book.html", "book.pdf", "book.epub")},
             "corpus_revision": revision, "resource_input_sha256": selected["input_sha256"],
             "resource_receipt_sha256": projection_sha,
             "base_tree_sha256": resource.digest(resource.canonical(original)),

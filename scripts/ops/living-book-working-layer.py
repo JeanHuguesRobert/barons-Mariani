@@ -27,6 +27,23 @@ NAMES = {'book.html', 'book.pdf', 'book.epub'}
 SHA = re.compile(r'[a-f0-9]{64}\Z')
 
 
+def converge_reader_routes(payload, *, legacy_prefix='candidate'):
+    """Publish the same working bytes at canonical and compatibility routes.
+
+    Call only on a verified, explicitly non-frozen reader payload. No
+    historical edition or unrelated path can be replaced by this function.
+    """
+    if legacy_prefix != 'candidate':
+        raise ValueError('Unsupported compatibility reader prefix')
+    aliases = {name: legacy_prefix + name[4:] for name in sorted(NAMES)}
+    if any(alias not in payload for alias in aliases.values()):
+        raise ValueError('Incomplete working reader trio')
+    if any(name in payload and payload[name] != payload[alias]
+           for name, alias in aliases.items()):
+        raise ValueError('Conflicting working reader routes')
+    return {**payload, **{name: payload[alias] for name, alias in aliases.items()}}
+
+
 def digest(data):
     return hashlib.sha256(data).hexdigest()
 
