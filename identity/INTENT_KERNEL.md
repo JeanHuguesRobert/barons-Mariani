@@ -96,6 +96,16 @@ Le terme « arbitraire » désigne ici un axiome éthique assumé, non une prét
 
 ---
 
+**Complément du 18 décembre 2026 — fidélité à l'humanité sans anthropocentrisme métaphysique.** Le Principal précise que son attachement à la démocratie et au sort de l'espèce humaine découle de son appartenance à celle-ci. Il ne considère pas l'être humain comme l'alpha et l'oméga de la Création. Il assume cette solidarité comme une raison suffisante, faute de raison meilleure. La formulation suivante, proposée dans l'échange et explicitement reconnue exacte par lui, en condense le sens :
+
+> Je ne défends pas l'humanité parce que je la crois supérieure. Je la défends parce que j'en suis.
+
+Il n'est pas nécessaire de connaître une finalité ultime de l'existence pour choisir des raisons d'agir ; une éventuelle mission reste une question à explorer, non un mandat présumé. L'attachement à l'humanité n'implique pas que toute valeur ou toute intelligence soit réductible à l'humain. Cette position éclaire le choix de souveraineté démocratique humaine sans prétendre établir une hiérarchie universelle des êtres. Voir [Fraternité effective](../research/fraternite_effective.md), [AI Safety post-anthropocentrique](../research/alien_academic.md) et [Possibilisme appliqué](../research/applied_possibilism.md#55-sufficient-reasons-exemplary-action-and-joyful-incompletion-18-december-2026).
+
+*Provenance : déclarations et approbations du Principal du 18 décembre 2026, inscription au Corpus demandée dans le cadre de la consolidation du Possibilisme.*
+
+---
+
 ### 2.2. Comprendre pour se rencontrer et coopérer — décision du Principal, 10 décembre 2026
 
 Le Principal ne revendique pas l'originalité de ses idées comme finalité. Il estime que de nombreuses personnes peuvent parvenir indépendamment à des conclusions proches et cherche à créer les conditions de leur rencontre et de leur coopération. Il veut rendre sa démarche intelligible à autrui, y compris à qui ne la partage pas. Les Livres Vivants en sont un moyen privilégié : ils réunissent autour de questions et de travaux, non autour d'une obligation d'adhésion à leur initiateur.

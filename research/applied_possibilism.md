@@ -257,6 +257,22 @@ A modest example: the [shared operational net-value principle](https://github.co
 
 ---
 
+### 5.5 Sufficient reasons, exemplary action and joyful incompletion (18 December 2026)
+
+The Principal distinguishes an unknown ultimate purpose of existence from the possibility of finding sufficient, freely chosen reasons to live and act. He treats the idea of a mission as an open question to be explored, not a revealed mandate: one may stumble, learn, revise one's direction, or simply live without knowing the answer. The value of discovery does not depend on achieving an exceptional result or proving one's usefulness. A chosen commitment to fellow humans is sufficient for him, without asserting a metaphysical supremacy of the human species (see [Intent Kernel, §2.1](../identity/INTENT_KERNEL.md#21-fondement-de-la-légitimité--solidarité-humaine)).
+
+The **ascending spiral** articulates cyclic recurrence and possible cumulative progress. Material failure can coexist with epistemic gain: the rock may fall back while Sisyphus learns. Memory, correction and transmission can make a new cycle begin at a different level. The ascent is contingent, not guaranteed. See the [source clarification on joy and capacity](joie_jeu_capacite.md#12-sisyphe-et-la-spirale-ascendante--clarification-du-18-décembre-2026).
+
+The Principal now wishes to give greater weight to exemplariness than to discursive persuasion: demonstrate that a possibility is real by doing it. An example is not an invitation to admire its author, but an opportunity for others to investigate, reproduce and adapt what has been done. Knowing that something is feasible is already an epistemic gain; documentation of means, conditions and limits supports its conversion into a usable capacity. Explanation serves transmission rather than replacing demonstration.
+
+The [Musée Mariani des Possibles](../musee-mariani/doctrine_musee_mariani_des_possibles.md#261-le-lieu-comme-démonstration-et-linachèvement-joyeux--18-décembre-2026) embodies this approach in a tangible place. Minesteggio may remain unfinished: the Principal explicitly values advancing in joy rather than postponing joy until completion. Each verified experiment and transmissible gain may have value before the whole project is complete. This orientation does not require continuous work or suffering; discovery is a chosen source of joy, not a duty of productivity.
+
+These clarifications connect the existential, epistemic, ethical and practical dimensions of Applied Possibilism. The [Friends of Possibilism reading guide](amis_du_possibilisme.md) explores independent convergences as resources for further learning and cooperation.
+
+*Provenance: Principal's statements and approved editorial synthesis, 18 December 2026.*
+
+---
+
 ## 6. Relationship to the Academic Framework
 
 This document is the **practice companion** to `possibilism_04_2026.md`. The correspondence:

@@ -160,6 +160,18 @@ Invidia is undertheorized in the economics and governance literature. Its inclus
 
 ---
 
+### 4.4. Knowing that something is possible: evidence, incentives and distribution (18 December 2026)
+
+The Principal's maxim, « La limite c'est l'imagination », concerns the limits imposed by the absence of imagination and knowledge of possibilities, not a denial of material constraints. A demonstrated possibility changes the epistemic terrain: subsequent explorers may investigate how to reproduce a result rather than first determining whether it can exist. This is a distinction between the existence of a possibility, justified knowledge of it, and effective access to the capacity to realize it. Demonstrations can enlarge the second without immediately enlarging the third. Reproducible procedures and enabling resources can bridge that gap.
+
+The Principal connects this mechanism to incentives. Actors whose benefits depend on a particular distribution of capacities may support technical innovation while resisting changes that reduce their own advantages or others' dependence. This is an institutional hypothesis, not a universal attribution of motives: incentives can also reward diffusion and autonomy. Distinguish discovery, actual realization and distribution of capacity, and examine which each institutional arrangement rewards or obstructs. The guépardisme evoked by Tancredi in Giuseppe Tomasi di Lampedusa's *Il Gattopardo* provides a literary model of change that preserves an existing balance of power; it does not prove that all change is conservative.
+
+A useful research design would compare a credible feasibility demonstration, the same claim without a demonstration, and a reproducible documented method, measuring attempted replications, acquired competencies, resource requirements and dependencies remaining. Compare also who benefits from diffusion and from withholding or capturing the capability. The distinction between an epistemic opening and effective redistribution should inform terrain configuration and the correctability thesis. See the [biographical VIC-20/LSE example](biographie/premiers_programmes_vic20_lse_2026-12-18.md), [Applied Possibilism](applied_possibilism.md#55-sufficient-reasons-exemplary-action-and-joyful-incompletion-18-december-2026), and [Friends of Possibilism](amis_du_possibilisme.md) (especially Hirschman, Sen, Popper and Engelbart).
+
+*Provenance: Principal's clarifications on imagination, demonstrations, guépardisme and incentives, 18 December 2026; the comparative research design is an editorially proposed operationalization, not an observed experimental result.*
+
+---
+
 ## 5. Reflexive Evolution
 
 Human cognition may represent a specific phase transition in the exploration process: the emergence of agents capable of modeling the exploration process itself, and of using those models to navigate more effectively.

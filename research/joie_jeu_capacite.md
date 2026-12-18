@@ -122,6 +122,25 @@ Voir [Applied Possibilism](applied_possibilism.md#5-the-joy-part-against-grim-op
 
 ---
 
+### 1.2. Sisyphe et la spirale ascendante — clarification du 18 décembre 2026
+
+Le Principal rapproche le Possibilisme du *Mythe de Sisyphe* d'Albert Camus. Sa proposition porte sur ce qui peut rendre Sisyphe heureux : la joie d'étendre ses connaissances, y compris dans l'échec. Le rocher peut revenir au même point sans que Sisyphe revienne au même état de connaissance. Cela ne prétend pas réfuter la lecture camusienne de la lucidité, de la révolte et de la lutte ; cela explicite une source positive de joie et une possibilité d'accumulation.
+
+Il retrouve ici une image qu'il dit avoir conçue depuis longtemps : **la spirale ascendante**, qui articule le retour cyclique et la flèche du progrès. Sans conservation des acquis, le retour peut se faire au même niveau, voire plus bas. Le progrès n'est pas nécessaire : une expérience ne produit un apprentissage cumulatif que si celui-ci est acquis, conservé, mobilisable et corrigible. La transmission permet à d'autres de reprendre l'exploration, éventuellement au-delà de la vie de son initiateur.
+
+Un échec matériel peut ainsi coexister avec un gain épistémique ; il peut aussi ne rien apprendre ou détruire des capacités. La joie de découvrir n'est pas conditionnée à la réussite matérielle ni à l'achèvement de l'œuvre. Elle peut être présente dans le cheminement lui-même.
+
+```text
+imaginer → expérimenter → observer → apprendre
+→ mémoriser → transmettre → imaginer davantage
+```
+
+Cette boucle est une possibilité procédurale, non une loi historique. La mémoire versionnée et la traçabilité rendent le gain cumulatif plus accessible sans le garantir. Voir [Possibilisme appliqué](applied_possibilism.md), [Les Amis du Possibilisme](amis_du_possibilisme.md) (Bergson, Spinoza, Dewey, Popper, Deutsch, Engelbart) et le [témoignage VIC-20/LSE](biographie/premiers_programmes_vic20_lse_2026-12-18.md), exemple de connaissance préalable d'une possibilité.
+
+*Provenance : clarifications du Principal dans l'échange du 18 décembre 2026 ; synthèse éditoriale approuvée pour inscription au Corpus. La distinction entre trajectoire matérielle et trajectoire cognitive explicite sa métaphore de la spirale.*
+
+---
+
 ## 2. Joie n'est pas plaisir
 
 La distinction est importante pour le Corpus.

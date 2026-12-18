@@ -421,6 +421,18 @@ Minesteggio est le premier terrain d'expérimentation du Musée Mariani des Poss
 
 ---
 
+## 26.1. Le lieu comme démonstration et l'inachèvement joyeux — 18 décembre 2026
+
+Le Principal souhaite privilégier l'exemplarité : montrer qu'un possible est accessible par sa réalisation, puis permettre à d'autres de le reproduire. Le Musée Mariani des Possibles donne à ce parti pris un ancrage matériel immédiatement appréhendable : un lieu. Le visiteur peut confronter le discours aux objets, aux gestes, aux ressources, aux contraintes et aux résultats effectifs. L'exemple n'exige pas de reproduire Minesteggio à l'identique ; les conditions, coûts, échecs et procédés documentés doivent aider chacun à explorer les possibilités de son propre terrain. La démonstration établit un possible situé ; le stabilisateur et le Corpus facilitent sa transmission et son adaptation ailleurs.
+
+Le musée est conçu comme une œuvre susceptible de demeurer inachevée. Selon le Principal, cette éventualité n'a pas grande importance à condition qu'il avance dans la joie. Les apprentissages et capacités effectivement produits peuvent avoir une valeur propre dès à présent, sans attendre un état final. L'inachèvement n'est donc ni un objectif artificiel ni une dispense de réaliser et vérifier des expériences : il traduit l'ouverture de l'exploration et la possibilité de la poursuivre, y compris par d'autres.
+
+**Articulation :** le Musée démontre ; le Corpus documente ; le visiteur peut expérimenter à son tour. Voir [Joie, jeu et accroissement de capacité](../research/joie_jeu_capacite.md#12-sisyphe-et-la-spirale-ascendante--clarification-du-18-décembre-2026) et [Applied Possibilism](../research/applied_possibilism.md#55-sufficient-reasons-exemplary-action-and-joyful-incompletion-18-december-2026).
+
+*Provenance : clarification du Principal et synthèse approuvée du 18 décembre 2026. Orientation du projet, non attestation de réalisation des ateliers.*
+
+---
+
 # 27. Réactivation et remise en service
 
 Le Musée des Possibles ne demande pas seulement ce qui fut possible ; il demande ce qui pourrait le redevenir. Cette question de la réactivation mérite un outil propre, distinct de la simple conservation, car un savoir-faire n'est pas toujours perdu pour avoir été rendu impossible : il est souvent seulement empêché par la disparition d'un composant d'accès — un prestataire, une autorisation, une formation, une pièce, une procédure.
