@@ -2,13 +2,14 @@
   "schema": "living-book.selection/v0",
   "status": "working",
   "frozen": false,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "source_scope": "corpus-public",
   "edition_identity": "projections/edition-identity.json",
   "chapters": [
     "projects/capable/manuscript/00-ouverture.md",
     "projects/capable/manuscript/01-capable-est-un-adjectif.md",
     "projects/capable/manuscript/13-liberte-capacite-effective.md",
+    "projects/capable/manuscript/14-education-heure-ia.md",
     "projects/capable/manuscript/02-subsidiarite-rendue-effective.md",
     "projects/capable/manuscript/03-effectivite.md",
     "projects/capable/manuscript/04-liberte-egalite-fraternite-effectives.md",
@@ -62,7 +63,8 @@
     "projects/capable/annexes/2026-11-27-college-interlocuteurs-nouveau-contrat-social.md",
     "projects/capable/annexes/2026-11-27-minitelia-hypotheses-et-epreuves.md",
     "projects/capable/annexes/2026-12-12-senatoriales-qpc-sources.md",
-    "projects/capable/annexes/2026-12-17-liberte-capacites-et-ia.md"
+    "projects/capable/annexes/2026-12-17-liberte-capacites-et-ia.md",
+    "projects/capable/annexes/education-heure-ia.md"
   ],
   "editorial_notes": [
     "projects/capable/editions/2026-10-28-projection-candidate-n1.md"

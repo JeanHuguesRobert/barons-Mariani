@@ -14,7 +14,7 @@ visibility: public
 lifecycle_state: working
 language: fr
 source_as_of: "2026-11-27"
-last_modified_at: '2026-12-17'
+last_modified_at: '2026-12-18'
 source_documents:
   - "projects/capable/manuscript/11-nouveau-contrat-social.md"
   - "projects/capable/doctrine/nouveau-contrat-social.md"
@@ -120,16 +120,18 @@ Le Magazine suit séparément les événements politiques datés : rejet sénato
 1. [Ouverture — De quoi voulons-nous être capables ?](../manuscript/00-ouverture.md)
 2. [Capable est un adjectif](../manuscript/01-capable-est-un-adjectif.md)
 3. [De la liberté proclamée à la capacité effective](../manuscript/13-liberte-capacite-effective.md)
-4. [Subsidiarité rendue effective](../manuscript/02-subsidiarite-rendue-effective.md)
-5. [Une loi ne vaut que par ses effets](../manuscript/03-effectivite.md)
-6. [Liberté, Égalité, Fraternité effectives](../manuscript/04-liberte-egalite-fraternite-effectives.md)
-7. [Trois Machines, une boucle de correction](../manuscript/05-machines-et-correction.md)
-8. [Changer d'échelle sans changer de grammaire](../manuscript/06-fractalite-et-echelles.md)
-9. [Ce que nous croyons ne pas pouvoir faire](../manuscript/07-campagnes-comme-reality-tests.md)
-10. [Présidentielle 2027 — seconde campagne envisagée](../manuscript/08-presidentielle-2027.md)
-11. [Communs ouverts, moyens partagés et coût marginal](../manuscript/09-communs-et-moyens.md)
-12. [Le Capable Test — Évaluer une règle par ses effets](../manuscript/10-capable-test.md)
-13. [Le Nouveau Contrat Social — rendre capable à l'heure de l'IA](../manuscript/11-nouveau-contrat-social.md)
+4. [Éduquer à l’heure de l’IA — Apprendre à se rendre capable](../manuscript/14-education-heure-ia.md)
+5. [Subsidiarité rendue effective](../manuscript/02-subsidiarite-rendue-effective.md)
+6. [Une loi ne vaut que par ses effets](../manuscript/03-effectivite.md)
+7. [Liberté, Égalité, Fraternité effectives](../manuscript/04-liberte-egalite-fraternite-effectives.md)
+8. [Trois Machines, une boucle de correction](../manuscript/05-machines-et-correction.md)
+9. [Changer d'échelle sans changer de grammaire](../manuscript/06-fractalite-et-echelles.md)
+10. [Ce que nous croyons ne pas pouvoir faire](../manuscript/07-campagnes-comme-reality-tests.md)
+11. [Présidentielle 2027 — seconde campagne envisagée](../manuscript/08-presidentielle-2027.md)
+12. [La liberté de choisir commence avant le vote](../manuscript/12-representativite-offre-electorale.md)
+13. [Communs ouverts, moyens partagés et coût marginal](../manuscript/09-communs-et-moyens.md)
+14. [Le Capable Test — Évaluer une règle par ses effets](../manuscript/10-capable-test.md)
+15. [Le Nouveau Contrat Social — rendre capable à l'heure de l'IA](../manuscript/11-nouveau-contrat-social.md)
 
 Les études de cas issues des Notes de Campagne ont été **sédimentées** dans les chapitres 02–06, 09 et 10. Le manuscrit reste amendable. L'[essai *Qu'est-ce que la politique ?*](../manuscript/essai-quest-ce-que-la-politique.md) reste **en atelier, hors assemblage principal**, en attente d'un choix éditorial.
 
