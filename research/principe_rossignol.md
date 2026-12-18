@@ -237,6 +237,27 @@ L'échec dûment tracé ne constitue pas nécessairement un manquement ; une ré
 
 ---
 
+### 6.3 L'Intelligence du Cœur et le Skin in the Game partagé (18 décembre 2026)
+
+**État de la recherche — hypothèses du Principal et explicitation proposée par ChatGPT.** Le Principal étudie deux caractéristiques humaines qui, selon son appréciation actuelle, échappent encore aux IA : le Génie et l'Intelligence du Cœur. Il insiste sur l'observation que des personnes peu douées pour le raisonnement intellectuel peuvent manifester une remarquable Intelligence du Cœur. Celle-ci ne se réduit donc ni à la puissance cognitive abstraite, ni à une simple intention morale, ni à la capacité de reconnaître ou de reproduire des expressions émotionnelles. Elle désigne ici, à titre de recherche, un discernement humain souvent intuitif dans les situations qui engagent autrui. Cette relative indépendance des facultés constitue un point de départ, et non une théorie psychométrique déjà validée.
+
+L'hypothèse formulée par le Principal le 18 décembre 2026 est que le *Skin in the Game* vécu distingue, **pour l'instant**, l'humain de l'IA. Le [§8 de Quand le Réel répond](quand_le_reel_repond_pkd.md#L313-L329) contient déjà le pont conceptuel : « l’empathie permet à la peau de l’autre d’entrer dans mon jeu. » La *kindness* y désigne la capacité de laisser la vulnérabilité d'autrui modifier notre conduite, et non une gentillesse de façade. Cette articulation préexistante doit être distinguée de l'hypothèse nouvelle selon laquelle l'Intelligence du Cœur pourrait procéder de l'intériorisation d'une interdépendance vécue.
+
+**Distinctions proposées pour l'étude :**
+
+- *Skin in the Game* vécu : un être vivant supporte effectivement des conséquences dans son existence ; cette exposition ne suffit pas à le rendre solidaire.
+- *Skin in the Game* partagé : le sort d'autrui compte dans mon propre jeu ; j'accepte notamment de modifier ma conduite ou de supporter un coût en conséquence. Ce rapport relationnel n'est pas identique à la vulnérabilité biologique personnelle.
+- *Synthetic Skin in the Game* : l'architecture rend les conséquences imputables et persistantes, conformément aux §6.1–6.2. Le « comme si » méthodologique invite l'agent à raisonner comme s'il supportait les conséquences du Principal ([politique épistémique](https://github.com/JeanHuguesRobert/cogentia/blob/main/instructions/AGENTS.policy-epistemics.md)), sans prétendre partager son vécu.
+- *Synthetic Skin in the Game relationnel* : piste proposée par ChatGPT pour étudier un analogue fonctionnel dans lequel les conséquences pour les personnes concernées comptent effectivement dans la mémoire, les choix et les capacités futures de l'agent, plutôt que seulement dans son discours ou son propre budget. Ce n'est pas une nouvelle règle de gouvernance ni une doctrine adoptée.
+
+La question de recherche est de savoir si ce couplage peut faire apparaître des formes de discernement relationnel comparables à celles que nous appelons Intelligence du Cœur. Il faut distinguer l'expression empathique, le comportement effectivement attentif à autrui, les conséquences durables de ce comportement et le vécu subjectif. Un analogue fonctionnel ne démontre pas à lui seul un vécu affectif. La vulnérabilité d'autrui n'est pas à accroître pour éprouver l'hypothèse.
+
+Pistes de recherche complémentaires : Damasio et Man (vulnérabilité et homéostasie artificielles), Di Paolo (autopoïèse et précarité), Vallor et Vierkant (vulnerability gap), Tomasello et de Waal (interdépendance et empathie), Witkowski et Levin (stress, care, intelligence). Ces rapprochements orientent l'étude ; ils ne valent pas validation de l'hypothèse.
+
+Le lien avec le [Génie humain et l'hypothèse du Génie artificiel](booster_principle.md#le-génie-humain-et-lhypothèse-du-génie-artificiel-18-décembre-2026) tient à une interrogation commune : les IA manifestent-elles moins certaines facultés en raison de leur substrat, de conditions d'exercice ou d'un rapport différent au Réel et aux conséquences ? Les deux facultés ne sont pas assimilées et leur éventuelle cause commune reste à étudier. Cette exploration est accessoire aux travaux informatiques actuels : aucun changement de protocole, de budget, de mandat, de métrique ou de code n'en découle à ce stade.
+
+---
+
 ## 7. Archétype : Rossignol et son abreuvoir
 
 Le cas de l'abreuvoir fournit une illustration minimale.
