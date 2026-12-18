@@ -6,7 +6,7 @@ license: CC BY-SA 4.0
 title: Le principe Rossignol
 subtitle: Ancrage empirique, confrontation au Réel et prévention de la dérive abstraite
 date: '2026-08-22'
-last_modified_at: '2026-09-05'
+last_modified_at: '2026-12-18'
 version: '0.2'
 status: working-paper
 document_role: source
@@ -197,7 +197,7 @@ Au-delà de l'échelle d'intensité R0–R4, le Corpus et la formalisation du [L
 
 1. **Échelon 0 — Vital / Biologique :** Le substrat est un organisme vivant dont les besoins ne peuvent être ni simulés, ni différés, ni réinitialisés. L'abreuvoir de Rossignol à Minesteggio en est l'archétype : si l'eau manque, la soif est physiologique. C'est l'échelon de vérité ultime, mais aussi celui qui commande le devoir de soin le plus strict (§6).
 2. **Échelon 1 — Cyber-Physique / Matériel :** Le substrat est composé de machines, de capteurs, de réseaux électriques et de circuits physiques réels (les panneaux photovoltaïques et batteries FractaVolta, les nœuds LoRaWAN de terrain, le thermomètre mécanique). L'erreur se traduit par une panne de courant, un suréchauffement, un signal manqué ou une rupture de liaison.
-3. **Échelon 2 — Numérique Opposable (*Synthetic Skin in the Game*) :** Le substrat est immatériel mais doté de clôtures causales opposables (commits Git signés, budgets de calcul finis attestés par des tiers, registres immuables, protocoles COP). L'erreur ne peut pas être effacée d'un trait de plume : elle diminue les quotas, contraint l'autorité et active la révision humaine (DHITL).
+3. **Échelon 2 — Numérique Opposable (*Synthetic Skin in the Game*) :** Le substrat est immatériel mais doté de clôtures causales opposables (commits Git signés, budgets de calcul finis attestés par des tiers, registres immuables, protocoles COP). Les dépenses réelles et les démentis du Réel restent imputables et non réinitialisables unilatéralement ; ils alimentent l'apprentissage et, lorsque les enjeux le justifient, un réexamen contextualisé de la confiance, des ressources, de l'autorité ou de la supervision (voir §6.1–6.2). L'échec exploratoire proportionné ne déclenche pas automatiquement de sanction.
 4. **Échelon 3 — Institutionnel / Démocratique :** Le substrat est la société humaine, le droit et le mandat politique (la campagne sénatoriale, les délibérations communales, la représentativité). L'erreur se traduit par la contestation publique, la perte de confiance des électeurs et la responsabilité juridique ou éthique.
 
 ---
@@ -446,7 +446,7 @@ continuation:
   acquis_v0_2:
     - "Intégration du piège du hall de miroirs agentique (§2.1, ReAct, AutoGen, CrewAI, DeepSeek Harness, parabole des 10 IA et du thermomètre mécanique)."
     - "Formalisation des quatre Échelons d'Incarnation (§5.1 : Échelon 0 Vital, Échelon 1 Matériel, Échelon 2 Numérique Opposable, Échelon 3 Institutionnel)."
-    - "Formalisation du Synthetic Skin in the Game (§6.1 : budgets finis réels, révocation d'autorité DHITL, non-réinitialisabilité unilatérale)."
+    - "Formalisation du Synthetic Skin in the Game (§6.1 : budgets finis réels, réexamen contextualisé de l'autorité sous gouvernance DHITL, non-réinitialisabilité unilatérale)."
     - "Tissage bidirectionnel avec la genèse du Learning Computer et Quand le Réel répond."
 
   prochaine_action:
