@@ -5,7 +5,7 @@
     {
       "id": "capable",
       "page": "capable.html",
-      "source_sha256": "8b757c5882bc3892ec97b3e042a6768cd52ddadc23b136e5e94f4d99b0f31989",
+      "source_sha256": "7f27fa2e572bfcafe3d024e954b4104c0a3ae99c07be9c28826053c2c5edc381",
       "inputs": [
         {
           "path": "projects/capable/manuscript/00-ouverture.md",
@@ -18,6 +18,10 @@
         {
           "path": "projects/capable/manuscript/13-liberte-capacite-effective.md",
           "sha256": "260c0326f229fb2d1360f9092d14f92c33846960d4e624de5074c46ab27a57e9"
+        },
+        {
+          "path": "projects/capable/manuscript/14-education-heure-ia.md",
+          "sha256": "4d2c35df6d7472ba33bb08941e2ae3e45107e6eddcf664ad08f1b4cc691a2388"
         },
         {
           "path": "projects/capable/manuscript/02-subsidiarite-rendue-effective.md",
@@ -212,8 +216,12 @@
           "sha256": "df74bb95b4b5fd1850e2d4d4f194410081f5e1c84884067e5d83311fae328dd5"
         },
         {
+          "path": "projects/capable/annexes/education-heure-ia.md",
+          "sha256": "589731581e35a9366b2c2c2816c2eb8347610d171dd978c1d297d2a89087fd82"
+        },
+        {
           "path": "projects/capable/editions/2026-10-28-projection-candidate-n1.md",
-          "sha256": "bd4514bc996b744ea249d27101d563be4c1421c156d44204809c2ac912374667"
+          "sha256": "d4b3b56f9861cc00aa9968984f6f83e82baa5935384929eea4eb29cb1779451e"
         },
         {
           "path": "projects/capable/projections/edition-identity.json",
@@ -231,7 +239,7 @@
       "editorial_inputs": [
         {
           "path": "projects/capable/editions/2026-10-28-projection-candidate-n1.md",
-          "sha256": "bd4514bc996b744ea249d27101d563be4c1421c156d44204809c2ac912374667"
+          "sha256": "d4b3b56f9861cc00aa9968984f6f83e82baa5935384929eea4eb29cb1779451e"
         }
       ],
       "edition_identity": {
