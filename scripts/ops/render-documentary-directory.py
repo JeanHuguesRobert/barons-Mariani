@@ -202,7 +202,7 @@ def main():
     for filename in output:
         stem=filename[:-3]
         entries+=f"  - id: {stem}\n    route: /ressources/{stem}.html\n    source: {OUT.as_posix()}/{filename}\n"
-        if stem=="gaffory-annuaire":entries+="    editorial_edit: true\n"
+        if stem=="gaffory-annuaire":entries+="    editorial_edit: true\n    editorial_generator: scripts/ops/render-documentary-directory.py\n"
     entries+=end
     p=ROOT/SELECTION;old=p.read_text()
     if start in old:
