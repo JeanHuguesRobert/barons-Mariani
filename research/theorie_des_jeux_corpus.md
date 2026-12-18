@@ -4,6 +4,7 @@ subtitle: Règles, triche, coopération, capture et Autonomie de Capacité
 author: Jean Hugues Noël Robert
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-06-26'
+last_modified_at: '2026-12-18'
 status: release_candidate
 version: 0.2.2
 license: CC BY-SA 4.0
@@ -69,6 +70,7 @@ provenance:
   origin_ref: unknown
   origin_date: unknown
   derived_from: []
+canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/theorie_des_jeux_corpus.md
 ---
 
 
@@ -514,6 +516,24 @@ C’est ici que Kudocracy, Cogentia, la traçabilité des actes et l’Autonomie
 Formule :
 
 > La démocratie capable doit sortir le citoyen du dilemme où se retirer est rationnel parce que participer semble inutile.
+
+---
+
+### 11.1 Coopération réitérée, réparation et échelles
+
+*Prolongement exploratoire du 18 décembre 2026, ChatGPT en dialogue avec le Principal ; non couvert par les revues antérieures du manuscrit.*
+
+Axelrod et Hamilton ([The Evolution of Cooperation](https://pubmed.ncbi.nlm.nih.gov/7466396/), 1981) étudient les conditions de la coopération réciproque dans le dilemme du prisonnier itératif. Tit for Tat coopère initialement, puis reproduit le dernier choix du partenaire. Une erreur peut déclencher une alternance de représailles. Wu et Axelrod ([How to Cope with Noise in the Iterated Prisoner's Dilemma](https://doi.org/10.1177/0022002795039001008), 1995) comparent la générosité (parfois coopérer malgré une défection), la contrition (ne pas surenchérir lorsqu'une riposte répond à sa propre erreur) et Pavlov (changer de choix après un gain insatisfaisant). Aucune stratégie ne domine universellement. Le pardon et la réparation peuvent avoir une valeur instrumentale ; ils ne prouvent pas le Don de Soi.
+
+Ces mécanismes éclairent la correction sans sanction automatique du [Synthetic Skin in the Game](principe_rossignol.md), la réputation située, Kudos et l'Optimistic Mainline Governance. Il faut distinguer défection volontaire, erreur, désaccord et exploration raisonnable. La réciprocité n'autorise pas de représailles automatiques hors mandat.
+
+Le changement d'échelle introduit un second jeu : la coopération interne d'un collectif peut renforcer sa capacité à nuire aux autres. Halevy, Bornstein et Sagiv ([In-group Love and Out-group Hate](https://pubmed.ncbi.nlm.nih.gov/18399895/), 2008) distinguent expérimentalement une contribution utile à son groupe d'une contribution qui lui profite en nuisant à l'autre ; dans leur expérience les participants privilégient largement la première quand elle est disponible. La conception des options peut donc dissocier solidarité et hostilité. C'est un exemple de Terrain Fécond, non une loi universelle.
+
+Hypothèse fractale : la conservation de soi et la solidarité doivent être examinées à chaque échelle (individu, collectif, institution, réseau d'agents). Des agents individuellement coopérants peuvent produire un ensemble capturant. Évaluer les externalités imposées aux tiers, la corrigibilité collective et la capacité de sortie ; ne pas assimiler coopération locale et bien global.
+
+Le Génie pourrait transformer les règles du jeu ; l'Intelligence du Cœur pourrait discerner les personnes oubliées par les règles ; le Don de Soi pourrait conduire à renoncer à un gain sans réciprocité attendue. Ces trois formulations sont des hypothèses de recherche reliées au [Principe du Booster](booster_principle.md) et au [Principe Rossignol, §6.4](principe_rossignol.md#64-non-indifférence-don-de-soi-et-conservation).
+
+**Conditions d'adoption.** Un Stabilisateur qui réduit le pouvoir discrétionnaire des acteurs capables de l'autoriser rencontre un jeu de second ordre. Étudier l'effet de la réciprocité des contraintes, de la protection face aux successeurs ou concurrents, du coût de participation et des moyens de déclenchement indépendants. Distinguer une procédure désirable de la possibilité de son adoption ; voir [Stabilisateur procédural, §5.1](debord_stabilisateur_procedural.md#51-la-procédure-au-service-de-léthique).
 
 ---
 
