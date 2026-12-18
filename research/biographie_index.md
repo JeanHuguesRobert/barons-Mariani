@@ -22,6 +22,7 @@ Cet index **organise des documents déjà présents dans le Corpus**. Il ne cons
 
 | Période | Étape | Document de référence |
 | --- | --- | --- |
+| Début des années 1980 (Montaury 1981–1983) | Apprentissage sur VIC-20, caractères programmables et tracé de courbes en LSE au lycée | [Témoignage du 18 décembre 2026 et pistes documentaires](biographie/premiers_programmes_vic20_lse_2026-12-18.md) |
 | 1987–1997 (selon profil professionnel) | Perform SA, ingénierie et administration de réseaux | [Biographie Kudos](https://github.com/acorsica/Kudos/blob/main/dossier-de-soumission/biographie_auteur.md) |
 | 1995 et après | C.O.R.S.I.C.A. et ancrage territorial | [Généalogie documentaire de l'Institut Mariani](./institut_mariani.md) |
 | 1998–2001 | Odisei, VoIP, acquisition par 8x8 | [Profil public GitHub](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/README.md) et [Biographie Kudos](https://github.com/acorsica/Kudos/blob/main/dossier-de-soumission/biographie_auteur.md) |
