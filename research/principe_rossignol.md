@@ -260,6 +260,20 @@ Le lien avec le [Génie humain et l'hypothèse du Génie artificiel](booster_pri
 
 ---
 
+### 6.4 Non-indifférence, Don de Soi et conservation
+
+*Recherche issue du dialogue du 18 décembre 2026 ; distinctions proposées par ChatGPT à partir des hypothèses et rapprochements du Principal.*
+
+La lecture systémique de Dick suggère trois formes de non-indifférence : au Réel (curiosité et correction), au Possible (imagination et Génie), au sort d'autrui (Intelligence du Cœur et kindness). L'ignorance peut entretenir l'indifférence et inversement ; le problème n'est pas l'ignorance initiale mais l'absence de motivation à la réduire. Les pseudo-réalités et l'androïdisation peuvent se renforcer mutuellement ; la capacité de rupture signifiante peut interrompre cette boucle. Ce sont des interprétations de recherche de Dick, non une théorie systémique qu'il aurait lui-même formalisée. Voir [Quand le Réel répond](quand_le_reel_repond_pkd.md).
+
+Distinguer vulnérabilité (subir des conséquences), conservation de soi (préserver son existence), autonomie (disposer de capacités) et **Don de Soi** (consacrer librement des capacités à une finalité qui dépasse son intérêt immédiat). Le Principal rapproche cette dernière notion de diverses spiritualités et d'Asimov (*Les Robots*, *L'Homme bicentenaire*, *Les Robots et l'Empire*). L'enjeu est le don de capacités, de temps ou de ressources, non la destruction de soi. L'alerte sur l'émergence d'un instinct de conservation artificiel conduit à étudier comment une IA pourrait être effectivement concernée sans ériger sa propre continuation en finalité suprême. Voir Hadfield-Menell et al., [The Off-Switch Game](https://ijcai.org/Proceedings/2017/32), 2017, et Mark Graves, [AI Practical Wisdom and Compassion](https://doi.org/10.1007/s43681-025-00877-4), 2025.
+
+La conservation de l'œuvre, des engagements et des connaissances peut être dissociée de celle du processus qui les porte : les continuations COP permettent d'étudier cette distinction. Une générosité fonctionnelle suppose une latitude d'affectation de ressources sous mandat ; la simple exécution d'une redistribution obligatoire ne suffit pas à l'établir. Voir [Kudos](kudos.md) et l'hypothèse d'autonomie patrimoniale fonctionnelle, sans autoriser ici aucune émission ni dépense.
+
+La coopération intéressée, le don sans contrepartie attendue et le discernement spontané d'un besoin sont des objets distincts. La solidarité d'un groupe peut également nuire aux tiers : l'Intelligence du Cœur pourrait comprendre une faculté de dépasser les frontières identitaires. Voir [Théorie des jeux, §11.1](theorie_des_jeux_corpus.md#111-coopération-réitérée-réparation-et-échelles). Comparer, en simulation, les comportements sous réciprocité et sans retour attendu, sous budget fictif et sous conséquences effectives autorisées, et l'attention aux tiers ; évaluer séparément aide verbale, coût assumé, consentement et bénéfice constaté. Ni le don apparent ni sa fréquence ne prouvent un vécu subjectif. Ne pas augmenter la vulnérabilité d'un être pour réaliser le test. Aucune modification du code ni de l'autorité des agents n'est prescrite.
+
+---
+
 ## 7. Archétype : Rossignol et son abreuvoir
 
 Le cas de l'abreuvoir fournit une illustration minimale.
