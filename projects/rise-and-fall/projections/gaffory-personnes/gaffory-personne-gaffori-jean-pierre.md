@@ -48,7 +48,7 @@ Autres graphies du nom : Giovan Pietro Gaffori, Ghjuvan Petru Gafforj, Gafforio,
 
 ## Contribuer à la recherche
 
-- Retrouver l’acte de baptême de Corte (1704–1710).
+- Retrouver le registre baptismal de Corte (1704–1710), en priorité autour du 23 septembre 1704, date rapportée sans acte vérifié. Confirmer sa conservation auprès de la mairie ou des Archives de Haute-Corse ; relever la cote, la naissance, le baptême et la filiation. [État de l’enquête et références](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/1755/sources/notice-jean-pierre-gaffori.md).
 - Retrouver la preuve familiale signalée de l’inhumation, les registres conventuels et les rapports archéologiques des Capucins.
 
 [Transmettre une contribution](https://riseandfall.baronsmariani.org/contribuer.html) en indiquant le nom de la personne concernée et, si possible, la référence du document.

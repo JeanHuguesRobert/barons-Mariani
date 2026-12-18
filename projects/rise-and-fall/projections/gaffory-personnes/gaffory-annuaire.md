@@ -68,7 +68,7 @@ Les personnes sont classées par nom de famille. (?) : date discordante ; (env.)
 
 ## Pièces recherchées
 
-- [Jean-Pierre Gaffori](gaffory-personne-gaffori-jean-pierre.md) : Retrouver l’acte de baptême de Corte (1704–1710). Retrouver la preuve familiale signalée de l’inhumation, les registres conventuels et les rapports archéologiques des Capucins.
+- [Jean-Pierre Gaffori](gaffory-personne-gaffori-jean-pierre.md) : Retrouver le registre baptismal de Corte (1704–1710), en priorité autour du 23 septembre 1704, date rapportée sans acte vérifié. Confirmer sa conservation auprès de la mairie ou des Archives de Haute-Corse ; relever la cote, la naissance, le baptême et la filiation. [État de l’enquête et références](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/1755/sources/notice-jean-pierre-gaffori.md). Retrouver la preuve familiale signalée de l’inhumation, les registres conventuels et les rapports archéologiques des Capucins.
 - [François-Antoine Gaffori](gaffory-personne-gaffori-francois-antoine.md) : Retrouver l’acte de naissance (14 ou 17 août 1744). Vérifier le parrainage de 1776 et distinguer les homonymes.
 - [Giovan Pietro Gaffori](gaffory-personne-gaffori-giovan-pietro-1782.md) : Retrouver les actes de naissance, mariage et filiation avec François-Antoine.
 - [François-Marie Gaffori](gaffory-personne-gaffori-francois-marie-1803.md) : Retrouver la naissance de Corte (27 ou 28 octobre 1803) et le mariage du 24 avril 1827.

@@ -3,9 +3,9 @@ title: "Jean-Pierre Gaffori (Ghjùvan Petru Gafforj) — notice biographique cri
 author: "Institut Mariani / C.O.R.S.I.C.A. — rédaction assistée"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: '2026-11-17'
-last_modified_at: '2026-11-17'
+last_modified_at: '2026-12-18'
 status: working-paper
-version: '0.1'
+version: '0.2'
 license: CC BY-SA 4.0
 language: fr
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/1755/sources/notice-jean-pierre-gaffori.md
@@ -38,6 +38,20 @@ review:
 **Identité.** Jean-Pierre Gaffori, également *Giovan Pietro Gaffori*, *Ghjuvan Petru Gafforj*, *Gafforio* ou *Gaffory*, médecin originaire de Corte et dirigeant de l'insurrection contre la domination génoise. Mort assassiné à Corte en **1753**. Le nom et les graphies varient selon les langues et les époques ; la notice ne prétend pas établir la graphie d'état civil par acte primaire.
 
 **Naissance : incertitude maintenue.** Le ministère de la Culture (Inventaire, notice IA2B001773) et l'ADECEC indiquent **1704** ; l'article d'Ersilio Michel dans l'*Enciclopedia Italiana* (Treccani, 1932) et un dossier municipal de Corte indiquent **1710**. Les références trouvées sont secondaires ou institutionnelles, **aucun acte de baptême n'a été vérifié**. Il n'existe donc pas à ce stade de date de naissance scientifiquement close. Il serait incorrect de traiter la répétition de 1704 dans plusieurs notices comme autant de témoins primaires indépendants.
+
+### Naissance : enquête ciblée du 18 décembre 2026
+
+L'année 1704 est confortée par la notice de l'office de tourisme du Centre Corse, mais celle-ci n'identifie pas l'acte dont elle tirerait cette date. Elle ne constitue pas un témoin primaire supplémentaire. [Office de tourisme](https://tourisme-centrecorse.corsica/une-decouverte-patrimoniale-de-corte-2/). La notice de Treccani maintient 1710. [Ersilio Michel](https://www.treccani.it/enciclopedia/giovan-pietro-gaffori_(Enciclopedia-Italiana)/).
+
+Une date plus précise circule : le **23 septembre 1704**, notamment dans [Wikipédia](https://fr.wikipedia.org/wiki/Jean-Pierre_Gaffory). Aucun acte ni référence archivistique précise n'a été retrouvé à l'appui de cette date dans les pages consultées. Elle constitue une cible de recherche, non une nouvelle date attestée.
+
+**Piste prioritaire : les registres paroissiaux de Corte.** Michel Vergé-Franceschi, « Corte, ville cosmopolite aux XVIIe et XVIIIe siècles », dans *Contributions à une histoire du catholicisme*, Karthala, 2013 (ISBN 9782811108748), signale leur conservation et leur restauration à l'initiative de la municipalité ; il cite notamment un registre de 1763 en mairie de Corte. [Notice de l'éditeur](https://www.karthala.com/accueil/2695-5467-contributions-a-une-histoire-du-catholicisme-papaute-aquitaine-france-et-outre-mer-9782811108748.html) ; [extrait indexé, p. 38–39 du fichier](https://multimedia.fnac.com/multimedia/editorial/pdf/9782811108748.pdf#page=38). Le PDF complet n'a pas pu être ouvert lors de cette recherche : le renseignement provient de son extrait indexé, et ne démontre ni la conservation de la série 1704–1710 ni son lieu actuel de dépôt.
+
+Le [répertoire de dépouillement RHFC pour Corte](https://www.genealogie-rhfc-actes.fr/tab_naiss.php?args=Corte+%5BHaute+Corse%5D) est une autre piste ; le contenu et l'étendue chronologique du dépouillement n'ont pas pu être vérifiés. La [liste officielle des services municipaux](https://www.mairie-corte.fr/modules.php?artid=203&name=Sections&sop=viewarticle) fournit le contact du service de l'état civil : etat-civil@ville-corte.fr.
+
+Ordre de recherche : localiser la collection 1704–1710 auprès de la mairie et des Archives de Haute-Corse ; examiner d'abord les baptêmes autour du 23 septembre 1704, puis les années 1704 et 1710 et, si nécessaire, les années intermédiaires ; relever la cote, le folio, la date de naissance si elle est indiquée, la date de baptême, les parents et les parrains, avec les variantes Gafforio, Gaffori, Gafforj, Gaffory et Giovan/Giovanni Pietro. Une éventuelle mention du père Filippo Antonio constitue un indice d'identification à vérifier, non une preuve autonome. Si le registre est lacunaire, rechercher les actes matrimoniaux et les documents de formation médicale à Gênes ou les actes notariés qui indiqueraient son âge.
+
+**Conclusion : 1704 et 1710 restent disputées.** La recherche dispose maintenant d'une piste précise et d'un jour candidat à contrôler. Aucune demande externe n'a été envoyée.
 
 ## Itinéraire politique et militaire : repères avec niveaux de preuve
 
