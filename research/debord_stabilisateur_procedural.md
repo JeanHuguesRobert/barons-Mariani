@@ -4,6 +4,7 @@ subtitle: Guy Debord, l'intelligence artificielle et le Stabilisateur procédura
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., Corte, Corsica
 date: '2026-07-24'
+last_modified_at: '2026-12-18'
 status: early draft — source document for external review
 version: '0.1'
 language: fr
@@ -163,6 +164,22 @@ Ses primitives minimales sont les suivantes.
 10. **Portabilité et pluralité d'infrastructure.** Une souveraineté qui ne peut ni exporter ses traces ni changer d'opérateur reste une dépendance administrée.
 
 Le Stabilisateur procédural ne remplace donc pas la politique. Il donne à la politique une mémoire, des prises et des procédures de recours.
+
+---
+
+### 5.1 La Procédure au service de l'Éthique
+
+*Articulation de recherche du 18 décembre 2026, issue des formulations du Principal et de leur explicitation par ChatGPT ; non soumise à une nouvelle validation doctrinale.*
+
+Le Principal propose de placer la Procédure au service de l'Éthique et de considérer comme au minimum suspect un discours éthique qui ne s'accompagne pas de mécanismes assurant son effectivité. La vertu des acteurs n'est pas une condition nécessaire que l'architecture devrait présupposer. La crédibilité procédurale d'un engagement dépend notamment de mécanismes raisonnablement réalisables de mesure, de contradiction, de recours, de correction et d'imputabilité. Leur absence est un indice à examiner, non une preuve d'intention malveillante. L'Éthique reste juge de la Procédure ; celle-ci ne doit pas devenir sa propre fin.
+
+L'AI Safety peut agir comme **Révélateur** : les propriétés demandées aux agents artificiels (auditabilité, corrigibilité, révocabilité, non-auto-élévation des privilèges) rendent intelligibles des exigences analogues pour les mandataires humains. Voir [Une théorie de sécurité de la démocratie représentative](security_model_representative_democracy.md#11-pourquoi-lia-change-la-situation) et [Democratic AI Safety, §12.5](democratic_ai_safety.md#125-ai-safety-as-a-revealer-of-institutional-corrigibility). Une procédure de contrôle exclusivement déclenchable par le contrôlé peut demeurer virtuelle. La consultation volontaire des personnes concernées illustre la distinction entre capacité disponible et utilisation effective ; aucun jugement sur les intentions d'un mandataire particulier n'en découle.
+
+Le **Stabilisateur Procédural** ne résout pas à lui seul le problème de sa propre adoption. Le Principal souligne que les personnes capables de l'autoriser peuvent perdre des avantages discrétionnaires s'il est mis en œuvre. Le Terrain Fécond cherche alors une configuration où l'adoption devient praticable : réciprocité des contraintes, réduction des coûts de contrôle, protections contre les abus futurs, facultés de recours et de sortie. Voir [Théorie des jeux, §11.1](theorie_des_jeux_corpus.md#111-coopération-réitérée-réparation-et-échelles). L'Esprit de Synthèse intervient potentiellement au niveau du changement de jeu : découvrir non seulement une procédure utile, mais une voie de son adoption.
+
+**Grille de Reality Test, proposée pour réutilisation :** identifier la finalité éthique déclarée, la population concernée, les capacités et incitations des acteurs, les mécanismes existants, qui peut les déclencher et les contourner, la fréquence d'usage, les conséquences indépendamment constatables, la correction et le coût complet. Comparer les conditions avant/après et les alternatives, y compris les effets non voulus. Examiner la faisabilité du mécanisme et de son adoption séparément. Éviter la création d'un score global de vertu, d'une nouvelle bureaucratie ou d'un contrôle non contrôlable. Une mesure doit servir l'action et pouvoir être contestée.
+
+La recherche éthique sur la coopération et le Don de Soi et la recherche procédurale sur la coopération malgré la divergence des intérêts sont complémentaires. La seconde ne doit pas dépendre de la réussite de la première. Voir [Principe Rossignol, §6.4](principe_rossignol.md#64-non-indifférence-don-de-soi-et-conservation) et [catalyse cognitive](booster_principle.md#catalyse-cognitive-et-esprit-de-synthèse-18-décembre-2026).
 
 ---
 
