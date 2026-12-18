@@ -4,7 +4,7 @@ subtitle: Quatre dispositifs du corpus au crible — Cogentia, traçabilité sym
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-05-31'
-last_modified_at: '2026-09-05'
+last_modified_at: '2026-12-18'
 status: working-note — application empirique d'un critère doctrinal v0.2
 version: '0.2'
 license: CC BY-SA 4.0
@@ -150,7 +150,7 @@ Dans le monde numérique, un système multi-agents risque en permanence de s'enf
 Pour qu'un dispositif numérique produise un authentique Rossignol d'Échelon 2, il doit impérativement satisfaire la **triple clôture du Synthetic Skin in the Game** :
 
 1. **Consommation réelle de ressources finies :** Chaque action, inférence ou tentative doit consommer un budget mesurable attesté par un tiers extérieur indépendant (quota de tokens d'un fournisseur d'API, kilowattheures mesurés, transaction financière ou enregistrement cryptographique certifié). L'action ne peut être gratuite.
-2. **Révocation et restriction d'autorité :** L'échec ou la détection d'une contradiction ne doit pas se solder par une simple réécriture de message ; elle doit entraîner une dégradation immédiate du niveau de mandat de l'agent, exigeant un arbitrage humain renforcé (DHITL — *Dual Human-in-the-Loop*).
+2. **Redevabilité persistante et réexamen contextualisé de l'autorité :** Un démenti du Réel doit rester lié aux engagements prospectifs et produire une occasion d'apprentissage, non une simple réécriture de message. Il peut justifier une réévaluation motivée de la confiance, des ressources, de l'autonomie ou de la supervision. Un échec exploratoire proportionné et autorisé ne justifie pas à lui seul une restriction ; une réussite imprudente peut inversement justifier un examen. Les limites impératives et les budgets restent opposables. Les décisions engageantes relèvent des personnes ou collectifs légitimes (DHITL — *Democratic Humans in the Loop*). Voir [Principe Rossignol, §6.1–6.2](principe_rossignol.md#61-du-skin-in-the-game-biologique-au-synthetic-skin-in-the-game) et [Janus, §16](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/janus_cognitive_gatekeeper.md#16-synthetic-skin-in-the-game--operational-interpretation).
 3. **Non-réinitialisabilité unilatérale :** L'agent fautif ne doit pas pouvoir « faire table rase » en créant un nouveau thread, en redémarrant à froid ou en réinstanciant un contexte vierge. La Trace $T$ de l'écart est scellée dans l'historique causal persistant et opposable.
 
 Dès lors que ces trois conditions sont réunies, le Rossignol numérique n'est plus un proxy métaphorique : il est un **stabilisateur procédural à coût réel**, capable d'infliger un démenti effectif au système.
@@ -172,7 +172,7 @@ continuation:
     - "Critère reformulé : Rossignol = point d'attestation exposable hors-cadre."
 
   done_v0_2:
-    - "Résolution de la question du cas numérique (§6) par la triple clôture du Synthetic Skin in the Game (consommation finie, restriction d'autorité, non-réinitialisabilité unilatérale)."
+    - "Résolution de la question du cas numérique (§6) par la triple clôture du Synthetic Skin in the Game (consommation finie, réexamen contextualisé de l'autorité, non-réinitialisabilité unilatérale)."
     - "Intégration des 4 Échelons d'Incarnation dans la grille d'analyse (§5)."
     - "Extension du banc d'essai au Learning Computer (COP 2.x) et à l'Agent JHN (campagne Sénatoriales 2026)."
     - "Tissage avec learning_computer_genese_et_architecture.md et principe_rossignol.md v0.2."
