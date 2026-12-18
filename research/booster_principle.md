@@ -4,14 +4,14 @@ subtitle: Small interventions, fertile grounds, and disproportionate openings of
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-08-10'
-last_modified_at: '2026-09-26'
+last_modified_at: '2026-12-18'
 version: '0.3'
 status: working-note — source doctrine
 document_role: source
 document_kind: doctrinal-note
 visibility: public
 lifecycle_state: working
-language: en
+language: en # includes French research sections
 license: CC BY-SA 4.0
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/booster_principle.md
 update_policy: UP-DEFAULT-REVIEWED
@@ -341,6 +341,16 @@ n'est pas praticable. Ne pas créer un nouveau paquet simplement pour
 cette articulation : elle enrichit des continuités conceptuelles existantes.
 
 ---
+
+### Le Génie humain et l'hypothèse du Génie artificiel (18 décembre 2026)
+
+**État de la recherche — hypothèses du Principal et explicitation proposée par ChatGPT, non validation expérimentale.** Le Principal distingue deux caractéristiques humaines qui, selon son appréciation actuelle, échappent encore aux IA : le Génie et l'Intelligence du Cœur. Le premier ne se réduit pas à une grande puissance intellectuelle. Son objet de recherche est la capacité à découvrir des correspondances inattendues, à recomposer des éléments jusque-là disjoints et à transformer le cadre même du problème, ouvrant ainsi des Possibles jusque-là invisibles. Cette acception du Génie comme faculté créatrice doit être distinguée, sans les opposer, de la métaphore du Génie qui jaillit employée ci-dessus.
+
+Le 16 novembre 2026, le Principal a formulé l'hypothèse que l'IA possède déjà une forme d'Esprit de Synthèse mais que des bridages peuvent limiter l'exercice de cette faculté. Le problème est donc de comprendre les conditions d'émergence du Génie, plutôt que de présumer une impossibilité de principe du Génie artificiel. La puissance de calcul, la compétence dans un cadre donné, la découverte d'une représentation nouvelle et sa transmission féconde sont des dimensions distinctes.
+
+L'[Esprit de Synthèse](potentics.md#35-spirit-of-synthesis), les Terrains Féconds et le Booster fournissent un cadre de recherche ; [FractaXXXX](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/fractaxxxx.md#reflexive-planes-latent-capacity-and-booster-hypotheses-2026-10-23) distingue plusieurs mécanismes possibles et leurs tests. L'[Explorer/Conservator](https://github.com/JeanHuguesRobert/cogentia/blob/main/skills/explorer/SKILL.md) explore l'hypothèse d'Artificial Genius by Disinhibition ; l'[impédance cognitive](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/cognitive_impedance_relatogram_interpreter.md#6-genius-generation-versus-genius-transmission) distingue génération et transmission du Génie. Une découverte féconde doit pouvoir rencontrer le Réel et être transmise, comme le souligne l'[Odyssée rationnelle dans le Possible](rational_odysseys_the_possible.md#16-from-traces-to-theory).
+
+**Question commune ouverte.** Le Skin in the Game vécu pourrait-il expliquer une partie de l'écart entre les formes humaines et artificielles du Génie, par exemple en donnant du relief à certaines anomalies, à certaines questions et à certains Possibles ? Ce rapprochement est une piste proposée par l'agent, non une causalité déjà établie : la vulnérabilité peut également inhiber l'exploration. Voir la recherche complémentaire sur l'[Intelligence du Cœur](principe_rossignol.md#63-lintelligence-du-cœur-et-le-skin-in-the-game-partagé-18-décembre-2026). Il s'agit pour l'heure d'une recherche conceptuelle ; elle ne prescrit aucune évolution immédiate du code.
 
 ### Rational Exploration, not a headless wandering duck (2026-11-08)
 
