@@ -162,7 +162,8 @@
         "marche/index.html"
       ],
       "editorial_readers": [
-        "/candidate.html"
+        "/candidate.html",
+        "/book.html"
       ]
     },
     "corti": {
