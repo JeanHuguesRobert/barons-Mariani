@@ -170,6 +170,8 @@ La formule « Le Réel répond » ajoute : qu’est-ce qui peut me donner tort l
 
 Ce petit déplacement fait entrer l’action dans la connaissance. Une idée n’est plus seulement comparée à d’autres idées. Elle produit une anticipation, parfois un geste, et quelque chose revient.
 
+**Laisser le Réel répondre** demande aussi de préserver l’indépendance de cette réponse. Lorsqu’on interroge une personne ou une institution, on lui donne les éléments nécessaires pour identifier l’objet de la demande. On garde pour l’analyse les hypothèses que la formulation risquerait de lui suggérer, puis on les confronte à ce qui revient. Voir [Interroger le Réel, §17](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/interroger_le_reel.md#17-blindage-épistémique-et-ouverture-à-la-sérendipité).
+
 Il faut déjà ajouter une précaution. Une monnaie, une frontière ou un tribunal n’existent pas comme une pierre existe. Ils dépendent de pratiques collectives, de textes, de croyances, de force et d’institutions. Pourtant leurs décisions peuvent conduire un homme en prison, déplacer de l’argent, ouvrir ou fermer un territoire. Le fait qu’une réalité soit socialement construite ne la rend pas sans conséquence. La définition dickienne est donc un bon test de résistance, non une théorie exhaustive des modes d’existence.
 
 L’essentiel est ailleurs : aucune représentation ne doit pouvoir s’accorder elle-même l’immunité.
