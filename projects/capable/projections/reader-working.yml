@@ -2,7 +2,7 @@
   "schema": "living-book.selection/v0",
   "status": "working",
   "frozen": false,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "source_scope": "corpus-public",
   "edition_identity": "projections/edition-identity.json",
   "chapters": [
@@ -23,6 +23,7 @@
     "projects/capable/manuscript/11-nouveau-contrat-social.md"
   ],
   "magazine": [
+    "projects/capable/doctrine/presomption-opacite-fautive.md",
     "projects/capable/magazine/2026-12-18-education-heure-ia.md",
     "projects/capable/magazine/2026-12-14-offre-electorale-et-pluralisme.md",
     "projects/capable/magazine/2026-12-12-candidature-et-democratie-assistee.md",
@@ -65,7 +66,8 @@
     "projects/capable/annexes/2026-11-27-minitelia-hypotheses-et-epreuves.md",
     "projects/capable/annexes/2026-12-12-senatoriales-qpc-sources.md",
     "projects/capable/annexes/2026-12-17-liberte-capacites-et-ia.md",
-    "projects/capable/annexes/education-heure-ia.md"
+    "projects/capable/annexes/education-heure-ia.md",
+    "research/presomption_opacite_fautive.md"
   ],
   "editorial_notes": [
     "projects/capable/editions/2026-10-28-projection-candidate-n1.md"

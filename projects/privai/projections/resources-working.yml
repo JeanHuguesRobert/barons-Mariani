@@ -77,3 +77,6 @@ resources:
   - id: rectification-numero
     route: /ressources/privai-n2.html
     source: projects/privai/magazine/2026-12-16-consolider-le-livre.md
+  - id: presomption-opacite-fautive
+    route: /ressources/presomption-opacite-fautive.html
+    source: research/presomption_opacite_fautive.md

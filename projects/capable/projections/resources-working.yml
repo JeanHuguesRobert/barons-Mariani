@@ -23,3 +23,9 @@ resources:
   - id: minitelia-hypotheses-et-epreuves
     route: /ressources/minitelia-hypotheses-et-epreuves.html
     source: projects/capable/annexes/2026-11-27-minitelia-hypotheses-et-epreuves.md
+  - id: presomption-opacite-fautive
+    route: /ressources/presomption-opacite-fautive.html
+    source: research/presomption_opacite_fautive.md
+  - id: opacite-inexcusable
+    route: /ressources/opacite-inexcusable.html
+    source: projects/capable/doctrine/presomption-opacite-fautive.md
