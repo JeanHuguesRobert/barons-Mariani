@@ -5,7 +5,7 @@
     {
       "id": "capable",
       "page": "capable.html",
-      "source_sha256": "df86d8507de5de58c2c2e568029cf361b9f4c13ffd515884d497deeff1920f67",
+      "source_sha256": "a3beefa206010a92589f4764911a3969ebde51b99ba8f113ac29e89dea4be117",
       "inputs": [
         {
           "path": "projects/capable/manuscript/00-ouverture.md",
@@ -66,6 +66,10 @@
         {
           "path": "projects/capable/manuscript/11-nouveau-contrat-social.md",
           "sha256": "a51ed824e68627017ef413fddeb63f56c2fbbd39e6aa43d78d715e30f7e74fb6"
+        },
+        {
+          "path": "projects/capable/doctrine/presomption-opacite-fautive.md",
+          "sha256": "7843ebd0ecc57261af3ff9620202d6c7610b7f8a2a5301c50772413ec83914f6"
         },
         {
           "path": "projects/capable/magazine/2026-12-18-education-heure-ia.md",
@@ -222,6 +226,10 @@
         {
           "path": "projects/capable/annexes/education-heure-ia.md",
           "sha256": "589731581e35a9366b2c2c2816c2eb8347610d171dd978c1d297d2a89087fd82"
+        },
+        {
+          "path": "research/presomption_opacite_fautive.md",
+          "sha256": "c122f18ec194ee0e34cd2f43987d6f68310b7f30f934acc6046763f5f5e1c058"
         },
         {
           "path": "projects/capable/editions/2026-10-28-projection-candidate-n1.md",
