@@ -1,6 +1,7 @@
 ---
 title: "Gaffori–Mariani–Capucins de Corte — enquête critique"
 date: "2026-10-18"
+last_modified_at: "2026-12-20"
 status: "working-paper"
 language: fr
 document_role: research-note
@@ -21,17 +22,26 @@ provenance:
 1. **Meurgey, p. 2 (transcription de travail GitHub)** : les Gaffori figurent parmi les alliances directes des Mariani. Attesté comme assertion de Meurgey, généalogie précise non indiquée à cet endroit.
 2. **Meurgey, p. 4 (transcription de travail)** : citation d'un acte de baptême de Corte daté du 10 août 1675, mentionnant une enfant de parents « de Gafforijs » et un « Marianus Orsini de Marianis » comme l'un de ceux la présentant aux fonts. C'est une transcription d'un acte cité, non une consultation directe du registre original. La lecture du latin reste à contrôler.
 3. **Meurgey, p. 8 (transcription de travail)** : Hyacinthe Mariani (1778–1854) épouse Louise Gaffori ; trois enfants sont indiqués. Le lien exact de Louise avec la descendance du général Jean-Pierre reste à démontrer.
-4. **Meurgey, p. 11 (photographie examinée, PDF « Pièces Mariani DRAC », page technique 26, image gauche)** : « Les parrains furent : le maréchal de camp Gaffori et Mme Gaffori, son épouse. » Le texte précise qu'Antoine-Dominique Mariani est né le 15 septembre 1776 à Muracciole et que les Gaffori étaient « d'anciens parents des Mariani ». **Attestation forte de ce que dit le livre**, et non vérification par l'acte de baptême. Le prénom des parrains n'est pas imprimé dans cette phrase.
+4. **Meurgey, p. 11 (photographie examinée, PDF « Pièces Mariani DRAC », page technique 26, image gauche)** : « Les parrains furent : le maréchal de camp Gaffori et Mme Gaffori, son épouse. » Le texte précise qu'Antoine-Dominique Mariani est né le 15 septembre 1776 à Muracciole et que les Gaffori étaient « d'anciens parents des Mariani ». **Attestation de ce que dit le livre** ; la date du 15 est contredite par les extraits ci-dessous. Le prénom des parrains n'est pas imprimé dans cette phrase.
 5. **Pages 9–10, 12–13 et 15–17** : premiers relevés locaux sélectifs issus des photographies ; ni complets ni validés indépendamment. Les pages 9–10 évoquent des mariages Filippini–Gaffori ; les pages 13 et 17 mentionnent les Capucins et des sépultures. Toutes ces lectures doivent être collationnées et corrigées contre les photographies avant transcription canonique.
 6. **Page 14** : non localisée dans le lot inspecté, **pas démontrée absente du livre ni du fichier source**. Le PDF de la DRAC photographie les pages dans un ordre non identique à la pagination imprimée.
+
+## Acte de baptême de 1776 — deux extraits certifiés
+
+**Source :** Archives nationales, [dossier de Légion d'honneur LH//1739/28, notice Léonore 248078](https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/248078). Les extraits reproduisent **le même acte**, selon deux chaînes de copie et de certification :
+
+- [Vues 002](https://www.leonore.archives-nationales.culture.gouv.fr/archives-images/LH137/FRDAFAN83_OL1739028v002_L.jpg) et [003](https://www.leonore.archives-nationales.culture.gouv.fr/archives-images/LH137/FRDAFAN83_OL1739028v003_L.jpg) : extrait italien des registres au greffe de l'administration municipale du canton de Corte ; attestation du 26 nivôse an VIII, collation certifiée par l'état civil de Corte le 29 juillet 1840 et signature légalisée le 4 août 1840.
+- [Vues 007](https://www.leonore.archives-nationales.culture.gouv.fr/archives-images/LH137/FRDAFAN83_OL1739028v007_L.jpg) et [008](https://www.leonore.archives-nationales.culture.gouv.fr/archives-images/LH137/FRDAFAN83_OL1739028v008_L.jpg) : extrait italien du registre au greffe du Tribunal de première instance de Corte, avec traduction française notariée ; légalisations du 23 mars 1838.
+
+Antoine Dominique est né le **19 septembre 1776** et baptisé le **26 septembre 1776** par Gio. Stefano Mariani (Jean-Étienne), curé de Vivario, agissant comme prêtre de la paroisse Santa Maria. Giuseppe Maria Mariani et Maria Maddalena, son épouse, sont dits citoyens notables de Corte. Cette mention ne fixe pas le lieu de naissance. Le colonel **Francesco Gafforio** (graphie variable) et **Maria Appollonia**, son épouse, sont les parrain et marraine désignés. L'acte distingue leurs représentants, **Antoine Toussaint Muracciole** et **Marie Benoîte**, son épouse, selon la traduction française. Il ne donne ni le nom de naissance de Maria Appollonia ni le degré de parenté entre les familles.
 
 ## Personnes — ne pas fusionner les homonymes
 
 | Identifiant de travail | Personne | État |
 |---|---|---|
 | GAFFORI-JEAN-PIERRE | Jean-Pierre Gaffori / Gafforio / Gafforj, général de la résistance à Gênes, mort en 1753 | Identité historiquement solide ; **1704, année usuelle mais non établie par acte primaire ; 1710, variante historique documentée** (voir section critique ci-dessous) ; date précise de décès à vérifier |
-| GAFFORI-FRANCOIS-ANTOINE | François Antoine Gaffori, fils du précédent, maréchal de camp, 1744 env.–1796 | Identification du parrain de 1776 **fortement probable**, mais Meurgey p. 11 ne donne pas son prénom |
-| GAFFORI-EPOUSE-1776 | « Mme Gaffori », épouse du parrain, selon Meurgey | Marie Apollonie Sansonetti proposée par sources généalogiques secondaires ; à confirmer |
+| GAFFORI-FRANCOIS-ANTOINE | François Antoine Gaffori, fils du précédent, maréchal de camp, 1744 env.–1796 | Identification du parrain **fortement probable** : l'acte nomme Francesco Gafforio, colonel du régiment provincial corse |
+| GAFFORI-EPOUSE-1776 | Maria Appollonia, épouse du parrain, nommée dans l'acte | Marie Apollonie Sansonetti proposée par sources généalogiques secondaires ; à confirmer |
 | GAFFORI-ABBE-1768 | Abbé François Antoine Gaffori, présenté comme officiant au baptême de Joseph Bonaparte | Identification distincte par défaut ; l'homonymie ne démontre pas la distinction biologique |
 | GAFFORI-AVOCAT-1830 | Avocat Gaffori lié aux rivalités cortenaises dans le récit de Meurgey | Personne à identifier ; ne peut être le général mort en 1753 ni son fils mort en 1796 |
 | GAFFORI-LOUISE | Louise Gaffori, épouse d'Hyacinthe Mariani | Attestée chez Meurgey p. 8 ; ascendance non prouvée |
@@ -86,7 +96,7 @@ La [note de Pierre Lamotte sur les archives d'état civil de Corse](https://arch
 ## Reprise ordonnée
 
 1. Collationner les pages 9–17 et l'ensemble des annotations visibles, sans compléter les lacunes par conjecture. Retrouver la p. 14.
-2. Rechercher l'acte baptismal de Muracciole (septembre 1776), et identifier l'épouse du parrain.
+2. Retrouver le folio paroissial original (baptême du 26 septembre 1776) ; les extraits Léonore sont acquis. Vérifier le nom de naissance de Maria Appollonia. Le [fonds RHFC](https://genealogie-rhfc.fr/nous-connaitre/fonds-rhfc) signale les BMS de Muracciole di Vivario (1773–1794), sans établir que le folio s'y trouve.
 3. Établir l'identité de Louise Gaffori et de l'avocat du XIXe siècle par actes.
 4. Rechercher les actes fonciers du couvent des Capucins, notamment la vente annoncée de 1845.
 5. Propager seulement les relations vérifiées dans les registres `personnes.tsv` et `relations.tsv`, avec provenance et degré de preuve.
