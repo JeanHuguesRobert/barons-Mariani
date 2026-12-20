@@ -1,0 +1,65 @@
+schema_version: '0.1-pilot'
+unit_id: ochju-dossier-02
+status: exploratory_partial_review_pending
+packet: https://github.com/JeanHuguesRobert/barons-Mariani/issues/181
+source:
+  url: https://fsucieta.github.io/enquetes/02-le-mythe-des-subventions/
+  retrieved_at: '2026-12-20T13:22:44Z'
+  sha256: b9e8fe5af12d7c46573178c58beea435e6cf85dedc6c9f7c6ad35b2e40cb1c09
+ircom:
+  url: https://static.data.gouv.fr/resources/limpot-sur-le-revenu-par-collectivite-territoriale-ircom/20260526-131537/ircom-2025-revenus-2024.zip
+  retrieved_at: '2026-12-20T13:22:58Z'
+  sha256: 3df14c80f69afb76a8c6d1f13cd2fb9e861ba9e162bc1e516c6fb2ed77338b00
+  reference_year: 2024
+  method: reproduce_d02.py
+  published_commune_totals: {foyers: 218019, impot_net_eur: 418738128}
+  official_region_totals: {foyers: 218066, impot_net_eur: 418797894}
+  non_communicated: {foyers_communes: 7, impot_communes: 8}
+propositions:
+  - id: D02-P01
+    register: D1
+    statement: Nombre de foyers fiscaux corses et montant de leur impôt net sur les revenus 2024.
+    source_locator: section 1, IRCOM
+    evaluation: {presence: fort, precision: fort, preuve: fort, verifiabilite: fort}
+    status: corrected_by_official_aggregate
+    objections: [OCHJU-D02-O02]
+  - id: D02-P02
+    register: D1
+    statement: Solde net de 809.15 millions EUR par an.
+    source_locator: section 7, tableau des treize flux
+    evaluation: {presence: fort, precision: partiel, preuve: faible, verifiabilite: partiel}
+    status: arithmetic_only_verified
+    objections: [OCHJU-D02-O01, OCHJU-D02-O03]
+  - id: D02-P03
+    register: D2
+    statement: Les mécanismes de centralisation fiscale expliqueraient une dépendance économique territoriale.
+    source_locator: sections 1 a 7
+    evaluation: {presence: fort, precision: partiel, preuve: faible, verifiabilite: partiel}
+    status: causal_hypothesis
+  - id: D02-P04
+    register: D3
+    statement: Autonomie financière et préservation foncière, accès aux services.
+    source_locator: section 9
+    evaluation: {presence: fort, precision: partiel, preuve: non_applicable, verifiabilite: non_applicable}
+    status: normative_goal
+  - id: D02-P05
+    register: D4
+    statement: Régies eau et énergie, part territoriale de TVA touristique, réindexation DCT, territorialisation IS et réforme fiscale foncière.
+    source_locator: section 9
+    evaluation: {presence: fort, precision: partiel, preuve: faible, verifiabilite: partiel}
+    status: proposed_mechanisms_not_yet_audited_individually
+objections:
+  - id: OCHJU-D02-O01
+    target: D02-P02
+    status: open
+    test: Le quotient par le nombre de foyers fiscaux ne donne pas 4919 EUR; rechercher le dénominateur réel et son millésime.
+  - id: OCHJU-D02-O02
+    target: D02-P01
+    status: resolved_for_aggregate
+    test: Comparer sommes communales publiées et total régional DGFiP.
+    response: Sept effectifs et huit montants non communiqués; utiliser le total régional sans reconstituer les cellules masquées.
+  - id: OCHJU-D02-O03
+    target: D02-P02
+    status: open
+    test: Examiner chevauchement CSI et fiscalité foncière, et cohérence des périmètres des treize postes.
+review: {independent: pending, legal_qualification: pending, coverage: partial}

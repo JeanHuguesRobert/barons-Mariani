@@ -17,6 +17,7 @@ architecture:
   manuscript: projects/2038/manuscript/
   magazine: projects/2038/magazine/
   annexes: projects/2038/annexes/
+  territorial_research: projects/2038/research/ochju/
   editions: projects/2038/editions/index.md
   projections: projects/2038/projections/
   deploy: projects/2038/deploy/README.md

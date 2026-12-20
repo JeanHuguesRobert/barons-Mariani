@@ -4,9 +4,9 @@ author: unknown
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-11"
-last_modified_at: "2026-12-11"
+last_modified_at: "2026-12-20"
 status: working-paper
-version: "0.1"
+version: "0.2"
 document_role: source
 document_kind: manuscript-chapter
 visibility: public
@@ -52,3 +52,14 @@ review:
 13. Trajectoire et indicateurs 2026–2038.
 
 La première version du manuscrit couvre l'ouverture, l'habitat et le temps, les capacités et la trajectoire ; les autres chapitres restent à développer. Les statistiques et les dispositions juridiques précises restent à documenter à partir des sources officielles. Aucune édition n'est gelée.
+
+
+## Examen des travaux voisins : Seconde Méthode et G4D
+
+Mandat de recherche du Principal du 20 décembre 2026, [paquet maître #180](https://github.com/JeanHuguesRobert/barons-Mariani/issues/180). L’OCHJU et Bufitonu sont des travaux voisins à examiner dans une perspective de découverte et de coopération, sans présumer la validité de leurs conclusions ni des nôtres.
+
+La [Seconde Méthode](../../../research/second_method.md) gouverne la production de connaissances : séparation de la participation épistémique et de la décision politique humaine, publication du processus, objections de plein droit, double lecture humaine/machine et démonstration reproductible. La [G4D en cours de formalisation](https://github.com/JeanHuguesRobert/cogentia/issues/378) distingue D1 constats, D2 causes, D3 finalités et D4 solutions. Elle ne constitue pas un score global de qualité politique. Les finalités normatives ne sont pas des faits à prouver ; les mécanismes causaux et les solutions doivent être éprouvés. La qualification juridique est indépendante.
+
+Une seule collecte alimente les deux lectures. Chaque proposition garde son origine, son périmètre, sa date, son statut, ses objections et réponses. Les sources officielles, les travaux voisins et nos propres hypothèses sont soumis aux mêmes exigences. Une intention alléguée n’est pas un fait démontré. Les effets des solutions sont distingués des intentions, moyens et annonces. Les arbitrages politiques appartiennent aux humains. La recherche, les résultats négatifs et les incertitudes restent visibles ; aucune promotion doctrinale implicite.
+
+Le [pilote fiscal #181](https://github.com/JeanHuguesRobert/barons-Mariani/issues/181) doit démontrer la reproductibilité avant généralisation. Les [résultats de travail](../research/ochju/) restent distincts des conclusions stabilisées et du manuscrit. Les lots #182 (énergie), #183 (foncier et SIG), #184 (services et mobilité) héritent de ce protocole. Les objections et retours du pilote contribuent à la qualification de la G4D, sans se substituer au Reality Test prévu dans Cogentia #380.
