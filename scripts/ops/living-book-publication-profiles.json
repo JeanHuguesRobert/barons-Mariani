@@ -10,6 +10,11 @@
         "manuscrit.html"
       ],
       "managed_site_files": [
+        "index.html",
+        "sources.html",
+        "chronologie.html",
+        "guide.html",
+        "guide.js",
         "magazine.html",
         "annexes.html",
         "manuscrit.html"
