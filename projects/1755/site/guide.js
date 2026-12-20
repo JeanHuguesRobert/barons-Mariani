@@ -37,7 +37,7 @@ document.addEventListener("DOMContentLoaded", () => {
       },
       {
         keywords: ["manuscrit", "archives", "cote", "unesco", "original"],
-        response: "Les Archives du Pumonti ont confirmé la cote 1 J 7/1. Le <a href='https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/1755/sources/constitution-1755-manuscrit/transcription/registre-consolide-11-vues.md'>registre des onze vues</a> distingue lectures partielles et passages à vérifier. Il ne constitue pas une transcription intégrale validée."
+        response: "Les Archives du Pumonti ont confirmé la cote 1 J 7/1. Le <a href='vues.html'>registre des onze vues</a> distingue lectures partielles et passages à vérifier. Il ne constitue pas une transcription intégrale validée."
       }
     ];
 
@@ -83,6 +83,11 @@ document.addEventListener("DOMContentLoaded", () => {
   const contribOutput = document.getElementById("contrib-output");
 
   if (contribForm && contribOutput) {
+    const view = new URLSearchParams(window.location.search).get("vue");
+    if (/^(000[2-9]|001[056])$/.test(view)) {
+      document.getElementById("contrib-type").value = "correction_textuelle";
+      document.getElementById("contrib-ref").value = "Archives du Pumonti · 1 J 7/1 · FRAD02A_" + view;
+    }
     contribForm.addEventListener("submit", (e) => {
       e.preventDefault();
       const type = document.getElementById("contrib-type").value;

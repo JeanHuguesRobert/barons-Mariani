@@ -10,6 +10,11 @@
         "manuscrit.html"
       ],
       "managed_site_files": [
+        "vues.html",
+        "lecture-0002.html",
+        "contribuer.html",
+        "styles.css",
+        "mentions.html",
         "index.html",
         "sources.html",
         "chronologie.html",

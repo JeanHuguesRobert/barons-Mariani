@@ -26,7 +26,7 @@
   </header>
 
   <main id="contenu">
-    <span class="pill">Face 5 · Collecte Engageante</span>
+    <a href="vues.html">Choisir une des onze vues</a>
     <h1>Contribuer au Livre Vivant 1755</h1>
     <p class="lede">Un Livre Vivant vit des objections, des rectifications d'archives et des contributions critiques de ses lecteurs. Vous pouvez soumettre une pièce inédite, contester une interprétation ou proposer un amendement textuel.</p>
 
@@ -37,8 +37,8 @@
       <p class="muted">En cas de détail paléographique litigieux, vérifier sur les TIFF originaux conservés hors GitHub ; toute proposition reste soumise à validation contradictoire.</p>
     </section>
     <div class="interactive-box">
-      <h2>Générateur local de contribution / objection</h2>
-      <p class="muted">Ce formulaire fonctionne exclusivement dans votre navigateur (aucun envoi serveur occulte). Il produit un bloc textuel normalisé prêt à être versé au corpus.</p>
+      <h2>Préparer votre contribution</h2>
+      <p class="muted">Indiquez le passage concerné et votre proposition. Vous pourrez relire et copier votre texte avant de choisir comment le transmettre.</p>
       
       <form id="contrib-form">
         <label for="contrib-type">Nature de la contribution :</label>
@@ -56,7 +56,7 @@
         <input type="text" id="contrib-author" placeholder="Chercheur indépendant, étudiant, archiviste...">
 
         <label for="contrib-text">Exposé argumenté de votre contribution :</label>
-        <textarea id="contrib-text" rows="5" placeholder="Décrivez les sources primaires, la cote d'archive ou la contradiction constatée..." required></textarea>
+        <textarea id="contrib-text" rows="5" placeholder="Indiquez la ligne ou la zone, votre lecture et vos raisons. Placez les lettres incertaines entre crochets." required></textarea>
 
         <button type="submit">Générer le bordereau de contribution</button>
       </form>

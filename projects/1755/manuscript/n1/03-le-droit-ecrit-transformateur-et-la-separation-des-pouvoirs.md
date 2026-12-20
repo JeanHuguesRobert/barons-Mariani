@@ -17,52 +17,18 @@ visibility: public
 
 ## 1. La mécanique institutionnelle paolienne
 
-L'architecture institutionnelle instaurée par la Constitution de 1755 ne relève pas d'une utopie théorique : c'est un mécanisme constitutionnel opératoire conçu pour empêcher la résurgence de la tyrannie et le factionnalisme des grandes familles.
+Qui décide, qui applique la décision et qui peut en contester l’exécution ? Pour comprendre le gouvernement de Paoli, il faut distinguer les règles écrites en novembre 1755 et les pratiques qui se développent jusqu’en 1769.
 
-```mermaid
-flowchart TD
-    subgraph CorpsCivique["Corps Civique des Pievi"]
-        Peuple["Assemblées de Village & Pievi\n(Chefs de famille, femmes chefs de ménage)"]
-    end
+| Institution | Question à vérifier | Pièce à rechercher |
+| --- | --- | --- |
+| Communautés et pièves | Qui participe à la désignation des représentants ? | Procès-verbal local précisant les votants et l’objet du vote |
+| Diète générale | Qui convoque l’assemblée et à quelle fréquence ? | Disposition sur la convocation et convocations datées |
+| Général et Conseil d’État | Comment se répartissent les décisions administratives et judiciaires ? | Délibérations, signatures et jugements |
+| Sindacato | Qui peut mettre en cause un responsable et avec quel résultat ? | Plainte, décision et trace de son exécution |
 
-    subgraph PouvoirLegislatif["Pouvoir Législatif Suprême"]
-        Dieta["Dieta Generale\n(Députés élus au mandat impératif)"]
-    end
+Un premier exercice consiste à retrouver sur la [vue 0002](https://1755.acorsica.org/lecture-0002.html) les mots attribués à une convocation annuelle. La localisation de ce passage reste discutée. Même une lecture certaine de la règle laisserait ouverte la question de sa mise en œuvre.
 
-    subgraph PouvoirExecutif["Pouvoir Exécutif Responsable"]
-        General["Pascal Paoli\n(Général de la Nation)"]
-        Conseil["Consiglio di Stato\n(9 Conseillers élus par provinces)"]
-    end
-
-    subgraph ControleContrePouvoir["Contrôle & Contre-Pouvoir"]
-        Sindacato["Il Sindacato\n(Chambre des Syndics d'audit)"]
-    end
-
-    subgraph Justice["Ordre Judiciaire"]
-        Tribunaux["Magistrature Civile & Criminelle\n(Giustizia Paolina)"]
-    end
-
-    Peuple -->|Élit annuellement| Dieta
-    Dieta -->|Élit et contrôle| General
-    Dieta -->|Élit les 9 membres| Conseil
-    Dieta -->|Élit les magistrats| Sindacato
-    General -->|Préside l'exécutif| Conseil
-    Conseil -->|Administre justice, guerre, finances| Tribunaux
-    Sindacato -.->|Contrôle permanent des abus| General
-    Sindacato -.->|Juge les fautes des magistrats| Conseil
-    Sindacato -.->|Rend compte publiquement à| Dieta
-```
-
-### L'exécutif collégial et responsable
-Le Général de la Nation n'est pas un monarque absolu. Il est le premier magistrat de la République, élu par la Diète et révocable par elle. Pour éviter la personnalisation du pouvoir, il est assisté du **Consiglio di Stato** (Conseil d'État), composé de neuf conseillers élus représentant les trois grandes provinces (au-delà des monts, en-deçà des monts et la juridiction du centre).
-Le Conseil d'État est subdivisé en trois sections opérationnelles :
-1. La Justice ;
-2. La Guerre ;
-3. Les Finances et le Bien public.
-
-### Le Sindacato : l'invention du contre-pouvoir de contrôle
-L'une des créations les plus originales de Paoli est le **Sindacato** (la Chambre des Syndics). Composé de magistrats intègres élus par la Diète, le Sindacato est une cour constitutionnelle et administrative avant l'heure.
-Tout citoyen lésé par l'arbitraire d'un officier public, d'un juge, d'un collecteur d'impôt ou même d'un ordre du Général peut saisir le Sindacato. L'institution dispose du pouvoir de suspendre les officiers corrompus, d'annuler les décisions arbitraires et de faire comparaître les magistrats devant la Diète.
+La séparation des pouvoirs est ici une hypothèse à éprouver fonction par fonction. Quel organe rend la justice lorsque la décision contestée émane du gouvernement lui-même ? La réponse permettrait de préciser les limites du rapprochement avec une cour constitutionnelle contemporaine.
 
 ## 2. La « Giustizia Paolina » et l'extinction des vendettas
 

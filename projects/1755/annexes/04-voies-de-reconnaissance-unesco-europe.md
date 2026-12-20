@@ -22,12 +22,11 @@ Le Projet #1755 ([`research/autonomia/projet_1755.md`](../../research/autonomia/
 
 Trois voies de reconnaissance institutionnelle multilatérales sont identifiées :
 
-```mermaid
-flowchart TD
-    Dossier["Dossier Probatoire Scientifique 1755\n(Archives vérifiées, édition critique, comité transnational)"] --> V1["Voie 1 : UNESCO\nRegistre Mémoire du Monde"]
-    Dossier --> V2["Voie 2 : Union Européenne\nLabel du Patrimoine Européen"]
-    Dossier --> V3["Voie 3 : Conseil de l'Europe\nItinéraire Culturel des Lumières et de la Liberté"]
-```
+Trois pistes à étudier en parallèle, chacune avec son objet propre.
+
+- UNESCO, Mémoire du monde — le patrimoine documentaire.
+- Union européenne, Label du patrimoine européen — la portée européenne du site de Corte.
+- Conseil de l’Europe, itinéraires culturels — les échanges transnationaux autour de Paoli.
 
 ---
 
