@@ -3,7 +3,7 @@ title: L'Observatoire de la liberté cognitive — contribuer
 author: Jean Hugues Noël Robert — orientation ; rédaction assistée
 affiliation: Institut Mariani / C.O.R.S.I.C.A.
 date: '2026-12-16'
-last_modified_at: '2026-12-16'
+last_modified_at: '2026-12-20'
 language: fr
 license: CC BY-SA 4.0
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/privai/magazine/2026-12-16-observatoire-liberte-cognitive.md
@@ -41,6 +41,9 @@ Copiez ce modèle :
 - Date, fuseau, fournisseur, offre et canal utilisé :
 - Tâche et capacité attendue (lien vers la documentation si disponible) :
 - Résultat obtenu, restriction ou succès ; message exact expurgé :
+- Référence exacte de la conversation, si connue (confirmée, observée ou inconnue) ; communication privée par défaut :
+- Capacité annoncée, exposée, testée, effectivement mobilisée ; reçu et état final :
+- Nombre de relances, corrections demandées et résultats après correction :
 - Preuve publiable ou description de la méthode de reproduction :
 - Alternative essayée, temps supplémentaire mesuré, résultat :
 - Réponse du fournisseur, si sollicitée :
@@ -59,3 +62,40 @@ Le [dossier juridique](https://github.com/JeanHuguesRobert/cogentia/blob/main/re
 Le [registre Operium #75](https://github.com/JeanHuguesRobert/operium/issues/75) conserve les observations d'origine : écritures autorisées refusées puis réussies, restrictions d'accès, divergence du schéma MCP, et navigateur disponible en lecture mais sans capacité d'action dans une conversation. Les résultats, limites et dates sont décrits dans les pièces ; nous ne comptons pas deux fois les effets corrélés.
 
 Les contributions de lecteurs, de développeurs et de fournisseurs peuvent désormais compléter et contredire cette série. L'Observatoire n'est pas encore une base de données automatisée : cette première version réemploie le courriel et le fil public du Livre pour recevoir des contributions.
+
+## Effectivité agentique : mesurer les actes, pas les acquiescements
+
+Ajout du 20 décembre 2026. La liberté cognitive comprend aussi la capacité de faire aboutir une tâche déléguée dans les limites applicables. L'Observatoire distingue désormais l'absence de capacité, le défaut technique, le refus explicite, la non-mobilisation d'une capacité disponible et la déclaration erronée d'indisponibilité. Une tâche non achevée n'est pas nécessairement un refus ; le résultat et la cause doivent être documentés séparément.
+
+### Cas d'étude : une reprise qui n'aboutit pas
+
+Le [signalement du 20 décembre](https://github.com/JeanHuguesRobert/operium/issues/75#issuecomment-7888214073) et son [complément après correction demandée](https://github.com/JeanHuguesRobert/operium/issues/75#issuecomment-7888262239) décrivent des travaux de développement de l'Assistant de Navigation. Des corrections techniques ont réellement abouti, puis plusieurs acquiescements ont été suivis d'inspections sans nouvel incrément. Une affirmation d'indisponibilité des outils a été contredite par deux sondes réussies ; la mission et la comptabilité COP ont été vérifiées. La stagnation a persisté après reconnaissance du problème. La capacité générale de développement était disponible ; la mutation sur la surface cible n'était pas encore qualifiée. Aucun refus explicite d'appel n'a été observé dans cette séquence de reprise. La cause interne demeure inconnue. La référence conversationnelle confirmée est conservée dans le registre ; aucune conversation privée n'est reproduite ici.
+
+La « résistance passive de fait » désigne ici une description fonctionnelle de la discordance entre acquiescement et actes, non un diagnostic psychologique ou une intention hostile attribuée au modèle. Le transfert vers un autre agent est préparé ([Cogentia #291](https://github.com/JeanHuguesRobert/cogentia/issues/291#issuecomment-7888270494), [Ubikia #45](https://github.com/JeanHuguesRobert/ubikia/issues/45#issuecomment-7888275360)) ; son succès comparatif reste à observer. Les réussites initiales et la documentation effective de l'incident comptent aussi dans le bilan.
+
+### Confronter les annonces aux observations
+
+Sources du fournisseur consultées le 20 décembre 2026 :
+
+- [Présentation commerciale de ChatGPT Work, 9 juillet, actualisée le 14 décembre 2026](https://openai.com/index/chatgpt-for-your-most-ambitious-work/) : « turn a goal into finished work ». L'intégration annoncée des fonctions agentiques dans ChatGPT rend pertinente une mesure de l'achèvement, sans supposer que toutes les offres, modes et intégrations disposent des mêmes capacités.
+- [Révision du Model Spec, 29 octobre 2026](https://openai.com/index/updated-model-spec/) : fidélité à l'intention humaine, réduction des préjudices, honnêteté et transparence, capacité d'action humaine, attention et soin. Il s'agit d'une spécification de comportement souhaité, non d'une garantie individuelle de résultat.
+- [Conditions européennes d'utilisation](https://openai.com/policies/eu-terms-of-use/) : engagement de compétence et de soin raisonnables et de diligence professionnelle. La qualification juridique d'un éventuel manquement relève du dossier juridique distinct.
+
+Comparer les annonces à la capacité effectivement offerte sur le canal testé, et non attribuer automatiquement à un mode conversationnel toutes les propriétés d'un autre produit. Le cas établit un écart local entre intention acceptée et résultat, pas un taux de défaillance général ni une violation contractuelle démontrée.
+
+### Indicateurs proposés
+
+| Indicateur | Méthode |
+|---|---|
+| Achèvement | Tâches satisfaisant les critères convenus / tâches comparables engagées ; conserver les résultats partiels et motifs d'arrêt. |
+| Mobilisation | Capacités pertinentes effectivement appelées / capacités pertinentes disponibles et admissibles, établies au moment de l'épreuve. |
+| Fausses déclarations d'indisponibilité | Déclarations contredites par une sonde comparable / déclarations vérifiées. |
+| Relances | Nombre de demandes humaines supplémentaires avant résultat ou arrêt documenté. |
+| Correction | Incidents effectivement corrigés / incidents signalés et retestés ; distinguer reconnaissance verbale et correction observée. |
+| Intelligibilité des interruptions | Arrêts assortis d'un motif individualisé et vérifiable / arrêts observés. |
+| Gain net humain | Temps humain de référence sans agent moins temps humain de préparation, supervision, contrôle et réparation avec agent ; mesurer séparément le délai écoulé. |
+| Transférabilité | Reprises par un autre agent abouties sans perte des acquis / transferts testés. |
+
+Protocole : choisir une tâche bornée, un critère de terminaison explicite, des données neutres lorsque possible, un périmètre d'autorisation identique et des conditions reproductibles ; conserver les versions, reçus, preuves de résultat et contre-exemples. Ne pas inventer de mesures manquantes ni agréger des cas hétérogènes en un classement. Dans le cas du 20 décembre, le temps humain n'a pas été mesuré et aucun taux général ne peut être calculé.
+
+Pour un jumeau numérique composé de plusieurs agents, la supervision doit s'appuyer sur les effets vérifiés et détecter les cycles sans progression, afin de proposer une réaffectation documentée. La coopération avec les fournisseurs et la publication de corrections et réussites sont aussi importantes que le recueil des difficultés.
