@@ -1,0 +1,22 @@
+schema_version: '0.1-pilot'
+status: reproduced_aggregate_review_pending
+reference_year: 2024
+retrieval_date: '2026-12-20'
+delivery: latest_on_retrieval
+source_documentation: https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres-geolocalisees
+source_archive: '20261220T140144Z'
+sources:
+  - {department: '2A', url: 'https://files.data.gouv.fr/geo-dvf/latest/csv/2024/departements/2A.csv.gz', sha256: '93e9d80d1ffc0fcbd826ce7f5d8fee0768f09c754bdfa5a9c263684c76fcbb99'}
+  - {department: '2B', url: 'https://files.data.gouv.fr/geo-dvf/latest/csv/2024/departements/2B.csv.gz', sha256: '589683cce606ddc83a4a92e79ae321dc43e95e846afc576af9d0bbc95d5de2c3'}
+method: reproduce_dvf2024.py
+scope: all mutation natures; count one distinct nonmissing value per mutation id; no personal profiling
+results:
+  '2A': {rows: 7503, mutations: 3448, missing_value: 5}
+  '2B': {rows: 9882, mutations: 4063, missing_value: 30}
+  total: {rows: 17385, mutations: 7511, missing_value: 35, value_eur: 1819429169.65, conflicting_values: 0, multiple_dispositions: 69, cross_department_id_overlap: 0}
+  naive_row_sum_eur: 6147161330.48
+comparison:
+  ochju: {mutations: 7320, value_eur: 1809000000}
+  difference: {mutations: 191, value_eur: 10429169.65}
+  interpretation: Different delivery or filters possible; not established as error.
+limitations: [not_a_tax_base, not_all_mutations_are_sales, missing_values_not_zero, no_regime_split, independent_review_pending, mutation_ids_not_stable_across_deliveries]

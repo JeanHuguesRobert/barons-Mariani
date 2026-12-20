@@ -19,3 +19,5 @@ Les 13 postes du tableau de L’OCHJU totalisent bien 809,15 M EUR, sans que cel
 Le [rapport amical cumulatif](rapport-amical.md) est une projection des résultats et objections destinée aux auteurs, en préparation et non transmise.
 
 La [matrice des treize flux](d02-flux.yaml) distingue inventaire livré et réconciliation encore ouverte. Les chevauchements sont des hypothèses à tester, pas des doubles comptes démontrés.
+
+[Reproduction DVF 2024](dvf2024.yaml) : 7 511 mutations, 1 819 429 169,65 EUR de valeurs renseignées ; comparaison conditionnée au millésime et aux filtres. [Script](reproduce_dvf2024.py).
