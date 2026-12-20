@@ -1,0 +1,45 @@
+---
+title: Rapport amical à L’OCHJU — contributions et objections
+status: working-paper
+language: fr
+date: '2026-12-20'
+last_modified_at: '2026-12-20'
+author: unknown
+ai_assisted_by: [ChatGPT GPT-6.2]
+document_role: derived
+document_kind: research-report
+visibility: public
+lifecycle_state: working
+provenance:
+  origin_type: repository
+  origin_ref: https://github.com/JeanHuguesRobert/barons-Mariani/issues/180
+review:
+  status: unreviewed
+  reviewed_by: []
+---
+
+# Rapport amical à L’OCHJU
+
+**Document de travail — non transmis — destiné à la relecture du Principal.**
+
+Nous tenons à remercier les personnes qui rendent publiques les investigations de L’OCHJU. Dans le cadre de Corsica2038, nous examinons vos travaux afin d’en réutiliser les connaissances solides, de comprendre les problèmes territoriaux et de rechercher des solutions effectives. Nous appliquons à nos propres propositions les mêmes exigences qu’aux vôtres. Nos observations sont des contributions ouvertes à votre contradiction, non un jugement sur vos intentions.
+
+## Dossier 02 — Fiscalité
+
+Source : [enquête fiscale](https://fsucieta.github.io/enquetes/02-le-mythe-des-subventions/), version récupérée le 20 décembre 2026 à 13:22:44 UTC, SHA-256 `b9e8fe5af12d7c46573178c58beea435e6cf85dedc6c9f7c6ad35b2e40cb1c09`. [Registre de recherche](d02.yaml), [script reproductible](reproduce_d02.py).
+
+| Référence | Observation | Proposition ou question |
+|---|---|---|
+| OCHJU-D02-O02, section 1 | Les chiffres IRCOM publiés correspondent à la somme des cellules communales disponibles. Le total officiel régional est 218 066 foyers et 418 797 894 EUR, contre 218 019 et 418 738 128 EUR. Sept effectifs et huit montants communaux sont non communiqués. | Employer le total régional. Nous avions initialement commis la même erreur de portée avant de renforcer notre test. |
+| OCHJU-D02-O01, section 7 | 809 150 000 / 218 019 donne 3 711,37 EUR, et non 4 919. Le dénominateur implicite est environ 164 495. | Pourriez-vous préciser le nombre, la définition et le millésime des ménages ou foyers retenus ? |
+| OCHJU-D02-O03, sections 2 et 7 | Les treize postes totalisent bien 809,15 M EUR. Le détail foncier totalise 77,92 M EUR, le tableau en indique 77,47 ; la CSI figure dans le détail et séparément au tableau. | Fournir la réconciliation des deux montants, la formule et le périmètre de chaque poste ; vérifier les chevauchements avec les 420 M EUR initiaux. |
+| OCHJU-D02-O04, section 4 | Le gel de la dotation de base de 187 M EUR est documenté. Le CGCT L4425-26 prévoit une évolution comme la DGF, pas directement comme l’IPC. Les dotations exceptionnelles doivent être distinguées du montant de base. | Séparer scénario d’indexation sur les prix, règle juridique et crédits effectivement exécutés ; préciser la série d’inflation utilisée. |
+| OCHJU-D02-O05, section 2 | CGI 1644 : les frais de 1641 s’ajoutent au produit destiné aux collectivités. Une recette brute de frais ne constitue pas en elle-même un bénéfice net. | Distinguer charge du contribuable, produit des collectivités, recettes de l’État et coûts/dégrèvements. Reconstituer les bases par taxe. |
+
+Sources officielles des deux dernières observations, consultées via recherche Web le 20 décembre 2026 (pas de snapshot local de Légifrance, accès direct refusé) : [CGCT L4425-26](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033451089/2026-08-01), [CGI 1644](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006306858), [Sénat rapport 488](https://www.senat.fr/rap/r22-488/r22-4886.html), [Sénat PLF 2026](https://www.senat.fr/rap/l25-312/l25-3129.html). Les crédits annoncés ne sont pas assimilés à des paiements exécutés.
+
+## Convergences et coopération possible
+
+L’accès citoyen aux sources territoriales, la transparence des calculs et la recherche d’une autonomie effective sont des sujets communs. Nous souhaiterions notamment examiner avec vous la possibilité de partager des méthodes de reproduction des agrégats, de mieux distinguer constats, hypothèses causales, finalités et mécanismes de solution, et de rendre les corrections réciproques faciles à intégrer. Toute objection à notre propre analyse est bienvenue.
+
+Ce rapport est cumulatif : les nouvelles observations seront ajoutées au fil des dossiers, avec leur statut et les réponses éventuelles. Il ne prétend pas couvrir encore le dossier 02 intégralement.

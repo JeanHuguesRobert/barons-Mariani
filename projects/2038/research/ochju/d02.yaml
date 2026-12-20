@@ -62,4 +62,14 @@ objections:
     target: D02-P02
     status: open
     test: Examiner chevauchement CSI et fiscalité foncière, et cohérence des périmètres des treize postes.
+  - id: OCHJU-D02-O04
+    target: D02-P05
+    status: open
+    source_ref: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033451089/2026-08-01
+    test: Distinguer évolution DGF, scénario IPC et dotations exceptionnelles; vérifier crédits exécutés et série de prix.
+  - id: OCHJU-D02-O05
+    target: D02-P02
+    status: open
+    source_ref: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006306858
+    test: Distinguer frais ajoutés au produit fiscal, recettes nettes et coûts de recouvrement/dégrèvements.
 review: {independent: pending, legal_qualification: pending, coverage: partial}
