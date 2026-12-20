@@ -73,3 +73,29 @@ objections:
     source_ref: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006306858
     test: Distinguer frais ajoutés au produit fiscal, recettes nettes et coûts de recouvrement/dégrèvements.
 review: {independent: pending, legal_qualification: pending, coverage: partial}
+
+actualité:
+  - id: D02-ACT01
+    related: [OCHJU-D02-O04, D02-P05]
+    checked_at: '2026-12-20'
+    events:
+      - period: '2026'
+        status: budgeted_exceptional_supplement
+        amount_eur: 60000000
+        source: https://www.senat.fr/enseance/2026-2027/155/Amdt_I-462.html
+      - period: '2027 initial PLF'
+        status: no_exceptional_supplement_in_initial_proposal
+        amount_eur: 0
+        source: https://www.senat.fr/rap/l26-156-326/l26-156-3264.html
+      - date: '2026-12-15'
+        status: government_text_after_49_3_reported_by_executive
+        amount_eur: 20000000
+        source: https://www.isula.corsica/attachment/2939950/
+        corroboration: https://www.senat.fr/rap/r26-284/r26-28412.html
+      - date: '2026-12-17'
+        status: reported_expected_payment_not_verified
+        amount_eur: 60000000
+        breakdown: {budget_2027_eur: 20000000, reported_2026_management_balance_eur: 40000000}
+        source: https://app.corsenetinfos.corsica/lactu-regionale/i/99090475/dotation-de-continuite-territoriale-letat-maintient-finalement-la-rallonge-de-60-millions-deuros
+    open_questions: [promulgation_et_exécution, acte_autorisant_les_40_millions, calendrier_de_versement, pérennité, coût_effectif_des_DSP]
+    implication: Le complément exceptionnel ne garantit pas une indexation pérenne. Ne pas assimiler 40 millions annoncés à une recette encaissée.
