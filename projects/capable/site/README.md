@@ -2,7 +2,7 @@
 
 **Adresse de départ retenue le 29 octobre 2026 : https://capable.acorsica.org**.
 
-Ancienne cible `capable.lepp.fr` : référence historique à migrer, non canonique. Contrôle depuis Fracta2 le 4 décembre 2026 : `capable.acorsica.org` résout et répond HTTP 200 en HTTPS ; `capable.lepp.fr` ne résout plus. Ce contrôle de l'accueil ne vaut pas recette de toutes les projections.
+Ancienne cible `capable.lepp.fr` : domaine définitivement abandonné (confirmation du Principal, 20 décembre 2026). Ne pas tenter de le rétablir ni de l’utiliser comme cible de publication, de supervision ou de diagnostic. Le 20 décembre 2026, Fracta2 a vérifié HTTP 200 sur les chemins `/`, `/candidate.html`, `/en-preparation.html`, `/guide.html`, `/matrix.html` et `/n1.html` du domaine canonique. Contrôle depuis Fracta2 le 4 décembre 2026 : `capable.acorsica.org` résout et répond HTTP 200 en HTTPS ; `capable.lepp.fr` ne résout plus. Ce contrôle de l'accueil ne vaut pas recette de toutes les projections.
 
 Le rattachement à `acorsica.org` marque la continuité des travaux de société civile de C.O.R.S.I.C.A. sur l'autonomie de la Corse (article 72-5) et des contributions transmises à la commission des lois de l'Assemblée nationale. La forme exacte de l'intégration parlementaire doit rester étayée par les pièces sources avant toute affirmation publique plus précise.
 

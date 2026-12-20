@@ -469,7 +469,7 @@ This repository hosts [`research/second_method.md`](second_method.md) — the **
 | [Capable — Reality Test baseline du 27 septembre 2026](../projects/capable/reality-tests/capable-2026-09-27-baseline.md) | source | 2026-09-27 |
 | [Capable — Registre des proclamations publiques](../projects/capable/public-claims.md) | source | 2026-10-14 |
 | [Capable est un adjectif](../projects/capable/manuscript/01-capable-est-un-adjectif.md) | derived | 2026-10-03 |
-| [capable.lepp.fr — contrat de publication](../projects/capable/site/README.md) | unknown | 2026-10-20 |
+| [capable.acorsica.org — contrat de publication](../projects/capable/site/README.md) | unknown | 2026-10-20 |
 | [Capucins de Corte — registre des preuves et incertitudes, octobre 2026](../musee-mariani/lieux/couvent-des-capucins/registre-preuves-2026-10.md) | unknown | 2026-10-19 |
 | [Carnet de sérendipité](../projects/suicide-corse/manuscript/12-carnet-de-serendipite.md) | derived | 2026-09-28 |
 | [Carnet narratif n° 1 — La tombe, le pouvoir et les papiers](../projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/carnet-narratif-01.md) | unknown | 2026-10-20 |
