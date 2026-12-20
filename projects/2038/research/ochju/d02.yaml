@@ -72,6 +72,16 @@ objections:
     status: open
     source_ref: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006306858
     test: Distinguer frais ajoutés au produit fiscal, recettes nettes et coûts de recouvrement/dégrèvements.
+  - id: OCHJU-D02-O06
+    target: D02-P02
+    status: open
+    source_locator: section 1, recettes de l'Etat
+    test: Les postes annoncés 750 + 418.74 + 240 + 170 donnent 1578.74 M EUR, et non 1450; écart 128.74 M EUR. Réconcilier estimations, arrondis, corrections et périmètre avant calcul du solde.
+  - id: OCHJU-D02-O07
+    target: D02-P03
+    status: open
+    test: Le ratio PEI 420/70 juxtapose un solde annuel non établi et une moyenne théorique pluriannuelle; comparer mêmes années, périmètres et paiements effectifs, sans assimiler un plafond de cofinancement à une dépense.
+    source_ref: https://www.ccomptes.fr/fr/publications/les-enseignements-du-programme-exceptionnel-dinvestissements-en-faveur-de-la-corse
 review: {independent: pending, legal_qualification: pending, coverage: partial}
 
 actualité:
@@ -99,3 +109,24 @@ actualité:
         source: https://app.corsenetinfos.corsica/lactu-regionale/i/99090475/dotation-de-continuite-territoriale-letat-maintient-finalement-la-rallonge-de-60-millions-deuros
     open_questions: [promulgation_et_exécution, acte_autorisant_les_40_millions, calendrier_de_versement, pérennité, coût_effectif_des_DSP]
     implication: Le complément exceptionnel ne garantit pas une indexation pérenne. Ne pas assimiler 40 millions annoncés à une recette encaissée.
+
+reconciliation:
+  status: partial
+  receipts_components_m_eur: {tva_estimate: 750, ir_reported: 418.74, ticpe_estimate: 240, other_estimate: 170}
+  receipts_components_sum_m_eur: 1578.74
+  receipts_headline_m_eur: 1450
+  unexplained_difference_m_eur: 128.74
+  reference_alternative:
+    source: https://politique.pappers.fr/commune/document/ded17da3b972a55ab625f02965e6f40c
+    report: 2023/E4/172
+    year: 2021
+    receipts_excluding_assigned_tax_m_eur: 897
+    recurring_transfers_to_local_authorities_m_eur: 891
+    status: report_estimate_not_full_territorial_balance
+  current_context:
+    - source: https://www.ccomptes.fr/fr/publications/les-enseignements-du-programme-exceptionnel-dinvestissements-en-faveur-de-la-corse
+      date: '2023-06-08'
+      finding: PTIC succède au PEI à partir de 2021; clôture des opérations à planifier.
+    - source: https://www.ccomptes.fr/fr/documents/83756
+      checked_at: '2026-12-20'
+      finding: Rapport routier 2026 mentionne PTIC près de 500 M EUR sur 2021-2027; programmation distincte des paiements.
