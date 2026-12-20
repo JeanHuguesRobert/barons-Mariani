@@ -161,3 +161,5 @@ summary {cursor:pointer;color:var(--ink);font-weight:bold;padding:.8rem 0}
  .front .lede{font-size:1.12rem;margin:.75rem 0 1rem}
  .opening nav {font-size:.875rem;gap:.3rem .85rem}
 }
+
+.front > * {min-width:0}

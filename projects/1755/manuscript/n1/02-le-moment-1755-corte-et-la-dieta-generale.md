@@ -27,30 +27,16 @@ Mais contrairement aux chefs de guerre traditionnels qui s'octroyaient les plein
 
 Du 16 au 18 novembre 1755, les délégués élus de chaque pieve libre convergent vers le couvent Saint-François de Corte. L'assemblée ne se contente pas d'organiser la défense militaire : elle discute et vote le texte fondateur de la République corse.
 
-Le préambule de la Constitution s'ouvre sur une affirmation magistrale qui anticipe de plus de vingt ans la Déclaration d'indépendance américaine de 1776 :
+## 3. La Diète générale et la représentation
 
-> **« La Diète générale du Peuple Corse, légitimement maîtresse d’elle-même, convoquée par le Général selon les formes établies dans la Consulte générale de Saint-Antoine de Casabianca [...] ayant conquis sa liberté et voulant donner à son gouvernement une forme durable et constante, en le transformant en une constitution propre à assurer la félicité de la Nation... »**
+Le préambule place au premier plan la capacité du peuple corse à se gouverner. Pour en étudier les mots exacts, il faut distinguer le [témoin des Archives du Pumonti](https://1755.acorsica.org/vues.html), les éditions imprimées et les traductions. Le passage français autrefois reproduit ici n’avait pas été contrôlé ligne à ligne.
 
-Le terme italien *la pubblica felicità* (la félicité publique) n'est pas un ornement rhétorique. Il renvoie directement à la philosophie politique des Lumières napolitaines et écossaises : la fin ultime de l'organisation politique n'est ni la gloire du prince ni la puissance militaire de l'État, mais le bien-être matériel, la paix civile et l'épanouissement moral des citoyens.
+La Diète générale prend des décisions au nom de la communauté politique. Comment une communauté locale y fait-elle entendre sa voix ? Une délibération de la Diète peut identifier un représentant. Pour savoir qui l’a choisi et de quelles instructions il était porteur, il faut aussi retrouver le procès-verbal de sa désignation.
 
-## 3. La Dieta Generale : la souveraineté constituante immanente
+## 4. Qui pouvait représenter un foyer ?
 
-L'organe souverain suprême institué par le texte est la **Dieta Generale** (la Diète générale). Elle détient le pouvoir législatif exclusif :
-- Elle vote les lois et fixe les contributions publiques ;
-- Elle approuve les traités de paix et les déclarations de guerre ;
-- Elle élit et révoque les magistrats suprêmes ;
-- Elle se réunit obligatoirement au moins une fois par an.
+Selon [André Fazi, *Les femmes corses et la politique*, 2025, p. 90–99](https://www.researchgate.net/publication/393007743_Les_femmes_corses_et_la_politique), la Constitution de 1755 ne fixe pas les modalités électorales. Une femme pouvait, selon les circonstances, représenter un foyer. Cette pratique avait des précédents sous le régime génois.
 
-Chaque pieve envoie à la Diète un nombre de députés proportionnel à sa population (généralement un député pour mille habitants). Les députés reçoivent un mandat impératif de leur communauté et sont tenus de rendre compte publiquement de leurs votes devant les assemblées locales.
+Il reste à documenter, communauté par communauté, le passage du vote local à la désignation des représentants à la Diète. Connaissez-vous un procès-verbal qui précise le nom des votants, la date et l’objet du scrutin ? [Signaler une pièce](https://1755.acorsica.org/contribuer.html).
 
-## 4. Le corps électoral : le vote des chefs de famille et la participation des femmes
-
-L'une des innovations les plus remarquables de la Constitution de 1755 réside dans la définition de son corps électoral.
-
-Dans l'Europe du milieu du XVIIIᵉ siècle — où le suffrage, lorsqu'il existe comme en Grande-Bretagne, est strictement censitaire et réserve le droit de vote à moins de 2 % de la population masculine la plus fortunée —, la Corse paolienne instaure un **suffrage quasi-universel des foyers**.
-
-Le droit de vote à l'assemblée de pieve appartient à tous les **chefs de famille** (*capi di famiglia*) âgés de plus de 25 ans. Or, dans la structure sociale corse du XVIIIᵉ siècle, ce statut est lié à la responsabilité domestique et patrimoniale du foyer. En conséquence :
-- Les femmes veuves ou cheffes de ménage en l'absence d'homme adulte votent de plein droit lors des élections villageoises désignant les représentants à la Diète ;
-- Ce vote n'est pas une concession idéologique au féminisme individuel contemporain, mais la reconnaissance institutionnelle concrète du rôle économique et social primordial des femmes dans la communauté rurale et la garde des biens indivis.
-
-Comme l'observera avec stupéfaction l'écrivain écossais James Boswell lors de son séjour en 1765, cette participation démocratique directe confère au régime paolien une assise populaire et une ferveur patriotique inconnues des monarchies d'Ancien Régime.
+**Rectificatif du 20 décembre 2026.** La version précédente présentait un seuil de 25 ans, un suffrage général des foyers et un témoignage de Boswell comme établis. Nous retirons ces affirmations faute de références précises. [Lire le dossier du Magazine](https://1755.acorsica.org/magazine.html).

@@ -16,7 +16,7 @@ level_of_evidence: unverified-reconstruction
 
 # Annexe 02 — Matériaux textuels provisoires non authentifiés
 
-> **AVERTISSEMENT PROBATOIRE (20 octobre 2026).** Les passages italiens et leurs traductions ci-dessous sont des **reconstitutions non collationnées**, pas une transcription diplomatique du manuscrit 1 J 7/1 ni une édition critique. Leur rédaction, leur numérotation et leur attribution à des témoins déterminés restent à vérifier. **Ne pas citer ces tableaux comme texte original de 1755.** Voir le [registre consolidé des onze vues](../sources/constitution-1755-manuscrit/transcription/registre-consolide-11-vues.md).
+> **AVERTISSEMENT PROBATOIRE (20 octobre 2026).** Les passages italiens et leurs traductions ci-dessous sont des **reconstitutions non collationnées**, pas une transcription diplomatique du manuscrit 1 J 7/1 ni une édition critique. Leur rédaction, leur numérotation et leur attribution à des témoins déterminés restent à vérifier. **Ne pas citer ces tableaux comme texte original de 1755.** Voir le [registre consolidé des onze vues](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/1755/sources/constitution-1755-manuscrit/transcription/registre-consolide-11-vues.md).
 
 ## 1. Contexte d'établissement du texte
 
@@ -67,8 +67,8 @@ La confrontation ligne à ligne entre ces formulations, les éditions imprimées
 
 ---
 
-## 3. Analyse terminologique et juridique
+## 3. Hypothèses de lecture des formulations proposées
 
 1. **« Legittimamente padrone di se medesimo » :** Cette formule établit l'immanence démocratique de la souveraineté. Elle récuse le principe d'une souveraineté externe accordée par une puissance impériale ou par droit divin.
-2. **« Padri di famiglia » :** Le corps électoral repose sur le chef de ménage. L'étendue et les modalités de la participation des femmes cheffes de foyer restent à établir par des sources localisées.
+2. **« Padri di famiglia » :** Cette expression figure dans la reconstitution proposée. Sa présence dans le témoin de 1755 n’est pas établie. L'étendue et les modalités de la participation des femmes cheffes de foyer restent à établir par des sources localisées.
 3. **« Il Sindacato » :** Cette institution empruntée au droit romain et aux statuts médiévaux italiens ne doit pas être assimilée sans réserve à une cour constitutionnelle moderne : ses compétences et sa pratique exigent une analyse historique.

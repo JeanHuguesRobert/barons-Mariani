@@ -3,7 +3,8 @@ title: De Corte à Philadelphie — Pascal Paoli dans la presse révolutionnaire
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-10-04'
-version: '0.1'
+version: '0.2'
+last_modified_at: '2026-12-20'
 status: working-paper
 license: CC BY-SA 4.0
 language: fr
@@ -17,40 +18,23 @@ visibility: public
 
 *Par Jean Hugues Noël Robert, baron Mariani — 4 octobre 2026*
 
-À la fin des années 1760, un nom étranger résonne avec une ferveur quasi religieuse dans les auberges et assemblées clandestines des Treize Colonies britanniques d'Amérique : **Pascal Paoli**.
-Bien avant que George Washington ou Thomas Jefferson ne deviennent les héros des libertés américaines, le Général de la Nation corse incarnait aux yeux des colons révoltés l'archétype vivant du législateur vertueux, dressé les armes à la main contre la tyrannie impériale.
+Le 19 mars 1769, à New York, des membres des *Genuine Sons of Liberty* lèvent leur verre. Le dix-neuvième toast salue Pascal Paoli et les Corses. Le 1er novembre, plusieurs mois après la défaite de Ponte Novu, son nom revient dans un autre toast.
 
----
+## Deux journaux à retrouver
 
-## 1. La gazette comme vecteur d'émancipation atlantique
+La [Colonial Society of Massachusetts, séance de février 1925](https://www.colonialsociety.org/node/718), rapporte ces deux épisodes et fournit des références que nous pouvons contrôler ensemble.
 
-Entre 1765 et 1770, les journaux les plus influents d'outre-Atlantique — la *Boston Gazette*, le *Pennsylvania Journal*, la *New-York Gazette* — consacrent des centaines de colonnes aux événements de Corse.
-Cette passion médiatique doit tout au chef-d'œuvre de James Boswell (*An Account of Corsica*, 1768), qui circule avidement de main en main dans les universités de Harvard, Yale et Princeton.
+- Note 332 — *Holt’s New-York Journal*, 23 mars 1769.
+- Note 333 — *Gaines’ New York Gazette & Weekly Mercury*, 6 novembre 1769.
 
-Pour les pères fondateurs américains, alors en pleine révolte contre le *Stamp Act* (la taxe sur le timbre imposée sans consentement par Westminster), l'expérience de Corte offre une preuve éclatante : **un peuple petit par le nombre et pauvre en ressources peut s'autodéterminer par une Constitution écrite et tenir tête à une puissance maritime mondiale.**
+Ces références viennent de l’étude de 1925. Nous cherchons les pages des deux journaux pour vérifier les formulations, les participants et le contexte. [Signaler un exemplaire ou une reproduction](https://1755.acorsica.org/contribuer.html).
 
-## 2. Les toasts des Sons of Liberty
+## Pourquoi une ville de Pennsylvanie porte-t-elle ce nom ?
 
-À Boston et New York, la confrérie révolutionnaire secrète des **Sons of Liberty** organise des banquets patriotiques sous l'Arbre de la Liberté (*Liberty Tree*). À chaque rassemblement, le rituel est immuable : après avoir bu à la liberté du commerce, les patriotes portent un toast solennel à la gloire de Pascal Paoli.
+D’après la [notice historique de Mount Vernon](https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/corsican-republic-and-pasquale-paoli), une auberge baptisée en l’honneur du général a donné son nom à la localité de Paoli et à la bataille de septembre 1777. L’histoire du toast qui aurait inspiré le choix de l’aubergiste relève de la tradition locale. Il serait imprudent de lui attribuer les toasts new-yorkais.
 
-En 1769, les *Sons of Liberty* de Philadelphie nomment même leur club politique : *The Paoli Society*.
-Dans une lettre adressée à son ami Thomas Cushing en 1768, Benjamin Franklin s'inquiète du sort de la Corse et dénonce la duplicité des puissances européennes qui laissent la monarchie française envahir l'île.
+## De l’hommage à l’influence
 
-## 3. L'empreinte toponymique : de Paoli Tavern à la Constitution de 1787
+La notoriété de Paoli est documentée. Pour démontrer que sa Constitution a inspiré une disposition adoptée à Philadelphie en 1787, il nous manque une trace de lecture, de discussion ou d’emprunt par les rédacteurs.
 
-La défaite héroïque de Ponte Novu en mai 1769 et l'écrasement de la République corse sont vécus par les colons américains comme un deuil personnel et un avertissement funeste : si les peuples libres ne s'unissent pas, ils seront écrasés un à un par les armées des despotes.
-
-En 1769, une auberge de Pennsylvanie prend le nom de **General Paoli Tavern**. Autour de ce relais de poste grandit une communauté qui prendra définitivement le nom de **Paoli**. C'est là que se déroulera en septembre 1777 l'un des affrontements les plus sanglants de la guerre d'indépendance des États-Unis : la bataille de Paoli (*Paoli Massacre*), où les troupes du général américain Anthony Wayne combattront les baïonnettes britanniques au cri de ralliement de la liberté.
-
-Aujourd'hui encore, quatre localités des États-Unis portent le nom de Pascal Paoli (en Pennsylvanie, dans l'Indiana, au Colorado et en Oklahoma).
-
----
-
-## 4. Une filiation constitutionnelle directe
-
-Lorsque les pères de la Révolution américaine se réunissent à Philadelphie en 1787 pour rédiger la Constitution des États-Unis, le souvenir de la Corse paolienne n'est pas absent des mémoires :
-- L'affirmation que tout pouvoir émane du peuple ;
-- La formalisation des compétences dans une constitution écrite concise et opposable ;
-- Le refus du césarisme par la séparation stricte de l'exécutif et du législatif.
-
-De Corte à Philadelphie, la flamme allumée en novembre 1755 avait traversé l'océan pour fertiliser l'une des plus grandes révolutions démocratiques de l'histoire moderne.
+**Rectificatif du 20 décembre 2026.** Nous retirons la conclusion antérieure de filiation directe. La mention d’une *Paoli Society* et l’attribution d’une lettre de 1768 à Franklin restent à vérifier.

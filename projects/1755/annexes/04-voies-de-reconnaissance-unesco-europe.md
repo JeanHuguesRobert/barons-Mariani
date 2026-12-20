@@ -20,8 +20,6 @@ level_of_evidence: Level B
 
 Le Projet #1755 ([`research/autonomia/projet_1755.md`](../../research/autonomia/projet_1755.md)) récuse la démarche victimaire ou la pétition politique sans assise scientifique. Pour obtenir une reconnaissance durable de la séquence corse 1729–1755 dans l'histoire universelle de la démocratie, la méthode doit être rigoureusement documentée, transnationale et dépolitisée.
 
-Trois voies de reconnaissance institutionnelle multilatérales sont identifiées :
-
 Trois pistes à étudier en parallèle, chacune avec son objet propre.
 
 - UNESCO, Mémoire du monde — le patrimoine documentaire.
@@ -34,10 +32,11 @@ Trois pistes à étudier en parallèle, chacune avec son objet propre.
 
 Le Registre de la Mémoire du monde (*Memory of the World*) de l'UNESCO est spécifiquement destiné à préserver et valoriser les documents textuels ayant une signification patrimoniale universelle (comme la *Magna Carta* de 1215 ou la *Déclaration des droits de l'homme et du citoyen* de 1789).
 
-### Critères d'éligibilité pour la Constitution de 1755
-1. **Importance universelle :** Premier texte constitutionnel écrit proclamant la souveraineté du peuple et instituant la séparation des pouvoirs par suffrage démocratique direct ;
-2. **Impact transnational documenté :** Rôle attesté dans les débats des Lumières européennes (Rousseau, Voltaire, Boswell) et dans la genèse de la Révolution américaine (*Sons of Liberty*) ;
-3. **Condition matérielle :** Nécessité d'associer les dépôts d'archives français, italiens et britanniques dans une candidature transnationale conjointe.
+### Questions à instruire
+
+1. Comment situer le texte corse dans l’histoire comparée de la souveraineté populaire ?
+2. Quelles traces montrent la circulation du texte lui-même, au-delà de la renommée de Paoli ?
+3. Quelles institutions conservent les différents témoins et pourraient documenter leur provenance ?
 
 ---
 

@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", () => {
       },
       {
         keywords: ["boswell", "ecosse", "livre", "1768"],
-        response: "**James Boswell :** Écrivain écossais qui visite la Corse en 1765 avec une lettre d'introduction de Rousseau. Son ouvrage *An Account of Corsica* (1768), traduit dans toute l'Europe, fait de Pascal Paoli une figure mythique de la liberté et suscite l'enthousiasme des révolutionnaires américains."
+        response: "James Boswell rencontre Paoli en 1765 et publie An Account of Corsica en 1768. Pour suivre la réception de son récit, voir le <a href='magazine.html'>Magazine</a>."
       },
       {
         keywords: ["rousseau", "contrat social", "projet", "lumières"],
@@ -33,7 +33,7 @@ document.addEventListener("DOMContentLoaded", () => {
       },
       {
         keywords: ["amérique", "états-unis", "sons of liberty", "paoli", "pennsylvanie"],
-        response: "**L'écho américain :** Paoli jouit d'une notoriété documentée dans les milieux favorables aux libertés atlantiques au XVIIIe siècle. Les hommages et toponymes doivent être vérifiés individuellement ; ils ne démontrent pas à eux seuls une transmission juridique directe. La réception américaine de Paoli est documentée, mais une influence directe de la Constitution de 1755 sur les textes constitutionnels américains n'est pas établie par cette seule réception."
+        response: "Deux toasts à Paoli sont rapportés à New York en 1769. Voir la <a href='https://www.colonialsociety.org/node/718'>Colonial Society of Massachusetts, notes 332 et 333</a>. Ils documentent sa renommée. Une influence du texte corse sur la Constitution américaine de 1787 reste à établir."
       },
       {
         keywords: ["manuscrit", "archives", "cote", "unesco", "original"],
