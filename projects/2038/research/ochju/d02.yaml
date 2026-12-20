@@ -82,6 +82,12 @@ objections:
     status: open
     test: Le ratio PEI 420/70 juxtapose un solde annuel non établi et une moyenne théorique pluriannuelle; comparer mêmes années, périmètres et paiements effectifs, sans assimiler un plafond de cofinancement à une dépense.
     source_ref: https://www.ccomptes.fr/fr/publications/les-enseignements-du-programme-exceptionnel-dinvestissements-en-faveur-de-la-corse
+  - id: OCHJU-D02-O08
+    target: D02-P02
+    status: open
+    source_locator: section 2, fiscalité des mutations
+    test: Le taux réduit global de 0.715 pour cent ne s'applique pas uniformément aux mutations et ne revient pas intégralement à l'État. Reconstituer les régimes et bénéficiaires avant de retenir 12.94 M EUR.
+    sources: [https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000048864675/2024-11-22, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048637972/2024-01-01, https://bofip.impots.gouv.fr/bofip/3311-PGP.html/identifiant%3DBOI-ENR-DMTOI-10-20-20260617]
 review: {independent: pending, legal_qualification: pending, coverage: partial}
 
 actualité:
@@ -130,3 +136,14 @@ reconciliation:
     - source: https://www.ccomptes.fr/fr/documents/83756
       checked_at: '2026-12-20'
       finding: Rapport routier 2026 mentionne PTIC près de 500 M EUR sur 2021-2027; programmation distincte des paiements.
+
+foncier_crosscheck:
+  checked_at: '2026-12-20'
+  source_archive: '20261220T135853Z'
+  documents:
+    - {url: 'https://www.isula.corsica/assemblea/docs/rapports/2025E3163.pdf', sha256: '7481d770fb3254f4f6c92e748e5017a7c41f4f27aad511e5aa8b0ae2967094cf', printed_page: 36, status: observed_encaissements, dmto_tpf_2023_m_eur: 94.6, dmto_tpf_2024_m_eur: 79.9, tva_fractions_2024_m_eur: 257, tsca_2024_m_eur: 73.854, ticpe_lrl_2024_m_eur: 37.115}
+    - {url: 'https://www.isula.corsica/assemblea/docs/rapports/2026O2-284-annexes.pdf', sha256: '490e0007b8f104ca25b27cb49c665657de4fb3c1933ef3e702746d83512ad706', printed_page: 11, status: forecast, dmto_2027_m_eur: 92, tva_fractions_2027_m_eur: 266}
+    - {url: 'https://www.impots.gouv.fr/sites/default/files/media/1_metier/3_partenaire/notaires/dmto/dmto_2026-06.pdf', sha256: '417101716032c250c896e81a16bf37992470db7b5307c37b71a00e9fcdb57528', status: rate_schedule_retrieved}
+  csi: {rate: 0.001, source: 'https://www.legifrance.gouv.fr/codes/id/LEGIARTI000022335697/', amount_status: conditional_not_collected_revenue}
+  decision: {source: 'https://www.isula.corsica/assemblea/file/243953/', year: 2025, standard_rate_before: 0.045, standard_rate_after: 0.05}
+  limits: DVF base and split by tax regime not reproduced; state receipts not established; no double counting quantified.

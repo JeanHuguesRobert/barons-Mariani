@@ -10,7 +10,7 @@ status: inventory_not_reconciled
 flows:
   - {id: F01, label: solde fiscal direct, amount: 420, kind: estimated_net_balance, issue: OCHJU-D02-O06, overlap: [F03, F05, F06, F07, F11, F13], next_test: reconcile_receipts_and_expenditure_scope}
   - {id: F02, label: gel DCT, amount: 78.24, kind: counterfactual_gap, issue: OCHJU-D02-O04, next_test: verify_price_series_and_budget_execution}
-  - {id: F03, label: fiscalité foncière, amount: 77.47, kind: mixed_tax_receipts_estimate, issue: OCHJU-D02-O03, overlap: [F01, F13], next_test: reconcile_77_92_and_77_47}
+  - {id: F03, label: fiscalité foncière, amount: 77.47, kind: mixed_tax_receipts_estimate, issue: OCHJU-D02-O03, additional_issue: OCHJU-D02-O08, overlap: [F01, F13], next_test: reconcile_77_92_and_77_47}
   - {id: F04, label: secours et incendie, amount: 45, kind: funding_gap, next_test: verify_SIS_budgets_and_TSCA_allocation}
   - {id: F05, label: taxes transport, amount: 42, kind: tax_receipts_estimate, overlap: [F01], next_test: identify_tax_base_and_allocations}
   - {id: F06, label: impôt sociétés, amount: 39.81, kind: territorial_attribution_estimate, overlap: [F01], next_test: identify_profit_allocation_method}
