@@ -1,0 +1,15 @@
+"""Conditional arithmetic, not tax assessment or receipts."""
+from decimal import Decimal as D
+ordinary = D('959286148.88') + D('639695701.01')
+vefa = D('112822220.74') + D('95541566.5')
+total = D('1819429169.65')
+normal = ordinary * D('.045')
+reduced = vefa * D('.007')
+fees = normal * D('.0237') + reduced * D('.0214')
+print('Ordinary sales EUR:', ordinary)
+print('VEFA EUR:', vefa)
+print('Other mutations excluded EUR:', total - ordinary - vefa)
+print('Conditional departmental rights EUR:', normal + reduced)
+print('Conditional state assessment fees EUR:', fees)
+print('Conditional CSI if uniform 0.1% EUR:', total * D('.001'))
+print('Unreconciled difference with 79.9M accounting aggregate EUR:', D('79900000') - normal - reduced)

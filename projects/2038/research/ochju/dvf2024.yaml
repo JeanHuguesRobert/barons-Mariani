@@ -20,3 +20,15 @@ comparison:
   difference: {mutations: 191, value_eur: 10429169.65}
   interpretation: Different delivery or filters possible; not established as error.
 limitations: [not_a_tax_base, not_all_mutations_are_sales, missing_values_not_zero, no_regime_split, independent_review_pending, mutation_ids_not_stable_across_deliveries]
+fiscal_scenario:
+  status: conditional_arithmetic_not_tax_assessment
+  script: dvf-fiscal-scenario.py
+  sources:
+    - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048637972/2024-01-01
+    - https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006069577/LEGISCTA000006179826/2024-03-23?idSecParent=LEGISCTA000006162673
+    - https://www.collectivites-locales.gouv.fr/gerer-les-finances-publiques-locales/fiscalite-locale/fiscalite-indirecte-locale/droits-de-mutation
+  assumptions: [ordinary_sales_all_standard_4_5_percent, VEFA_all_reduced_0_7_percent, DVF_value_equals_tax_base, other_natures_excluded]
+  state_fee_rates_on_departmental_duty: {normal: 0.0237, reduced: 0.0214}
+  observed_departmental_account_2024_m_eur: 79.9
+  limitations: actual regimes and bases unavailable; timing and scope differ; no attribution of residual; not a validated estimate of receipts
+  current_context: DOB 2027 anticipates 92 M EUR including temporary increase in standard rate; see d02.yaml.

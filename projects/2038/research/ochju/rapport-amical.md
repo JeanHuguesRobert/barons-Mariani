@@ -54,6 +54,10 @@ La contestation de la non-indexation est renforcée par l’actualité. Le [rapp
 
 Notre reproduction sur les fichiers géolocalisés disponibles le 20 décembre 2026 donne 7 511 mutations et 1 819 429 169,65 EUR pour les valeurs renseignées (35 mutations sans valeur), toutes natures confondues. Vos 7 320 mutations et 1,809 Md EUR sont proches. Nous ne qualifions pas l'écart d'erreur : les mises à jour rétrospectives et filtres peuvent l'expliquer. Pourriez-vous préciser le millésime et les filtres de votre extraction ? [Registre et empreintes](dvf2024.yaml), [script](reproduce_dvf2024.py). Le prix des mutations ne représente pas une assiette fiscale uniforme.
 
+### Précision complémentaire à O08 — bénéficiaires de la TPF
+
+L’article 1647 du CGI dans sa [version applicable en 2024](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048637972/2024-01-01) prévoit des frais d’assiette de 2,37 % du droit départemental normal ou 2,14 % du droit réduit à 0,70 %. Sur une base imposable de 100 000 EUR au taux réduit, 700 EUR correspondent au droit départemental et 14,98 EUR aux frais de l’État. Le taux global arrondi de 0,715 % ne peut donc être intégralement attribué à l’État. Notre [calcul conditionnel DVF](dvf-fiscal-scenario.py) illustre la distinction, sans prétendre reconstituer les recettes effectives : les régimes individuels et assiettes imposables ne sont pas établis. Nous proposons de distinguer explicitement les bénéficiaires et de documenter les encaissements.
+
 ## Convergences et coopération possible
 
 L’accès citoyen aux sources territoriales, la transparence des calculs et la recherche d’une autonomie effective sont des sujets communs. Nous souhaiterions notamment examiner avec vous la possibilité de partager des méthodes de reproduction des agrégats, de mieux distinguer constats, hypothèses causales, finalités et mécanismes de solution, et de rendre les corrections réciproques faciles à intégrer. Toute objection à notre propre analyse est bienvenue.
