@@ -9,7 +9,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const knowledgeBase = [
       {
         keywords: ["femme", "femmes", "vote", "suffrage", "veuve"],
-        response: "**Suffrage des femmes en 1755 :** Le texte de la Constitution mentionne l'élection par les « padri di famiglia » (chefs de famille). La participation électorale de femmes, notamment de veuves cheffes de foyer, est évoquée dans l'historiographie, mais son étendue, ses modalités et ses attestations documentaires précises demandent à être vérifiées. La formule « padri di famiglia » ne permet pas à elle seule de conclure à un suffrage féminin général ni à un suffrage universel moderne."
+        response: "Selon <a href='https://www.researchgate.net/publication/393007743_Les_femmes_corses_et_la_politique'>André Fazi (2025)</a>, une femme pouvait dans certaines circonstances représenter son foyer. La Constitution de 1755 ne précise pas les modalités électorales. Pour établir une pratique locale, il faut identifier l’assemblée, la date et les personnes ayant voté."
       },
       {
         keywords: ["nobles douze", "dodici", "statuts", "1571", "gênes", "génois"],
@@ -37,7 +37,7 @@ document.addEventListener("DOMContentLoaded", () => {
       },
       {
         keywords: ["manuscrit", "archives", "cote", "unesco", "original"],
-        response: "**Enquête sur les témoins de la Constitution de 1755 (Act #1755-01) :** Un catalogue patrimonial attribue la cote 1 J 7/1 à une Constitution adoptée le 18 novembre 1755, aux Archives de Corse–Pumonti. La cote actuelle, la matérialité de la pièce et sa concordance avec le manuscrit décrit par Dorothy Carrington restent à confirmer directement auprès du service détenteur. Aucune copie précise à Gênes n'est établie. Une éventuelle démarche UNESCO demeure exploratoire et conditionnelle."
+        response: "Les Archives du Pumonti ont confirmé la cote 1 J 7/1. Le <a href='https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/1755/sources/constitution-1755-manuscrit/transcription/registre-consolide-11-vues.md'>registre des onze vues</a> distingue lectures partielles et passages à vérifier. Il ne constitue pas une transcription intégrale validée."
       }
     ];
 
@@ -62,7 +62,7 @@ document.addEventListener("DOMContentLoaded", () => {
             <div class="call">
               <p><strong>Réponse bornée au corpus :</strong></p>
               <p>${found.response}</p>
-              <p class="muted" style="margin-top: 0.5rem; font-size: 0.85rem;">Notice préprogrammée, sans recherche dynamique ni citation individuelle vérifiée. Vérifier les sources et hypothèses dans les dossiers du projet. La question n'est pas transmise à un serveur.</p>
+              <p class="muted" style="margin-top: 0.5rem; font-size: 0.85rem;">Notice préprogrammée. <a href="contribuer.html">Proposer une correction</a>. Vérifier les sources et hypothèses dans les dossiers du projet. La question n'est pas transmise à un serveur.</p>
             </div>
           `;
         } else {

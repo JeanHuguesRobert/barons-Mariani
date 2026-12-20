@@ -117,7 +117,7 @@ Le Livre Vivant 1755 applique rigoureusement la grille d'imputabilité épistém
 
 ## 5. Principes cardinaux de gouvernance
 
-1. **Friends before competitors :** Reconnaissance et valorisation des travaux universitaires antérieurs (Dorothy Carrington, François-J. Lamotte, Francis Pomponi, Antoine-Marie Graziani, etc.).
+1. **Friends before competitors :** Reconnaissance et valorisation des travaux universitaires antérieurs (Dorothy Carrington, Francis Pomponi, Antoine-Marie Graziani, etc.).
 2. **Localize knowledge, distribute references :** Ancrage dans les archives territoriales (Bastia, Corte, Gênes, Londres, Paris) sans centralisation hégémonique.
 3. **Double temporalité maîtrisée :** Rigueur historienne absolue sur le XVIIIᵉ siècle ; typage clair des extrapolations sur le XXIᵉ siècle.
 4. **Souveraineté des lecteurs :** Aucune conservation occulte d'historique de consultation ou de profilage psychologique.

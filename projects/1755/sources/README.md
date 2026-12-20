@@ -51,7 +51,7 @@ review:
 
 ## 2. Bibliographie scientifique de référence
 
-1. **Dorothy Carrington & François-J. Lamotte**, *La Constitution de Pascal Paoli (1755)*, Éditions La Marge, Ajaccio, 1996.
+1. [Pasquale Paoli, La Constitution de Pascal Paoli, 1755. Traduction, notes, commentaire et analyse de Dorothy Carrington, préface de Jean-Marie Arrighi. Ajaccio, La Marge, 1996.](https://catalogue.bnf.fr/ark:/12148/cb37701935x)
 2. **Dorothy Carrington**, *Granite Island: A Portrait of Corsica*, Longmans, Londres, 1971.
 3. **Antoine-Marie Graziani**, *Pascal Paoli, Père de la patrie corse*, Éditions Tallandier, Paris, 2002.
 4. **Francis Pomponi**, *Histoire de la Corse*, Hachette, Paris, 1979.
