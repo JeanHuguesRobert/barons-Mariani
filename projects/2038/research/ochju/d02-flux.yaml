@@ -1,0 +1,33 @@
+schema_version: '0.1-pilot'
+unit: ochju-dossier-02
+source_ref: d02.yaml
+source_locator: section 7, tableau des treize flux
+currency: EUR
+scale: million
+period_claimed: annuel
+status: inventory_not_reconciled
+# Types are working classifications, not verified accounting categories.
+flows:
+  - {id: F01, label: solde fiscal direct, amount: 420, kind: estimated_net_balance, issue: OCHJU-D02-O06, overlap: [F03, F05, F06, F07, F11, F13], next_test: reconcile_receipts_and_expenditure_scope}
+  - {id: F02, label: gel DCT, amount: 78.24, kind: counterfactual_gap, issue: OCHJU-D02-O04, next_test: verify_price_series_and_budget_execution}
+  - {id: F03, label: fiscalité foncière, amount: 77.47, kind: mixed_tax_receipts_estimate, issue: OCHJU-D02-O03, overlap: [F01, F13], next_test: reconcile_77_92_and_77_47}
+  - {id: F04, label: secours et incendie, amount: 45, kind: funding_gap, next_test: verify_SIS_budgets_and_TSCA_allocation}
+  - {id: F05, label: taxes transport, amount: 42, kind: tax_receipts_estimate, overlap: [F01], next_test: identify_tax_base_and_allocations}
+  - {id: F06, label: impôt sociétés, amount: 39.81, kind: territorial_attribution_estimate, overlap: [F01], next_test: identify_profit_allocation_method}
+  - {id: F07, label: jeux, amount: 31.63, kind: tax_receipts_estimate, overlap: [F01], next_test: distinguish_stakes_gross_gaming_revenue_and_tax}
+  - {id: F08, label: santé EVASAN, amount: 25, kind: expenditure_outside_territory, next_test: distinguish_care_payment_transport_and_avoidable_cost}
+  - {id: F09, label: colis, amount: 18, kind: private_incremental_cost, next_test: verify_order_volume_and_surcharge_distribution}
+  - {id: F10, label: PAC, amount: 15, kind: unreceived_aid_estimate, next_test: identify_eligible_claims_denials_and_period}
+  - {id: F11, label: radars, amount: 7.5, kind: fine_receipts_estimate, overlap: [F01], next_test: distinguish_flashes_offences_paid_fines_and_allocations}
+  - {id: F12, label: agence eau, amount: 7.5, kind: estimated_net_balance, next_test: compare_same_period_levies_and_grants}
+  - {id: F13, label: CSI, amount: 2, kind: tax_receipts_estimate, issue: OCHJU-D02-O03, overlap: [F01, F03], next_test: reconcile_CSI_base_and_prior_inclusion}
+checks:
+  arithmetic_sum: 809.15
+  common_accounting_scope: not_established
+  overlap_flags: candidates_not_confirmed
+  net_balance: null
+  independent_review: pending
+own_delivery:
+  - {deliverable: thirteen_flow_inventory, state: delivered, evidence: this_file, scope: classification_and_questions_only}
+  - {deliverable: territorial_fiscal_balance, state: hypothesis, missing: [consistent_scope, primary_sources, common_period, reconciliation, independent_review]}
+  - {deliverable: IRCOM_reproduction, state: experimented, evidence: reproduce_d02.py, missing: [independent_review, ongoing_update_process]}

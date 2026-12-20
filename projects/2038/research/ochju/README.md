@@ -17,3 +17,5 @@ Le script vérifie l’empreinte de l’archive, distingue les valeurs non commu
 Les 13 postes du tableau de L’OCHJU totalisent bien 809,15 M EUR, sans que cela valide leur agrégation économique. Les objections sur le dénominateur et les doubles comptes restent ouvertes. Les tests arithmétiques portant sur les postes publiés sont des calculs conditionnels, non une validation de leurs sources. Les cinq propositions G4D sont un premier échantillon à atomiser davantage. Revue indépendante non reçue. Aucune conclusion juridique ni adoption politique. Le document HTML tiers reste archivé localement; sa redistribution intégrale n’est pas présumée autorisée.
 
 Le [rapport amical cumulatif](rapport-amical.md) est une projection des résultats et objections destinée aux auteurs, en préparation et non transmise.
+
+La [matrice des treize flux](d02-flux.yaml) distingue inventaire livré et réconciliation encore ouverte. Les chevauchements sont des hypothèses à tester, pas des doubles comptes démontrés.
