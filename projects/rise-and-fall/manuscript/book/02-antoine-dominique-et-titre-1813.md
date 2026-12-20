@@ -3,7 +3,7 @@ title: "Antoine Dominique Mariani et le titre westphalien (date à établir)"
 author: "Jean Hugues Noël Robert"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-09-30"
-last_modified_at: "2026-11-18"
+last_modified_at: "2026-12-20"
 status: "working-draft"
 language: "fr"
 license: "CC BY-SA 4.0"
@@ -30,7 +30,7 @@ review:
 
 S'il est un personnage qui concentre l'impulsion fondatrice de la lignée moderne des barons Mariani, c'est **Antoine Dominique Mariani** (1776–1845).
 
-Né à Muracciole près de Corte le 15 septembre 1776, il grandit dans une Corse fraîchement intégrée au Royaume de France, où les élites de l'intérieur cherchent leur place entre la fidélité aux institutions traditionnelles de la piève et les promesses d'ascension offertes par l'appareil d'État moderne.
+Né le 19 septembre 1776, selon les extraits certifiés de son acte de baptême, il grandit dans une Corse fraîchement intégrée au Royaume de France, où les élites de l'intérieur cherchent leur place entre la fidélité aux institutions traditionnelles de la piève et les promesses d'ascension offertes par l'appareil d'État moderne.
 
 ---
 
@@ -96,10 +96,8 @@ La seconde Restauration brise sa carrière préfectorale nationale, mais ne parv
 
 ## Note critique — Le baptême de 1776 et les Gaffori
 
-La notice biographique d'Antoine-Dominique Mariani reproduite par Jacques Meurgey (*Les Barons Mariani et leurs alliances*, 1933, p. 11) indique que ses parrains furent « le maréchal de camp Gaffori et Mme Gaffori, son épouse ». Elle précise que les deux familles étaient déjà apparentées. Ce **témoignage familial imprimé**, attribué à Louis Mariani, fils d'Antoine-Dominique, est désormais contrôlé sur une photographie du volume. Il ne se confond pas avec un acte paroissial original.
+Deux extraits certifiés du même acte, conservés aux Archives nationales ([base Léonore, LH//1739/28](https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/248078)), donnent la naissance d'**Antoine Dominique Mariani le 19 septembre 1776** et son baptême le **26 septembre**, par Jean-Étienne Mariani, curé de Vivario, agissant comme prêtre de la paroisse Santa Maria. Les parents, **Joseph Marie Mariani** et **Marie Madeleine**, sont qualifiés de citoyens notables de Corte. Cette qualification ne désigne pas le lieu de naissance de leur fils : la notice Léonore indique Corte, tandis que Meurgey (*Les Barons Mariani et leurs alliances*, 1933, p. 11) donne Muracciole et le 15 septembre. L'acte permet de corriger la date, sans trancher le lieu.
 
-L'identification du parrain avec **François Antoine Gaffori**, fils du général révolutionnaire Jean-Pierre Gaffori, est forte au regard de la chronologie, mais le prénom n'est pas imprimé à cet endroit. L'identification de son épouse avec Marie Apollonie Sansonetti reste secondaire. Le baptême de Muracciole en septembre 1776, ainsi que la parenté antérieure, restent à établir par actes. Ce parrainage éclaire un réseau de relations entre familles cortenaises, **sans impliquer une identité constante d'engagements politiques**.
+L'acte nomme comme parrain et marraine **Francesco Gafforio**, colonel du régiment provincial corse, et **Maria Appollonia**, son épouse. Ils étaient représentés aux fonts par **Antoine Toussaint Muracciole** et **Marie Benoîte**, son épouse, selon la traduction française. Le rapprochement avec François-Antoine Gaffori est fortement étayé par le prénom et la fonction ; le nom de naissance de Maria Appollonia n'est pas donné. L'acte documente le parrainage, et non le degré de parenté antérieure évoqué par Meurgey.
 
-Deux ans après la naissance du futur baron, une source historique situe son probable parrain parmi les officiers de **La Sincère Amitié**. En 1778, le futur baron a moins de deux ans. Son père, **Joseph Marie Mariani**, est la première piste familiale à examiner pour une éventuelle participation ou fondation. [Sources et pièces à rechercher](../annexes/revolutions-lumineuses-dossier-sources.md#la-sincère-amitié-en-1778).
-
-Source, précautions et suivi : [enquête critique Gaffori–Mariani–Capucins](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/musee-mariani/sources/meurgey-1933/apparatus/gaffori-mariani-capucins-enquete-2026-10.md).
+En 1778, le futur baron n'a pas encore deux ans aux dates de rang et de constitution de La Sincère Amitié. Le parrainage rend pertinente la recherche d'une trace de son père, **Joseph Marie Mariani**, mais ne prouve ni son appartenance à la loge ni un rôle dans sa fondation. [État des preuves sur la loge](../annexes/revolutions-lumineuses-dossier-sources.md#la-sincère-amitié-en-1778) · [Détail des extraits et des variantes](../../../../musee-mariani/sources/meurgey-1933/apparatus/gaffori-mariani-capucins-enquete-2026-10.md#acte-de-baptême-de-1776--deux-extraits-certifiés).
