@@ -3,7 +3,7 @@ title: "N°1 — Ateliers et expériences"
 author: "Jean Hugues Noël Robert, baron Mariani"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-11-15"
-last_modified_at: "2026-12-17"
+last_modified_at: "2026-12-20"
 status: working-paper
 language: fr
 license: CC BY-SA 4.0
@@ -49,13 +49,17 @@ L'apiculture et les thèmes voisins élargissent l'étude aux savoirs vivants, a
 
 ## La Sincère Amitié, hier et demain
 
-Le Musée propose une exposition-atelier autour de **La Sincère Amitié**, l'une des premières loges maçonniques de Corse. Le visiteur entre par une enquête historique et peut prendre part à une expérience contemporaine de discussion et de coopération.
+Que pourrait faire revivre aujourd'hui le nom d'une loge de 1778 ? Le Musée Mariani des Possibles propose de partir d'une pratique plus proche de nous : **le Café Philo de Corte**. En 2016, au café Riche, on proposait des sujets et on choisissait ensemble celui dont on allait débattre. L'idée reste la même : écouter quelqu'un qui pense autrement et se demander ce qui pourrait nous faire changer d'avis. Cette fois, on met aussi des documents sur la table.
 
-**Hier.** Une carte relierait Corte et Bastia, que les sources citent l'une et l'autre à propos de la loge en 1778. Quelques pièces permettraient de suivre François-Antoine Gaffori, fils de Jean-Pierre, présenté par Michel Vergé-Franceschi comme second surveillant et probablement parrain du futur baron Antoine-Dominique Mariani. Le rôle éventuel de Joseph Marie Mariani, père du baron, demeure une piste. Les visiteurs pourraient comparer deux récits, lire une transcription et proposer une correction. [Dossier critique dans Rise & Fall](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/rise-and-fall/manuscript/annexes/revolutions-lumineuses-dossier-sources.md#la-sincère-amitié-en-1778).
+### Suivre le projet
 
-**Demain.** Autour d'une table, des personnes qui se connaissent peu examineraient ensemble une question. Chacun pourrait exposer son jugement, reformuler loyalement un désaccord et dire ce qui lui ferait changer d'avis. Une IA pourrait comparer deux lectures d'une pièce ou faire apparaître une objection. Le groupe vérifierait son apport et déciderait de la suite. Les règles, mandats et actes collectifs seraient publics. Les participants garderaient la maîtrise de leur parole personnelle et la participation ne conférerait aucun droit de préférence.
+- **17 décembre 2026 — Reprise de contact.** Un premier message a été adressé à l'ancienne boîte du Café Philo pour recueillir des pistes, des questions et des regards critiques.
+- **20 décembre 2026 — Une pièce nouvelle.** Deux extraits certifiés du même acte, conservés aux Archives nationales, situent la naissance d'Antoine Dominique Mariani au 19 septembre 1776 et son baptême au 26. Ils nomment Francesco Gafforio et Maria Appollonia comme parrain et marraine, représentés aux fonts. Ce lien entre les familles Mariani et Gaffori est documenté ; la participation du père, Joseph Marie Mariani, à la loge reste à vérifier. [Dossier de Légion d'honneur, LH//1739/28](https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/248078).
+- **Prochaine étape — Une première table à Corte.** Une rencontre ouverte est envisagée au **1 cours Paoli**, si des personnes souhaitent y prendre part. La date sera annoncée ici. On comparera l'acte de baptême, le répertoire qui situe la loge à Corte et le récit qui évoque une visite à Bastia. L'enjeu : distinguer ce que les pièces établissent de ce qu'elles donnent envie de vérifier.
 
-Une première séance à Minesteggio pourrait prendre **l'enquête sur la loge elle-même** pour objet. À partir de deux récits divergents, les participants choisiraient une pièce à retrouver, par exemple un tableau des officiers ou une mention de visite dans les archives de La Parfaite Union de Bastia. La séance suivante examinerait le résultat. La trace publique préciserait ce qui a été appris, ce que l'IA a apporté et ce qui reste à vérifier, pour que d'autres visiteurs puissent reprendre l'enquête.
+Il s'agit de prolonger l'esprit du Café Philo, pas de reconstituer la loge historique. À la table, on lit d'abord les documents ensemble. Une IA peut ensuite aider à comparer deux lectures ou à chercher une référence ; aux participants de vérifier ses réponses et de choisir la suite. Cette rubrique gardera trace des nouvelles pièces, des conclusions et des questions encore ouvertes, sans attribuer publiquement les prises de parole sans accord.
+
+[Consulter le dossier historique dans Rise & Fall](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/rise-and-fall/manuscript/annexes/revolutions-lumineuses-dossier-sources.md#la-sincère-amitié-en-1778) · [Proposer une source, une correction ou signaler votre intérêt](https://museum.baronsmariani.org/contribuer.html).
 
 ## Mesurer ce qui fonctionne
 
