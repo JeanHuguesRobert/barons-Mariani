@@ -1,0 +1,247 @@
+{
+  "schema": "living-book-homepage/v2",
+  "canonical_base": "https://2038.baronsmariani.org",
+  "name": "Corsica2038",
+  "navigation": [
+    {
+      "label": "Accueil",
+      "href": "index.html"
+    },
+    {
+      "label": "Livre",
+      "href": "book.html"
+    },
+    {
+      "label": "Magazine",
+      "href": "magazine.html"
+    },
+    {
+      "label": "Sources",
+      "href": "annexes.html"
+    },
+    {
+      "label": "Contribuer",
+      "href": "contribuer.html"
+    }
+  ],
+  "kicker": "2026 – 2038 · Une Corse capable",
+  "headline": "De quoi voulons-nous être capables en 2038 ?",
+  "lead": "En Corse, comment vivre au village en travaillant en ville, produire notre électricité et garder la main sur les décisions qui nous engagent ?",
+  "introduction": "Douze ans pour essayer, mesurer et corriger. À 50 km du travail, comment passer de 500 à 100 km par semaine ?",
+  "primary_action": {
+    "label": "Comparer trois semaines",
+    "href": "ressources/quatre-jours.html"
+  },
+  "secondary_action": {
+    "label": "Raconter mon expérience",
+    "href": "contribuer.html"
+  },
+  "focus_panels": [
+    {
+      "id": "origine",
+      "eyebrow": "Pourquoi 2038 ?",
+      "title": "Douze ans pour mettre nos idées à l’épreuve",
+      "text": "L’Assemblée de Corse a étudié quatre futurs possibles pour 2050. En 2026, Jean Hugues Noël Robert, baron Mariani, propose de partir des choix que nous pouvons faire ici et d’en mesurer les effets jusqu’en 2038. Chacun peut apporter une observation, contester un calcul ou proposer un essai.",
+      "action": {
+        "label": "Lire le contre-rapport",
+        "href": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/autonomia/corsica2038_contre_rapport_pruspettiva2050.md"
+      },
+      "source": {
+        "label": "Corsica Pruspettiva 2050 · PDF",
+        "href": "https://www.isula.corsica/assemblea/docs/CorsicaPruspettiva/CorsicaPruspettiva2050-Rapport011.pdf"
+      }
+    }
+  ],
+  "paths_heading": {
+    "eyebrow": "Trois enquêtes ouvertes",
+    "title": "Par où commencer ?"
+  },
+  "paths": [
+    {
+      "title": "Habiter au village",
+      "description": "Sur 400 km évités dans notre exemple, 300 dépendent de trois nuits en ville. À quel prix trouver une chambre près du travail ?",
+      "label": "Étudier le logement de travail",
+      "href": "book.html#chapitre-2"
+    },
+    {
+      "title": "Produire ici",
+      "description": "Quelle part de l’électricité d’une école pourrait venir de son toit, y compris les jours sans soleil ?",
+      "label": "Faire le calcul",
+      "href": "energie/index.html"
+    },
+    {
+      "title": "Décider ensemble",
+      "description": "Si une commune teste une idée, qui fixe les règles, publie les coûts et peut arrêter l’essai ?",
+      "label": "Examiner un essai communal",
+      "href": "decider/index.html"
+    }
+  ],
+  "principles_heading": {
+    "eyebrow": "Calendrier proposé",
+    "title": "De l’essai local à la décision collective",
+    "links": [
+      {
+        "label": "Carte des capacités",
+        "href": "capacites/index.html"
+      },
+      {
+        "label": "Lire le calendrier",
+        "href": "book.html#chapitre-4"
+      },
+      {
+        "label": "Explorer les sources",
+        "href": "annexes.html"
+      }
+    ]
+  },
+  "principles": [
+    {
+      "title": "2026–2028 · Démontrer",
+      "text": "Tester une idée à petite échelle et publier ce qui a fonctionné ou échoué."
+    },
+    {
+      "title": "2028–2032 · Relier",
+      "text": "Comparer les expériences entre communes et partager les moyens utiles."
+    },
+    {
+      "title": "2032–2038 · Transmettre",
+      "text": "Pérenniser les solutions dont les habitants peuvent contrôler les effets et les corriger."
+    }
+  ],
+  "footer": {
+    "text": "Institut Mariani / C.O.R.S.I.C.A. · Livre en cours d’écriture · CC BY-SA 4.0",
+    "links": [
+      {
+        "label": "Mentions",
+        "href": "mentions.html"
+      },
+      {
+        "label": "Ressources",
+        "href": "ressources/index.html"
+      },
+      {
+        "label": "Faire vivre le Livre",
+        "href": "tract/index.html"
+      }
+    ]
+  },
+  "detail_pages": [
+    {
+      "path": "energie/index.html",
+      "eyebrow": "Électricité · Calcul exploratoire",
+      "title": "Une école peut-elle vivre au rythme du soleil ?",
+      "lead": "Les panneaux produisent le dimanche et pendant les vacances. L’école consomme surtout quand les élèves sont là. Comment faire coïncider les deux ?",
+      "sections": [
+        {
+          "title": "Un repère pour la Corse",
+          "paragraphs": [
+            "Pour 2024, EDF indique 465,4 GWh de production de grande hydraulique en Corse. Ce volume annuel ne dit pas quelle puissance est disponible à l’heure où une école allume son chauffage."
+          ]
+        },
+        {
+          "title": "Une journée fictive",
+          "paragraphs": [
+            "Supposons que l’école consomme 100 kWh dans la journée. Les panneaux en produisent 80, dont 50 au moment où le bâtiment en a besoin. Sans stockage, le solaire couvre 50 % des besoins. Il reste 50 kWh à acheter et 30 kWh de surplus à valoriser.",
+            "Même en décalant toute la production excédentaire, on couvrirait au mieux 80 % des besoins de cette journée, avant les pertes. Ce calcul illustre la méthode. Il ne décrit aucune école mesurée."
+          ]
+        },
+        {
+          "title": "Comment le vérifier ?",
+          "paragraphs": [
+            "Comparer pendant un an les consommations et les productions par demi-heure. Distinguer jours de classe et vacances. Chiffrer le déplacement des usages, le partage du surplus et le stockage, puis publier le coût par kilowattheure réellement utilisé."
+          ]
+        }
+      ],
+      "reading_links": [
+        {
+          "label": "Chiffres EDF Corse",
+          "href": "https://corse.edf.fr/edf-en-corse/la-transition-energetique-en-corse/les-energies-renouvelables-en-corse"
+        },
+        {
+          "label": "Proposer une mesure",
+          "href": "contribuer.html"
+        },
+        {
+          "label": "Le projet territorial",
+          "href": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/autonomia/corsica2038_contre_rapport_pruspettiva2050.md"
+        }
+      ]
+    },
+    {
+      "path": "decider/index.html",
+      "eyebrow": "Démocratie locale · Proposition",
+      "title": "Qui peut arrêter l’expérience ?",
+      "lead": "Imaginons qu’une commune mette des chambres à disposition de travailleurs trois nuits par semaine. Les habitants doivent pouvoir juger si cela aide aussi le village.",
+      "sections": [
+        {
+          "title": "Avant le premier séjour",
+          "paragraphs": [
+            "La commune préciserait les logements mobilisés, les critères d’accès, le budget maximal, la personne responsable et la date de réexamen. Les habitants pourraient signaler un risque pour les locations à l’année."
+          ]
+        },
+        {
+          "title": "Chaque mois",
+          "paragraphs": [
+            "Publier les nuitées, les kilomètres réellement évités, les coûts supportés par les ménages et la commune et l’évolution des logements disponibles à l’année. Rendre les objections et les réponses consultables sans identifier les foyers."
+          ]
+        },
+        {
+          "title": "Au terme convenu",
+          "paragraphs": [
+            "Le conseil municipal examinerait publiquement les résultats et motiverait sa décision de poursuivre, modifier ou arrêter. Une baisse des kilomètres parcourus justifie-t-elle une perte de logements permanents ? Cette question doit être discutée avant l’essai."
+          ]
+        }
+      ],
+      "reading_links": [
+        {
+          "label": "Cadre de l’expérimentation",
+          "href": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/autonomia/corsica2038_capacite_experimentation_gouvernee.md"
+        },
+        {
+          "label": "Lire le scénario",
+          "href": "ressources/quatre-jours.html"
+        },
+        {
+          "label": "Formuler une objection",
+          "href": "contribuer.html"
+        }
+      ]
+    },
+    {
+      "path": "capacites/index.html",
+      "eyebrow": "Carte des capacités · Projet de recherche",
+      "title": "Ce qui relie le logement, le travail et l’énergie",
+      "lead": "Une chambre disponible en ville peut changer le nombre de voitures sur la route. Pour savoir si le village y gagne, il faut aussi compter les nuits passées sur place et les services qui restent ouverts.",
+      "sections": [
+        {
+          "title": "Habiter, se déplacer, transmettre",
+          "paragraphs": [
+            "Suivre ensemble les logements à l’année, les kilomètres, le temps disponible, les visites aux proches et l’accès aux soins, aux écoles et à la langue corse. Interroger aussi les familles qui vivent une partie de l’année hors de l’île."
+          ]
+        },
+        {
+          "title": "Eau, alimentation, électricité et calcul",
+          "paragraphs": [
+            "Comparer les périodes de besoin des exploitations agricoles, des ménages et des équipements numériques. Quels usages peuvent être décalés lorsque l’eau ou l’électricité manque ?"
+          ]
+        },
+        {
+          "title": "Financer et décider",
+          "paragraphs": [
+            "Pour chaque essai, identifier qui paie, qui reçoit le bénéfice et qui peut obtenir une correction. Publier ces trois réponses avec les résultats."
+          ]
+        }
+      ],
+      "reading_links": [
+        {
+          "label": "Le programme de recherche",
+          "href": "book.html#chapitre-5"
+        },
+        {
+          "label": "Proposer une expérience",
+          "href": "contribuer.html"
+        }
+      ]
+    }
+  ]
+}

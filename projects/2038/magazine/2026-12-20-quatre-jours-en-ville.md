@@ -21,7 +21,7 @@ provenance:
 
 Le lundi matin, vous quittez le village pour travailler en ville. Vous rentrez le jeudi soir. Que faudrait-il pour que cette organisation vous permette de continuer à vivre au village ? Et que vous coûteraient ces trois nuits en ville ?
 
-C’est par cette question que s’ouvre le Magazine de Corsica2038. Dans le prolongement des [quatre scénarios de l’Assemblée de Corse pour 2050](https://www.isula.corsica/assemblea/docs/CorsicaPruspettiva/CorsicaPruspettiva2050-Rapport011.pdf), le [contre-rapport Corsica2038](../../../research/autonomia/corsica2038_contre_rapport_pruspettiva2050.md) propose de choisir ce que nous voulons être capables de faire et d’en éprouver les conditions. De 2026 à 2038, nous avons douze ans pour confronter nos idées à la vie quotidienne.
+C’est par cette question que s’ouvre le Magazine de Corsica2038. Dans le prolongement des [quatre scénarios de l’Assemblée de Corse pour 2050](https://www.isula.corsica/assemblea/docs/CorsicaPruspettiva/CorsicaPruspettiva2050-Rapport011.pdf), le [contre-rapport Corsica2038](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/autonomia/corsica2038_contre_rapport_pruspettiva2050.md) propose de choisir ce que nous voulons être capables de faire et d’en éprouver les conditions. De 2026 à 2038, nous avons douze ans pour confronter nos idées à la vie quotidienne.
 
 ## D’où viennent les kilomètres économisés ?
 

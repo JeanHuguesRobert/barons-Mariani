@@ -7,3 +7,6 @@ resources:
   - id: habitat-et-temps
     route: /ressources/habitat-et-temps.html
     source: projects/2038/manuscript/02-habitat-et-temps.md
+  - id: quatre-jours
+    route: /ressources/quatre-jours.html
+    source: projects/2038/magazine/2026-12-20-quatre-jours-en-ville.md
