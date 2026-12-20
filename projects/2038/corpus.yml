@@ -4,10 +4,10 @@ slug: 2038
 status: working
 language: fr
 visibility: public
-updated: "2026-12-11"
+updated: "2026-12-20"
 source_of_truth: "repository files under projects/2038, and the referenced sources; this manifest points at them and does not replace them"
 target_identity: "https://2038.baronsmariani.org"
-target_identity_status: "prepared name only; DNS, TLS and deployment have not been independently checked for 2038.baronsmariani.org; not a live deployment and not a frozen edition"
+target_identity_status: "Public working site reached over HTTPS on 2026-12-20. No frozen edition."
 institutional_frame: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 
 architecture:
@@ -25,8 +25,8 @@ architecture:
 
 realities:
   - id: public-host
-    status: prepared
-    statement: "The hostname 2038.baronsmariani.org is prepared. Deployment architecture documented in deploy/README.md. Operium owns deployment authority."
+    status: active
+    statement: "HTTPS verified on 2026-12-20 at https://2038.baronsmariani.org/. Deployment architecture documented in deploy/README.md. Operium owns deployment authority."
   - id: janus-separation
     status: active
     statement: "Past documentary reconstruction and future prospective scenarios follow strictly distinct proof regimes."

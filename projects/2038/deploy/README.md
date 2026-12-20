@@ -27,5 +27,5 @@ document_role: operational
 # Architecture de déploiement — Corsica2038
 
 - **Hôte cible :** `2038.baronsmariani.org`
-- **Statut :** Nom cible déclaré ; DNS, TLS et déploiement non vérifiés.
+- **Statut :** Version de travail accessible en HTTPS le 20 décembre 2026. Vérifier la révision de chaque mise à jour sur [le site public](https://2038.baronsmariani.org/).
 - **Autorité opérationnelle :** Operium possède la responsabilité exclusive des déploiements et modifications DNS.

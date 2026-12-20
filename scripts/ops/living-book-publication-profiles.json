@@ -202,7 +202,18 @@
       "bootstrap_site": "projects/2038/site",
       "working_projection": true,
       "managed_site_files": [
-        "annexes.html"
+        "annexes.html",
+        "index.html",
+        "homepage.css",
+        "styles.css",
+        "magazine.html",
+        "contribuer.html",
+        "guide.html",
+        "mentions.html",
+        "energie/index.html",
+        "decider/index.html",
+        "capacites/index.html",
+        "sitemap.xml"
       ]
     }
   }

@@ -291,7 +291,10 @@ def resource_overlay_plan(base, book, host, receipt, resource_files, previous=No
         generated = {f"https://{host}{route}" for route in previous_routes}
         if old.get("tract_files"):
             generated.add(f"https://{host}" + tract_layer().ROUTE)
-        if not (locations(sitemap_base) - generated) <= locations(changes["sitemap.xml"]):
+        # Resolve the literal bootstrap placeholder before comparing actual public URLs.
+        existing = {url.replace("https://${canonical_host}/", f"https://{host}/", 1)
+                    if url.startswith("https://${canonical_host}/") else url for url in locations(sitemap_base)}
+        if not (existing - generated) <= locations(changes["sitemap.xml"]):
             raise ValueError("Managed sitemap would remove existing public URLs")
         sitemap_base = changes["sitemap.xml"]
         previous_routes = []

@@ -114,14 +114,6 @@
       {
         "label": "Mentions",
         "href": "mentions.html"
-      },
-      {
-        "label": "Ressources",
-        "href": "ressources/index.html"
-      },
-      {
-        "label": "Faire vivre le Livre",
-        "href": "tract/index.html"
       }
     ]
   },
@@ -243,5 +235,16 @@
         }
       ]
     }
+  ],
+  "share_image": {
+    "url": "https://raw.githubusercontent.com/JeanHuguesRobert/barons-Mariani/ce9495d0037e4bcd88824f2ac5c937415862da3d/projects/2038/site/trajets.png",
+    "alt": "À 50 km du travail, cinq allers-retours représentent 500 km par semaine, quatre 400 km, un seul 100 km."
+  },
+  "managed_navigation_pages": [
+    "annexes.html",
+    "magazine.html",
+    "contribuer.html",
+    "mentions.html",
+    "guide.html"
   ]
 }
