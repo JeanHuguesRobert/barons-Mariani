@@ -60,11 +60,11 @@ Conçue initialement pour penser la souveraineté territoriale et collective con
 
 Comme le formalise la règle générative de l'Institut Mariani, une capacité réelle face aux systèmes algorithmiques doit satisfaire à **sept critères stricts d'effectivité** :
 1. **Réelle :** Elle modifie immédiatement une possibilité matérielle d'action pour l'individu (lire, vérifier, riposter), et ne se réduit pas à une promesse d'assistance future.
-2. **Traçable :** Chaque interaction, inférence et échange produit une trace opposable et horodatée, échappant à la suppression unilatérale par la plateforme.
+2. **Traçable :** Les actes pertinents et les éléments de preuve nécessaires doivent pouvoir être documentés, horodatés et conservés sous le contrôle de la personne, en respectant la confidentialité des échanges.
 3. **Imputable :** L'auteur ou le mandant humain de l'acte est immédiatement identifiable ; l'alibi du modèle autonome est expressément neutralisé.
 4. **Contrôlable :** Les audits, contestations, requêtes d'explication et révocations de mandats peuvent être exercés directement par la personne physique, sans dépendre du bon vouloir d'un service client algorithmique.
 5. **Transmissible :** Les savoirs, archives et prothèses cognitives accumulés augmentent le capital d'action des générations suivantes au lieu d'être confisqués par un abonnement propriétaire résiliable.
-6. **Anti-capture :** L'architecture technique et juridique est immunisée contre l'accaparement technocratique, oligarchique ou étatique ; elle interdit le verrouillage par le fournisseur (*vendor lock-in*).
+6. **Anti-capture :** L'architecture technique et juridique doit réduire les risques de capture et rendre la sortie d'un fournisseur effectivement possible ; ces propriétés doivent être éprouvées.
 7. **Située :** Elle s'ancre dans le territoire, le matériel possédé en propre et les contraintes physiques réelles, plutôt que dans l'abstraction flottante d'un cloud distant.
 
 Appliquer l'Autonomie de Capacité à l'intelligence artificielle est le geste politique novateur de PrivAI. Il s'agit de substituer à l'attitude passive de l'utilisateur assisté ou du consommateur plaignant une posture de **souveraineté cognitive outillée**.
@@ -73,7 +73,7 @@ Appliquer l'Autonomie de Capacité à l'intelligence artificielle est le geste p
 
 ## 2 bis. L'exercice souverain de l'Autonomie de Capacité des individus
 
-Le 21 décembre 2026, le Principal explicite l'élargissement progressif de PrivAI : de la protection du démos contre les asymétries de puissance algorithmique à l'exercice souverain de l'Autonomie de Capacité de chaque individu. La première ambition demeure ; la seconde en généralise la portée. La personne humaine doit pouvoir choisir, mobiliser, contrôler et transmettre les instruments de son action, y compris lorsqu'elle délègue une opération matérielle à un agent artificiel.
+PrivAI élargit progressivement sa portée : de la protection du démos contre les asymétries de puissance algorithmique à l'exercice souverain de l'Autonomie de Capacité de chaque individu. La première ambition demeure ; la seconde en généralise la portée. La personne humaine doit pouvoir choisir, mobiliser, contrôler et transmettre les instruments de son action, y compris lorsqu'elle délègue une opération matérielle à un agent artificiel.
 
 Cette autonomie n'est ni l'autarcie technique ni un droit illimité à disposer des ressources d'autrui. Elle désigne une capacité effective d'agir selon ses propres finalités, sous sa responsabilité, avec des moyens maîtrisables et substituables. La souveraineté du jugement humain implique aussi la possibilité d'une contradiction motivée de son mandataire : la fidélité n'est pas la complaisance.
 
