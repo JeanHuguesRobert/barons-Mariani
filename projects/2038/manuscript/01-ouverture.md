@@ -30,6 +30,12 @@ review:
 
 2038 constitue un horizon d'observation : douze ans séparent le lancement de ce livre de son échéance. Le projet Corsica2038, porté par Jean Hugues Noël Robert, baron Mariani, explore les conditions d'une autonomie effective de la Corse : les capacités des personnes, des familles, des communes et du territoire, plutôt que le seul statut institutionnel.
 
+## Transformer la manière de transformer
+
+La finalité méthodologique de Corsica2038 est d'accroître l'autonomie effective, comprise comme capacité de comprendre, de décider, d'expérimenter, d'agir et de corriger, à l'échelle des habitants comme à celle des territoires. L'ouvrage ne prétend pas livrer seul toutes les solutions. Il distingue la méthode de ses applications : les problématiques territoriales constituent des terrains d'apprentissage et de coopération, dont les résultats peuvent à leur tour améliorer la méthode. Cette boucle relève de la [FractaCognition](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/fractacognition_principles.md) et prolonge la [capacité territoriale d'expérimentation gouvernée](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/autonomia/corsica2038_capacite_experimentation_gouvernee.md).
+
+La Grille des Quatre Discours distingue constats, causes, finalités et solutions. Notre hypothèse de travail est que constater et énoncer une finalité sont souvent plus accessibles que démontrer les causes et construire des solutions praticables. Nous cherchons donc à rendre explicites les questions ouvertes, les compétences manquantes et les possibilités de coopération, sans promettre des résultats que nous ne savons pas produire. Les contributions ne présupposent pas une adhésion à nos orientations politiques. Le succès de la méthode se mesure aux capacités effectivement acquises, et non au nombre de propositions formulées.
+
 Le [contre-rapport à Corsica Pruspettiva 2050](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/autonomia/corsica2038_contre_rapport_pruspettiva2050.md) constitue un point de départ, et non une prévision certaine. L'ouvrage conserve la distinction entre faits établis, hypothèses de recherche, propositions et résultats observés.
 
 Le livre expose les trajectoires possibles ; le magazine suit leurs évolutions ; les annexes rassemblent les sources, les données, les textes et les expérimentations. Les contributions, corrections et travaux convergents sont bienvenus indépendamment de toute adhésion politique.
