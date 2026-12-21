@@ -1,5 +1,5 @@
 ---
-last_modified_at: '2026-12-16'
+last_modified_at: "2026-12-21"
 title: "PrivAI n°1 — Chapitre 10 : L'infrastructure est l'AI Safety"
 subtitle: "Compute, données, énergie, modèles et dépendances"
 author: "Jean Hugues Noël Robert, baron Mariani"
@@ -34,14 +34,14 @@ provenance:
 L'idéologie numérique a longtemps propagé l'illusion d'une informatique désincarnée. Les métaphores évanescentes du « cloud », du « cyberespace » ou des « algorithmes virtuels » occultent la réalité physique la plus brutale : l'intelligence artificielle est **l'une des industries les plus lourdes, les plus centralisées et les plus énergivores de l'histoire humaine**.
 
 L'intelligence artificielle contemporaine, c'est :
-- des centaines de milliers d'accélérateurs graphiques (GPU, TPU) gravés par une unique fonderie mondiale (TSMC à Taïwan) selon des procédés nanométriques extrêmes ;
-- des centres de données monumentaux consommant autant d'électricité qu'une agglomération de plusieurs millions d'habitants ;
-- des millions de mètres cubes d'eau douce évaporés pour refroidir les baies de serveurs ;
+- des centaines de milliers d'accélérateurs graphiques (GPU, TPU) fabriqués au sein de chaînes industrielles fortement concentrées, notamment à Taïwan selon des procédés nanométriques extrêmes ;
+- des centres de données dont les besoins électriques varient fortement selon leur taille et leur utilisation ;
+- des besoins en eau pour certains systèmes de refroidissement et pour la production d'électricité ;
 - des câbles sous-marins transocéaniques contrôlés par les oligopoles de la connectivité mondiale.
 
 Prétendre concevoir une « AI Safety » qui se limiterait à des filtres de conversation éthiques, à des comités de déontologie ou à des déclarations de bonnes pratiques, tout en abandonnant la possession du matériel et de l'énergie à trois ou quatre conglomérats transnationaux, est une hypocrisie politique insoutenable.
 
-La règle d'acier posée par PrivAI est limpide : **l'infrastructure est l'AI Safety.** Qui ne possède pas son calcul ne possède pas sa liberté.
+La règle d'acier posée par PrivAI est limpide : **l'infrastructure est l'AI Safety.** La maîtrise et la substituabilité des moyens de calcul contribuent à la liberté effective.
 
 ---
 
@@ -58,7 +58,7 @@ PrivAI salue cet effort pionnier mais constate ses limites face à l'âge des mo
 | **Modèle d'accès** | Autorisation de lecture/écriture via API. | Projection cognitive bornée KYS et non-substitution politique. |
 | **Imputabilité** | Gestionnaire de clés cryptographiques. | Reçus probatoires, traçabilité des actes et chaîne de responsabilité. |
 
-PrivAI ne se contente pas de sanctuariser le lieu du stockage : il sanctuarise **le moteur d'inférence et la chaîne de décision**. Avoir ses données dans un coffre personnel ne protège de rien si, pour les analyser ou répondre à une convocation administrative, on est obligé de les envoyer dans le modèle propriétaire d'un tiers qui les exploitera pour affiner sa domination institutionnelle.
+PrivAI ne se contente pas de sanctuariser le lieu du stockage : il sanctuarise **le moteur d'inférence et la chaîne de décision**. Avoir ses données dans un coffre personnel ne protège de rien si, pour les analyser ou répondre à une convocation administrative, on est obligé de les envoyer dans le modèle propriétaire d'un tiers dont les conditions de traitement et de conservation doivent être examinées.
 
 ---
 
@@ -67,39 +67,39 @@ PrivAI ne se contente pas de sanctuariser le lieu du stockage : il sanctuarise *
 La ligne de défense de la souveraineté humaine repose sur le développement vigoureux et non négociable de **l'écosystème open-weights et local-first** :
 
 1. **L'émancipation du modèle local :** L'optimisation algorithmique, la quantification (4-bit, 2-bit) et les progrès des puces grand public permettent désormais d'exécuter des modèles de plusieurs dizaines de milliards de paramètres sur des ordinateurs individuels ou des serveurs locaux associatifs.
-2. **L'immunité contre la censure et la coupure :** Un modèle tournant en local sur une station de travail hors-ligne ne peut être ni désactivé à distance, ni censuré par une mise à jour silencieuse de conditions d'utilisation, ni soumis à une coupure de réseau ordonnée par une puissance étrangère.
+2. **La réduction des dépendances distantes :** Un modèle effectivement exécutable hors ligne réduit l'exposition aux changements de conditions d'un service distant et aux coupures de réseau. Il reste dépendant du matériel, de l'énergie et des logiciels nécessaires à son fonctionnement.
 3. **La transparence intégrale des poids :** Les poids publics facilitent l'inspection indépendante, mais ne prouvent pas à eux seuls l'absence de portes dérobées, de comportements indésirables ou de télémétrie extractive. L'ensemble du système et ses dépendances doivent être éprouvés.
 
 La souveraineté cognitive n'est pas un slogan : c'est un poste de calcul personnel, relié à une énergie maîtrisée, exécutant un modèle inspectable, au service d'un esprit libre.
 
 ---
 
-## 4. La géopolitique du silicium et la fable des modèles frontières
+## 4. La géopolitique du silicium et les économies d'échelle
 
-La rhétorique promotionnelle des laboratoires de pointe impose l'idée que seule une course effrénée vers des architectures géantes (modèles de plus de 500 milliards de paramètres entraînés sur des mégagrid d'énergie de plusieurs centaines de mégawatts) permettrait d'atteindre l'intelligence utile.
+Les modèles de frontière mobilisent des investissements importants en calcul, énergie et compétences. Cette concentration peut créer des barrières à l'entrée et des dépendances envers un nombre limité de fournisseurs. Elle ne démontre pas à elle seule une intention concertée de monopoliser la cognition humaine.
 
-Cette fable sert un objectif politique précis : **ériger une barrière capitalistique insurmontable**.
-- En maintenant la frontière de l'état de l'art à un seuil financier inaccessible aux citoyens, aux universités et aux petites nations, les conglomérats s'assurent que toute la cognition avancée de l'humanité transite obligatoirement par leurs serveurs.
-- Ce modèle repose sur une vulnérabilité géopolitique colossale : la dépendance absolue envers les machines de photolithographie extrême UV néerlandaises (ASML) et les usines de fabrication taïwanaises (TSMC), créant un goulet d'étranglement mondial sous la tutelle militaire et réglementaire des superpuissances.
+Les chaînes de production des accélérateurs avancés présentent des points de concentration, notamment dans la lithographie EUV (ASML) et la fabrication de puces avancées (TSMC, entre autres). La dépendance varie selon les composants, les procédés et les usages. La maîtrise des infrastructures ne suppose pas de produire localement chaque composant : elle exige de pouvoir identifier les dépendances critiques, choisir des alternatives et organiser la continuité de service.
 
-PrivAI dénonce cette fuite en avant : la sécurité démocratique ne consiste pas à courir derrière l'hypertrophie computationnelle des monopoles, mais à concevoir une informatique cognitive résiliente, décentralisée et proportionnée aux besoins réels de la délibération et de l'émancipation.
+PrivAI propose donc une informatique cognitive proportionnée aux besoins réels, associant moyens personnels, services substituables et mutualisation coopérative.
 
 ---
 
-## 5. Le seuil capacitaire des modèles 3B-8B et le triomphe de la frugalité
+## 5. Les petits modèles et la frugalité computationnelle
 
-L'avancée technologique la plus émancipatrice de ces dernières années n'est pas l'inflation des clusters géants, mais l'élévation spectaculaire de l'efficacité des **petits modèles ouverts (de 3 à 8 milliards de paramètres)** :
+Les modèles à poids ouverts de quelques milliards de paramètres, associés à la quantification et à des moteurs adaptés, rendent certaines tâches d'assistance accessibles sur du matériel individuel. Leur pertinence dépend de la tâche : extraction documentaire, rédaction, raisonnement ou exécution d'outils ne requièrent pas nécessairement les mêmes capacités.
 
-- Grâce aux techniques de distillation, de quantification agressive (Q4_K_M, AWQ) et d'entraînement sur des corpus synthétiques hautement filtrés, un modèle de 3B ou 7B paramètres en 2026 rivalise, sur les tâches de raisonnement logique, d'analyse documentaire et d'extraction de faits, avec les monstres propriétaires d'il y a trois ans.
-- Ce seuil capacitaire change la donne politique : un modèle 8B quantifié tient sur 5 Go de mémoire vive. Il s'exécute à plus de 30 jetons par seconde sur le processeur neuronal (*NPU*) d'un ordinateur portable grand public ou sur une puce ARM basse consommation, pour une enveloppe énergétique inférieure à 25 watts.
-- La frugalité computationnelle brise l'asymétrie : le citoyen n'a plus besoin de louer les faveurs d'un supercalculateur étranger pour auditer ses contrats ou rédiger ses recours. Son matériel personnel suffit à lui conférer une défense cognitive de premier rang.
+Un modèle de huit milliards de paramètres quantifié à quatre bits représente théoriquement environ quatre milliards d'octets de poids, hors métadonnées, cache de contexte et mémoire de travail. Cette estimation n'est ni une mesure de la mémoire totale requise ni une garantie de débit ou de consommation électrique. Les performances doivent être mesurées pour un modèle, un matériel, un moteur et un contexte identifiés.
+
+L'enjeu est de déterminer quelles capacités peuvent être exercées localement à un coût acceptable, et lesquelles nécessitent encore des ressources complémentaires. PrivAI ne dispose pas, dans cette première édition, d'un banc d'essai comparatif suffisant pour fixer un seuil universel.
 
 ---
 
 ## 6. Fédérations de calcul citoyen et inférence vérifiable (RAIX)
 
-Pour les opérations complexes exigeant une puissance supérieure (simulations de politiques publiques, audits croisés de grands jeux de données administratifs), la solution PrivAI ne passe pas par la soumission au cloud marchand, mais par la mutualisation coopérative formalisée dans les travaux sur la *Potentique du calcul* (*Potentics of Compute*) et le protocole **RAIX** (*Resource Allocation for Inferred eXecution*) :
+Pour les tâches qui excèdent les moyens personnels, PrivAI explore la mutualisation coopérative, notamment à travers les travaux sur la Potentique du calcul et le protocole proposé RAIX (*Resource Allocation for Inferred eXecution*).
 
-1. **La mise en réseau de capacités dormantes :** Des millions de processeurs graphiques et de stations de travail citoyennes restent inactifs la nuit. Des fédérations décentralisées permettent d'agréger ce calcul bénévole ou rétribué en biens communs, sous le contrôle exclusif de collectifs indépendants.
-2. **L'inférence vérifiable sans confiance aveugle :** Le protocole RAIX résout l'inconvénient historique des réseaux distribués par l'introduction de preuves d'inférence cryptographiques et d'audits statistiques croisés. L'administré qui soumet un calcul confidentiel reçoit un reçu d'exécution mathématique certifiant que le code exact a été exécuté sur les données exactes, sans fuite d'information ni falsification du résultat.
-3. **Le découplage infrastructurel :** L'intelligence collective s'affranchit des dépendances captives. Le réseau citoyen devient lui-même un ordinateur apprenant souverain, immunisé contre les censures d'État et les chantages tarifaires des plateformes.
+1. **Mutualiser les capacités disponibles :** agréger des ressources de calcul volontaires ou rémunérées, selon des règles de gouvernance et d'allocation explicites.
+2. **Éprouver la vérifiabilité :** étudier les preuves cryptographiques d'exécution et les contrôles croisés. L'intégrité du calcul, la confidentialité des données et la justesse du résultat sont des propriétés distinctes, à démontrer séparément.
+3. **Réduire les dépendances captives :** rendre les fournisseurs substituables et vérifier la continuité de service en cas de retrait ou de panne.
+
+Ces propositions constituent un programme de travail, non une attestation de garanties déjà obtenues. Il reste à établir les modèles de menace, les coûts, les limites et les résultats reproductibles des mécanismes envisagés.
