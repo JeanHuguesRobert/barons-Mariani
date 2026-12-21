@@ -23,6 +23,8 @@ assert m.LAYOUTS['privai']['legacy_working_revision'] == 'be8b57f71066fbbb083c08
 assert m.COMPOSERS['capable'] == 'prepare-capable-composed-release'
 assert m.composition_adapter('capable').BOOK == 'capable'
 assert m.LAYOUTS['diaspora'] == {'home_page': 'web/index.html', 'entry_route': '/web/index.html'}
+assert m.MANAGED_SITE_FILES['diaspora'] == ('web/contribute.html',)
+assert m.MANAGED_SITE_FILES['suicide-corse'] == ('contribuer.html',)
 assert m.LAYOUTS['suicide-corse'] == {'navigation_container': 'header'}
 assert set(m.WORKING_LINK_PAGES['capable']) == {'index.html','en-preparation.html','annexes.html','magazine.html','assistants.html','marche/index.html'}
 with tempfile.TemporaryDirectory() as td:

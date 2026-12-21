@@ -212,7 +212,7 @@ def committed_site_changes(repo, revision, book, names):
                 or name in ('book.html', 'book.pdf', 'book.epub', 'receipt.json')
                 or name in changes):
             raise ValueError("Unsafe managed site file")
-        source = f"projects/{book}/site/{name}"
+        source = (f"projects/{book}/{name}" if name.startswith("web/") else f"projects/{book}/site/{name}")
         entry = git(repo, "ls-tree", revision, "--", source).decode().split()
         if len(entry) != 4 or entry[0] not in ('100644', '100755') or entry[1] != 'blob' or entry[3] != source:
             raise ValueError("Missing or nonregular managed site file: " + source)
