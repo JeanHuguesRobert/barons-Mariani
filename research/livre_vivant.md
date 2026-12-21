@@ -5,7 +5,7 @@ description: "Définition source du concept de Livre Vivant : cinq faces complé
 author: "Jean Hugues Noël Robert, baron Mariani"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-10-02"
-last_modified_at: "2026-12-16"
+last_modified_at: "2026-12-21"
 version: "0.6"
 status: "working-paper"
 license: "CC BY-SA 4.0"
@@ -1044,6 +1044,8 @@ La correction est un contenu de première classe.
 ### 16.1. Portée générique et correction entre numéros
 
 **Cette règle appartient à l'architecture commune de tous les Livres Vivants, et non à un projet particulier.** *Capable*, *Suicide Corse*, *Rise & Fall*, *Diaspora* et les autres instances héritent des mêmes distinctions : le **Livre** transmet les acquis durables dans une lecture intelligible ; les **annexes du Livre** conservent sources, détails, objections et limites ; le **Magazine** présente le delta daté (faits nouveaux, interventions, débats, rectifications). Les autres faces, site, agent et collecte, complètent cette architecture sans en remplacer les responsabilités.
+
+**Design in the Open — clarification du Principal, 21 décembre 2026.** Le gel et la publication d'un résultat intermédiaire, assumé imparfait, constituent une mise en œuvre éditoriale du Design in the Open. Il ne suffit pas d'ouvrir les sources : il faut rendre intelligible le cheminement, conserver les états successifs et inviter à la contradiction et à la coopération avant l'achèvement des travaux. Une édition recevable explicite ses limites significatives, ses hypothèses et les améliorations restant à accomplir. Geler le résultat ne signifie pas geler la réflexion. L'incomplétude assumée ne dispense pas de corriger les erreurs déterminantes déjà identifiées. Cette articulation s'applique notamment à la première édition de PrivAI.
 
 **Politique de version :** le Corpus et une édition candidate non gelée peuvent être révisés ; une édition gelée reste un témoin stable. Une erreur identifiée peut être signalée immédiatement par un erratum traçable ; le prochain numéro reprend, explique ou révise le point concerné avec renvoi à l'édition d'origine. La possibilité de corriger plus tard **ne justifie pas** de publier sciemment une erreur déterminante, mais elle interdit de faire d'une perfection documentaire impossible un préalable universel à chaque numéro.
 
