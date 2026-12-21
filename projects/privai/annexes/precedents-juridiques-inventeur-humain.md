@@ -20,19 +20,19 @@ derived_from:
 
 # Annexe 02 — Précédents juridiques et doctrine de l'inventeur humain
 
-## 1. L'affaire DABUS : le consensus international sur l'inventeur humain
+## 1. L'affaire DABUS : les décisions étudiées sur l'inventeur humain
 
-Le projet international mené par Stephen Thaler pour faire enregistrer le système d'IA « DABUS » comme inventeur de deux brevets a été rejeté par l'ensemble des grandes juridictions mondiales :
+Le projet international mené par Stephen Thaler pour faire enregistrer le système d'IA « DABUS » comme inventeur de deux brevets a notamment été rejeté par les autorités suivantes :
 - **Office européen des brevets (OEB)** (décisions J 8/20 et J 9/20) : confirmation que l'inventeur désigné dans une demande de brevet européen doit impérativement être une personne physique.
 - **Cour suprême du Royaume-Uni** ([2023] UKSC 49) : confirmation unanime qu'une machine ne possède pas la personnalité juridique et ne peut être déclarée inventeur au sens du *Patents Act 1977*.
 - **Cour d'appel fédérale des États-Unis** (*Thaler v. Vidal*, 2022) : le terme *individual* dans le *Patent Act* désigne exclusivement un être humain.
 
 ## 2. Le principe de transposition démocratique de PrivAI
 
-Ce refus international n'est pas un archaïsme technique : il protège l'attribution de responsabilité.
-> **Si le droit refuse d'accorder la qualité d'inventeur à une IA pour s'approprier un monopole technique privé, il est constitutionnellement exclu de lui accorder la qualité d'autorité ou de mandataire pour gouverner la délibération publique.**
+Ces décisions concernent la désignation de l'inventeur, non une interdiction générale de titularité des brevets par les personnes morales. PrivAI en propose une analogie politique.
+> **PrivAI soutient qu'une machine ne doit pas recevoir en propre une autorité souveraine sur les personnes.**
 
-Ce précédent fonde la thèse C5 de *Democratic AI Safety* : l'imputabilité humaine est une condition de validité des actes opposables.
+Cette analogie inspire la thèse C5 de *Democratic AI Safety*. Elle ne constitue pas une règle de droit positif applicable indistinctement à tous les actes assistés par IA.
 
 ## 3. L'article 14 de l'AI Act européen (Règlement UE 2024/1689)
 
@@ -46,5 +46,5 @@ L'article 14 du règlement européen sur l'IA consacre l'obligation de contrôle
 
 ## 4. La jurisprudence constitutionnelle française sur la transparence algorithmique
 
-- **Conseil constitutionnel, décision n° 2018-765 DC (Loi ORE / Parcoursup)** : Le Conseil a posé une réserve d'interprétation majeure : l'administration ne peut fonder une décision sur un algorithme sans que le code source, les paramètres et les règles de pondération ne soient communicables et opposables au demandeur.
-- **Abrogation de DataJust (décret n° 2022-29)** : Reconnaissance implicite de l'incompatibilité entre une justice publique humaine et un modèle d'évaluation prédictive fermé.
+- **Parcoursup :** [décision n° 2020-834 QPC du 3 avril 2020](https://qpc360.conseil-constitutionnel.fr/2020-04-03/decision-2020-834-qpc-3-avril-2020). La protection du secret des délibérations s'accompagne d'une exigence de publicité des critères et de la place éventuelle des traitements algorithmiques après la procédure.
+- **DataJust :** le [décret n° 2020-356](https://www.legifrance.gouv.fr/eli/decret/2020/3/27/JUST1930979D/jo/texte) autorisait une expérimentation de deux ans. Son abandon ne constitue pas une jurisprudence établissant l'incompatibilité générale de la justice prédictive avec le droit.
