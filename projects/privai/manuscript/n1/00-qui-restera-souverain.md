@@ -4,7 +4,7 @@ description: Ouverture du premier numéro, sur la souveraineté humaine face aux
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-10-04'
-last_modified_at: '2026-12-16'
+last_modified_at: '2026-12-21'
 version: '0.1'
 status: working-paper
 license: CC BY-SA 4.0
@@ -66,3 +66,11 @@ La liberté cognitive a enfin une dimension collective. Elle suppose de pouvoir 
 PrivAI développe ces questions dans le cadre d'une initiative de recherche et de préfiguration institutionnelle. Sa [charte](https://github.com/acorsica/privai/blob/main/charte.md) et ses [référentiels de travail](https://github.com/acorsica/privai/blob/main/conformance/README.md) donnent accès aux instruments étudiés. Les preuves, les hypothèses et les exigences proposées y gardent leur statut propre.
 
 Le but est de rendre les personnes plus capables de comprendre, de choisir et d'agir grâce à l'intelligence artificielle, sans que cette augmentation de capacité devienne une nouvelle dépendance.
+
+## À propos de cette première édition
+
+Cette première édition procède de notre doctrine du [Design in the Open](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/livre_vivant.md). Nous publions un état intermédiaire de nos travaux, dont nous assumons l'incomplétude. Nous gelons le résultat, non la réflexion. Nous préférons exposer nos imperfections à la critique et à la coopération plutôt que différer indéfiniment leur découverte.
+
+La documentation juridique et historique reste inégalement approfondie. Certaines propositions techniques attendent encore leurs preuves d'effectivité ; les référentiels de certification sont en cours d'élaboration. La confrontation avec les travaux et expériences d'autres initiatives poursuivant des finalités voisines, ainsi que l'accessibilité de notre terminologie, devront être améliorées.
+
+Nous invitons le lecteur à contribuer à la confrontation de nos conclusions avec le Réel. Les erreurs identifiées, les objections argumentées et les expériences nouvelles alimenteront les éditions suivantes. Les éditions gelées resteront des témoins vérifiables du chemin parcouru.
