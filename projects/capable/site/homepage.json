@@ -160,6 +160,10 @@
     "text": "Le citoyen reste souverain. Les idées restent discutables.",
     "links": [
       {
+        "label": "Notre Corpus vivant",
+        "href": "https://corpus.fractavolta.com/"
+      },
+      {
         "label": "Le Livre actuel",
         "href": "candidate.html"
       },

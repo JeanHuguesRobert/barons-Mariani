@@ -112,6 +112,10 @@
     "text": "Institut Mariani / C.O.R.S.I.C.A. · Livre en cours d’écriture · CC BY-SA 4.0",
     "links": [
       {
+        "label": "Notre Corpus vivant",
+        "href": "https://corpus.fractavolta.com/"
+      },
+      {
         "label": "Mentions",
         "href": "mentions.html"
       }

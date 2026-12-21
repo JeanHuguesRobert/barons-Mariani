@@ -56,6 +56,10 @@
     "text": "Un Livre Vivant · C.O.R.S.I.C.A.",
     "links": [
       {
+        "label": "Notre Corpus vivant",
+        "href": "https://corpus.fractavolta.com/"
+      },
+      {
         "label": "Corpus",
         "href": "https://github.com/JeanHuguesRobert/barons-Mariani/tree/main/projects/corti"
       },
