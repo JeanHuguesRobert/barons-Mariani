@@ -101,3 +101,54 @@ Clarification du Principal : Corsica2038 vise un changement de méthode au servi
 ### Pilote de coopération contributive
 
 Le [pilote G4D / Kudocracy](../research/contributive-pilot/README.md) réutilise la filiation expérimentale Inseme sur le cas habitat et temps. Il distingue problématique, contributions, versions de propositions et questions de recherche. Le test local ne démontre ni participation humaine réelle, ni admission CPS, ni persistance applicative. Le prochain Reality Test porte sur la réception et la reprise d’une contribution réelle via les surfaces existantes, avant tout nouveau développement.
+
+
+### Capitalisation opportuniste des sources documentaires
+
+Décision du Principal du 21 décembre 2026 : les recherches effectuées à
+l'occasion des contributions au débat alimentent également l'observatoire
+territorial. La collecte est indépendante du choix de publier un commentaire.
+L'inventaire thématique existant
+[themes.json](../research/ochju/themes.json) contient désormais une
+collection `documentary_sources` de références publiques vérifiées, sans
+confondre ces références avec les résultats validés de l'investigation.
+Les chapitres du Livre Vivant et, lorsqu'ils correspondent, les identifiants
+des thèmes existants servent au routage. Une source qui ne correspond pas
+encore à un thème peut être reliée à un chapitre sans créer un faux thème.
+
+Le programme `projects/2038/research/ochju/ingest-sources.mjs`
+est le point d'inscription unique. Il reçoit sur stdin un tableau JSON
+d'au plus 50 objets : url HTTPS publique canonique, title, publisher,
+published (AAAA-MM-JJ), period, scope, kind, locator (section ou tableau),
+relevance, question, checked_on (AAAA-MM-JJ), chapters (1 à 13) et
+topics (identifiants existants, éventuellement vide). Les dates inconnues
+ne sont pas inventées ; une référence incomplète reste à compléter.
+Les kinds admis sont statistics, institutional_report, public_document,
+reported_proposal, reported_event, research.
+
+Par défaut la commande prévisualise ; `--apply` inscrit les références
+sous le mandat explicite de capitalisation documentaire. Le reçu distingue
+added, reused, updated, total et written. Un identifiant dérivé de l'URL
+canonique permet de dédupliquer ; les paramètres usuels de suivi sont
+retirés. Les rattachements supplémentaires et la date de consultation
+peuvent être fusionnés. Un conflit de métadonnées substantielles est
+signalé et ne remplace pas l'observation précédente. Le verrou et la
+vérification de la révision du fichier protègent l'inscription coopérative.
+La persistance dans Git suit le protocole de mainline habituel ; ne pas
+confondre écriture locale et publication vérifiée.
+
+Le Skill Cogentia contextual-discussion-contribution déclenche cette
+opération à la fin de la recherche documentaire, sans attendre la
+publication du commentaire ni solliciter un nouvel accord à chaque
+référence. Ce mécanisme est une étape du workflow des agents, pas un
+aspirateur autonome de conversations ou de pages sociales. Seuls les
+documents publics et leurs métadonnées utiles sont versés : aucune
+collecte de profils, de commentaires de tiers ni de données personnelles.
+Les propositions restent attribuées et distinctes des actes et effets
+constatés. Aucune modification automatique des finalités, du programme
+politique ou des conclusions de recherche.
+
+Recette initiale : six références des recherches du 21 décembre, puis
+rejeu identique sans écriture (6 reused). Deux tests automatisés couvrent
+la déduplication, les conflits, les rattachements, le verrou et la
+prévisualisation.

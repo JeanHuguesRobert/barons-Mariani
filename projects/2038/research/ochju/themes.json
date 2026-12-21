@@ -339,5 +339,149 @@
       },
       "next_action": "incorporate_progressively_when_relevant_to_chapter"
     }
+  ],
+  "documentary_sources": [
+    {
+      "id": "src-0f40cd2dec34057fd3be2946",
+      "url": "https://www.insee.fr/fr/statistiques/7635831",
+      "title": "En Corse, des prix supérieurs de 7 % à ceux de province",
+      "publisher": "Insee",
+      "published": "2023-07-11",
+      "period": "2022, comparaison 2015",
+      "scope": "Corse et France de province, prix à la consommation hors loyers",
+      "kind": "statistics",
+      "locator": "Figure 1 et section sur les écarts de prix",
+      "relevance": "Mesure des écarts de prix par poste de consommation : +7 % au total, +14 % pour l’alimentation.",
+      "question": "Actualiser la comparaison et distinguer coûts intermédiaires, transport et distribution.",
+      "checked_on": "2026-12-21",
+      "chapters": [
+        6,
+        7,
+        9,
+        13
+      ],
+      "topics": [
+        "T11"
+      ],
+      "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-59f90f75a30bc0bb327393e3",
+      "url": "https://www.autoritedelaconcurrence.fr/fr/avis/relatif-au-niveau-de-concentration-des-marches-en-corse-et-son-impact-sur-la-concurrence",
+      "title": "Avis 20-A-11 relatif au niveau de concentration des marchés en Corse et son impact sur la concurrence locale",
+      "publisher": "Autorité de la concurrence",
+      "published": "2020-11-17",
+      "period": "Instruction 2019-2020",
+      "scope": "Corse, desserte maritime, carburants, distribution alimentaire, déchets",
+      "kind": "institutional_report",
+      "locator": "Résumé de l’avis et secteurs étudiés",
+      "relevance": "Diagnostic institutionnel des spécificités concurrentielles et recommandations historiques.",
+      "question": "Actualiser les constats et rechercher les suites données aux recommandations ; distinguer concentration et infractions établies.",
+      "checked_on": "2026-12-21",
+      "chapters": [
+        5,
+        6,
+        7,
+        9,
+        13
+      ],
+      "topics": [
+        "T06",
+        "T11"
+      ],
+      "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-7016ff5b806b7d1ed09b4fa1",
+      "url": "https://www.insee.fr/fr/statistiques/9009272",
+      "title": "En Corse, un établissement marchand de petite taille sur quatre relève de l’artisanat",
+      "publisher": "Insee",
+      "published": "2026-06-23",
+      "period": "2022",
+      "scope": "Établissements artisanaux de 0 à 10 salariés hors microentreprises, Corse",
+      "kind": "statistics",
+      "locator": "Sections sur le tissu artisanal, l'emploi et la richesse dégagée",
+      "relevance": "6 500 établissements et 15 550 emplois salariés et non salariés dans le périmètre retenu.",
+      "question": "Distinguer microentreprises, autres établissements et secteurs ; mesurer les évolutions ultérieures.",
+      "checked_on": "2026-12-21",
+      "chapters": [
+        4,
+        9,
+        10,
+        13
+      ],
+      "topics": [],
+      "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-8513e6e5e714a6f233aaf6bd",
+      "url": "https://www.insee.fr/fr/statistiques/9123411",
+      "title": "En Corse, entre 2000 et 2023, le PIB régional croît deux fois plus vite qu’en France métropolitaine",
+      "publisher": "Insee",
+      "published": "2026-11-10",
+      "period": "2000–2023",
+      "scope": "PIB et valeur ajoutée régionaux, comparaison France métropolitaine",
+      "kind": "statistics",
+      "locator": "Figures et sections sur la croissance, la valeur ajoutée et la richesse par habitant",
+      "relevance": "Analyse de longue période du PIB réel et des contributions sectorielles.",
+      "question": "Comparer croissance, démographie, revenu disponible et répartition de la valeur ; ne pas assimiler PIB à bien-être.",
+      "checked_on": "2026-12-21",
+      "chapters": [
+        1,
+        9,
+        13
+      ],
+      "topics": [],
+      "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-cfdbe74ec6ca8f299f5c4472",
+      "url": "https://www.corsenetinfos.corsica/Corte-Le-Collectif-Economique-Corse-porte-sur-les-fonts-baptismaux_a94297.html",
+      "title": "Corte - Le Collectif Économique Corse porté sur les fonts baptismaux",
+      "publisher": "Corse Net Infos",
+      "published": "2026-12-19",
+      "period": "Réunion du 19 décembre 2026",
+      "scope": "Collectif économique corse, réunion fondatrice à Corte",
+      "kind": "reported_proposal",
+      "locator": "Compte rendu de la réunion et section sur les cinq chantiers",
+      "relevance": "Compte rendu de la création du collectif et des orientations déclarées sur les infrastructures et filières.",
+      "question": "Retrouver les documents primaires du collectif, distinguer propositions, décisions et effets observés.",
+      "checked_on": "2026-12-21",
+      "chapters": [
+        5,
+        6,
+        7,
+        9,
+        12
+      ],
+      "topics": [
+        "T11"
+      ],
+      "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-5d12ac2c8f1c3c3dbf676449",
+      "url": "https://www.corsenetinfos.corsica/Le-Collectif-Economique-Corse-veut-redonner-au-monde-economique-une-place-dans-les-decisions-politiques-de-l-ile_a94255.html",
+      "title": "Le Collectif Économique Corse veut redonner au monde économique une place dans les décisions politiques de l’île",
+      "publisher": "Corse Net Infos",
+      "published": "2026-12-18",
+      "period": "Préparation de la réunion du 19 décembre 2026",
+      "scope": "Déclarations publiques du collectif et informations rapportées par la presse",
+      "kind": "reported_proposal",
+      "locator": "Présentation de la démarche et paragraphes sur la feuille de route rapportée",
+      "relevance": "Orientations annoncées sur le rôle du monde économique, les filières et les infrastructures.",
+      "question": "Vérifier les documents originaux et suivre les actes effectifs ; distinguer les déclarations des hypothèses journalistiques.",
+      "checked_on": "2026-12-21",
+      "chapters": [
+        6,
+        7,
+        9,
+        12
+      ],
+      "topics": [
+        "T11"
+      ],
+      "status": "reference_checked_not_conclusion"
+    }
   ]
 }
