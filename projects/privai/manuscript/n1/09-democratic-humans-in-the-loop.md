@@ -89,11 +89,11 @@ Pour traduire cette exigence politique en architecture logicielle concrète, la 
 
 La nécessité d'exclure les machines du pouvoir décisionnel souverain trouve son ancrage le plus solide dans un précédent juridique international majeur : la jurisprudence **DABUS** (*Device for the Autonomous Bootstrapping of Unified Sentience*).
 
-Entre 2020 et 2024, le promoteur de ce système a tenté de faire enregistrer des brevets d'invention désignant l'algorithme lui-même comme inventeur officiel. La Cour suprême du Royaume-Uni (*Thaler v Comptroller-General of Patents [2023] UKSC 49*), l'Office européen des brevets (OEB) et les tribunaux fédéraux américains ont unanimement rejeté cette prétention : une invention brevetable exige un inventeur humain, seul titulaire possible de droits et devoirs patrimoniaux.
+Dans l'affaire DABUS, les demandes désignant le système artificiel comme inventeur ont notamment été rejetées au Royaume-Uni, par l'OEB et aux États-Unis. Voir la [décision britannique de 2023](https://www.supremecourt.uk/cases/uksc-2021-0201). La qualité d'inventeur ne se confond pas avec la titularité patrimoniale, qui peut être attribuée à une personne morale.
 
 PrivAI dérive de ce précédent un **axiome de symétrie constitutionnelle fondamental** :
 
-> **Axiome de symétrie de l'autorité :** Si une machine ne peut pas être déclarée inventeur pour détenir un monopole de propriété privée, elle ne peut à aucun titre être déclarée autorité pour exercer une prérogative de puissance publique ou gouverner des humains.
+> **Axiome de symétrie de l'autorité :** Par analogie avec l'exigence d'un inventeur humain, PrivAI soutient qu'une machine ne doit pas recevoir en propre une autorité souveraine sur les personnes. Il s'agit d'une proposition normative, non d'une conséquence juridique nécessaire de la jurisprudence DABUS.
 
 Ce que le capitalisme refuse à l'IA pour préserver l'ordre patrimonial des entreprises, la République doit *a fortiori* le refuser à l'IA pour préserver l'ordre démocratique des citoyens.
 
@@ -103,11 +103,11 @@ Ce que le capitalisme refuse à l'IA pour préserver l'ordre patrimonial des ent
 
 La forme la plus insidieuse de subversion démocratique ne vient pas d'une rébellion brutale des robots, mais de ce que le magazine PrivAI dénonce sous le titre de *« L'illusion de l'électeur synthétique »* :
 
-Sous prétexte de fluidifier la démocratie participative ou de mesurer « l'opinion publique », des cabinets de conseil et des gouvernements technocratiques déploient déjà des grappes d'agents conversationnels calibrés pour simuler des panels sociologiques de citoyens (*synthetic personas*). Ces agents sont interrogés pour valider des projets de loi, tester des discours électoraux ou justifier des réformes régressives en affirmant que *« 87 % des citoyens synthétiques consultés approuvent cette mesure »*.
+Des travaux explorent l'utilisation d'agents conversationnels pour simuler des panels de personnes (*synthetic personas*). PrivAI examine le risque de présenter des résultats de simulation comme l'expression d'une opinion publique réelle, par exemple un taux d'approbation calculé à partir de profils artificiels.
 
 Cette dérive constitue un véritable coup d'État cybernétique contre le *demos* :
 - Elle remplace le peuple réel, contradictoire, souffrant et vivant, par un simulacre mathématique aligné sur les préjugés statistiques de ses concepteurs ;
 - Elle permet aux détenteurs de supercalculateurs de fabriquer un consentement artificiel sur mesure à des coûts marginaux nuls ;
 - Elle détruit l'essence même du suffrage universel, qui repose sur l'égalité stricte : un être humain vivant, une voix.
 
-Le principe Anti-Demos est sans appel : **le corps électoral est une communauté biologique et morale inviolable.** Tout sondage, toute consultation et tout arbitrage politique fondé sur des entités synthétiques doit être frappé d'illégalité républicaine absolue.
+Le principe Anti-Demos est sans appel : **le corps électoral est une communauté biologique et morale inviolable.** PrivAI propose de proscrire la substitution de personnes synthétiques aux citoyens dans les consultations et décisions démocratiques. Une simulation explicitement présentée comme telle reste distincte d'un vote ou d'une consultation réelle.
