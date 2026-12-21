@@ -1,5 +1,5 @@
 ---
-last_modified_at: "2026-12-16"
+last_modified_at: "2026-12-21"
 title: "PrivAI n°1 — Chapitre 11 : Des individus capables ensemble"
 subtitle: "Articulation avec les communs cognitifs sans capture collective"
 author: "Jean Hugues Noël Robert, baron Mariani"
@@ -78,10 +78,10 @@ Cette dialectique trouve son incarnation technique dans la complémentarité ent
    et la défense)             et la coopération)
 ```
 
-1. **PrivAI est le bouclier privé :** Il protège le citoyen contre l'intrusion, garantit la confidentialité de ses raisonnements intimes, gère ses délégations d'actes et lui permet de se défendre à armes égales face aux machines des personnes morales.
+1. **PrivAI est le bouclier privé :** Il vise à protéger le citoyen contre l'intrusion, à préserver la confidentialité de ses raisonnements, à maîtriser ses délégations et à réduire les asymétries de moyens face aux personnes morales.
 2. **Cogentia Commons est l'espace public :** Il mutualise les enquêtes citoyennes, documente les dérives institutionnelles, confronte les théories à l'épreuve des faits (Seconde Méthode) et bâtit des corpus de référence opposables au pouvoir.
 
-L'individu capable et la communauté solidaire cessent de s'opposer : le premier nourrit le second de ses découvertes libres ; le second protège le premier en garantissant l'accès à une vérité partagée et vérifiable.
+L'individu capable et la communauté solidaire cessent de s'opposer : le premier nourrit le second de ses découvertes libres ; le second protège le premier en facilitant l'accès à des connaissances partageables, vérifiables et contestables.
 
 ---
 
