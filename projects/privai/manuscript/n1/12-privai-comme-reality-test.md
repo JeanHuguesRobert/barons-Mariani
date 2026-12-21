@@ -1,5 +1,5 @@
 ---
-last_modified_at: "2026-12-16"
+last_modified_at: "2026-12-21"
 title: "PrivAI n°1 — Chapitre 12 : PrivAI comme Reality Test"
 subtitle: "Mesurer les capacités réellement rendues à la personne"
 author: "Jean Hugues Noël Robert, baron Mariani"
@@ -58,7 +58,7 @@ L'analyse distingue trois seuils fondamentaux :
 2. **L'accessibilité matérielle :** Le citoyen moyen sait-il que le contre-pouvoir existe ? Peut-il en comprendre l'interface sans posséder un doctorat en cryptographie ou des moyens financiers prohibitifs ?
 3. **L'exerçabilité effective (*le test de contrariété*) :** Que se passe-t-il lorsque le système est soumis à une véritable épreuve de force adverse ? Lorsque l'administration fiscale refuse de communiquer les logs de son modèle de ciblage, ou lorsqu'une banque bloque un compte sur une alerte algorithmique, l'individu peut-il effectivement forcer la réouverture contradictoire de la décision et faire condamner l'abus de pouvoir ?
 
-Un système technique ou juridique qui échoue au test de contrariété est un hochet managérial. PrivAI ne conçoit que des mécanismes bâtis pour résister au contentieux réel.
+Un échec au test de contrariété révèle une limite d'effectivité qu'il faut documenter et, si possible, corriger. Les mécanismes proposés par PrivAI doivent eux aussi être éprouvés dans les conditions réelles d'usage et de contestation.
 
 ---
 
@@ -104,6 +104,6 @@ Mais une autre voie est ouverte.
 
 Elle commence par le refus de l'alibi algorithmique. Elle passe par l'appropriation méthodique de nos propres infrastructures de calcul, de nos modèles ouverts et de nos chaînes de preuve locales. Elle s'accomplit dans l'alliance lucide d'individus capables, solidaires au sein de communs démocratiques inaliénables.
 
-**La machine n'est pas le maître. L'institution n'est pas un dieu. L'humain reste le seul sujet de droit, de souffrance, de parole et d'espérance.**
+**La machine n'est pas le maître. L'institution n'est pas un dieu. La personne humaine demeure le sujet de la souveraineté politique que nous défendons.** Les personnes morales disposent d'une personnalité juridique ; celle-ci ne leur confère pas pour autant la qualité de citoyen électeur.
 
 C'est à cette souveraineté conquise et défendue pied à pied que cette œuvre est dédiée.
