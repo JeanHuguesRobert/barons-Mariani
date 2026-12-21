@@ -1,5 +1,5 @@
 ---
-last_modified_at: '2026-12-16'
+last_modified_at: "2026-12-21"
 title: "PrivAI n°1 — Chapitre 6 : Prouver face à une machine institutionnelle"
 subtitle: "Traces, chronologie, conservation, provenance et reconstruction"
 author: "Jean Hugues Noël Robert, baron Mariani"
@@ -110,11 +110,11 @@ Tant que l'individu est contraint d'accepter les « Événements » décrétés 
 
 ## 5. Renverser la présomption de fiabilité machine
 
-Le cœur juridique de l'oppression algorithmique réside dans ce que la jurisprudence anglo-saxonne a cruellement mis en lumière lors du scandale *Post Office Horizon* ([Case 06](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/privai/cases/case-06-horizon-presomption-fiabilite-machine.md)) : la **présomption d'infaillibilité de l'ordinateur** (*presumption of computer reliability*).
+Le cœur juridique de l'oppression algorithmique réside dans ce que la jurisprudence anglo-saxonne a cruellement mis en lumière lors du scandale *Post Office Horizon* ([Case 06](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/privai/cases/case-06-horizon-presomption-fiabilite-machine.md)) : la **présomption de fiabilité de l'ordinateur** (*presumption of computer reliability*).
 
 Depuis l'abrogation en 1999 de la section 69 du *Police and Criminal Evidence Act* au Royaume-Uni, le droit commun postule qu'un système informatique fonctionne correctement en l'absence de preuve explicite du contraire. Transposée à l'âge des réseaux neuronaux profonds et des boucles agentiques autonomes, cette présomption constitue une monstruosité juridique :
 - Elle fait peser sur la personne physique la charge d'une *probatio diabolica* : l'administré ou l'employé doit démontrer la présence d'un bug dans un code source de plusieurs millions de lignes ou dans des matrices de milliards de poids synaptiques protégés par le secret des affaires et des serveurs distants !
-- Elle a conduit, dans l'affaire Horizon, à la condamnation pénale pour vol et fausse comptabilité de plus de 900 gérants de succursales postales innocents, ruinés et incarcérés sur la seule foi d'écarts comptables chimériques générés par le progiciel.
+- Dans l'affaire Horizon, les données informatiques ont joué un rôle dans de nombreuses poursuites. La [Criminal Cases Review Commission](https://ccrc.gov.uk/news/the-ccrc-and-post-office-horizon-cases/) rappelle que l'arrêt Hamilton de 2021 a reconnu l'iniquité des procès lorsque la fiabilité des données Horizon était déterminante et qu'aucune preuve indépendante de perte réelle n'existait. La présomption de fiabilité et les défaillances de communication des preuves doivent être distinguées.
 
 PrivAI réclame le **renversement absolu de la présomption de fiabilité** dans toute interaction asymétrique :
 
