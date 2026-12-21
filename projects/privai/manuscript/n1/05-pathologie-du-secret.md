@@ -26,9 +26,9 @@ provenance:
 
 ## 1. L'axiome de symétrie : posséder ou gouverner
 
-Dans le droit moderne de la propriété intellectuelle, une digue fondamentale a été érigée par les offices de brevets et les cours de justice du monde entier (décisions Stephen Thaler / DABUS de l'USPTO, de l'OEB et de la Cour suprême du Royaume-Uni) : **un système d'intelligence artificielle ne peut jamais être désigné comme inventeur ni titulaire d'un brevet**. Le droit exige qu'une personne physique humaine soit nommée pour assumer la responsabilité et recueillir le titre patrimonial.
+Les décisions relatives à DABUS distinguent l'inventeur humain d'un système artificiel. La [Cour suprême du Royaume-Uni, le 20 décembre 2023](https://www.supremecourt.uk/cases/uksc-2021-0201), a confirmé qu'une machine ne pouvait être désignée comme inventeur au sens de la loi britannique applicable. Il faut distinguer cette qualité de la titularité d'un brevet, laquelle peut appartenir à une personne morale.
 
-De cet état du droit positif découle l'axiome fondateur formulé dans le document source *La pathologie du secret* :
+PrivAI propose, par analogie avec cet état du droit, l'axiome fondateur formulé dans le document source *La pathologie du secret* :
 
 > **« On ne peut pas exiger un humain pour posséder, puis accepter une machine pour gouverner. »**
 
@@ -59,20 +59,18 @@ Créé par décret en mars 2020, DataJust était un projet du ministère de la J
 - opacité des critères d'extraction sémantique et des coefficients appliqués aux séquelles des victimes ;
 - risque majeur de voir les compagnies d'assurance exploiter ce modèle indicatif pour imposer des transactions au rabais aux accidentés isolés.
 
-Face à la mobilisation doctrinale, technique et politique, le gouvernement a été contraint d'abroger formellement le décret DataJust en janvier 2022 (décret n° 2022-55).
+Le [décret n° 2020-356 du 27 mars 2020](https://www.legifrance.gouv.fr/eli/decret/2020/3/27/JUST1930979D/jo/texte) prévoyait une expérimentation de deux ans. L'abandon du développement interne du projet a été rapporté en [janvier 2022 par Acteurs publics](https://acteurspublics.fr/articles/exclusif-le-ministere-de-la-justice-renonce-a-son-algorithme-datajust/). Les controverses ont accompagné cette expérimentation ; leur rôle causal exact dans son abandon n'est pas établi ici.
 
 Un citoyen a le droit imprescriptible de savoir quel esprit humain a pesé sa peine, sur quelles bases de droit explicites, et devant quelle juridiction vivante il peut en appeler.
 
 ---
 
-## 4. De DataJust à Parcoursup : le secret algorithmique sanctuarisé
+## 4. De DataJust à Parcoursup : les limites de la transparence
 
-L'abrogation de DataJust a prouvé que la résistance est possible. Mais la tentation du secret renaît sous des formes plus insidieuses dès lors que l'institution sanctuarise ses algorithmes derrière le droit administratif.
+L'expérience DataJust montre qu'un projet institutionnel peut être remis en question. Parcoursup pose une question distincte : celle de l'accès aux critères et modalités d'évaluation des candidatures.
 
-L'exemple le plus flagrant en France demeure celui de **Parcoursup et des algorithmes locaux d'évaluation des candidatures** (documenté dans le *Reality Case 05* de PrivAI). Lorsque des collectifs étudiants et des universitaires ont exigé la communication des codes sources et des critères d'apprentissage automatique utilisés par les commissions d'examen des vœux des universités, le Conseil constitutionnel (décision n° 2020-834 QPC du 3 avril 2020) a validé une dérogation extraordinaire au principe de transparence administrative : la sanctuarisation du « secret des délibérations ».
+Dans sa [décision n° 2020-834 QPC du 3 avril 2020](https://qpc360.conseil-constitutionnel.fr/2020-04-03/decision-2020-834-qpc-3-avril-2020), le Conseil constitutionnel a admis la protection du secret des délibérations sous réserve d'une publicité, à l'issue de la procédure, des critères d'examen et de la place éventuelle des traitements algorithmiques. Le candidat peut également demander, après la décision, les informations relatives aux critères et modalités d'examen de sa candidature.
 
-Sous couvert de protéger l'appréciation souveraine des jurys, cette jurisprudence a en réalité légalisé la **boîte noire algorithmique locale** :
-- Des centaines d'établissements d'enseignement supérieur trient désormais des dizaines de milliers de dossiers à l'aide de scripts d'extraction et de coefficients mathématiques opaques, éliminant des lycéens en fonction de leur lycée d'origine ou de mots-clés sémantiques arbitraires.
-- Le candidat rejeté ne reçoit qu'une formule standardisée ne lui permettant jamais de reconstituer pourquoi son dossier a été déclassé par rapport à un autre.
+La question capacitaire est celle de l'utilité effective de ces informations : permettent-elles de comprendre et, le cas échéant, de contester une décision individuelle ? L'existence de droits d'accès ne démontre ni leur exercice effectif ni leur insuffisance dans chaque établissement.
 
-Ce recul du droit commun au profit d'un secret institutionnel protégé par l'État illustre l'urgente nécessité de la doctrine PrivAI : **toute décision publique ou parapublique automatisée doit être intégralement opposable et auditable.** Refuser le secret algorithmique, ce n'est pas être hostile au progrès technique ; c'est rappeler qu'en démocratie, aucune autorité ne peut exercer un pouvoir légitime sur un être humain sans être capable d'en expliquer les motifs et d'en assumer publiquement la responsabilité.
+PrivAI propose d'aller plus loin que cette transparence encadrée : **toute décision publique ou parapublique automatisée doit être intégralement opposable et auditable.** Refuser le secret algorithmique, ce n'est pas être hostile au progrès technique ; c'est rappeler qu'en démocratie, aucune autorité ne peut exercer un pouvoir légitime sur un être humain sans être capable d'en expliquer les motifs et d'en assumer publiquement la responsabilité.
