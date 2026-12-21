@@ -305,11 +305,11 @@
     {
       "id": "1755",
       "page": "1755.html",
-      "source_sha256": "042029f8b5c5cf8a90df07bb11254ed22941c3efd633b9360241bfb2367cc76b",
+      "source_sha256": "0b6ec47fbe105d1b86f25f099344a0e9eddb0dc485336a7621423d3f04091a69",
       "inputs": [
         {
           "path": "projects/1755/manuscript/n1/05-epilogue-lheritage-et-les-possibles-contemporains.md",
-          "sha256": "bd9beb76586aef1c65d7b2d03cb4c4cf9077707a5f7b3d592eb4d9dbe433eeb9"
+          "sha256": "84eeed7df6cca2bf387d586efec51568c9fd28b4ed74595e0a616d84e3b523b8"
         },
         {
           "path": "projects/1755/magazine/2026-10-09-une-cote-pour-la-constitution.md",
