@@ -1,0 +1,450 @@
+{
+  "schema_version": "0.1",
+  "strategy": "breadth_first",
+  "archive": "20261221T040809Z",
+  "inventory_scope": "French public home and sitemap; no hidden paths or credentials",
+  "units": [
+    {
+      "id": 1,
+      "topic": "Sujet à confirmer",
+      "packet": 180,
+      "chapters": [],
+      "availability": "linked_404",
+      "url": "https://fsucieta.github.io/enquetes/01-le-grand-verrou-financier/",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": 2,
+      "topic": "Fiscalité et financement",
+      "packet": 181,
+      "chapters": [
+        9,
+        12,
+        13
+      ],
+      "availability": "retrieved",
+      "url": "https://fsucieta.github.io/enquetes/02-le-mythe-des-subventions/",
+      "file": "02-le-mythe-des-subventions.html",
+      "sha256": "b9e8fe5af12d7c46573178c58beea435e6cf85dedc6c9f7c6ad35b2e40cb1c09",
+      "http": 200,
+      "retrieved_at": "2026-12-21T04:08:10.498853+00:00",
+      "title": "La Fausse Dette Corse : Ce que Paris Vous Coûte Vraiment — L'OCHJU — L'aveti ?",
+      "document_links": [
+        "https://fsucieta.github.io/docs/ccomptes-2023-evaluation-pei-corse.pdf",
+        "https://fsucieta.github.io/docs/senat-r22-302-police-judiciaire-corse.pdf",
+        "https://fsucieta.github.io/docs/senat-r22-488-continuite-corse.pdf",
+        "https://fsucieta.github.io/docs/senat-r23-714-energie-electricite-corse.pdf"
+      ]
+    },
+    {
+      "id": 4,
+      "topic": "Eau, gestion et coûts",
+      "packet": 184,
+      "chapters": [
+        6,
+        9
+      ],
+      "availability": "retrieved",
+      "url": "https://fsucieta.github.io/enquetes/04-la-marchandisation-de-l-eau/",
+      "file": "04-la-marchandisation-de-l-eau.html",
+      "sha256": "d0cab2241f3adc42dae4ed81bb83dfb0c614a7263d8a27a8a44a6e35aba10a09",
+      "http": 200,
+      "retrieved_at": "2026-12-21T04:08:10.525547+00:00",
+      "title": "Le Château d'Eau Pillé : Comment Veolia et EDF Confisquent l'Eau des Corses — L'OCHJU — L'aveti ?",
+      "document_links": []
+    },
+    {
+      "id": 5,
+      "topic": "SCI, propriété et habitat",
+      "packet": 183,
+      "chapters": [
+        3,
+        9
+      ],
+      "availability": "retrieved",
+      "url": "https://fsucieta.github.io/enquetes/05-l-empire-des-sci-non-residentes/",
+      "file": "05-l-empire-des-sci-non-residentes.html",
+      "sha256": "38255a11106152553759418a7ef7c8814c849f82ea49778d1b70ae1e4de0ce8f",
+      "http": 200,
+      "retrieved_at": "2026-12-21T04:08:10.572038+00:00",
+      "title": "Colonisés par Boîte Postale : Leur Seule Force Était l'Ombre, Voici Nos Armes — L'OCHJU — L'aveti ?",
+      "document_links": [
+        "https://fsucieta.github.io/docs/pieces-publiques-sci-non-residentes/DOSSIER_INSTRUCTION_OFFICIEL_05_SCI_NON_RESIDENTES.pdf",
+        "https://fsucieta.github.io/docs/pieces-publiques-sci-non-residentes/PIECE_01_INSEE_ANALYSES_65_MULTIPROPRIETE_ET_NON_RESIDENTS.pdf",
+        "https://fsucieta.github.io/docs/pieces-publiques-sci-non-residentes/PIECE_02_MATRICE_DVF_360_COMMUNES_ET_EVASION_FISCALE.pdf",
+        "https://fsucieta.github.io/docs/pieces-publiques-sci-non-residentes/PIECE_03_REGISTRE_RNE_INPI_SCI_HORS_SOL_ECHANTILLON_LITTORAL.pdf",
+        "https://fsucieta.github.io/docs/pieces-publiques-sci-non-residentes/PIECE_04_ETUDE_CNRS_LISA_EVICTION_MATHEMATIQUE_RESIDENTS.pdf",
+        "https://fsucieta.github.io/docs/pieces-publiques-sci-non-residentes/PIECE_05_TEXTES_LEGAUX_C_CIV_529_DECRET_55_22_CGI_726_730BIS.pdf",
+        "https://fsucieta.github.io/transmissions/enquete-05-sci-non-residentes/01_KIT_PRESSE_INVESTIGATION.pdf",
+        "https://fsucieta.github.io/transmissions/enquete-05-sci-non-residentes/02_BORDEREAU_TRANSMISSION_JUDICIAIRE.pdf",
+        "https://fsucieta.github.io/transmissions/enquete-05-sci-non-residentes/03_NOTE_INTERPELLATION_PARLEMENTAIRE.pdf"
+      ]
+    },
+    {
+      "id": 7,
+      "topic": "Ressources minières, pollution",
+      "packet": 183,
+      "chapters": [
+        5,
+        6,
+        9
+      ],
+      "availability": "retrieved",
+      "url": "https://fsucieta.github.io/enquetes/07-le-cadastre-minier-secret/",
+      "file": "07-le-cadastre-minier-secret.html",
+      "sha256": "9214edd7c7ad38b4734d7cfaeaa5285d5215bbc89ba5ef7b31a0e13e9abbbeb6",
+      "http": 200,
+      "retrieved_at": "2026-12-21T04:08:10.562988+00:00",
+      "title": "Le Trésor Confisqué & La Terre Empoisonnée : L'Autopsie du Cadastre Minier Secret de la Corse (19,19 Milliards d'Euros Dérobés) — L'OCHJU — L'aveti ?",
+      "document_links": [
+        "https://fsucieta.github.io/docs/pieces-publiques-cadastre-minier/PIECE_01_ARRET_CAA_VERSAILLES_22VE02499_DECISION_OFFICIELLE.pdf",
+        "https://fsucieta.github.io/docs/pieces-publiques-cadastre-minier/PIECE_02_DECRET_2025-851_ORIGINAL_LEGIFRANCE_AUTHENTIQUE.pdf",
+        "https://fsucieta.github.io/docs/pieces-publiques-cadastre-minier/PIECE_03_MEMOIRE_LE_GARDE_SCANDOLA_OFFICIEL_ORIGINAL.pdf",
+        "https://fsucieta.github.io/docs/pieces-publiques-cadastre-minier/PIECE_04_RAPPORT_OFFICIEL_BRGM_RP-57640-FR_POLLUTION_ARSENIC_MATRA.pdf",
+        "https://fsucieta.github.io/docs/pieces-publiques-cadastre-minier/PIECE_05_FICHE_BRGM_DIV_SE_129_TERRES_RARES_EVISA.pdf",
+        "https://fsucieta.github.io/docs/pieces-publiques-cadastre-minier/PIECE_06_NOTE_FINANCIERE_ICADE_CAISSE_DES_DEPOTS_ANTIMOINE.pdf",
+        "https://fsucieta.github.io/docs/pieces-publiques-cadastre-minier/cadastre-18-concessions-minieres-corse.csv",
+        "https://fsucieta.github.io/docs/pieces-publiques-cadastre-minier/hubeau-station-06221910-analyses.csv"
+      ]
+    },
+    {
+      "id": 11,
+      "topic": "Foncier et servitudes militaires",
+      "packet": 183,
+      "chapters": [
+        3,
+        12
+      ],
+      "availability": "retrieved",
+      "url": "https://fsucieta.github.io/enquetes/11-l-emprise-et-les-servitudes-militaires/",
+      "file": "11-l-emprise-et-les-servitudes-militaires.html",
+      "sha256": "fe1a7648d0989a04acebc42b3013095076dd945a77d2582695d7920d99e64706",
+      "http": 200,
+      "retrieved_at": "2026-12-21T04:08:10.675274+00:00",
+      "title": "Le Sanctuaire Confisqué : L'Autopsie des 2 842 Hectares Militaires et le Système des Rentes d'État (50 Millions d'Euros par An) — L'OCHJU — L'aveti ?",
+      "document_links": []
+    },
+    {
+      "id": 12,
+      "topic": "Accès aux soins, EVASAN, CHU",
+      "packet": 184,
+      "chapters": [
+        11,
+        7
+      ],
+      "availability": "retrieved",
+      "url": "https://fsucieta.github.io/enquetes/12-la-dependance-sanitaire-evasan/",
+      "file": "12-la-dependance-sanitaire-evasan.html",
+      "sha256": "c566b2b5d5563afd045ef72186eb4dbab5cf61873791c4dc196f64fc56312b41",
+      "http": 200,
+      "retrieved_at": "2026-12-21T04:08:10.724590+00:00",
+      "title": "L'Île Sans CHU : Pourquoi la France Condamne le Peuple Corse à l'Exil Sanitaire — L'OCHJU — L'aveti ?",
+      "document_links": [
+        "https://fsucieta.github.io/docs/pieces-publiques-enquete-12/BOAMP_736_MARCHES_SANTE_CORSE_CRIBLE.pdf",
+        "https://fsucieta.github.io/docs/pieces-publiques-enquete-12/CRC_CORSE_CH_BASTIA_2024_SYNTHESE.pdf",
+        "https://fsucieta.github.io/docs/pieces-publiques-enquete-12/EVASAN_CPAM_ALTAGNA_29M_AUDIT.pdf",
+        "https://fsucieta.github.io/docs/pieces-publiques-enquete-12/SENAT_PPL_2478_AMENDEMENT_COM2_CHU_2031.pdf",
+        "https://fsucieta.github.io/docs/senat-r25-393-secours-montagne-helico.pdf",
+        "https://igas.gouv.fr/sites/igas/files/2025-12/Sitiuation_financi%C3%A8re_des_h%C3%B4pitaux%20publics%2C_renforcer_l%27efficience_par_une_int%C3%A9gration_territoriale_%28Igas-IGF%29.pdf",
+        "https://www.conseil-national.medecin.fr/sites/default/files/CNOM-ATLAS-DEMOGRAPHIE-2026-TOME-1.pdf"
+      ]
+    },
+    {
+      "id": 15,
+      "topic": "Sujet à confirmer",
+      "packet": 180,
+      "chapters": [],
+      "availability": "linked_404",
+      "url": "https://fsucieta.github.io/enquetes/15-le-controle-de-legalite-et-censure/",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": 18,
+      "topic": "Production électrique, coûts, mix",
+      "packet": 182,
+      "chapters": [
+        5,
+        9
+      ],
+      "availability": "retrieved",
+      "url": "https://fsucieta.github.io/enquetes/18-le-monopole-energetique-edf-sei/",
+      "file": "18-le-monopole-energetique-edf-sei.html",
+      "sha256": "938ec4dca2c8a352c455610d5eab6ce3e98e4154b90c488d35b7e0d2da19ccbe",
+      "http": 200,
+      "retrieved_at": "2026-12-21T04:08:10.760321+00:00",
+      "title": "Le Monopole EDF et le Système Colonial de Rente : L'Imposture des Centrales Thermiques Face à l'Abondance de nos Ressources — L'OCHJU — L'aveti ?",
+      "document_links": [
+        "https://fsucieta.github.io/docs/2024+02+15_AP+AE_centrale+EDF+PEI+Ricanto.pdf",
+        "https://fsucieta.github.io/docs/260409_2026-77_Taux_Guichet_STEP_Corse.pdf",
+        "https://fsucieta.github.io/docs/EDF_PEI_Comptes_2025_KPMG.pdf",
+        "https://fsucieta.github.io/docs/p7_-_memoire_de_reponse_mrae.pdf",
+        "https://fsucieta.github.io/docs/senat-r23-714-energie-electricite-corse.pdf"
+      ]
+    },
+    {
+      "id": 22,
+      "topic": "Épargne, crédit, financement",
+      "packet": 181,
+      "chapters": [
+        9
+      ],
+      "availability": "retrieved",
+      "url": "https://fsucieta.github.io/enquetes/22-la-captation-bancaire-et-epargne/",
+      "file": "22-la-captation-bancaire-et-epargne.html",
+      "sha256": "5ec7f0d2989e9450b98bd630fa5393fc3a919d3dacbdae95f8a85eeb1947d6bf",
+      "http": 200,
+      "retrieved_at": "2026-12-21T04:08:10.847905+00:00",
+      "title": "La Captation Bancaire & l'Évasion de l'Épargne Insulaire — L'OCHJU — L'aveti ?",
+      "document_links": [
+        "https://fsucieta.github.io/docs/pieces-publiques-captation-bancaire/MATRICE_FORENSIQUE_CAPTATION_BANCAIRE_CORSE.xlsx"
+      ]
+    },
+    {
+      "id": 23,
+      "topic": "Secours, financement et couverture",
+      "packet": 184,
+      "chapters": [
+        11,
+        12
+      ],
+      "availability": "retrieved",
+      "url": "https://fsucieta.github.io/enquetes/23-la-sous-dotation-de-la-securite-civile/",
+      "file": "23-la-sous-dotation-de-la-securite-civile.html",
+      "sha256": "27670975f183fcbe9d27ea2a79b7127a60c35edfe22fb856860bd51951910143",
+      "http": 200,
+      "retrieved_at": "2026-12-21T04:08:10.883594+00:00",
+      "title": "Le Droit de Sauver : Pourquoi Paris Laisse la Corse sans Secours Souverains — L'OCHJU — L'aveti ?",
+      "document_links": [
+        "https://fsucieta.github.io/docs/amendement-an-moyens-aeriens-securite-civile-corse.pdf",
+        "https://fsucieta.github.io/docs/decision-25-d-07-autorite-concurrence-officielle.pdf",
+        "https://fsucieta.github.io/docs/decret-2024-124-annulation-credits-securite-civile.pdf",
+        "https://fsucieta.github.io/docs/deliberation-25-102-ac-episc.pdf",
+        "https://fsucieta.github.io/docs/dossier_sante_corse/12_PROTOCOLE_DECHARGE_RESPONSABILITE_SAMU_SMUR_POMPIERS.pdf",
+        "https://fsucieta.github.io/docs/dossier_sante_corse/13_DELIBERATION_POLE_UNIFIE_SAMU_CCPC_HELISMUR_CORTE.pdf",
+        "https://fsucieta.github.io/docs/dossier_sante_corse/14_CONVENTION_CORRIDOR_VITAL_SAMU_SECURITE_CIVILE_SARDAIGNE_OLBIA.pdf",
+        "https://fsucieta.github.io/docs/reponse-ministerielle-3779-tsca-corse.pdf",
+        "https://fsucieta.github.io/docs/revue-presse-mobilisation-pompiers-bastia-2026.pdf",
+        "https://fsucieta.github.io/docs/sdacr-sis-2b-2023-2027-arrete-prefectoral-135.pdf",
+        "https://fsucieta.github.io/docs/senat-r22-838-flotte-aeronauts-bombardiers-eau.pdf",
+        "https://fsucieta.github.io/docs/senat-r25-393-secours-montagne-helico.pdf"
+      ]
+    },
+    {
+      "id": 24,
+      "topic": "Sujet à confirmer",
+      "packet": 180,
+      "chapters": [],
+      "availability": "linked_404",
+      "url": "https://fsucieta.github.io/enquetes/24-le-radar-d-urbanisme-permis-tacites/",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": 26,
+      "topic": "Carburants, stockage, prix",
+      "packet": 182,
+      "chapters": [
+        5,
+        7,
+        9
+      ],
+      "availability": "retrieved",
+      "url": "https://fsucieta.github.io/enquetes/26-le-verrou-des-depots-petroliers/",
+      "file": "26-le-verrou-des-depots-petroliers.html",
+      "sha256": "f5b320679942570266f987438948ec79d51b69b0d8c036af304feadf4bf7b13c",
+      "http": 200,
+      "retrieved_at": "2026-12-21T04:08:10.967960+00:00",
+      "title": "L'Arme de notre Soumission : Pourquoi Paris ne Lâchera Jamais le Verrou Pétrolier Corse — L'OCHJU — L'aveti ?",
+      "document_links": [
+        "https://fsucieta.github.io/docs/decision-25-d-07-autorite-concurrence-officielle.pdf",
+        "https://fsucieta.github.io/docs/jugement_tae_marseille_20_janv_2026.pdf",
+        "https://fsucieta.github.io/docs/jugement_tc_marseille_9_mai_2023_rapport_meindl.pdf"
+      ]
+    },
+    {
+      "id": 27,
+      "topic": "Téléphérique et mobilité ajaccienne",
+      "packet": 184,
+      "chapters": [
+        7,
+        9
+      ],
+      "availability": "retrieved",
+      "url": "https://fsucieta.github.io/enquetes/27-le-telepherique-angelo-ajaccio/",
+      "file": "27-le-telepherique-angelo-ajaccio.html",
+      "sha256": "fc2b1c6947146c0b324191d58238910930df6e480e807ee1b2c7a7a30388d2fe",
+      "http": 200,
+      "retrieved_at": "2026-12-21T04:08:10.974012+00:00",
+      "title": "Angelo — La Rente du Ciel : Le Mirage à 38 M€ qui Rançonne Ajaccio — L'OCHJU — L'aveti ?",
+      "document_links": [
+        "https://fsucieta.github.io/docs/A-P-de-DUP-du-teleporte-et-MEC-PLU-.pdf",
+        "https://fsucieta.github.io/docs/rob-2025-capa-ajaccio.pdf",
+        "https://fsucieta.github.io/docs/rob-2026-capa-ajaccio.pdf",
+        "https://www.corse-du-sud.gouv.fr/contenu/telechargement/11931/76213/file/140823%20-%20Rapport%20d%27enqu%C3%AAte%20et%20annexes.pdf",
+        "https://www.corse-du-sud.gouv.fr/contenu/telechargement/12343/79095/file/A%20P%20de%20DUP%20du%20t%C3%A9l%C3%A9port%C3%A9%20et%20MEC%20PLU%20.pdf"
+      ]
+    },
+    {
+      "id": 28,
+      "topic": "Bus et mobilité ajaccienne",
+      "packet": 184,
+      "chapters": [
+        7,
+        9
+      ],
+      "availability": "retrieved",
+      "url": "https://fsucieta.github.io/enquetes/28-muvitarra-le-sacrifice-des-bus/",
+      "file": "28-muvitarra-le-sacrifice-des-bus.html",
+      "sha256": "e73e2138616917cc95fbe9bc059c7adb6603b957d170501eeba00d2083e39c52",
+      "http": 200,
+      "retrieved_at": "2026-12-21T04:08:10.997387+00:00",
+      "title": "Ajaccio Pris au Piège : L'Autocratie Préfectorale et le Sacrifice Organisé des Bus — L'OCHJU — L'aveti ?",
+      "document_links": [
+        "https://fsucieta.github.io/docs/A-P-de-DUP-du-teleporte-et-MEC-PLU-.pdf",
+        "https://fsucieta.github.io/docs/COSP_MUVITARRA_2026_ANNEXES.pdf",
+        "https://fsucieta.github.io/docs/COSP_MUVITARRA_2026_CONTRAT_PRINCIPAL.pdf",
+        "https://fsucieta.github.io/docs/DELIB_2026_071_NOUVEAU_COSP_MUVITARRA.pdf"
+      ]
+    }
+  ],
+  "unlocated_numbers": [
+    3,
+    6,
+    8,
+    9,
+    10,
+    13,
+    14,
+    16,
+    17,
+    19,
+    20,
+    21,
+    25
+  ],
+  "other_sources": [
+    {
+      "url": "https://fsucieta.github.io/",
+      "file": "home.html",
+      "sha256": "3d85ad8460c5217e9f24886efe32deb114dcb50ecc10fcebf4e858e5f4c518a1",
+      "http": 200,
+      "retrieved_at": "2026-12-21T04:08:10.052709+00:00"
+    },
+    {
+      "url": "https://fsucieta.github.io/sitemap.xml",
+      "file": "sitemap.xml",
+      "sha256": "76b45323756e7c1110692af20bce542d5069bfa425591dbe2cc35e1739116b6a",
+      "http": 200,
+      "retrieved_at": "2026-12-21T04:08:10.062256+00:00"
+    },
+    {
+      "url": "https://bufitonu.fr/llms.txt",
+      "file": "bufitonu-llms.txt",
+      "sha256": "e52536f5dad19cb2507b791ed2a7cc081c5aef627f8454eabcdb4980444fc5de",
+      "http": 200,
+      "retrieved_at": "2026-12-21T04:08:10.117023+00:00"
+    },
+    {
+      "url": "https://fsucieta.github.io/analyse-globale-finale/",
+      "file": "analyse-globale-finale.html",
+      "sha256": "53d1d657e3dcdac91ef8798e2245d2f88fd7c81f532e2200cf965d424129b1a2",
+      "http": 200,
+      "retrieved_at": "2026-12-21T04:08:10.154850+00:00",
+      "title": "L'Inversion de la Dette : Mémorandum d'Émancipation et d'Opposabilité Constitutionnelle — L'OCHJU",
+      "document_links": [
+        "https://fsucieta.github.io/docs/MEMORANDUM_EMANCIPATION_CORSE_LOCHJU_OFFICIEL.pdf"
+      ]
+    },
+    {
+      "url": "https://fsucieta.github.io/dossier-sources-cadastre-minier/",
+      "file": "dossier-sources-cadastre-minier.html",
+      "sha256": "fb722c3a9c3b37c7d385c20ce2f44043a52a0b20a39e01c5311aee6d1a60e1e4",
+      "http": 200,
+      "retrieved_at": "2026-12-21T04:08:10.367988+00:00",
+      "title": "Dossier d'Instruction Stratégique : Le Cadastre Minier & Maritime Secret de la Corse",
+      "document_links": [
+        "https://fsucieta.github.io/docs/pieces-publiques-cadastre-minier/BRGM_NOTICE_1113N_VICO_CARGESE_EVISA.pdf",
+        "https://fsucieta.github.io/docs/pieces-publiques-cadastre-minier/BRGM_RP_65330_FR_PANORAMA_TERRES_RARES.pdf",
+        "https://fsucieta.github.io/docs/pieces-publiques-cadastre-minier/PIECE_01_ARRET_CAA_VERSAILLES_22VE02499_DECISION_OFFICIELLE.pdf",
+        "https://fsucieta.github.io/docs/pieces-publiques-cadastre-minier/PIECE_02_DECRET_2025-851_ORIGINAL_LEGIFRANCE_AUTHENTIQUE.pdf",
+        "https://fsucieta.github.io/docs/pieces-publiques-cadastre-minier/PIECE_03_MEMOIRE_LE_GARDE_SCANDOLA_OFFICIEL_ORIGINAL.pdf",
+        "https://fsucieta.github.io/docs/pieces-publiques-cadastre-minier/PIECE_04_RAPPORT_OFFICIEL_BRGM_RP-57640-FR_POLLUTION_ARSENIC_MATRA.pdf",
+        "https://fsucieta.github.io/docs/pieces-publiques-cadastre-minier/PIECE_05_FICHE_BRGM_DIV_SE_129_TERRES_RARES_EVISA.pdf",
+        "https://fsucieta.github.io/docs/pieces-publiques-cadastre-minier/PIECE_06_NOTE_FINANCIERE_ICADE_CAISSE_DES_DEPOTS_ANTIMOINE.pdf",
+        "https://fsucieta.github.io/docs/pieces-publiques-cadastre-minier/cadastre-18-concessions-minieres-corse.csv",
+        "https://fsucieta.github.io/docs/pieces-publiques-cadastre-minier/hubeau-station-06221910-analyses.csv"
+      ]
+    },
+    {
+      "url": "https://fsucieta.github.io/dossier-sources-emprise-militaire/",
+      "file": "dossier-sources-emprise-militaire.html",
+      "sha256": "30b87bf7ea422f793ca7ea473dee451be462bd7486440ae8ece2cf15b3674b85",
+      "http": 200,
+      "retrieved_at": "2026-12-21T04:08:10.405179+00:00",
+      "title": "Dossier d'Instruction Stratégique : L'Emprise & Les Servitudes Militaires en Corse",
+      "document_links": [
+        "https://fsucieta.github.io/docs/emprise-militaire/pdf/Avis_MRAe_Corse_Ventiseri_BA126.pdf",
+        "https://fsucieta.github.io/docs/emprise-militaire/pdf/Rapport_Information_AN_1466_Corse_Asprettu.pdf",
+        "https://fsucieta.github.io/docs/emprise-militaire/pdf/UNTS_Volume_2190_No_38665_Solenzara_Diane.pdf",
+        "https://fsucieta.github.io/docs/emprise-militaire/piece-07-registre-137-marches-militaires.csv",
+        "https://fsucieta.github.io/docs/emprise-militaire/piece-08-matrice-2848-parcelles-ventiseri.csv"
+      ]
+    },
+    {
+      "url": "https://fsucieta.github.io/dossier-transparence-citoyenne-ajaccio/",
+      "file": "dossier-transparence-citoyenne-ajaccio.html",
+      "sha256": "dd0471a26b4ef55ae5b96217720d4fb818758ce50623789822789aed57ef51e4",
+      "http": 200,
+      "retrieved_at": "2026-12-21T04:08:10.356981+00:00",
+      "title": "Bible d'Instruction Forensique Transparence Citoyenne : Le Grand Dossier des Mobilités d'Ajaccio",
+      "document_links": [
+        "https://fsucieta.github.io/docs/actes_officiels_ajaccio/A-P-de-DUP-du-teleporte-et-MEC-PLU-.pdf",
+        "https://fsucieta.github.io/docs/actes_officiels_ajaccio/BOAMP_MARCHE_2022C002_ANGELO_POMA_59M.json",
+        "https://fsucieta.github.io/docs/actes_officiels_ajaccio/BOAMP_MARCHE_2022C002_ANGELO_POMA_59M.pdf",
+        "https://fsucieta.github.io/docs/actes_officiels_ajaccio/BOAMP_MARCHE_2023V076_DIAMANT_GTM_VERSINI_30M.json",
+        "https://fsucieta.github.io/docs/actes_officiels_ajaccio/BOAMP_MARCHE_2023V076_DIAMANT_GTM_VERSINI_30M.pdf",
+        "https://fsucieta.github.io/docs/actes_officiels_ajaccio/COSP_MUVITARRA_2026_ANNEXES.pdf",
+        "https://fsucieta.github.io/docs/actes_officiels_ajaccio/COSP_MUVITARRA_2026_CONTRAT_PRINCIPAL.pdf",
+        "https://fsucieta.github.io/docs/actes_officiels_ajaccio/DELIB_2026_071_NOUVEAU_COSP_MUVITARRA.pdf",
+        "https://fsucieta.github.io/docs/actes_officiels_ajaccio/DGFIP_BALANCE_2023_AJACCIO_REGIES_PARKINGS.json",
+        "https://fsucieta.github.io/docs/actes_officiels_ajaccio/DGFIP_BALANCE_2023_AJACCIO_REGIES_PARKINGS.pdf",
+        "https://fsucieta.github.io/docs/actes_officiels_ajaccio/deliberations-aspretto.pdf",
+        "https://fsucieta.github.io/docs/actes_officiels_ajaccio/rob-2025-capa-ajaccio.pdf",
+        "https://fsucieta.github.io/docs/deliberations_capa/1.-Liste-des-deliberations-du-conseil-communautaire-du-04.04.2026.pdf",
+        "https://fsucieta.github.io/docs/deliberations_capa/2.-Liste-des-deliberations-du-conseil-communautaire-du-16.04.2026.pdf",
+        "https://fsucieta.github.io/docs/deliberations_capa/2026-Organigramme-CAPA.pdf",
+        "https://fsucieta.github.io/docs/deliberations_capa/3.-Liste-des-deliberations-du-conseil-communautaire-du-27.04.2026.pdf",
+        "https://fsucieta.github.io/docs/deliberations_capa/4.-Liste-des-deliberations-du-conseil-communautaire-du-29.06.2026.pdf",
+        "https://fsucieta.github.io/docs/deliberations_capa/5.-Liste-des-deliberations-du-conseil-communautaire-du-24.09.2026.pdf",
+        "https://fsucieta.github.io/docs/deliberations_capa/5.-Liste-des-deliberations-du-conseil-du-20.06.2024.pdf",
+        "https://fsucieta.github.io/docs/deliberations_capa/8.-Liste-des-deliberations-du-conseil-du-22.11.2024.pdf",
+        "https://fsucieta.github.io/docs/deliberations_capa/9.-Liste-des-deliberations-du-conseil-du-20.12.2024.pdf",
+        "https://fsucieta.github.io/docs/deliberations_capa/Liste-deliberations-du-conseil-du-18.12.2025.pdf",
+        "https://fsucieta.github.io/docs/deliberations_capa/Liste-des-deliberations-du-Conseil-du-10.04.2025-1.pdf",
+        "https://fsucieta.github.io/docs/deliberations_capa/Liste-des-deliberations-du-conseil-communautaire-du-15.07.2025.pdf",
+        "https://fsucieta.github.io/docs/deliberations_capa/Liste-des-deliberations-du-conseil-du-16.10.2025.pdf",
+        "https://fsucieta.github.io/docs/deliberations_capa/Liste-des-deliberations-du-conseil-du-19.06.2025.pdf",
+        "https://fsucieta.github.io/docs/opposition_ajaccio/01_MEMOIRE_SAISINE_CRC_CORSE_CAPA_MUVITARRA.pdf",
+        "https://fsucieta.github.io/docs/opposition_ajaccio/02_BATTERIE_SOMMATIONS_QUESTIONS_CONSEIL_COMMUNAUTAIRE.pdf",
+        "https://fsucieta.github.io/docs/opposition_ajaccio/03_PROJET_DELIBERATION_AMENDEMENT_COMMUNAUTAIRE.pdf",
+        "https://fsucieta.github.io/docs/opposition_ajaccio/04_SIGNALEMENT_URGENCE_SECURITE_ERP_TYPE_U_STILETTO.pdf",
+        "https://fsucieta.github.io/docs/opposition_ajaccio/05_TABLEAU_BORD_FINANCIER_DISPARITE_CREM_VS_COSP.pdf",
+        "https://fsucieta.github.io/docs/opposition_ajaccio/06_ASSEMBLEE_CORSE_QUESTION_ORALE_2026_O2_055_GARE_AJACCIO.pdf",
+        "https://fsucieta.github.io/docs/opposition_ajaccio/07_STATUTS_ET_COMPETENCES_SPL_MOBILITE_ET_STATIONNEMENT.pdf",
+        "https://fsucieta.github.io/docs/opposition_ajaccio/08_AUDIT_FINANCIER_M4_PARKING_DIAMANT_ET_FLOTTE.pdf",
+        "https://fsucieta.github.io/docs/opposition_ajaccio/09_AUDIT_RECUPERATION_RENTE_SCOLAIRE_9_VILLAGES.pdf",
+        "https://fsucieta.github.io/docs/opposition_ajaccio/10_ETUDE_TECHNIQUE_HALTE_FERROVIAIRE_SAINT_JOSEPH_VS_DEMENAGEMENT.pdf",
+        "https://fsucieta.github.io/docs/opposition_ajaccio/11_FABRIQUE_SCANDALE_CABINETS_CONSEIL_MC18_022.pdf",
+        "https://fsucieta.github.io/docs/opposition_ajaccio/12_HOLD_UP_FISCAL_RESERVE_DECHETS_ET_IMPOTS.pdf",
+        "https://fsucieta.github.io/docs/opposition_ajaccio/13_OPERATION_IMMOBILIERE_MISERICORDE_AMETARRA.pdf",
+        "https://fsucieta.github.io/docs/opposition_ajaccio/14_SABOTAGE_ROUTE_MONT_THABOR_ET_TORTUE_HERMANN.pdf",
+        "https://fsucieta.github.io/docs/opposition_ajaccio/15_SACRIFICE_SOCIAL_ET_HUMAIN_BUS_MUVITARRA.pdf",
+        "https://fsucieta.github.io/docs/opposition_ajaccio/16_AUTOPSIE_FINANCIERE_MUVITARRA_IMPAYES_ET_ART30.pdf",
+        "https://fsucieta.github.io/docs/opposition_ajaccio/17_EVASION_BUDGETAIRE_NAVETTE_PORTICCIO_ET_ANNEXE16.pdf",
+        "https://fsucieta.github.io/docs/opposition_ajaccio/DECK_EXECUTIVE_PRESENTATION_TRANSPARENCE_CITOYENNE.pdf",
+        "https://fsucieta.github.io/docs/rob-2024-capa-ajaccio.pdf"
+      ]
+    }
+  ],
+  "verification": "availability and hashes only; document links not verified; no claim promoted",
+  "next_pass": "sample one major assertion per retrieved dossier, primary source and current context, before further fiscal depth"
+}
