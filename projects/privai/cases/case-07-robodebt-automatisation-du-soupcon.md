@@ -38,28 +38,23 @@ En 2015, le gouvernement fédéral australien (Department of Human Services / Ce
 ### 2. Interaction réelle
 Le système repose sur une aberration méthodologique : l'algorithme prend le revenu annuel imposable fourni par l'administration fiscale et le divise mécaniquement par 26 quinzaines pour calculer un revenu moyen supposé constant. 
 
-Pour les travailleurs précaires, saisonniers, étudiants ou intérimaires — dont les revenus fluctuent radicalement d'une semaine à l'autre —, ce lissage statistique génère automatiquement des faux trop-perçus inexistants. Sans la moindre vérification humaine préalable, le système émet des avis de dette impératifs (allant de plusieurs milliers à plusieurs dizaines de milliers de dollars), assortis d'une pénalité automatique de 10 % et de menaces de transmission à des agences privées de recouvrement agressive.
+Pour les personnes dont les revenus fluctuaient, cette méthode pouvait produire des estimations erronées d'indus. Le recours à la moyenne annuelle comme seule preuve d'une dette, sans éléments suffisants sur les revenus réels, a été reconnu illégal.
 
-### 3. Asymétrie observable
-L'affaire Robodebt illustre l'inversion perverse de la charge de la preuve et l'écrasement de l'autonomie réelle :
-1. **Suppression de l'humain vérificateur** : Alors que les procédures antérieures exigeaient qu'un agent public analyse les fiches de paie réelles avant toute notification de dette, Robodebt a délibérément supprimé l'étape humaine pour réduire les coûts de gestion.
-2. **Inversion unilatérale de la preuve** : Le citoyen recevait une lettre le déclarant débiteur et devait, sous un délai de 21 jours, fournir en ligne l'ensemble de ses fiches de paie et relevés bancaires remontant parfois à cinq ou sept ans en arrière, auprès d'employeurs ayant souvent disparu.
-3. **Violence procédurale et panique morale** : Les allocataires démunis, incapables de contester un calcul mathématique qu'on leur présentait comme indiscutable et certifié par l'État, ont souscrit des emprunts usuraires ou se sont privés de nourriture pour payer des dettes imaginaires. Plusieurs suicides directement liés aux avis de dette ont été documentés.
-
-Plus de 400 000 dettes illégales ont ainsi été émises pour un montant total supérieur à 1,7 milliard de dollars australiens.
+### 3. Asymétrie documentée
+Les personnes concernées devaient contester les estimations de l'administration et retrouver d'anciens justificatifs, alors que le dispositif pouvait générer des créances sans preuve suffisante. Le [rapport de la Commission royale de juillet 2023](https://robodebt.royalcommission.gov.au/publications/report) documente les conséquences humaines, les défaillances administratives et les avertissements reçus. Les montants des dettes annulées, des remboursements et du règlement collectif correspondent à des catégories distinctes.
 
 ### 4. Outil / Contre-pouvoir mobilisé
 - **Mobilisation des avocats d'intérêt public et des cliniques juridiques** (Victoria Legal Aid) : Contestation radicale de la validité juridique du lissage de moyenne (*income averaging*) comme fondement d'une dette de droit commun.
-- **Principe PrivAI de l'Autonomie de Capacité** : Démonstration qu'un droit formel de recours est une fiction vide lorsque la personne vulnérable n'a ni le temps, ni les archives, ni les armes cognitives pour démonter une extrapolation statistique fallacieuse.
+- **Principe PrivAI de l'Autonomie de Capacité** : Illustration du risque qu'un droit formel de recours reste difficilement exerçable lorsque la personne vulnérable n'a ni le temps, ni les archives, ni les armes cognitives pour démonter une extrapolation statistique fallacieuse.
 - **Exigence d'opposabilité de l'algorithme** : Obligation faite à l'État de justifier chaque ligne de calcul devant un juge fédéral (*Amato v Commonwealth* en 2019).
 
-### 5. Résultat observé
-- **Capitulation juridique de l'État (novembre 2019)** : La Cour fédérale déclare la méthode Robodebt illégale dans son principe même.
-- **Remboursement intégral et indemnisation (2020)** : Le gouvernement est contraint d'annuler toutes les dettes et de rembourser 751 millions de dollars australiens indûment perçus, assortis d'un règlement d'action de groupe de 1,8 milliard de dollars.
-- **Commission royale d'enquête (2023)** : Le rapport final qualifie le dispositif de *« cruauté kafkaïenne »*, de *« faillite morale »* des plus hauts fonctionnaires et ministres, et transmet plusieurs dossiers au parquet pour poursuites pénales et disciplinaires.
+### 5. Résultats documentés
+- En novembre 2019, des ordonnances déclaratoires dans *Amato v Commonwealth* établissent l'absence de fondement suffisant d'une dette calculée à partir de la seule moyenne des revenus.
+- Le dispositif a été abandonné ; des dettes ont été annulées, des sommes remboursées et une action collective a abouti à un règlement approuvé par la Cour fédérale en 2021.
+- En juillet 2023, la Commission royale a rendu son rapport et formulé des recommandations. Les constatations et suites individuelles doivent être distinguées.
 
 ### 6. Résidu et limites
 Le scandale Robodebt n'a pas mis fin à la tentation des États et des personnes morales de déléguer la suspicion aux algorithmes. Les administrations fiscales, les caisses d'allocations familiales et les services d'immigration à travers le monde continuent d'utiliser des modèles de notation du risque (*risk scoring*) dont les pondérations demeurent secrètes, perpétuant une présomption de culpabilité automatisée.
 
 ### 7. Critère d'effectivité
-**Règle d'or de PrivAI** : Aucune décision portant atteinte aux droits, aux revenus ou à la liberté d'un individu ne peut être fondée sur une inférence statistique ou une extrapolation automatisée sans qu'un agent humain identifié et responsable n'en endosse personnellement la véracité matérielle sur pièces contradictoires.
+**Proposition normative de PrivAI** : Aucune décision portant atteinte aux droits, aux revenus ou à la liberté d'un individu ne peut être fondée sur une inférence statistique ou une extrapolation automatisée sans qu'un agent humain identifié et responsable n'en endosse personnellement la véracité matérielle sur pièces contradictoires.
