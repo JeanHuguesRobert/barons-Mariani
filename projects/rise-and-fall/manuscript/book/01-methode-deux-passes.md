@@ -28,9 +28,9 @@ La **Passe A** part du présent observable et remonte le temps, trace après tra
   ↑
 1983 (décès de Marie-Louise Mariani, successions et partages)
   ↑
-1924 (donation patriotique du terrain du monument aux morts de Corte)
+1924 (inauguration du monument aux morts de Corte sur un terrain donné à la ville selon la notice municipale)
   ↑
-1863 (protestation électorale imprimée, PV du Corps législatif)
+1863 (protestation électorale imprimée, décision du Corps législatif à rechercher)
   ↑
 Date à établir (titre westphalien de Jérôme ; acte de concession à retrouver)
   ↑
@@ -58,7 +58,7 @@ Une fois le substrat documentaire solidifié par la Passe A, la **Passe B** reme
 À chaque date charnière, l'enquête reconstitue :
 1. **L'état des possibles :** que savaient les acteurs ? Quelles options juridiques, politiques ou financières leur étaient ouvertes ?
 2. **La contrainte extérieure :** quel régime politique ? Quelles lois sur les successions (notamment la brutalité du Code civil de 1804 pour les partages égaux en Corse) ? Quel rapport de force local ?
-3. **La bifurcation choisie ou subie :** pourquoi Antoine Dominique accepte-t-il le titre westphalien en 1813 ? Pourquoi Louis-Thomas ne parvient-il pas à faire casser l'élection de 1863 ? Pourquoi Pierre Mariani donne-t-il le terrain en 1924 au lieu de le vendre ou de le lotir ?
+3. **La bifurcation choisie ou subie :** Dans quelles circonstances le titre westphalien est-il attribué ? Quelle suite le Corps législatif donne-t-il à la protestation de 1863 ? Qui a donné le terrain du monument à Corte, et à quelles conditions ?
 
 Cette double passe interdit deux erreurs symétriques :
 - Elle interdit de reprocher aux acteurs du passé de ne pas avoir prévu les conséquences lointaines de leurs actes (illusion anachronique).
@@ -71,8 +71,8 @@ Cette double passe interdit deux erreurs symétriques :
 Un principe fondamental gouverne l'éthique de cette recherche : **l'État, l'administration préfectorale ou les rivaux politiques ne sont pas présumés coupables d'office.**
 
 Face à chaque diminution de capacité constatée (perte d'un siège de député, réduction de l'assiette foncière, contestation d'un titre, litige cadastral), la méthode exige de tester prioritairement **l'hypothèse nulle** :
-- La défaite électorale s'explique-t-elle par un simple déficit d'alliances locales ou par un basculement arithmétique régulier ? (Cas de 1863, confirmé par le Reality Case RC-01).
-- La perte d'une parcelle résulte-t-elle d'une libéralité volontaire, d'une donation patriotique, ou d'une dette privée, plutôt que d'une confiscation publique ? (Cas de 1924, confirmé par le Reality Case RC-02).
+- La défaite électorale s'explique-t-elle par un simple déficit d'alliances locales ou par un basculement arithmétique régulier ? (Cas de 1863, étudié dans le dossier RC-01).
+- La perte d'une parcelle résulte-t-elle d'une libéralité volontaire, d'une donation patriotique, ou d'une dette privée, plutôt que d'une confiscation publique ? (Cas de 1924, étudié dans le dossier RC-02).
 - L'extinction apparente d'un nom relève-t-elle d'un choix matrimonial et de l'absence de descendance masculine directe plutôt que d'une proscription institutionnelle ?
 
 Ce n'est que lorsque l'hypothèse nulle est mathématiquement et archivistique-ment réfutée que l'hypothèse d'une entrave systémique ou d'une dysfonction institutionnelle peut être retenue. C'est à ce prix que l'histoire d'une famille corse cesse d'être une doléance partisane pour devenir un instrument rigoureux de science sociale.

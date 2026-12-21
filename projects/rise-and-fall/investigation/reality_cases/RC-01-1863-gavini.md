@@ -36,10 +36,7 @@ review:
 
 Ce premier Reality Case teste la méthode de *Rise & Fall* de bout en bout sur une bifurcation historique majeure de la famille : la perte du mandat législatif national par le baron Louis-Thomas Mariani lors des élections du 7 juin 1863 dans la 2e circonscription de Corse.
 
-Le résultat épistémique est capital :
-> **Le baron Mariani était le candidat officiel du Gouvernement impérial.** Il n'a pas été victime d'une persécution du pouvoir central, mais au contraire battu malgré le soutien officiel de l'administration impériale, sous le jeu combiné de mobilisations de réseaux claniques locaux rivaux, de défections de maires de terrain, et de l'incapacité de l'appareil préfectoral à verrouiller le scrutin.
-
-Ce cas réfute d'emblée la thèse simpliste d'un « État central écrasant les Mariani » et force à analyser le décalage entre la volonté de l'administration centrale et l'action effective des agents publics locaux.
+Les résultats publiés donnent Gavini en tête. L’appui gouvernemental à Mariani est rapporté par le Journal du Lot du 13 juin 1863. La suite de la protestation et le poids des différents facteurs de la défaite restent à documenter.
 
 ---
 
@@ -71,7 +68,7 @@ Ce cas réfute d'emblée la thèse simpliste d'un « État central écrasant les
 | **7 juin 1863** | Scrutin dans la 2e circonscription de Corse :<br>- Inscrits : 31 829<br>- Votants : 23 337<br>- **Sampiero Gavini : 12 602 voix**<br>- **Louis-Thomas Mariani : 10 663 voix**<br>Écart : **1 939 voix**. | **E** | Assemblée nationale / Procès-verbal officiel |
 | **26 juin 1863** | Lettre en corse/italien au maire de Piedicroce invoquant une promesse de « deux quintaux de fer chez M. Gavini ». | **E** (la lettre existe) / **P** (son effet sur le vote) | Protestation 1863, annexe |
 | **1863 (été)** | Rédaction et publication de la Protestation électorale à Paris. | **E** | Édition Lainé et Havard |
-| **Fin 1863** | Le Corps législatif (commission de vérification des pouvoirs) valide définitivement l'élection de Gavini. | **E** (validité de l'élection) / **O** (rapport exact de commission à retrouver) | Assemblée nationale |
+| **Fin 1863** | La suite de la protestation et la décision de vérification des pouvoirs restent à documenter. Gavini figure dans Sycomore comme député de 1863 à 1870. | **S / O** | Assemblée nationale |
 
 ---
 
@@ -121,16 +118,7 @@ La Protestation électorale documente trois niveaux de mécanismes :
 
 ## 6. Analyse causale et confrontation contradictoire
 
-### 6.1. Examen de l'hypothèse de l'action étatique
-| Question causale | Réponse documentée | Verdict épistémique |
-|---|---|---|
-| L'État central a-t-il voulu la chute de Mariani ? | **Non.** Mariani disposait de l'investiture officielle du préfet et du ministre de l'Intérieur. | **Hypothèse réfutée.** |
-| L'appareil local de l'État a-t-il dysfonctionné ? | **Oui.** Des maires ont désobéi aux circulaires et la sous-préfecture a manqué de prise sur le terrain. | **Contribution publique par défaut de contrôle.** |
-| Le Parlement d'État a-t-il lésé Mariani en validant Gavini ? | **Partiellement.** Le Corps législatif a fait prévaloir la stabilité politique sur l'examen strict des griefs électoraux. | **Arbitrage d'opportunité institutionnelle.** |
-
-### 6.2. Les explications alternatives robustes
-1. **Compétition clanique endogène :** La défaite de 1863 s'explique avant tout par la puissance supérieure du réseau Gavini, capable de mobiliser des clientèles rurales plus efficacement que l'appareil d'État.
-2. **Légalité du résultat électoral :** Gavini a recueilli une majorité populaire réelle de votants bonapartistes qui ne voulaient pas du candidat désigné par Paris.
+La Protestation renseigne sur les griefs du candidat. Pour mesurer le rôle des agents locaux et du Corps législatif, confronter le mémoire aux procès-verbaux par commune et au rapport de vérification des pouvoirs. Le bonapartisme de Gavini, qui siégea dans la majorité dynastique, situe cette rivalité au sein du camp impérial.
 
 ---
 
@@ -148,21 +136,20 @@ La Protestation conteste deux ensembles chiffrés majeurs :
 - Nouveau total Mariani : $10\,663 + 495 = 11\,158$ voix.
 - Écart recalculé : $12\,419 - 11\,158 = 1\,261$ voix d'avance pour Gavini.
 
-### Conclusion contrefactuelle :
-> **Même sous l'hypothèse contrefactuelle la plus favorable à Mariani, les irrégularités chiffrées ne suffisent pas, à elles seules, à combler l'écart de 1 939 voix.**
+### Portée du scénario
 
-Pour que Mariani soit élu contrefactuellement, il aurait fallu prouver un détournement massif de suffrages dans au moins 10 autres communes rurales, ce que le mémoire allègue rhétoriquement sans pouvoir le chiffrer avec certitude. La discipline arithmétique confirme la solidité de la victoire politique de Gavini.
+Dans le scénario chiffré ci-dessus, Gavini conserve 1 261 voix d’avance. Les chiffres de départ restent à référencer aux pages de la Protestation. Les autres griefs et leur effet éventuel restent à examiner.
 
 ---
 
 ## 8. Déclinaisons éditoriales du Reality Case
 
 ### 8.1. Résumé pour le Livre
-> *« En 1863, la famille Mariani mesure pour la première fois les limites de l'alliance impériale. Député sortant et candidat officiel du gouvernement de Napoléon III, Louis-Thomas Mariani est battu à Corte par un Gavini non patronné. Ce n'est pas l'État qui détruit ici la capacité politique de la famille : c'est la puissance des réseaux claniques corses qui submerge la machine préfectorale, tandis que l'État impérial, soucieux de ménager les équilibres locaux, entérine la défaite de son propre candidat sans états d'âme. »*
+> En 1863, Gavini remporte le scrutin face à Mariani, malgré le soutien gouvernemental au député sortant rapporté par la presse. Mariani conteste les opérations électorales.
 
 ### 8.2. Entrée pour le Magazine (Journal d'enquête)
 > **Reality Case 1863 : Quand le candidat du Gouvernement était un baron Mariani.**  
-> *Dépouillement des 72 pages de la Protestation conservée à l'Université de Corse. Confrontation arithmétique des 1 939 voix d'écart : pourquoi même l'annulation des communes litigieuses n'aurait pas inversé le résultat. Piste d'archives ouverte aux Archives nationales : retrouver le rapport d'instruction de la commission de vérification des pouvoirs.*
+> *Dépouillement des 72 pages de la Protestation conservée à l'Université de Corse. Confrontation arithmétique des 1 939 voix d'écart : quel écart subsiste si l’on retranche 183 voix à Gavini et qu’on ajoute 495 voix à Mariani. Piste d'archives ouverte aux Archives nationales : retrouver le rapport d'instruction de la commission de vérification des pouvoirs.*
 
 ### 8.3. Paquet de preuves pour les Annexes
 - Transcription fidèle des extraits de la Protestation relatifs aux maires de Campile et d'Ortiporio (pages 18–24).

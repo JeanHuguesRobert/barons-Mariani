@@ -35,7 +35,7 @@ Nous présentons ici les **14 bifurcations majeures** identifiées par l'enquêt
 | **1870–76** | **Érection de la chapelle funéraire de Bastia** (parcelle AR 186) | Création d'un sanctuaire perpétuel familial insusceptible d'aliénation. | **E** |
 | **1893** | **Mariage du baron Pierre Mariani et de Marguerite de Casabianca** | Réactivation des alliances notabiliaires de la Corse du Nord. | **S** |
 | **1901** | **Naissance de Marie-Louise Mariani** (3 août, Bastia) | Naissance de l'héritière unique de la branche aînée. | **S / P** |
-| **1924** | **Donation du terrain du monument aux morts de Corte (RC-02)** | Aliénation foncière civique et patriotique librement consentie à la Ville. | **E / P** |
+| **1924** | **Inauguration du monument aux morts de Corte (RC-02)** | Don du terrain rapporté par la Ville. Identité du donateur, date et acte à retrouver. | **S / O** |
 | **1939** | **Mariage de Marie-Louise Mariani avec Jean Robert** | Transmission successorale sous le patronyme civil Robert ; maintien des droits. | **S** |
 | **1969** | **Lettre consignant les droits du tombeau de Bastia** | Préservation documentaire formelle de la mémoire funéraire d'Angelis/Mariani. | **E** |
 | **1983** | **Décès de Marie-Louise Mariani-Robert** (26 fév.) | Transfert au caveau de Bastia ; ouverture de la phase patrimoniale résiduelle. | **E / S** |

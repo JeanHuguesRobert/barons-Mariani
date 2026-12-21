@@ -35,7 +35,7 @@ La date du 8 décembre 1845 fait l'objet d'un consensus dans les notices seconda
 
 ## Chantier 3 : La minute notariale de la donation de 1924
 La notice municipale de Corte confirme sans ambiguïté que le terrain du monument aux morts a été donné par le baron Mariani. Toutefois, l'acte notarié lui-même (nom du notaire instrumentaire, clauses d'inaliénabilité, charges éventuelles ou servitudes réservées) reste à retrouver.  
-- **Objectif :** Analyser les termes juridiques précis de la libéralité consentie par Pierre Mariani en 1924.  
+- **Objectif :** Établir la date du don, le nom du donateur et les termes de la cession.
 - **Piste :** Minutes notariales de Corte (études notariales déposées aux Archives départementales).
 
 ---

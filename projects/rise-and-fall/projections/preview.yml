@@ -3,19 +3,19 @@ id: preview-working
 book_id: rise-and-fall
 status: working
 frozen: false
-generated_at: '2026-11-18T18:00:00Z'
+generated_at: '2026-12-21T05:14:51Z'
 formats:
   html:
     path: projections/preview.html
-    sha256: 5ebcd9f712e3701d897688622ff584fa740d914fb176d048a29aed9d2212e8e6
-    size: 56050
+    sha256: 68244098a9c21bef1872ca28dc13b73cc0c62313450b5f1c2a1718e1da20d545
+    size: 51678
   pdf:
     path: projections/preview.pdf
-    sha256: 57c2b9fc3f918f1ea91e1ab91b2e340cf32b682f269b77dfad37e1cb150c267a
-    size: 330808
+    sha256: 14833da97e30048f3f2d63c5c5a722b05359e37ee2976d576820b75ddb6d4026
+    size: 308301
   epub:
     path: projections/preview.epub
-    sha256: 257396c87fc112fceaafdf55678db49fe1abbffcd2054a85827a58ed2fb1a2c7
-    size: 35765
+    sha256: b5269ce306f8f9d0f7197c5e7f6167c4d008fe66bfe197a5af758bc91c70dc14
+    size: 32751
 rule: This projection is a working preview in preparation. It does not constitute
   a frozen edition.

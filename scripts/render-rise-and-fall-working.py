@@ -7,6 +7,7 @@ pandoc, and Chromium (only for PDF rendering).
 """
 from __future__ import annotations
 
+from datetime import datetime, timezone
 import hashlib
 import html
 import os
@@ -110,14 +111,16 @@ def update_website(chapters: list[tuple[str, str, str]]) -> None:
 
     preview = SITE / 'editions/volume-1-preview/index.html'
     doc = preview.read_text('utf-8')
-    name, title, body = chapters[2]
-    article = ('<article id="ch2" class="chapter">\n'
-               '  <div class="chapter-meta">Chapitre 3 · Les Origines</div>\n'
-               f'  <h2>{html.escape(title)}</h2>\n'
-               f'  {render(name, body)}'
-               '  <div class="back-to-top"><a href="#toc">&uarr; Retour à la table des matières</a></div>\n'
-               '</article>')
-    doc = replace_article(doc, 'ch2', article)
+    for index in (1, 2, 3, 4, 7):
+        name, title, body = chapters[index]
+        article_id = f'ch{index}'
+        article = (f'<article id="{article_id}" class="chapter">\n'
+                   f'  <div class="chapter-meta">Chapitre {index + 1}</div>\n'
+                   f'  <h2>{html.escape(title)}</h2>\n'
+                   f'  {render(name, body)}'
+                   '  <div class="back-to-top"><a href="#toc">&uarr; Retour à la table des matières</a></div>\n'
+                   '</article>')
+        doc = replace_article(doc, article_id, article)
     doc = doc.replace('le titre westphalien de 1813', 'le titre westphalien (date à établir)')
     doc = doc.replace('titré baron westphalien en 1813', 'dont le titre baronal westphalien reste à dater précisément')
     preview.write_text(doc, 'utf-8')
@@ -192,7 +195,7 @@ def generate_formats(chapters: list[tuple[str, str, str]]) -> None:
 def update_receipt() -> None:
     receipt = PROJECTIONS / 'preview.yml'
     data = yaml.safe_load(receipt.read_text('utf-8'))
-    data['generated_at'] = '2026-11-18T18:00:00Z'
+    data['generated_at'] = datetime.now(timezone.utc).isoformat(timespec='seconds').replace('+00:00', 'Z')
     for fmt, name in [('html', 'preview.html'), ('pdf', 'preview.pdf'), ('epub', 'preview.epub')]:
         raw = (PROJECTIONS / name).read_bytes()
         data['formats'][fmt]['sha256'] = hashlib.sha256(raw).hexdigest()

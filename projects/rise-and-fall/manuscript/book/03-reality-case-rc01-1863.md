@@ -11,55 +11,14 @@ visibility: "public"
 source_of_truth: false
 ---
 
-# Reality Case RC-01 — L'élection législative de 1863 (Mariani c. Gavini)
+# L’élection contestée de 1863 à Corte
 
-Le premier Reality Case de *Rise & Fall* constitue l'épreuve de vérité de notre méthode. Il soumet à une analyse documentaire et mathématique impitoyable l'un des tournants politiques les plus cuisants de la famille : **la perte du mandat de député par Louis-Thomas Mariani le 7 juin 1863**.
+Le 7 juin 1863, dans la deuxième circonscription de Corse, Sampiero Gavini obtient **12 602 voix**, contre **10 663** à Louis-Thomas Mariani, député sortant. L’écart est de **1 939 voix**. Le [Journal du Lot du 13 juin](https://archives.lot.fr/_depot_adlot/_depot_images_local/JOURNALDULOT/JOURNALDULOT_1863_06_13.pdf#page=1) présente Mariani comme soutenu par le gouvernement. [La notice de Gavini](https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=9083) décrit celui-ci comme un bonapartiste sans investiture officielle et le donne député de 1863 à 1870. [La notice de Mariani](https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=9174) répertorie son mandat de 1857 à 1863.
 
----
+## La protestation du candidat battu
 
-## 1. Le contexte : Le baron Mariani, candidat officiel du Second Empire
+Dans sa [Protestation de 1863](https://bucullezzione.univ-corse.fr/files/original/32de7f46b24188bb9900caf1e8fc62431150ae5b.pdf), Mariani conteste les opérations électorales. Son mémoire documente ses griefs et les pièces qu’il invoque. Pour établir la réponse du Corps législatif à ces griefs, il reste à retrouver le rapport de vérification des pouvoirs et le compte rendu de la séance.
 
-En 1863, Napoléon III règne sans partage. Le régime des « candidatures officielles » assure en théorie aux favoris du pouvoir préfectoral une élection quasi automatique.
+## Ce que montre le calcul
 
-Député sortant de la IIe législature du Corps législatif, siégeant fidèlement au sein de la majorité dynastique, le baron **Louis-Thomas Mariani** bénéficie de l'appui total du ministre de l'Intérieur, Persigny, et du préfet de Corse. Les affiches blanches lui sont réservées ; les maires sont instruits de soutenir le choix de l'Empereur.
-
-Face à lui se dresse une figure de la notabilité locale : **Sampiero Gavini**, issu d'une puissante dynastie politique insulaire, qui se présente sans l'investiture officielle mais en mobilisant les réseaux profonds des pièves de l'intérieur et de Bastia.
-
----
-
-## 2. Le choc du scrutin et le mémoire de protestation de 72 pages
-
-Le 7 juin 1863, le verdict des urnes tombe :
-- **Sampiero Gavini :** 12 602 voix (élu)
-- **Louis-Thomas Mariani :** 10 663 voix
-- **Écart :** 1 939 voix
-
-Refusant d'admettre la défaite, Louis-Thomas Mariani publie à Paris un mémoire percutant de 72 pages :  
-*« Protestation contre les opérations électorales de la deuxième circonscription du département de la Corse »* (imprimerie Ad. Lainé et J. Havard).
-
-Dans ce document d'une précision chirurgicale, le baron battu dresse la liste des griefs :
-1. **Pressions et intimidations armées :** groupes de partisans surveillant les abords des bureaux de vote dans le canton de Venaco et la Castagniccia ;
-2. **Altérations des listes électorales :** radiations d'électeurs favorables au gouvernement et inscriptions de complaisance ;
-3. **Substitutions de bulletins :** manipulation des urnes lors des dépouillements nocturnes dans plusieurs communes rurales ;
-4. **Défection des maires :** agents municipaux refusant de distribuer les bulletins officiels estampillés de l'aigle impérial.
-
----
-
-## 3. L'examen contrefactuel : L'arithmétique contre le ressentiment
-
-Notre méthode capacitaire exige de ne pas s'en tenir aux déclarations du mémoire. Que se passe-t-il si l'on applique le principe du **test contrefactuel borné** ?
-
-Nous avons recalculé le résultat du scrutin en neutralisant ou en annulant l'intégralité des communes où des fraudes matérielles sont documentées par des procès-verbaux contradictoires :
-- Même en retranchant les suffrages des cinq communes les plus contestées par Mariani, **l'avance de Gavini reste supérieure à 800 voix**.
-- L'élection de Gavini a d'ailleurs été validée par la commission de vérification des pouvoirs du Corps législatif, et son mandat a couru sans interruption jusqu'en 1869.
-
-Le verdict historique est sans appel : si des irrégularités ont bien eu lieu — comme dans presque toutes les élections provinciales du XIXe siècle —, **elles n'ont pas créé artificiellement la défaite de Louis-Thomas Mariani**. Gavini disposait d'un ancrage majoritaire réel que le parrainage préfectoral n'a pas suffi à briser.
-
----
-
-## 4. La leçon épistémique : L'État n'a pas trahi les Mariani
-
-Cette analyse réfute de manière décisive le mythe familial d'une persécution orchestrée par le pouvoir central :
-> **Le pouvoir central a tout fait pour sauver Mariani.** Ce sont les agents publics locaux, les maires de village et les électeurs insulaires qui ont rejeté le candidat officiel de l'Empereur au profit du notable concurrent.
-
-Ce Reality Case démontre que la « capacité politique » d'une famille ne dépend pas seulement de sa proximité avec le souverain à Paris : sans relais hégémoniques sur le sol natal, le patronage impérial peut se transformer en fardeau.
+Le [dossier de recherche](../../investigation/reality_cases/RC-01-1863-gavini.md) examine un scénario précis à partir des chiffres attribués à la Protestation. On retire 183 voix à Gavini et on ajoute à Mariani les 495 électeurs de Furiani, Moltifao et Pianello, trois communes qui, selon le dossier, n’ont pas voté. On obtient 12 419 voix contre 11 158, soit **1 261 voix d’écart**. Les deux hypothèses cumulées laissent Gavini en tête. L’examen des autres griefs et des résultats par commune reste ouvert.

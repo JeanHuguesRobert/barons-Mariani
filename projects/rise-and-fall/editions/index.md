@@ -50,7 +50,7 @@ Ce document est le registre officiel et immuable des éditions publiées du proj
 
 - **Date éditoriale :** 30 septembre 2026
 - **Titre :** *Rise & Fall of the Mariani Family — Volume I : De la notabilité cortenaise à l'apogée impériale (1776–1870)*
-- **Objectif :** Préfigurer ce que sera le Volume 1 bouclé du Livre Vivant : ascension d'Antoine Dominique Mariani, titre westphalien de 1813 conféré par Jérôme Bonaparte dans la débâcle de Cassel, constitution de Minesteggio, Reality Case pilote RC-01 (élection de 1863), Reality Case RC-02 (donation du monument aux morts de 1924) et pivot transhistorique vers *Suicide Corse*.
+- **Objectif :** Préfigurer le Volume I, consacré à l’ascension des Mariani sous les Empires, au titre westphalien (date à établir) et à l’élection contestée de 1863.
 - **Contrat de projection :** [`projections/book-bootstrap.yml`](../projections/book-bootstrap.yml)
 - **Manifeste technique :** [`site/editions/volume-1-preview/preview-status.json`](../site/editions/volume-1-preview/preview-status.json)
 - **Consultation publique :** [`https://riseandfall.baronsmariani.org/editions/volume-1-preview/`](https://riseandfall.baronsmariani.org/editions/volume-1-preview/)
