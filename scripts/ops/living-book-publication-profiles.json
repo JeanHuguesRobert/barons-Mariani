@@ -61,6 +61,7 @@
       "origin_slug": "school",
       "canonical_host": "school.acorsica.org",
       "managed_site_files": [
+        "index.html",
         "annexes.html",
         "contribuer.html"
       ],
@@ -75,6 +76,7 @@
         "magazine.html"
       ],
       "managed_site_files": [
+        "index.html",
         "magazine.html",
         "annexes.html",
         "cases.html",
@@ -88,6 +90,7 @@
         "magazine.html"
       ],
       "managed_site_files": [
+        "index.html",
         "annexes.html",
         "contribuer.html"
       ],
@@ -142,6 +145,7 @@
         "magazine.html"
       ],
       "managed_site_files": [
+        "index.html",
         "annexes.html",
         "contribuer.html"
       ],
@@ -173,6 +177,7 @@
       "bootstrap_site": "projects/orta/site",
       "working_projection": true,
       "managed_site_files": [
+        "index.html",
         "magazine.html",
         "annexes.html",
         "contribuer.html"
