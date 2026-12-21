@@ -47,6 +47,7 @@
         "magazine.html"
       ],
       "managed_site_files": [
+        "index.html",
         "boutique.html",
         "magazine.html",
         "annexes.html"
