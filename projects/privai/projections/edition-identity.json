@@ -1,0 +1,10 @@
+{
+  "schema": "living-book.edition-identity/v1",
+  "book_id": "privai",
+  "edition": "n1",
+  "edition_id": "c52691e3-687f-4608-a92c-87fae10dec0c",
+  "code": "3Y5-9M6-BJM",
+  "state": "preparing",
+  "registry_revision": 1,
+  "canonical_url": "https://privai.acorsica.org"
+}
