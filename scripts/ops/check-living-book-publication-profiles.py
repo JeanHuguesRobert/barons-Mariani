@@ -15,7 +15,9 @@ assert {"orta", "capable", "diaspora", "suicide-corse"} <= books.keys()
 assert m.SITES['orta'] == ('orta', 'orta.acorsica.org')
 assert m.BOOTSTRAP['orta'] == 'projects/orta/site'
 assert 'parution/index.html' in m.MANAGED_SITE_FILES['corti']
-assert set(m.MANAGED_SITE_FILES['musee']) == {'index.html','boutique.html','magazine.html','annexes.html'}
+assert set(m.MANAGED_SITE_FILES['musee']) == {'index.html','boutique.html','magazine.html','annexes.html','contribuer.html'}
+for book in ('commons','institut','musee','orta','rise-and-fall','school','village'):
+    assert 'contribuer.html' in m.MANAGED_SITE_FILES[book]
 assert {'orta', 'musee', 'privai'} <= m.WORKING_BOOKS and 'capable' not in m.WORKING_BOOKS
 assert m.LAYOUTS['privai']['legacy_working_revision'] == 'be8b57f71066fbbb083c0889b50021cedd5dcf1b'
 assert m.COMPOSERS['capable'] == 'prepare-capable-composed-release'

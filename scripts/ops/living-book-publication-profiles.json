@@ -36,6 +36,9 @@
       ],
       "editorial_readers": [
         "/ressources/gaffory-annuaire.html"
+      ],
+      "managed_site_files": [
+        "contribuer.html"
       ]
     },
     "musee": {
@@ -50,14 +53,16 @@
         "index.html",
         "boutique.html",
         "magazine.html",
-        "annexes.html"
+        "annexes.html",
+        "contribuer.html"
       ]
     },
     "school": {
       "origin_slug": "school",
       "canonical_host": "school.acorsica.org",
       "managed_site_files": [
-        "annexes.html"
+        "annexes.html",
+        "contribuer.html"
       ],
       "legacy_preview": true
     },
@@ -72,7 +77,8 @@
       "managed_site_files": [
         "magazine.html",
         "annexes.html",
-        "cases.html"
+        "cases.html",
+        "contribuer.html"
       ]
     },
     "institut": {
@@ -82,7 +88,8 @@
         "magazine.html"
       ],
       "managed_site_files": [
-        "annexes.html"
+        "annexes.html",
+        "contribuer.html"
       ],
       "legacy_preview": true
     },
@@ -135,7 +142,8 @@
         "magazine.html"
       ],
       "managed_site_files": [
-        "annexes.html"
+        "annexes.html",
+        "contribuer.html"
       ],
       "legacy_preview": true
     },
@@ -160,7 +168,8 @@
       "working_projection": true,
       "managed_site_files": [
         "magazine.html",
-        "annexes.html"
+        "annexes.html",
+        "contribuer.html"
       ]
     },
     "capable": {
