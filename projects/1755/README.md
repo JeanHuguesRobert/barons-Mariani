@@ -49,6 +49,8 @@ changelog:
 
 # 1755 — La Constitution de Pascal Paoli et le constitutionnalisme moderne
 
+[Notre Corpus vivant](https://corpus.fractavolta.com/) · [Guide pour les agents IA](https://corpus.fractavolta.com/llms.txt)
+
 **Accéder au Livre Vivant :** [1755 — site public](https://1755.acorsica.org/).
 
 

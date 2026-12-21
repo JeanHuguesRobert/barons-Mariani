@@ -49,6 +49,8 @@ changelog:
 
 # PrivAI
 
+[Notre Corpus vivant](https://corpus.fractavolta.com/) · [Guide pour les agents IA](https://corpus.fractavolta.com/llms.txt)
+
 **Plus capables. Plus libres. Plus responsables.** PrivAI étudie aussi la possibilité de construire et conserver tout au long de la vie son [Patrimoine Cognitif Personnel](https://github.com/acorsica/privai/blob/main/research/patrimoine_cognitif_personnel.md), sans dépendre d’un employeur ou fournisseur unique. Voir [le chapitre du Livre](manuscript/n1/07b-patrimoine-cognitif-personnel.md).
 
 **Accéder au Livre Vivant :** [PrivAI — site public](https://privai.acorsica.org/).

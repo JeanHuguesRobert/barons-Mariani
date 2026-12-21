@@ -32,6 +32,8 @@ review:
 
 # Suicide Corse
 
+[Notre Corpus vivant](https://corpus.fractavolta.com/) · [Guide pour les agents IA](https://corpus.fractavolta.com/llms.txt)
+
 **Accéder au Livre Vivant :** [Suicide Corse — site public](https://suicidecorse.baronsmariani.org/).
 
 

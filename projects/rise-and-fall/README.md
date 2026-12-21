@@ -35,6 +35,8 @@ review:
 
 # Rise & Fall of the Mariani Family
 
+[Notre Corpus vivant](https://corpus.fractavolta.com/) · [Guide pour les agents IA](https://corpus.fractavolta.com/llms.txt)
+
 **Accéder au Livre Vivant :** [Rise & Fall — site public](https://riseandfall.baronsmariani.org/).
 
 

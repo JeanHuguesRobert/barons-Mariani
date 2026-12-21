@@ -29,6 +29,8 @@ review:
 
 # Mariani School of Autonomy
 
+[Notre Corpus vivant](https://corpus.fractavolta.com/) · [Guide pour les agents IA](https://corpus.fractavolta.com/llms.txt)
+
 **Apprendre à éduquer sa prothèse cognitive.** Le [Patrimoine Cognitif Personnel](https://github.com/acorsica/privai/blob/main/research/patrimoine_cognitif_personnel.md) ouvre un chantier pédagogique : instruire, corriger, vérifier, déléguer, transmettre et savoir agir sans assistant. Le curriculum et ses épreuves sont coordonnés par [PrivAI #6](https://github.com/acorsica/privai/issues/6).
 
 **Accéder au Livre Vivant :** [Mariani School of Autonomy — site public](https://school.acorsica.org/).

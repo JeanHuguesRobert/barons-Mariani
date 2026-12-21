@@ -45,6 +45,8 @@ changelog:
 
 # Commons
 
+[Notre Corpus vivant](https://corpus.fractavolta.com/) · [Guide pour les agents IA](https://corpus.fractavolta.com/llms.txt)
+
 **Accéder au Livre Vivant :** [Commons — site public](https://commons.acorsica.org/).
 
 

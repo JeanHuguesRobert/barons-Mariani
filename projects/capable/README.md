@@ -32,6 +32,8 @@ provenance:
 
 # Capable
 
+[Notre Corpus vivant](https://corpus.fractavolta.com/) · [Guide pour les agents IA](https://corpus.fractavolta.com/llms.txt)
+
 **Plus capables. Plus libres. Plus responsables.**
 
 Que pouvons-nous réellement faire des libertés qui nous sont reconnues ? Le Mouvement Capable part de cette question concrète. Un droit n’est pleinement effectif que si nous disposons des moyens de l’exercer. Il s’agit d’élargir nos capacités individuelles et collectives, de conserver le choix de les mobiliser et de répondre de nos actes. Les outils informatiques, dont l’IA, peuvent y contribuer sans décider à notre place.

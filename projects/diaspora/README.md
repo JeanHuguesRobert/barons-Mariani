@@ -29,6 +29,8 @@ review:
 
 # DIASPORA
 
+[Notre Corpus vivant](https://corpus.fractavolta.com/) · [Guide pour les agents IA](https://corpus.fractavolta.com/llms.txt)
+
 **Accéder au Livre Vivant :** [Diaspora — site public](https://diaspora.acorsica.org/).
 
 

@@ -28,6 +28,8 @@ review:
 
 # Musée Mariani des Possibles — le Musée en train de se faire
 
+[Notre Corpus vivant](https://corpus.fractavolta.com/) · [Guide pour les agents IA](https://corpus.fractavolta.com/llms.txt)
+
 **Livre Vivant de la vie et des activités du Musée.** Son premier numéro, *Construire le Musée*, est **en préparation**, sans édition gelée. Sa projection publique est **accessible en HTTPS** sur [museum.baronsmariani.org](https://museum.baronsmariani.org/).
 
 Il raconte comment Minesteggio, patrimoine familial à Corte, devient progressivement le terrain d'un écomusée d'enquête : conservation critique, expériences avec les savoir-faire anciens, ateliers territoriaux, Boutique Mobile et objets singuliers porteurs de missions. Son objet est **l'activité observable du Musée**, ses décisions, méthodes, essais, apprentissages, difficultés, résultats et corrections ; il ne remplace pas les sources patrimoniales.

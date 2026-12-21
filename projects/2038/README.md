@@ -34,6 +34,8 @@ document_kind: project-index
 
 # Corsica2038
 
+[Notre Corpus vivant](https://corpus.fractavolta.com/) · [Guide pour les agents IA](https://corpus.fractavolta.com/llms.txt)
+
 > *Une Corse capable*
 
 Projet de transformation territoriale de la Corse à l'horizon 2038 : capacités résidentielles, temporelles, énergétiques, alimentaires, numériques et démocratiques, recherche ouverte et expérimentations.

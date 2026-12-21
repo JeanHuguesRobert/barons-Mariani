@@ -29,6 +29,8 @@ review:
 
 # Mariani Village
 
+[Notre Corpus vivant](https://corpus.fractavolta.com/) · [Guide pour les agents IA](https://corpus.fractavolta.com/llms.txt)
+
 **Accéder au Livre Vivant :** [Mariani Village — site public](https://village.acorsica.org/).
 
 

@@ -18,6 +18,8 @@ lifecycle_state: "working"
 
 # L'Orta
 
+[Notre Corpus vivant](https://corpus.fractavolta.com/) · [Guide pour les agents IA](https://corpus.fractavolta.com/llms.txt)
+
 > *Sur les bords de l'Orta — de Minesteggio au Tavignanu*
 
 Livre Vivant de l'Orta à Corte : eau, nature, patrimoine, usages et futurs possibles.

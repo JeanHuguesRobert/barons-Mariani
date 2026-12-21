@@ -28,6 +28,8 @@ review:
 
 # Corti — Histoire et mémoire d'une ville
 
+[Notre Corpus vivant](https://corpus.fractavolta.com/) · [Guide pour les agents IA](https://corpus.fractavolta.com/llms.txt)
+
 Corti est un projet de Livre Vivant consacré à Corte et à ses habitants, de leurs premières traces au présent. Son adresse cible est **corti.acorsica.org**, retenue le 9 décembre 2026. Son ambition est de relier les recherches existantes aux documents, lieux et mémoires des habitants et de leurs descendants.
 
 Il reconnaît deux filiations majeures : l'œuvre de Jean Suberbielle, *Histoire de Corte et des Cortenais*, et le projet participatif Corti d'Eri d'A Rinascita. Il ne se substitue ni à leurs éditeurs ni à leurs responsables. Il cherche la coopération, les références croisées et la transmission.
