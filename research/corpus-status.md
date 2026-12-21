@@ -3,9 +3,9 @@ title: Corpus Status — barons-Mariani
 description: Current state of the barons-Mariani knowledge corpus — what is proved, what is open, what remains possible
 layout: default
 nav_order: 2
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-21
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/corpus-status.md
-last_stamped_at: 2026-12-04
+last_stamped_at: 2026-12-21
 license: CC BY-SA 4.0
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: 2026-05-27T00:00:00.000Z
@@ -52,7 +52,7 @@ provenance:
 | inseme | yes | main | research | public | full |
 | survey | yes | main | all | public | full |
 | Inox | yes | master | all | public | full |
-| registre-mariani | yes | main | all | private | stub |
+| registre-mariani | — | — | — | private | stub |
 | ubikia | yes | main | all | public | full |
 | operium | yes | main | all | public | full |
 | serra | yes | main | all | public | full |
@@ -93,100 +93,102 @@ graph LR
   r_github[".github"]
   r_acorsica_org["acorsica.org"]
   r_structenv["StructEnv"]
-  r_cogentia -->|202| r_barons_mariani
-  r_barons_mariani -->|170| r_cogentia
-  r_jeanhuguesrobert -->|98| r_barons_mariani
-  r_inseme -->|71| r_cogentia
-  r_inseme -->|69| r_barons_mariani
-  r_cogentia -->|56| r_inseme
-  r_fractavolta -->|56| r_cogentia
-  r_barons_mariani -->|47| r_jeanhuguesrobert
-  r_jeanhuguesrobert -->|40| r_cogentia
+  r_cogentia -->|195| r_barons_mariani
+  r_barons_mariani -->|190| r_cogentia
+  r_jeanhuguesrobert -->|118| r_barons_mariani
+  r_inseme -->|61| r_cogentia
+  r_fractavolta -->|59| r_cogentia
+  r_cogentia -->|52| r_inseme
+  r_barons_mariani -->|49| r_jeanhuguesrobert
+  r_jeanhuguesrobert -->|44| r_cogentia
   r_fractavolta -->|37| r_marenostrum
   r_operium -->|30| r_cogentia
   r_barons_mariani -->|28| r_fractavolta
   r_barons_mariani -->|26| r_marenostrum
-  r_fractavolta -->|25| r_barons_mariani
-  r_inox -->|23| r_cogentia
+  r_barons_mariani -->|26| r_privai
+  r_fractavolta -->|24| r_barons_mariani
+  r_barons_mariani -->|23| r_inseme
+  r_marenostrum -->|23| r_cogentia
   r_fractavolta -->|22| r_inseme
-  r_barons_mariani -->|21| r_inseme
-  r_cogentia -->|20| r_marenostrum
-  r_marenostrum -->|19| r_cogentia
-  r_cogentia -->|18| r_fractavolta
+  r_inox -->|22| r_cogentia
+  r_inseme -->|22| r_barons_mariani
+  r_cogentia -->|21| r_marenostrum
+  r_cogentia -->|20| r_fractavolta
+  r_ubikia -->|18| r_cogentia
   r_jeanhuguesrobert -->|16| r_marenostrum
-  r_cogentia -->|14| r_operium
-  r_inseme -->|13| r_jeanhuguesrobert
+  r_privai -->|16| r_barons_mariani
+  r_marenostrum -->|14| r_barons_mariani
+  r_cogentia -->|13| r_operium
   r_inseme -->|13| r_inox
-  r_marenostrum -->|13| r_barons_mariani
+  r_kudos -->|13| r_barons_mariani
+  r_cogentia -->|12| r_inox
   r_cogentia -->|12| r_jeanhuguesrobert
-  r_inox -->|12| r_barons_mariani
+  r_inox -->|12| r_fractavolta
   r_inseme -->|12| r_fractavolta
-  r_kudos -->|12| r_barons_mariani
   r_marenostrum -->|12| r_fractavolta
-  r_cogentia -->|11| r_inox
-  r_inox -->|11| r_inseme
-  r_inox -->|11| r_fractavolta
+  r_cogentia -->|11| r_privai
+  r_inox -->|11| r_barons_mariani
+  r_inox -->|10| r_inseme
+  r_ubikia -->|10| r_barons_mariani
   r_barons_mariani -->|9| r_inox
-  r_fractavolta -->|9| r_inox
+  r_barons_mariani -->|9| r_operium
   r_jeanhuguesrobert -->|9| r_fractavolta
-  r_barons_mariani -->|8| r_operium
   r_barons_mariani -->|8| r_ubikia
   r_inox -->|8| r_marenostrum
-  r_ubikia -->|8| r_barons_mariani
+  r_operium -->|8| r_barons_mariani
   r_jeanhuguesrobert -->|7| r_inseme
-  r_cogentia -->|6| r_privai
   r_inseme -->|6| r_kudos
   r_jeanhuguesrobert -->|6| r_inox
-  r_ubikia -->|6| r_cogentia
-  r_inseme -->|5| r_operium
-  r_operium -->|5| r_barons_mariani
-  r_barons_mariani -->|4| r_privai
+  r_fractavolta -->|5| r_inox
+  r_institut_mariani -->|5| r_barons_mariani
+  r_privai -->|5| r_cogentia
   r_barons_mariani -->|4| r_kudos
-  r_fractavolta -->|4| r_jeanhuguesrobert
-  r_gouvernance -->|4| r_inseme
+  r_inseme -->|4| r_jeanhuguesrobert
   r_marianivillage -->|4| r_fractavolta
+  r_operium -->|4| r_inseme
   r_operium -->|4| r_marenostrum
   r_ubikia -->|4| r_jeanhuguesrobert
   r_github -->|3| r_gouvernance
+  r_barons_mariani -->|3| r_survey
+  r_fractavolta -->|3| r_jeanhuguesrobert
+  r_gouvernance -->|3| r_inseme
   r_jeanhuguesrobert -->|3| r_ubikia
-  r_operium -->|3| r_inseme
-  r_ubikia -->|3| r_suicide_corse
-  r_ubikia -->|3| r_operium
   r_gouvernance -->|2| r_barons_mariani
   r_gouvernance -->|2| r_fractavolta
   r_inox -->|2| r_jeanhuguesrobert
   r_inseme -->|2| r_marenostrum
-  r_institut_mariani -->|2| r_barons_mariani
   r_institut_mariani -->|2| r_fractavolta
-  r_marenostrum -->|2| r_jeanhuguesrobert
-  r_marenostrum -->|2| r_inseme
   r_marenostrum -->|2| r_inox
-  r_privai -->|2| r_barons_mariani
+  r_marenostrum -->|2| r_inseme
+  r_marenostrum -->|2| r_jeanhuguesrobert
+  r_privai -->|2| r_marenostrum
   r_github -->|1| r_institut_mariani
   r_barons_mariani -->|1| r_institut_mariani
   r_cogentia -->|1| r_kudos
-  r_gouvernance -->|1| r_jeanhuguesrobert
+  r_cogentia -->|1| r_ubikia
   r_gouvernance -->|1| r_cogentia
-  r_gouvernance -->|1| r_marenostrum
   r_gouvernance -->|1| r_inox
+  r_gouvernance -->|1| r_jeanhuguesrobert
   r_gouvernance -->|1| r_kudos
+  r_gouvernance -->|1| r_marenostrum
   r_gouvernance -->|1| r_marianivillage
-  r_inseme -->|1| r_privai
   r_inseme -->|1| r_ubikia
-  r_institut_mariani -->|1| r_privai
-  r_institut_mariani -->|1| r_kudos
-  r_institut_mariani -->|1| r_marianivillage
-  r_institut_mariani -->|1| r_inseme
   r_institut_mariani -->|1| r_cogentia
-  r_institut_mariani -->|1| r_marenostrum
   r_institut_mariani -->|1| r_inox
+  r_institut_mariani -->|1| r_inseme
+  r_institut_mariani -->|1| r_kudos
+  r_institut_mariani -->|1| r_marenostrum
+  r_institut_mariani -->|1| r_marianivillage
+  r_institut_mariani -->|1| r_privai
   r_jeanhuguesrobert -->|1| r_operium
+  r_jeanhuguesrobert -->|1| r_privai
   r_kudos -->|1| r_cogentia
   r_kudos -->|1| r_institut_mariani
   r_marianivillage -->|1| r_institut_mariani
-  r_operium -->|1| r_ubikia
-  r_operium -->|1| r_suicide_corse
+  r_operium -->|1| r_fractavolta
+  r_privai -->|1| r_inseme
   r_privai -->|1| r_institut_mariani
+  r_privai -->|1| r_jeanhuguesrobert
   r_suicide_corse -->|1| r_operium
 ```
 <!-- END_AUTO: graph -->
@@ -248,6 +250,8 @@ graph LR
   c_effet_ubik["Effet Ubik"]
   c_stabilisateurs_anti_ubik_proceduraux["Stabilisateurs (anti-Ubik / procéduraux)"]
   c_cogentia["Cogentia"]
+  c_living_corpus["Living Corpus"]
+  c_our_corpus["Our Corpus"]
   c_cogentigram["Cogentigram"]
   c_continuation_protocol["Continuation Protocol"]
   c_non_deterministic_cognitive_step_agentic_step["Non-deterministic Cognitive Step (Agentic Step)"]
@@ -374,6 +378,15 @@ graph LR
   c_stabilisateurs_anti_ubik_proceduraux -.-> c_continuation_protocol
   c_stabilisateurs_anti_ubik_proceduraux -.-> c_cognitive_packet
   c_stabilisateurs_anti_ubik_proceduraux -.-> c_dhitl_compute_exergy_comme_unite_tracable
+  c_living_corpus --> c_our_corpus
+  c_living_corpus -.-> c_cogentia_commons
+  c_living_corpus -.-> c_cognitive_packet
+  c_living_corpus -.-> c_derived_product
+  c_living_corpus --> c_our_corpus
+  c_our_corpus -.-> c_cogentia_commons
+  c_our_corpus -.-> c_sovereign_digital_twin
+  c_our_corpus -.-> c_cognitive_packet
+  c_our_corpus -.-> c_derived_product
   c_cogentia --> c_cogentigram
   c_cogentigram -.-> c_map_vs_territory
   c_cogentigram -.-> c_operational_memory
@@ -637,6 +650,8 @@ graph LR
   click c_effet_ubik "https://github.com/JeanHuguesRobert/cogentia/blob/main/research/concepts.md#effet-ubik" "Open Effet Ubik"
   click c_stabilisateurs_anti_ubik_proceduraux "https://github.com/JeanHuguesRobert/cogentia/blob/main/research/concepts.md#stabilisateurs-anti-ubik-proceduraux" "Open Stabilisateurs (anti-Ubik / procéduraux)"
   click c_cogentia "https://github.com/JeanHuguesRobert/cogentia/blob/main/research/concepts.md#cogentia" "Open Cogentia"
+  click c_living_corpus "https://github.com/JeanHuguesRobert/cogentia/blob/main/research/concepts.md#living-corpus" "Open Living Corpus"
+  click c_our_corpus "https://github.com/JeanHuguesRobert/cogentia/blob/main/research/concepts.md#our-corpus" "Open Our Corpus"
   click c_cogentigram "https://github.com/JeanHuguesRobert/cogentia/blob/main/research/concepts.md#cogentigram" "Open Cogentigram"
   click c_continuation_protocol "https://github.com/JeanHuguesRobert/cogentia/blob/main/research/concepts.md#continuation-protocol" "Open Continuation Protocol"
   click c_non_deterministic_cognitive_step_agentic_step "https://github.com/JeanHuguesRobert/cogentia/blob/main/research/concepts.md#non-deterministic-cognitive-step-agentic-step" "Open Non-deterministic Cognitive Step (Agentic Step)"
@@ -766,8 +781,6 @@ graph LR
 | [Moyens et finalités](moyens_et_finalites.md) *(working paper v0.5 — grille d’effectivité institutionnelle instrumentée par EIM ; finalités multiples, capacités, dépendances, temporalité, H4 et effectivité des remèdes)* | this repo | 2026-09-30 → |
 | [Autonomia — Capacités collectives, capital territorial et flexibilité d'usage dans le cas corse (FR)](autonomia.md) *(working paper v0.15 — continuation constitutionnelle du 26 septembre reliée à l’amendement d’effectivité)* | this repo | 2026-05-18 |
 | [Corsica2038 — De la prospective subie à l'autonomie de capacité (FR)](autonomia/corsica2038_contre_rapport_pruspettiva2050.md) *(working paper v0.1-draft — base programmatique et contre-rapport constructif face à Corsica Pruspettiva 2050)* | this repo | 2026-06-09 |
-| [Projet #1755 — Réintégrer la séquence corse 1729–1755 dans l'histoire mondiale du constitutionnalisme démocratique moderne (FR)](autonomia/projet_1755.md) *(document source ouvert v0.14 — dossier historique et Reality Test capacitaire ; tableau de bord public dans [`autonomia/1755.md`](autonomia/1755.md))* | this repo | 2026-05-26 |
-| [Projet #1755 — Tableau de bord public du test de capacité](autonomia/1755.md) *(dashboard public v0.8 — actes, réponses, silences et enseignements du Reality Test ; distinct du document source [`autonomia/projet_1755.md`](autonomia/projet_1755.md))* | this repo | 2026-05 → |
 | [Grammaire générative de l'Autonomie de Capacité (FR)](autonomia/grammaire_autonomie_de_capacite.md) *(méthode source v1.0 — produire réponses, programmes, discours et produits déclinés orientés « Une Corse capable »)* | this repo | 2026-05-27 |
 | [Atlas du paysage politique et discursif corse — Une Corse capable (FR)](autonomia/atlas_paysage_politique_corse.md) *(atlas v1.0-atlas — acteurs, terrains rhétoriques, axes de polarisation, formules de reconfiguration)* | this repo | 2026-05-27 |
 | [Actualisation de l'atlas du paysage politique corse — séquence parlementaire de juin 2026 (FR)](autonomia/atlas_paysage_politique_corse_actualisation_2026-06.md) *(working paper v0.1 — actualisation à intégrer dans l'atlas principal)* | this repo | 2026-06-06 |
@@ -804,7 +817,6 @@ graph LR
 | [École Mariani de l’Autonomie](ecole_mariani_autonomie.md) *(source note v0.1 — formation de coachs d’autonomie augmentée par IA, articulée à Serenia, FractaVolta et l’autonomie de capacité)* | this repo | 2026-06-17 |
 | [École Mariani de l’Autonomie — terrains pilotes](ecole_mariani_autonomie_terrains_pilotes.md) *(source note v0.1 — quatre terrains pilotes pour éprouver la méthode : eau chaude domestique, Minesteggio, La Maison Blanche et maison individuelle urbaine à Corte)* | this repo | 2026-06-17 |
 | [Homéostasie de l’habitat](homeostasie_habitat.md) *(source note v0.1 — diagnostic, modes dégradés et agents IA pour l’autonomie domestique ; terrain pratique de l’École Mariani de l’Autonomie et pont vers FractaVolta)* | this repo | 2026-06-20 |
-| [Maison individuelle urbaine à Corte — cas pilote anonymisé](cas_maison_urbaine_corte_autonomie.md) *(cas pilote anonymisé — application concrète de l’autonomie de capacité à une maison urbaine de Corte)* | this repo | 2026-06-18 |
 | [Invidia — envie et désir mimétique](invidia.md) | this repo | 2026 |
 | [Indirect Action Under Mimetic Constraints](mimetic_desynchronization.md) | this repo | 2026 |
 | [Toy Story, AI, and Mimetic Desynchronization — Cultural Strategy for Cognitive Transition](toy_story.md) *(v6.0)* | this repo | 2026-05-11 |
@@ -900,7 +912,6 @@ graph LR
 - [Barons Mariani](../README.md)
 - [Capable — Annexes A1 à A4 du premier numéro candidat](../projects/capable/annexes/2026-10-28-dossiers-a1-a4.md)
 - [Capable — projection éditoriale candidate du premier numéro](../projects/capable/editions/2026-10-28-projection-candidate-n1.md)
-- [Continuation — Constitution minimale des communs : expérimentations et règlements dérivés](../.cogentia/issues/jeanhuguesrobert-barons-mariani/issue-00016.md)
 - [Discours de la seconde méthode](second_method.md)
 - [Research Index — Cogentia](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/index.md)
 - [Research Index — FractaVolta](https://github.com/JeanHuguesRobert/FractaVolta/blob/main/research/index.md)
