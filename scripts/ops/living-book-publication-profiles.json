@@ -4,12 +4,15 @@
     "1755": {
       "origin_slug": "1755",
       "canonical_host": "1755.acorsica.org",
+      "working_projection": true,
+      "legacy_working_revision": "be8b57f71066fbbb083c0889b50021cedd5dcf1b",
       "working_link_pages": [
         "annexes.html",
         "magazine.html",
         "manuscrit.html"
       ],
       "managed_site_files": [
+        "llms.txt",
         "vues.html",
         "lecture-0002.html",
         "contribuer.html",

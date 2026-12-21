@@ -1,16 +1,17 @@
-# 1755 — Livre Vivant du constitutionnalisme démocratique moderne
-> Dossier probatoire ouvert sur la Constitution corse de 1755, Pascal Paoli, la souveraineté constituante et l'histoire mondiale de la démocratie.
+# 1755 — La Constitution corse
+> Enquête ouverte de l’Institut Mariani, Corte. Édition de travail en préparation.
 
-## Surfaces principales
-- [Accueil](https://1755.acorsica.org/index.html) : Thèse centrale, cadrage scientifique et architecture des 5 faces.
-- [Manuscrit Fondamental](https://1755.acorsica.org/manuscrit.html) : Les 4 mouvements et l'épilogue contemporain.
-- [Annexes & Dossiers Probatoires](https://1755.acorsica.org/annexes.html) : Nobles Douze, texte critique bilingue, inventaire archivistique et UNESCO.
-- [Chronologie Comparée](https://1755.acorsica.org/chronologie.html) : De la Terre de la Communauté (1358) aux révolutions atlantiques et à l'époque contemporaine.
-- [Le Magazine](https://1755.acorsica.org/magazine.html) : Chroniques vivantes sur le vote des femmes et la résonance américaine.
-- [Sources & Bibliographie](https://1755.acorsica.org/sources.html) : Dépôts d'archives à Bastia, Ajaccio, Gênes, Londres, Paris.
-- [Guide Public](https://1755.acorsica.org/guide.html) : Agent conversationnel borné par 8 invariants.
-- [Contribuer](https://1755.acorsica.org/contribuer.html) : Collecte engageante et bordereaux d'objections.
-- [Mentions Légales](https://1755.acorsica.org/mentions.html) : Institut Mariani / C.O.R.S.I.C.A., licence CC BY-SA 4.0.
+## Parcours
+- [Accueil](https://1755.acorsica.org/)
+- [Livre en six chapitres](https://1755.acorsica.org/book.html)
+- [Onze vues du manuscrit 1 J 7/1](https://1755.acorsica.org/vues.html) — Archives du Pumonti. Lectures partielles, vue 0016 relative à la provenance.
+- [Annexes](https://1755.acorsica.org/annexes.html) — L’annexe 02 contient des reconstitutions non authentifiées. Ne pas les citer comme texte original.
+- [Chronologie](https://1755.acorsica.org/chronologie.html)
+- [Magazine](https://1755.acorsica.org/magazine.html) — Rectificatifs du 20 décembre 2026 sur les modalités du vote et la réception américaine. Distinguer pratique locale et droit écrit, hommage et emprunt constitutionnel.
+- [Sources et bibliographie](https://1755.acorsica.org/sources.html)
+- [Guide par mots-clés](https://1755.acorsica.org/guide.html)
+- [Proposer une lecture ou une correction](https://1755.acorsica.org/contribuer.html)
+- [Mentions et crédits](https://1755.acorsica.org/mentions.html)
 
 ## Fichiers sources et corpus
 - [Manifeste de Corpus](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/1755/corpus.yml)

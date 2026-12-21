@@ -2,14 +2,13 @@ schema: living-book/v1
 
 book:
   id: "1755"
-  title: "1755 — La Constitution corse et l'invention de la démocratie moderne"
+  title: "1755 — La Constitution corse"
   subtitle: "De la rupture de 1729 aux échos transatlantiques"
   canonical_host: 1755.acorsica.org
   language: fr
   description: >
-    Livre Vivant documentant la Constitution corse de novembre 1755 à Corte,
-    l'institution de la souveraineté populaire, la séparation des pouvoirs,
-    le vote des chefs de famille, et la réception transnationale des Lumières corses (Rousseau, Boswell, Sons of Liberty).
+    Enquête sur la Constitution de novembre 1755, la représentation des communautés,
+    le contrôle du pouvoir et la réception de Pascal Paoli en Europe et en Amérique.
 
 institution:
   publisher: C.O.R.S.I.C.A.
@@ -36,3 +35,6 @@ extensions:
   - chronology
   - cases
   - living-book-press
+
+projection:
+  selection: projections/n1-working.yml
