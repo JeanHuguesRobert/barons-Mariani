@@ -1,0 +1,343 @@
+{
+  "schema_version": "0.1",
+  "status": "thematic_inventory_not_audit",
+  "scope": "orientation from public dossier headings and referenced documents; no factual claims validated by this inventory",
+  "source_inventory": "inventory.json",
+  "topics": [
+    {
+      "id": "T01",
+      "title": "Fiscalité territoriale",
+      "source_dossiers": [
+        2
+      ],
+      "source_urls": [
+        "https://fsucieta.github.io/enquetes/02-le-mythe-des-subventions/"
+      ],
+      "packet": 181,
+      "chapters": [
+        9,
+        12,
+        13
+      ],
+      "questions": "Recettes, dépenses, affectations, dotations et marges de décision",
+      "candidate_sources": "DGFiP, CFU, PLF, Cour des comptes",
+      "source_status": "candidates_not_checked_in_this_pass",
+      "current_events": "check_when_topic_activated",
+      "g4d": {
+        "D1": "to_establish_or_reuse_verified_results",
+        "D2": "open",
+        "D3": "own_human_decisions_only",
+        "D4": "not_asserted"
+      },
+      "next_action": "incorporate_progressively_when_relevant_to_chapter"
+    },
+    {
+      "id": "T02",
+      "title": "Épargne et financement",
+      "source_dossiers": [
+        22
+      ],
+      "source_urls": [
+        "https://fsucieta.github.io/enquetes/22-la-captation-bancaire-et-epargne/"
+      ],
+      "packet": 181,
+      "chapters": [
+        9
+      ],
+      "questions": "Épargne, crédit, financement des investissements et accès bancaire",
+      "candidate_sources": "Banque de France, IEDOM selon périmètre, comptes bancaires publics",
+      "source_status": "candidates_not_checked_in_this_pass",
+      "current_events": "check_when_topic_activated",
+      "g4d": {
+        "D1": "to_establish_or_reuse_verified_results",
+        "D2": "open",
+        "D3": "own_human_decisions_only",
+        "D4": "not_asserted"
+      },
+      "next_action": "incorporate_progressively_when_relevant_to_chapter"
+    },
+    {
+      "id": "T03",
+      "title": "Habitat et propriété",
+      "source_dossiers": [
+        5,
+        2
+      ],
+      "source_urls": [
+        "https://fsucieta.github.io/enquetes/05-l-empire-des-sci-non-residentes/",
+        "https://fsucieta.github.io/enquetes/02-le-mythe-des-subventions/"
+      ],
+      "packet": 183,
+      "chapters": [
+        3,
+        9
+      ],
+      "questions": "Accessibilité, résidences secondaires, SCI, indivision et successions",
+      "candidate_sources": "INSEE, DVF, RNE, GIRTEC, textes fiscaux",
+      "source_status": "candidates_not_checked_in_this_pass",
+      "current_events": "check_when_topic_activated",
+      "g4d": {
+        "D1": "to_establish_or_reuse_verified_results",
+        "D2": "open",
+        "D3": "own_human_decisions_only",
+        "D4": "not_asserted"
+      },
+      "next_action": "incorporate_progressively_when_relevant_to_chapter"
+    },
+    {
+      "id": "T04",
+      "title": "Eau",
+      "source_dossiers": [
+        4,
+        18
+      ],
+      "source_urls": [
+        "https://fsucieta.github.io/enquetes/04-la-marchandisation-de-l-eau/",
+        "https://fsucieta.github.io/enquetes/18-le-monopole-energetique-edf-sei/"
+      ],
+      "packet": 184,
+      "chapters": [
+        6,
+        5
+      ],
+      "questions": "Ressource saisonnière, stockage, réseaux, prix et usages hydroélectriques",
+      "candidate_sources": "SISPEA, OEHC, Agence de l’eau, Hub’Eau",
+      "source_status": "candidates_not_checked_in_this_pass",
+      "current_events": "check_when_topic_activated",
+      "g4d": {
+        "D1": "to_establish_or_reuse_verified_results",
+        "D2": "open",
+        "D3": "own_human_decisions_only",
+        "D4": "not_asserted"
+      },
+      "next_action": "incorporate_progressively_when_relevant_to_chapter"
+    },
+    {
+      "id": "T05",
+      "title": "Électricité",
+      "source_dossiers": [
+        18,
+        4
+      ],
+      "source_urls": [
+        "https://fsucieta.github.io/enquetes/18-le-monopole-energetique-edf-sei/",
+        "https://fsucieta.github.io/enquetes/04-la-marchandisation-de-l-eau/"
+      ],
+      "packet": 182,
+      "chapters": [
+        5,
+        9
+      ],
+      "questions": "Mix, péréquation, coûts, stockage, photovoltaïque et stabilité réseau",
+      "candidate_sources": "CRE, EDF SEI, PPE, DREAL",
+      "source_status": "candidates_not_checked_in_this_pass",
+      "current_events": "check_when_topic_activated",
+      "g4d": {
+        "D1": "to_establish_or_reuse_verified_results",
+        "D2": "open",
+        "D3": "own_human_decisions_only",
+        "D4": "not_asserted"
+      },
+      "next_action": "incorporate_progressively_when_relevant_to_chapter"
+    },
+    {
+      "id": "T06",
+      "title": "Carburants",
+      "source_dossiers": [
+        26
+      ],
+      "source_urls": [
+        "https://fsucieta.github.io/enquetes/26-le-verrou-des-depots-petroliers/"
+      ],
+      "packet": 182,
+      "chapters": [
+        5,
+        7,
+        9
+      ],
+      "questions": "Approvisionnement, concurrence, prix et transition",
+      "candidate_sources": "Autorité de la concurrence, prix-carburants.gouv.fr, décisions juridictionnelles",
+      "source_status": "candidates_not_checked_in_this_pass",
+      "current_events": "check_when_topic_activated",
+      "g4d": {
+        "D1": "to_establish_or_reuse_verified_results",
+        "D2": "open",
+        "D3": "own_human_decisions_only",
+        "D4": "not_asserted"
+      },
+      "next_action": "incorporate_progressively_when_relevant_to_chapter"
+    },
+    {
+      "id": "T07",
+      "title": "Ressources minières et pollution",
+      "source_dossiers": [
+        7
+      ],
+      "source_urls": [
+        "https://fsucieta.github.io/enquetes/07-le-cadastre-minier-secret/"
+      ],
+      "packet": 183,
+      "chapters": [
+        6,
+        9
+      ],
+      "questions": "Inventaire géologique, pollution historique, réhabilitation",
+      "candidate_sources": "BRGM, Géorisques, Hub’Eau, titres miniers publics",
+      "source_status": "candidates_not_checked_in_this_pass",
+      "current_events": "check_when_topic_activated",
+      "g4d": {
+        "D1": "to_establish_or_reuse_verified_results",
+        "D2": "open",
+        "D3": "own_human_decisions_only",
+        "D4": "not_asserted"
+      },
+      "next_action": "incorporate_progressively_when_relevant_to_chapter"
+    },
+    {
+      "id": "T08",
+      "title": "Emprises militaires",
+      "source_dossiers": [
+        11
+      ],
+      "source_urls": [
+        "https://fsucieta.github.io/enquetes/11-l-emprise-et-les-servitudes-militaires/"
+      ],
+      "packet": 183,
+      "chapters": [
+        3,
+        12
+      ],
+      "questions": "Disponibilité du foncier, servitudes et impacts économiques/environnementaux",
+      "candidate_sources": "Documents d’urbanisme, cadastre, comptes publics et actes publiés",
+      "source_status": "candidates_not_checked_in_this_pass",
+      "current_events": "check_when_topic_activated",
+      "g4d": {
+        "D1": "to_establish_or_reuse_verified_results",
+        "D2": "open",
+        "D3": "own_human_decisions_only",
+        "D4": "not_asserted"
+      },
+      "next_action": "incorporate_progressively_when_relevant_to_chapter"
+    },
+    {
+      "id": "T09",
+      "title": "Santé",
+      "source_dossiers": [
+        12,
+        23
+      ],
+      "source_urls": [
+        "https://fsucieta.github.io/enquetes/12-la-dependance-sanitaire-evasan/",
+        "https://fsucieta.github.io/enquetes/23-la-sous-dotation-de-la-securite-civile/"
+      ],
+      "packet": 184,
+      "chapters": [
+        11,
+        7,
+        10
+      ],
+      "questions": "EVASAN, démographie médicale, financement hospitalier, enseignement et recherche",
+      "candidate_sources": "DREES SAE, ATIH, ARS, Assurance maladie, CNOM, IGAS",
+      "source_status": "candidates_not_checked_in_this_pass",
+      "current_events": "check_when_topic_activated",
+      "g4d": {
+        "D1": "to_establish_or_reuse_verified_results",
+        "D2": "open",
+        "D3": "own_human_decisions_only",
+        "D4": "not_asserted"
+      },
+      "next_action": "incorporate_progressively_when_relevant_to_chapter"
+    },
+    {
+      "id": "T10",
+      "title": "Sécurité civile",
+      "source_dossiers": [
+        23
+      ],
+      "source_urls": [
+        "https://fsucieta.github.io/enquetes/23-la-sous-dotation-de-la-securite-civile/"
+      ],
+      "packet": 184,
+      "chapters": [
+        11,
+        12
+      ],
+      "questions": "Couverture, saisonnalité, financement et coopération méditerranéenne",
+      "candidate_sources": "SIS, SDACR, budgets, DGSCGC, documents parlementaires",
+      "source_status": "candidates_not_checked_in_this_pass",
+      "current_events": "check_when_topic_activated",
+      "g4d": {
+        "D1": "to_establish_or_reuse_verified_results",
+        "D2": "open",
+        "D3": "own_human_decisions_only",
+        "D4": "not_asserted"
+      },
+      "next_action": "incorporate_progressively_when_relevant_to_chapter"
+    },
+    {
+      "id": "T11",
+      "title": "Mobilité",
+      "source_dossiers": [
+        27,
+        28,
+        12,
+        2
+      ],
+      "source_urls": [
+        "https://fsucieta.github.io/enquetes/27-le-telepherique-angelo-ajaccio/",
+        "https://fsucieta.github.io/enquetes/28-muvitarra-le-sacrifice-des-bus/",
+        "https://fsucieta.github.io/enquetes/12-la-dependance-sanitaire-evasan/",
+        "https://fsucieta.github.io/enquetes/02-le-mythe-des-subventions/"
+      ],
+      "packet": 184,
+      "chapters": [
+        7,
+        9
+      ],
+      "questions": "Intermodalité, transports collectifs, accès hospitalier, coûts et fréquentation",
+      "candidate_sources": "CAPA, contrats publics, budgets, rapports de contrôle",
+      "source_status": "candidates_not_checked_in_this_pass",
+      "current_events": "check_when_topic_activated",
+      "g4d": {
+        "D1": "to_establish_or_reuse_verified_results",
+        "D2": "open",
+        "D3": "own_human_decisions_only",
+        "D4": "not_asserted"
+      },
+      "next_action": "incorporate_progressively_when_relevant_to_chapter"
+    },
+    {
+      "id": "T12",
+      "title": "Information territoriale et urbanisme",
+      "source_dossiers": [
+        5,
+        7,
+        27,
+        28
+      ],
+      "source_urls": [
+        "https://fsucieta.github.io/enquetes/05-l-empire-des-sci-non-residentes/",
+        "https://fsucieta.github.io/enquetes/07-le-cadastre-minier-secret/",
+        "https://fsucieta.github.io/enquetes/27-le-telepherique-angelo-ajaccio/",
+        "https://fsucieta.github.io/enquetes/28-muvitarra-le-sacrifice-des-bus/"
+      ],
+      "packet": 183,
+      "chapters": [
+        3,
+        8,
+        12
+      ],
+      "questions": "Cadastre, permis, documents d’urbanisme, risques et accès aux données",
+      "candidate_sources": "Bufitonu, GPU, IGN, Sitadel, DVF",
+      "source_status": "candidates_not_checked_in_this_pass",
+      "current_events": "check_when_topic_activated",
+      "g4d": {
+        "D1": "to_establish_or_reuse_verified_results",
+        "D2": "open",
+        "D3": "own_human_decisions_only",
+        "D4": "not_asserted"
+      },
+      "next_action": "incorporate_progressively_when_relevant_to_chapter"
+    }
+  ]
+}

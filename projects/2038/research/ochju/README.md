@@ -23,3 +23,5 @@ La [matrice des treize flux](d02-flux.yaml) distingue inventaire livré et réco
 [Reproduction DVF 2024](dvf2024.yaml) : 7 511 mutations, 1 819 429 169,65 EUR de valeurs renseignées ; comparaison conditionnée au millésime et aux filtres. [Script](reproduce_dvf2024.py).
 
 [Inventaire transversal](inventory.json) : disponibilité effectivement testée des dossiers et références des pièces liées (non encore contrôlées). Stratégie BFS, puis tri et actualité avant approfondissement.
+
+[Cartographie thématique](themes.json) : douze problématiques couvrant les douze enquêtes accessibles, sources candidates et rattachements éditoriaux. Ce registre remplace l’objectif de tri exhaustif par dossier ; les vérifications sont déclenchées par l’utilité pour le Livre Vivant.
