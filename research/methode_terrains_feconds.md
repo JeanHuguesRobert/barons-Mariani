@@ -1379,6 +1379,7 @@ Un terrain de recherche commun peut ainsi porter sur les écarts entre droits ou
 - [Trois Machines, une boucle de correction](../projects/capable/manuscript/05-machines-et-correction.md)
 - [Self-Contained Documents in an Interconnected Corpus](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/self_contained_documents.md)
 - For researchers
+- [Convictions et finalités — comprendre la démarche](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/CONVICTIONS.md)
 - [Corpus Start Here — Carte globale du Corpus](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/research/corpus-map.md)
 - [Jean Hugues Noël Robert, baron Mariani](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/README.md)
 - [Operational Formulas — Representation Primitives](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/research/operational_formulas.md)

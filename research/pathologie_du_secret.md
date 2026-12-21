@@ -1005,9 +1005,13 @@ Créer trois fichiers compagnons :
 
 *These documents link to this file:*
 - [Barons Mariani](../README.md)
+- [Cas 02 — DataJust et l'asymétrie algorithmique administrative](../projects/privai/cases/case-02-datajust-opacite-administrative.md)
 - [Concept Index — barons-Mariani](concepts.md)
+- [Moyens et finalités](moyens_et_finalites.md)
+- [Noyau d’intention opératoire](../identity/INTENT_KERNEL.md)
 - [Research Index — barons-Mariani](index.md)
 - [Stigmergie sans limite haute](stigmergie_sans_limite_haute.md)
+- [Cogentia Commons — Public by Default, Private by Exception](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/cogentia_commons_visibility_and_private_modes.md)
 - [Informational Gravity — Contextual Attraction for Cognitive-Packet Routing](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/informational_gravity.md)
 - [Simplicité d'action](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/simplicite_action.md)
 - [Trail: From Autonomia to DHITL](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/trails/from_autonomia_to_dhitl.md)

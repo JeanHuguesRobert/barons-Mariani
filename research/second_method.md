@@ -616,6 +616,7 @@ René, merci. On continue.
 - [Research Index — barons-Mariani](index.md)
 - [Rossignol — l’âne qui interroge le Réel](rossignol.fr.md)
 - [Rossignol — the donkey who questions Reality](rossignol.md)
+- [Sources et programme de recherche](../projects/2038/annexes/sources-et-programme.md)
 - [The Booster Principle](booster_principle.md)
 - [Une loi ne vaut que par ses effets](../projects/capable/manuscript/03-effectivite.md)
 - [What is Potentics?](potentics.md)
@@ -632,6 +633,7 @@ René, merci. On continue.
 - [Cogentia Commons — Workflows](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/cogentia_commons_workflows.md)
 - [Cogentia Workflows](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/cogentia_workflows.md)
 - [FractaXXXX — A Generative Grammar of Possibilities](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/fractaxxxx.md)
+- [Grille des Quatre Discours (G4D)](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/grille_quatre_discours.md)
 - [Pipeline](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/pipeline.md)
 - [Research Index — Cogentia](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/index.md)
 - [The Cogentia Commons Living Corpus](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/cogentia_commons_living_corpus.md)
@@ -644,6 +646,7 @@ René, merci. On continue.
 - Inseme
 - [Research Index — Inseme](https://github.com/JeanHuguesRobert/inseme/blob/main/research/index.md)
 - [Agent Brief — Representing Jean Hugues Noël Robert](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/research/agent_brief.md)
+- [Convictions et finalités — comprendre la démarche](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/CONVICTIONS.md)
 - [Corpus Start Here — Carte globale du Corpus](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/research/corpus-map.md)
 - [Public Corpus Navigation](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/research/public-navigation.md)
 - [MareNostrum](https://github.com/JeanHuguesRobert/marenostrum/blob/main/README.md)

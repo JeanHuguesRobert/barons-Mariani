@@ -963,8 +963,11 @@ Ce cas ne généralise pas automatiquement à tous les documents. Il est pertine
 
 *These documents link to this file:*
 - [Barons Mariani](../README.md)
+- [Capable — Carte doctrinale](../projects/capable/doctrine.md)
+- [Capable — Métaprogramme politique génératif](../projects/capable/doctrine/metaprogramme-politique-generatif.md)
 - [Concept Index — barons-Mariani](concepts.md)
 - [Démocratie capable](democratie_capable.md)
+- [Pacte Républicain d'Effectivité — Autonomie de Capacité et République](../projects/capable/doctrine/pacte-republicain-effectivite.md)
 - [Rendre capable — noyau doctrinal provisoire](noyau_doctrinal_rendre_capable.md)
 - [Research Index — barons-Mariani](index.md)
 - [Verticalisation de la Chrétienté](christianity_verticalization.md)

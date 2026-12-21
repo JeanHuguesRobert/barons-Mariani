@@ -306,6 +306,7 @@ Whitehead, A. N. (1929). *Process and Reality*. Macmillan.
 - [Barons Mariani](../README.md)
 - [Concept Index — barons-Mariani](concepts.md)
 - [Le Réel, le Virtuel et l’Actuel](le_reel_le_virtuel_et_l_actuel.md)
+- [Les Amis du Possibilisme — bibliographie raisonnée des convergences](amis_du_possibilisme.md)
 - [possibilism 04 2026 - moved](../possibilism_04_2026.md)
 - [Quand le Réel répond](quand_le_reel_repond_pkd.md)
 - [Research Index — barons-Mariani](index.md)

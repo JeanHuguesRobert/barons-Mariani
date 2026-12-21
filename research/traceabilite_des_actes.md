@@ -549,11 +549,14 @@ continuation:
 
 *These documents link to this file:*
 - [Capable — Recherches nouvelles, provenance, objections et décisions de publication (13 novembre 2026)](../projects/capable/annexes/2026-11-13-recherches-decisions-et-objections.md)
+- [Cas 03 — Traçabilité des actes face à la dilution décisionnelle](../projects/privai/cases/case-03-traceabilite-dilution-decisionnelle.md)
+- [Cas 05 — Parcoursup et l'opacité décisionnelle des algorithmes locaux](../projects/privai/cases/case-05-parcoursup-et-la-boite-noire-decisionnelle.md)
 - [Corsica2038 — De la prospective subie à l’autonomie de capacité](autonomia/corsica2038_contre_rapport_pruspettiva2050.md)
 - [De l’ordre juste à la Traçabilité des actes](genealogie_ordre_transparence_traceabilite.md)
 - [In deserto](in_deserto.md)
 - [La constitution minimale des communs](constitution_minimale_des_communs.md)
 - [La personne numérique mandatée](personne_numerique_mandatee.md)
+- [La Présomption d'Opacité Fautive](presomption_opacite_fautive.md)
 - [Liberté, Égalité, Fraternité : histoire, valeur constitutionnelle et exigence d'effectivité](devise_republicaine/histoire_devise_double_lecture_atelier.md)
 - [Liberté, Égalité, Fraternité : histoire, valeur constitutionnelle et exigence d'effectivité](devise_republicaine/histoire_devise_double_lecture_consolidation_v2_1.md)
 - [Liberté, Égalité, Fraternité : histoire, valeur constitutionnelle et exigence d'effectivité](devise_republicaine/histoire_devise_double_lecture_consolidation_v2_2.md)
@@ -568,6 +571,7 @@ continuation:
 - [Trail — Capable](trails/capable.md)
 - [Trois Machines, une boucle de correction](../projects/capable/manuscript/05-machines-et-correction.md)
 - [FractaXXXX — A Generative Grammar of Possibilities](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/fractaxxxx.md)
+- [Grille des Quatre Discours (G4D)](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/grille_quatre_discours.md)
 - [Individual and Collective Digital Twins](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/individual_and_collective_digital_twins.md)
 - [Informational Gravity — Contextual Attraction for Cognitive-Packet Routing](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/informational_gravity.md)
 - [La constitution minimale des communs](https://github.com/JeanHuguesRobert/cogentia/blob/main/docs/constitution_minimale_des_communs.md)

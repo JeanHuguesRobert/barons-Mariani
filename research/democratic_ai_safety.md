@@ -1047,9 +1047,12 @@ The [New Social Contract](https://github.com/JeanHuguesRobert/barons-Mariani/blo
 *These documents link to this file:*
 - [Alien, l’IA et les intelligences xénoformes](alien_blogpost.md)
 - [Barons Mariani](../README.md)
+- [Cas 04 — KYS et projection cognitive bornée vs captation comportementale](../projects/privai/cases/case-04-kys-profilage-cognitif-borne.md)
 - [Concept Index — barons-Mariani](concepts.md)
+- [Du spectacle à la régie](debord_stabilisateur_procedural.md)
 - [Le Nouveau Contrat Social — autonomie cognitive, Nature et patrimoine commun](../projects/capable/doctrine/nouveau-contrat-social.md)
 - [Mauvaise calibration métacognitive face aux intelligences xénoformes](alien_academic.md)
+- [PrivAI n°1 — Qui restera souverain ?](../projects/privai/manuscript/n1/00-qui-restera-souverain.md)
 - [Research Index — barons-Mariani](index.md)
 - [Stigmergie sans limite haute](stigmergie_sans_limite_haute.md)
 - [Cogentia](https://github.com/JeanHuguesRobert/cogentia/blob/main/README.md)
@@ -1061,4 +1064,7 @@ The [New Social Contract](https://github.com/JeanHuguesRobert/barons-Mariani/blo
 - [Jean Hugues Noël Robert, baron Mariani](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/README.md)
 - [DHITL, Democratic Humans In The Loop](https://github.com/JeanHuguesRobert/marenostrum/blob/main/research/DHITL.md)
 - [Open Strategy for Model Selector: DHITL-Aligned Architecture](https://github.com/JeanHuguesRobert/operium/blob/main/research/open-strategy-model-selector.md)
+- [Charte PrivAI](https://github.com/acorsica/privai/blob/main/charte.md)
+- [PrivAI](https://github.com/acorsica/privai/blob/main/README.md)
+- [Research Index - PrivAI](https://github.com/acorsica/privai/blob/main/research/index.md)
 <!-- END_AUTO: backlinks -->

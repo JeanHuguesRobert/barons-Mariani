@@ -428,8 +428,13 @@ The goal is not to maximize anything — it is to explore what's possible, with 
 - [Clarifications doctrinales — Possibilisme, souveraineté et Capable](../projects/capable/doctrine/clarifications-possibilisme-souverainete.md)
 - [Concept Index — barons-Mariani](concepts.md)
 - [Joie, jeu et accroissement de capacité](joie_jeu_capacite.md)
+- [Le Musée Mariani des Possibles](../musee-mariani/doctrine_musee_mariani_des_possibles.md)
+- [Les Amis du Possibilisme — bibliographie raisonnée des convergences](amis_du_possibilisme.md)
 - [Lettre à mon ami d’outre-tombe, René Descartes — De la joie d’explorer le Possible](lettre_descartes_joie_explorer_possible.md)
+- [Noyau d’intention opératoire](../identity/INTENT_KERNEL.md)
+- [Possibilism: Notes Toward a Research Program on Possibility Exploration](possibilism_04_2026.md)
 - [Research Index — barons-Mariani](index.md)
+- [Grille des Quatre Discours (G4D)](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/grille_quatre_discours.md)
 - COP Core — Cognitive Orchestration Protocol
 - [Possibilism](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/POSSIBILISM.md)
 - [Generic Model Selector Design](https://github.com/JeanHuguesRobert/operium/blob/main/research/model-selector-design.md)
