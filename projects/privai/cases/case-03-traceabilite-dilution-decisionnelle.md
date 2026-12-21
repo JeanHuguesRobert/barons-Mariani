@@ -23,17 +23,17 @@ derived_from:
 
 - **case_id** : PRIVAI-RC-03
 - **type** : Contentieux administratif & traçabilité décisionnelle
-- **source** : [`research/traceabilite_des_actes.md`](file:///C:/tweesic/barons-Mariani/research/traceabilite_des_actes.md) (§8)
+- **source** : [`research/traceabilite_des_actes.md`](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/traceabilite_des_actes.md) (§8)
 
 ## Description du cas
 
 ### 1. Capacité annoncée
 Une institution (administration fiscale, caisse de sécurité sociale, banque, plateforme numérique) annonce un traitement accéléré, personnalisé et automatisé des demandes citoyennes par des systèmes d'aide à la décision par IA.
 
-### 2. Interaction réelle
+### 2. Scénario d'épreuve
 Un citoyen ou une entreprise subit une décision défavorable (refus d'agrément, blocage de compte, contrôle ciblé, radiation) sans explication individualisée, générée par une chaîne décisionnelle automatisée.
 
-### 3. Asymétrie observable
+### 3. Risque d'asymétrie
 L'organisation oppose les quatre paravents de dilution identifiés dans le Corpus :
 1. « L'institution a décidé » (anonymat collectif).
 2. « Le processus a été suivi » (refuge procédural).
@@ -44,13 +44,13 @@ L'individu se heurte à une irresponsabilité organisée : aucun humain ne répo
 ### 4. Outil / Contre-pouvoir mobilisé
 La **chaîne minimale d'imputabilité** de PrivAI :
 - Exigence formelle de la quinte : *Trace → Imputation humaine → Justification intelligible → Contestation opposable → Correction ou Révocation*.
-- Règle de droit : tout acte institutionnel généré ou assisté par IA qui ne nomme pas l'humain responsable et son mandat légal est frappé de nullité pour vice d'incompétence.
+- Proposition normative de PrivAI : rendre identifiable l'autorité responsable et son mandat. La nullité éventuelle d'un acte dépend des règles de droit applicables et des circonstances.
 
-### 5. Résultat observé
-L'imposition de la chaîne minimale contraint l'institution à réintroduire un agent responsable dans la boucle (*Human-in-the-Loop* de jure) ou à rétracter la décision faute de pouvoir en assumer publiquement et juridiquement les motifs.
+### 5. Résultat attendu et état de preuve
+L'épreuve doit établir si une personne obtient une justification intelligible, l'identification de l'autorité compétente et, lorsque les conditions sont réunies, la correction ou la rétractation de la décision. Aucun résultat de contentieux individuel n'est documenté dans cette fiche.
 
 ### 6. Résidu et limites
 Le coût cognitif et la persévérance nécessaires pour exiger cette traçabilité restent prohibitifs pour un citoyen non assisté. D'où la nécessité pour la personne de disposer de son propre agent d'investigation documentaire.
 
 ### 7. Critère d'effectivité
-**Succès** : Rétablissement de l'égalité de contestation et suppression de l'alibi algorithmique.
+**Critère de réussite** : Rétablissement de l'égalité de contestation et suppression de l'alibi algorithmique.
