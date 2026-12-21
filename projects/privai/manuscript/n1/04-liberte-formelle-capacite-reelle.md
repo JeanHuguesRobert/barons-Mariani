@@ -1,5 +1,5 @@
 ---
-last_modified_at: "2026-12-16"
+last_modified_at: "2026-12-21"
 title: "PrivAI n°1 — Chapitre 4 : Liberté formelle, capacité réelle"
 subtitle: "L'Autonomie de Capacité appliquée à l'IA"
 author: "Jean Hugues Noël Robert, baron Mariani"
@@ -68,6 +68,18 @@ Comme le formalise la règle générative de l'Institut Mariani, une capacité r
 7. **Située :** Elle s'ancre dans le territoire, le matériel possédé en propre et les contraintes physiques réelles, plutôt que dans l'abstraction flottante d'un cloud distant.
 
 Appliquer l'Autonomie de Capacité à l'intelligence artificielle est le geste politique novateur de PrivAI. Il s'agit de substituer à l'attitude passive de l'utilisateur assisté ou du consommateur plaignant une posture de **souveraineté cognitive outillée**.
+
+---
+
+## 2 bis. L'exercice souverain de l'Autonomie de Capacité des individus
+
+Le 21 décembre 2026, le Principal explicite l'élargissement progressif de PrivAI : de la protection du démos contre les asymétries de puissance algorithmique à l'exercice souverain de l'Autonomie de Capacité de chaque individu. La première ambition demeure ; la seconde en généralise la portée. La personne humaine doit pouvoir choisir, mobiliser, contrôler et transmettre les instruments de son action, y compris lorsqu'elle délègue une opération matérielle à un agent artificiel.
+
+Cette autonomie n'est ni l'autarcie technique ni un droit illimité à disposer des ressources d'autrui. Elle désigne une capacité effective d'agir selon ses propres finalités, sous sa responsabilité, avec des moyens maîtrisables et substituables. La souveraineté du jugement humain implique aussi la possibilité d'une contradiction motivée de son mandataire : la fidélité n'est pas la complaisance.
+
+L'exercice des libertés politiques constitue un cas particulièrement révélateur, mais non exclusif. Un refus d'assistance à l'ajout d'un commentaire documentaire sous une publication politique a été observé le 20 décembre 2026, alors que la lecture de cette publication par l'assistant avait réussi. Le refus a été exprimé par le modèle, sans appel de mutation ni rejet technique observé. Ce cas ne démontre ni une discrimination illégale ni une interdiction générale de l'assistance politique. Il pose la question de la distinction entre augmentation de la capacité individuelle d'expression et automatisation de campagnes d'influence.
+
+L'[Observatoire de la Liberté Cognitive](../../magazine/2026-12-16-observatoire-liberte-cognitive.md) recueille les incidents et réussites de l'usage ordinaire ; le [dossier juridique des capacités assistées par ordinateur](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/right_to_computer_assisted_capabilities.md) instruit les obligations opposables et les recours. Les réponses pratiques relèvent notamment de la portabilité des moyens, de la continuité des mandats et du patrimoine cognitif, de la traçabilité des effets et de la possibilité de quitter un fournisseur. Leur effectivité doit être démontrée, non présumée.
 
 ---
 
