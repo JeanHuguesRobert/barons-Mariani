@@ -19,7 +19,7 @@ lifecycle_state: "working"
 
 ## 1. Grille d'analyse d'effectivité
 
-Conformément à l'architecture de PrivAI, un Reality Case n'est pas une anecdote théorique : il documente une épreuve confrontant une capacité annoncée au retour du Réel. Chaque cas répond à la grille d'analyse suivante :
+Conformément à l'architecture de PrivAI, un Reality Case n'est pas une anecdote théorique : il documente une épreuve confrontant une capacité annoncée au retour du Réel. Le registre distingue les faits historiques documentés, les scénarios d'épreuve et les résultats effectivement vérifiés. Les cas 01, 03 et 04 décrivent notamment des protocoles ou scénarios dont cette édition ne fournit pas de preuve complète d'exécution. Chaque cas répond à la grille d'analyse suivante :
 
 ```yaml
 case_id:                  # Identifiant unique du cas
@@ -49,6 +49,6 @@ effectiveness_criterion:  # La personne dispose-t-elle de davantage de capacité
 5. [**Cas 05 : Parcoursup et l'opacité décisionnelle des algorithmes locaux**](case-05-parcoursup-et-la-boite-noire-decisionnelle.md)  
    *Axe : Décision publique automatisée & secret des barèmes.* L'épreuve de l'asymétrie cognitive entre candidats lycéens et algorithmes locaux discrétionnaires.
 6. [**Cas 06 : Le scandale Horizon du Post Office et le dogme de l'infaillibilité logicielle**](case-06-horizon-presomption-fiabilite-machine.md)  
-   *Axe : Présomption de fiabilité machine & écrasement institutionnel.* 900 sous-postiers condamnés à tort et la démonstration de l'asymétrie pénale face à l'automate d'entreprise.
+   *Axe : Présomption de fiabilité machine & écrasement institutionnel.* Poursuites fondées sur des données Horizon, erreurs judiciaires et asymétrie probatoire.
 7. [**Cas 07 : Robodebt et l'automatisation du soupçon administratif**](case-07-robodebt-automatisation-du-soupcon.md)  
-   *Axe : Décision publique automatisée & inversion de la charge de la preuve.* Comment l'État fédéral australien a extorqué 1,7 milliard de dollars par extrapolation statistique unilatérale.
+   *Axe : Décision publique automatisée & inversion de la charge de la preuve.* Créances fondées sur des estimations insuffisamment probantes, contestations et réparations.
