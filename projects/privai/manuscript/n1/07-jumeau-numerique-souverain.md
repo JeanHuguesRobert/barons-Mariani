@@ -1,5 +1,5 @@
 ---
-last_modified_at: "2026-12-16"
+last_modified_at: "2026-12-21"
 title: "PrivAI n°1 — Chapitre 7 : Le jumeau numérique souverain"
 subtitle: "Mémoire et continuité au service de la personne, non à sa place"
 author: "Jean Hugues Noël Robert, baron Mariani"
@@ -31,18 +31,18 @@ provenance:
 
 ## 1. L'avatar captif contre l'agent souverain
 
-Dans le modèle économique dominant des conglomérats technologiques, l'« agent personnel » proposé à l'utilisateur est un cheval de Troie. Qu'il s'agisse des assistants vocaux, des assistants d'écriture intégrés aux systèmes d'exploitation propriétaires ou des profils prédictifs du cloud marchand, ces outils fonctionnent comme des **dispositifs d'expropriation continue** :
+Un agent personnel fourni par une plateforme peut devenir un **instrument de dépendance cognitive** lorsque les conditions de conservation, d'utilisation et de restitution de la mémoire ne permettent pas à son titulaire d'en garder la maîtrise. Les risques à examiner sont notamment :
 - les échanges, émotions, doutes et préférences de l'utilisateur sont captés sur des serveurs distants ;
-- ces traces nourrissent l'entraînement des modèles de la plateforme sans rétribution ni audit ;
-- l'individu devient prisonnier d'un écosystème fermé (*vendor lock-in*) : s'il quitte la plateforme, il perd l'intégralité de sa mémoire augmentée et de ses routines cognitives.
+- ces traces peuvent être réutilisées pour l'amélioration des services ou l'entraînement de modèles, selon les conditions applicables ;
+- l'individu devient prisonnier d'un écosystème fermé (*vendor lock-in*) : s'il quitte la plateforme, il peut perdre une partie de sa mémoire augmentée ou de ses routines cognitives.
 
 À cet avatar captif, PrivAI oppose le concept de **Jumeau Numérique Souverain** (*Sovereign Digital Twin*).
 
 Le jumeau numérique souverain n'est pas un double fantasmé ou une réplique synthétique prétendant singer la conscience humaine. C'est une **prothèse cognitive locale et autonome**, directement détenue, gouvernée et contrôlée par la personne physique :
 - il fonctionne en priorité en local (*local-first*) ou sur une infrastructure personnelle certifiée ;
-- il conserve l'archive exhaustive des interactions, lectures, preuves et engagements de la personne ;
+- il conserve les archives que la personne choisit de lui confier, selon ses règles de conservation et de confidentialité ;
 - il agit comme un **bouclier cognitif** capable d'analyser, de filtrer et de négocier les sollicitations agressives des algorithmes des personnes morales ;
-- il rétablit une égalité de calcul et de mémoire face aux machines institutionnelles.
+- il vise à réduire les asymétries de calcul et de mémoire face aux machines institutionnelles.
 
 ---
 
@@ -64,7 +64,7 @@ Le jumeau prépare le citoyen à voter avec discernement face au matraquage de l
 
 Une liberté technique qui disparaît dès qu'on change de fournisseur est une illusion commerciale. 
 
-Comme l'établit le *Reality Case 01* de PrivAI ([Case 01](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/privai/cases/case-01-migration-tested-twin.md)), un jumeau numérique ne mérite le qualificatif de « souverain » que s'il satisfait rigoureusement à l'épreuve de **Migration-Tested** :
+Comme le propose le *Reality Case 01* de PrivAI ([Case 01](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/privai/cases/case-01-migration-tested-twin.md)), un jumeau numérique ne mérite le qualificatif de « souverain » que s'il satisfait rigoureusement à l'épreuve de **Migration-Tested** :
 1. **L'indépendance du modèle de fondation :** La mémoire, la structure de pensée, les mandats et les préférences du jumeau doivent pouvoir être extraits d'un modèle d'inférence A (par exemple un modèle commercial propriétaire) et réinstanciés sans perte de sens sur un modèle B (un modèle open-weights tournant sur une machine locale isolée).
 2. **L'intégrité de la chaîne de mandat :** Lors de la migration, les droits d'accès conférés à des tiers, les révocations d'autorisation et l'historique des vérifications cryptographiques doivent être conservés intacts.
 3. **Le format ouvert non-propriétaire :** Les représentations cognitives ne doivent dépendre d'aucune base de données opaque, mais de spécifications ouvertes, inspectables par tout développeur indépendant.
@@ -100,20 +100,20 @@ TwinRoot (Sanctuaire identitaire de la personne physique)
 - **Les AgentInstances :** Ce sont des agents spécialisés mandatés pour une mission précise (défense face aux impôts, gestion des factures d'énergie, veille documentaire). Chaque instance dispose d'un périmètre d'action strictement délimité, d'un plafond de dépenses (*budget cap*) et d'un journal d'audit opposable.
 - **Les AgentExecutions :** Ce sont les instances éphémères de calcul (un conteneur qui démarre, un appel de token, une invite système exécutée). L'exécution ne retient aucune trace non autorisée : une fois la tâche achevée et le reçu de trace consigné, l'environnement d'exécution est détruit.
 
-Cette décomposition garantit que la multiplication des agents ne dilue ni l'autorité du mandant ni la traçabilité des actes.
+Cette décomposition vise à préserver l'autorité du mandant et la traçabilité des actes ; son effectivité dépend notamment des contrôles de délégation et des preuves d'exécution.
 
 ---
 
 ## 5. Le protocole de migration à froid (*Cold Migration Test*)
 
-La vérification pratique de l'autonomie ne tolère aucune complaisance technique. Le protocole d'audit à froid (*Cold Migration Test*) s'exécute selon quatre étapes irréversibles :
+La vérification pratique de l'autonomie ne tolère aucune complaisance technique. Le protocole d'audit à froid (*Cold Migration Test*) s'exécute selon quatre étapes :
 
 1. **Extraction à chaud et scellement :** L'intégralité du corpus de mémoire, des graphes relationnels et des politiques de mandats est exportée sous format textuel standard (fichiers Markdown enrichis de métadonnées YAML et journaux JSON Lines signés).
 2. **Coupure réseau totale (*Air-Gap*) :** La cible de restauration (un ordinateur portable standard ou un nœud domestique) est déconnectée de tout accès Internet filaire ou sans fil.
 3. **Réinstanciation sur poids ouverts :** Le socle cognitif est chargé sur un moteur d'inférence local (ex. Llama-3 ou Mistral tournant sous moteur C++/Rust optimisé CPU/NPU).
 4. **Validation de reprise cognitive :** L'agent doit répondre avec exactitude aux questions complexes sur les engagements passés du titulaire, formuler des contestations juridiques conformes à ses principes et générer les clés de preuve sans envoyer le moindre octet vers l'extérieur (*zéro télémétrie*).
 
-Si un jumeau échoue à ce test ou exige une clé de licence propriétaire distante pour redémarrer, il est disqualifié et déclaré « avatar captif ».
+L'échec à cette épreuve établit une limite de portabilité dans les conditions testées ; il ne suffit pas à qualifier toutes les capacités du jumeau. Le test hors ligne est un profil exigeant, complémentaire des migrations entre fournisseurs.
 
 ---
 
