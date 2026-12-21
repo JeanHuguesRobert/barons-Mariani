@@ -1,0 +1,98 @@
+{
+  "status": "local_test_pass",
+  "problem": "C2038-HAB-TEMPS-01",
+  "contribution": {
+    "id": "C1",
+    "kind": "objection",
+    "register": "D4",
+    "source": "sha256:2859bef3d0349a8152113b44d5cae8c9d148fb1ffede6b6bf55cdd4a65598ee8",
+    "text": "Si une obligation familiale impose le retour quotidien, le modèle groupé ne convient pas.",
+    "origin": "synthetic_fixture"
+  },
+  "question": {
+    "id": "Q1",
+    "kind": "local_packet_fixture",
+    "problem": "C2038-HAB-TEMPS-01",
+    "proposal": "sha256:ea5f1f1209cbb1c9847e6d96ba68ae9ab1ffa4b238e7feb143de4fd1d3803e92",
+    "trigger": "C1",
+    "mission": "Calculer les distances hebdomadaires des trois scénarios",
+    "status": "answered_locally"
+  },
+  "result": {
+    "question": "Q1",
+    "problem": "C2038-HAB-TEMPS-01",
+    "proposal": "sha256:ea5f1f1209cbb1c9847e6d96ba68ae9ab1ffa4b238e7feb143de4fd1d3803e92",
+    "baseline_km": 500,
+    "daily_four_km": 400,
+    "grouped_four_km": 100,
+    "status": "conditional_calculation",
+    "effect": "none"
+  },
+  "versions": [
+    {
+      "schema": "kudocracy.proposal-version-draft/v0",
+      "instance_id": "c2038-pilot",
+      "proposition_id": "P1",
+      "operation": "instantiate",
+      "parents": [],
+      "title": "Quatre jours groupés",
+      "description": "Hypothèse: trois nuits en ville, un aller-retour hebdomadaire.",
+      "tags": [
+        "habitat",
+        "mobilite",
+        "temps",
+        "travail"
+      ],
+      "version_ref": "sha256:2859bef3d0349a8152113b44d5cae8c9d148fb1ffede6b6bf55cdd4a65598ee8",
+      "status": "draft",
+      "effect": "none"
+    },
+    {
+      "schema": "kudocracy.proposal-version-draft/v0",
+      "instance_id": "c2038-pilot",
+      "proposition_id": "P2",
+      "operation": "fork",
+      "parents": [
+        "sha256:2859bef3d0349a8152113b44d5cae8c9d148fb1ffede6b6bf55cdd4a65598ee8"
+      ],
+      "title": "Quatre jours avec retour quotidien",
+      "description": "Alternative conditionnelle pour les foyers qui doivent rentrer chaque soir.",
+      "tags": [
+        "habitat",
+        "mobilite",
+        "temps",
+        "travail"
+      ],
+      "version_ref": "sha256:ea5f1f1209cbb1c9847e6d96ba68ae9ab1ffa4b238e7feb143de4fd1d3803e92",
+      "status": "draft",
+      "effect": "none"
+    },
+    {
+      "schema": "kudocracy.proposal-version-draft/v0",
+      "instance_id": "c2038-pilot",
+      "proposition_id": "P1",
+      "operation": "revise",
+      "parents": [
+        "sha256:2859bef3d0349a8152113b44d5cae8c9d148fb1ffede6b6bf55cdd4a65598ee8"
+      ],
+      "title": "Quatre jours groupés",
+      "description": "Hypothèse: trois nuits en ville, un aller-retour hebdomadaire. Le calcul suppose la possibilité de rester trois nuits sur place; contrainte C1 à examiner. Résultat Q1: 100 km contre 500 km.",
+      "tags": [
+        "habitat",
+        "mobilite",
+        "temps",
+        "travail"
+      ],
+      "version_ref": "sha256:1b57d50e9e5c7e3a9106907d4b1e2baa99f31f1cd943755f5393df9fcee56caf",
+      "status": "draft",
+      "effect": "none"
+    }
+  ],
+  "limits": [
+    "synthetic contribution",
+    "no real CPS admission",
+    "no persistent service",
+    "no human participant",
+    "no vote"
+  ]
+}

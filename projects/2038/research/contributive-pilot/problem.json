@@ -1,0 +1,11 @@
+{
+  "id": "C2038-HAB-TEMPS-01",
+  "title": "Habiter au village et travailler en ville",
+  "source": "../../magazine/2026-12-20-quatre-jours-en-ville.md",
+  "tags": ["habitat", "temps", "mobilite", "travail"],
+  "D1": {"status":"illustrative_scenario", "distance_one_way_km":50,"daily_commute_days":5,"weekly_commute_km":500},
+  "D2": {"status":"open", "questions":["Quelles contraintes de travail, de logement et de vie familiale déterminent les déplacements ?"]},
+  "D3": {"status":"candidate_goal_not_collective_decision","text":"Examiner les possibilités de continuer à vivre au village en conservant l'accès à l'emploi."},
+  "D4": {"status":"conditional_model", "alternatives":["Quatre jours avec retour quotidien", "Quatre jours groupés avec trois nuits en ville", "Télétravail partiel si compatible"]},
+  "contributions_sought":["Observation de trajet", "Objection ou contrainte", "Hypothèse causale", "Alternative", "Compétence disponible"]
+}
