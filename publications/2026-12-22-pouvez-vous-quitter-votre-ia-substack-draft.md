@@ -4,7 +4,7 @@ subtitle: "Après les photos perdues et les téléphones volés, le risque de pe
 description: "Proposition éditoriale PrivAI : restaurer sa mémoire de travail et sa capacité d’agir après une perte soudaine d’accès à son assistant habituel."
 author: "Jean Hugues Noël Robert, baron Mariani — attribution candidate, non validée"
 date: "2026-12-22"
-version: "0.2-candidate"
+version: "0.3-candidate"
 language: fr
 license: CC BY-SA 4.0
 document_role: adapted
@@ -73,6 +73,8 @@ Imaginez que vous deviez remplacer soudainement votre secrétaire. Lui remettre 
 C'est précisément le problème que nous étudions dans le cadre de PrivAI, à l'Institut Mariani.
 
 La sauvegarde doit exister avant la panne, rester accessible indépendamment du service perdu et permettre une restauration vérifiée.
+
+Appelons cela le **Cognitive Backup**, ou sauvegarde cognitive : non pas seulement sauvegarder des fichiers, mais préserver ce qui permet de retrouver sa capacité de travailler avec une autre intelligence artificielle.
 
 ## Huit choses à sauvegarder
 
