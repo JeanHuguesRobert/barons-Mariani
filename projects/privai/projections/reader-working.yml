@@ -3,7 +3,7 @@ status: working
 frozen: false
 editorial_edit: true
 edition_identity: projections/edition-identity.json
-updated: '2026-12-17'
+updated: '2026-12-22'
 chapters:
 - manuscript/n1/00-qui-restera-souverain.md
 - manuscript/n1/01-mauvais-scenario-science-fiction.md

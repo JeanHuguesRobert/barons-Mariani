@@ -1,6 +1,6 @@
 # PrivAI static projection
 
-Public French reading surface for the working n°1 projection.
+Public French reading surface: frozen n°1 linked to its immutable release; n°2 in preparation.
 There is no build step and no package install.
 
 Open `index.html` in a browser, or point any static file server at this directory.

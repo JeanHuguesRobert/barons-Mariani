@@ -141,9 +141,9 @@ Invariant :
 
 > **Geler l'édition, jamais la projection suivante.**
 
-## Numéro 1
+## Numéro 1 — gelé le 22 décembre 2026
 
-Titre de travail :
+Question et titre de travail du manuscrit :
 
 > **PrivAI n°1 — Qui restera souverain ?**
 
@@ -151,4 +151,4 @@ Sous-titre possible :
 
 > **AI Safety, personnes morales augmentées et contre-pouvoir cognitif humain**
 
-Le plan de travail est `manuscript/n1/README.md`. La projection de lecture est `manuscript/n1/00-qui-restera-souverain.md`.
+Le plan du manuscrit est `manuscript/n1/README.md`. [L’index des éditions](editions/index.md) conserve le gel, les liens d’archive et les empreintes. Le n°2 est en préparation (3Code 362-XJX-DT4) ; la sélection vivante ne réécrit pas le n°1.

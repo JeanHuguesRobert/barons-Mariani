@@ -1,9 +1,9 @@
 {
   "schema": "living-book.edition-identity/v1",
   "book_id": "privai",
-  "edition": "n1",
-  "edition_id": "c52691e3-687f-4608-a92c-87fae10dec0c",
-  "code": "3Y5-9M6-BJM",
+  "edition": "n2",
+  "edition_id": "2d196b7a-aa18-426f-9b46-e55a19917177",
+  "code": "362-XJX-DT4",
   "state": "preparing",
   "registry_revision": 1,
   "canonical_url": "https://privai.acorsica.org"
