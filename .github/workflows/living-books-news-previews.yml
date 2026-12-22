@@ -1,223 +1,40 @@
 name: Living Books — public working editions
 
+# Fracta2/ONA reconciles ordinary production and Git publication.
+# GitHub Actions is a compute provider, not the publication authority.
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - "research/autonomia/**"
-      - "research/autonomia.md"
-      - "research/methode_terrains_feconds.md"
-      - "research/noyau_doctrinal_rendre_capable.md"
-      - "projects/capable/manuscript/**"
-      - "projects/capable/site/guide.html"
-      - "projects/capable/site/index.html"
-      - "projects/capable/site/en-preparation.html"
-      - "projects/capable/site/cases.html"
-      - "projects/capable/site/magazine.html"
-      - "projects/capable/site/editorial-indexes.json"
-      - "projects/capable/site/annexes.html"
-      - "projects/capable/site/homepage.json"
-      - "projects/capable/site/participation.json"
-      - "projects/capable/site/contribuer.html"
-      - "projects/capable/site/mentions.html"
-      - "projects/capable/site/matrix.html"
-      - "projects/capable/site/acteurs.html"
-      - "projects/capable/site/chronologie.html"
-      - "projects/capable/site/sources.html"
-      - "projects/capable/manifest.yml"
-      - "projects/capable/projections/reader-working.yml"
-      - "projects/capable/corpus.yml"
-      - "projects/capable/README.md"
-      - "projects/capable/contribuer.md"
-      - "scripts/ops/render-living-book-participation.py"
-      - "scripts/ops/check-living-book-participation.py"
-      - "scripts/ops/check-living-book-contribution.mjs"
-      - "projects/capable/site/homepage.css"
-      - "projects/capable/site/assistants.html"
-      - "projects/capable/site/marche/**"
-      - "scripts/ops/factory-site.py"
-      - ".github/workflows/living-books-resources.yml"
-      - "scripts/ops/render-living-book-homepage.py"
-      - "scripts/ops/check-living-book-homepage.py"
-      - "projects/capable/site/guide.js"
-      - "projects/privai/site/guide.html"
-      - "projects/privai/site/guide.js"
-      - "projects/privai/guide-profile.yml"
-      - "scripts/lib/living-book-guide/**"
-      - "scripts/ops/sync-living-book-guides.mjs"
-      - "scripts/ops/check-privai-guide.mjs"
-      - "projects/capable/guide-profile.yml"
-      - "scripts/ops/check-capable-guide.mjs"
-      - "projects/capable/editions/**"
-      - "projects/capable/doctrine/**"
-      - "projects/capable/magazine/**"
-      - "projects/capable/annexes/**"
-      - "projects/suicide-corse/manuscript/**"
-      - "projects/suicide-corse/editions/**"
-      - "projects/1755/manuscript/**"
-      - "projects/1755/editions/**"
-      - "projects/rise-and-fall/issues/2026-10-26-revolutions-lumineuses/**"
-      - "scripts/build-living-books-news-previews.py"
-      - "scripts/ops/living-book-news-selections.json"
-      - "scripts/test-living-books-preview-reconciliation.py"
-      - "scripts/build-living-books-working-formats.py"
-      - "scripts/ops/build-living-books-previews.py"
-      - "scripts/ops/deploy-capable-working.py"
-      - "scripts/ops/capable-deploy-trigger.sh"
-      - "scripts/ops/check-deploy-capable-working.py"
-      - ".github/workflows/living-books-news-previews.yml"
 
 permissions:
-  contents: write
-
-concurrency:
-  group: living-books-public-working
-  # Let an active publication finish before another run checks out main.
-  cancel-in-progress: false
+  contents: read
 
 jobs:
-  publish-working:
-    outputs:
-      outcome: ${{ steps.publication.outputs.outcome }}
+  build-working:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-        id: checkout
-        continue-on-error: true
         with:
-          # A manual dispatch from a review branch is validation-only below.
-          persist-credentials: true
-      - name: Read canonical Factory pin for editorial index
-        if: steps.checkout.outcome == 'success'
+          persist-credentials: false
+      - name: Read canonical Factory pin
         id: editorial-factory-pin
-        run: echo "revision=$(python3 scripts/ops/factory-site.py --print-pin)" >> "$GITHUB_OUTPUT"
-      - name: Checkout pinned Factory for editorial index
-        if: steps.checkout.outcome == 'success'
+        run: echo "revision=$(python3 -B scripts/ops/factory-site.py --print-pin)" >> "$GITHUB_OUTPUT"
+      - name: Checkout pinned Factory
         uses: actions/checkout@v4
         with:
           repository: JeanHuguesRobert/cogentia
           ref: ${{ steps.editorial-factory-pin.outputs.revision }}
           path: .factory
           persist-credentials: false
-      - name: Execute publication with durable typed receipt
-        id: publication
-        if: always()
-        env:
-          CHECKOUT_OUTCOME: ${{ steps.checkout.outcome }}
-          RUN_ID: ${{ github.run_id }}
-          SOURCE_SHA: ${{ github.sha }}
-          REF_NAME: ${{ github.ref }}
+      - name: Build and verify public working projections
         shell: bash
         run: |
-          set +e
+          set -euo pipefail
           mkdir -p living-books-diagnostics
-          : >living-books-diagnostics/source.log
-          : >living-books-diagnostics/render.log
-          : >living-books-diagnostics/validate.log
-          : >living-books-diagnostics/publish.log
-          phase=checkout
-          code=CHECKOUT_FAILED
-          result=failed
-          publication=not_attempted
-          source_sha="$SOURCE_SHA"
-          if [ "$CHECKOUT_OUTCOME" = success ]; then
-            source_sha=$(git rev-parse HEAD 2>living-books-diagnostics/source.log)
-            phase=render
-            code=RENDER_FAILED
-            python3 -B scripts/ops/build-living-books-previews.py >living-books-diagnostics/render.log 2>&1
-            rc=$?
-            if [ "$rc" -eq 0 ]; then
-                if [ "$REF_NAME" = "refs/heads/main" ]; then
-                  phase=publish
-                  code=PUBLISH_FAILED
-                  attempt=1
-                  while [ "$attempt" -le 3 ]; do
-                    if [ "$attempt" -gt 1 ]; then
-                      phase=refresh
-                      code=REFRESH_FAILED
-                      (
-                        echo "Retry $attempt: refresh from origin/main after rejected push"
-                        git fetch origin main || exit $?
-                        git reset --hard origin/main || exit $?
-                      ) >>living-books-diagnostics/publish.log 2>&1
-                      rc=$?
-                      if [ "$rc" -ne 0 ]; then
-                        break
-                      fi
-                      source_sha=$(git rev-parse HEAD 2>>living-books-diagnostics/source.log)
-                      phase=render
-                      code=RENDER_FAILED
-                      python3 -B scripts/ops/build-living-books-previews.py >living-books-diagnostics/render.log 2>&1
-                      rc=$?
-                      if [ "$rc" -ne 0 ]; then
-                        break
-                      fi
-                      phase=publish
-                      code=PUBLISH_FAILED
-                    fi
-                    (
-                      set -e
-                      git config user.name 'github-actions[bot]'
-                      git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-                      git add previews/en-preparation/
-                      python3 -c 'import json, re, subprocess; root="projects/capable/site/"; pages=[i["page"] for i in json.load(open(root+"editorial-indexes.json"))["indexes"]]; assert all(re.fullmatch(r"(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-]+[.]html",p) for p in pages); subprocess.run(["git","add","--",*[root+p for p in pages]],check=True)'
-                      if git diff --cached --quiet; then
-                        echo "Working pages already current"
-                      else
-                        git commit -m "build(living-books): refresh public working previews [skip ci]"
-                        git push origin HEAD:main
-                      fi
-                    ) >>living-books-diagnostics/publish.log 2>&1
-                    rc=$?
-                    if [ "$rc" -eq 0 ]; then
-                      if grep -q "Working pages already current" living-books-diagnostics/publish.log; then
-                        publication=unchanged
-                      else
-                        publication=updated
-                      fi
-                      result=success
-                      code=OK
-                      phase=complete
-                      break
-                    fi
-                    attempt=$((attempt + 1))
-                  done
-                else
-                  # Review-branch dispatches verify the build without writing to main.
-                  echo "Publication skipped for non-main ref: $REF_NAME" >living-books-diagnostics/publish.log
-                  publication=skipped_non_main_ref
-                  result=success
-                  code=NOT_PUBLISHED
-                  phase=complete
-                fi
-            fi
-          fi
-          export PHASE="$phase" RESULT="$result" ERROR_CODE="$code" SOURCE_SHA="$source_sha" PUBLICATION="$publication"
-          python3 - <<'PY'
-          import json, os
-          from pathlib import Path
-          receipt = {
-              "schema": "living-books.compute-receipt/v1",
-              "outcome": os.environ["RESULT"],
-              "phase": os.environ["PHASE"],
-              "error_code": os.environ["ERROR_CODE"],
-              "publication": os.environ["PUBLICATION"],
-              "run_id": os.environ["RUN_ID"],
-              "source_sha": os.environ["SOURCE_SHA"],
-              "diagnostics": ["source.log", "render.log", "validate.log", "publish.log"],
-          }
-          path = Path("living-books-diagnostics/receipt.json")
-          path.write_text(json.dumps(receipt, indent=2) + "\n", encoding="utf-8")
-          print(json.dumps(receipt))
-          PY
-          echo "outcome=$result" >> "$GITHUB_OUTPUT"
-          if [ "$result" != success ]; then
-            echo "::warning title=Living Books task failed::Phase $phase; code $code; inspect receipt artifact and logs"
-          fi
-          exit 0
-      - name: Archive receipt and build logs
+          python3 -B scripts/ops/build-living-books-previews.py \
+            > living-books-diagnostics/receipt.json \
+            2> living-books-diagnostics/render.log
+      - name: Archive verified output and logs
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -225,12 +42,14 @@ jobs:
           path: |
             living-books-diagnostics/
             previews/en-preparation/
+            projects/capable/site/magazine.html
+            projects/capable/site/cases.html
+            projects/capable/site/annexes.html
           if-no-files-found: warn
           retention-days: 30
 
   validate-capable-canonical-deployer:
-    needs: [publish-working]
-    if: ${{ github.ref == 'refs/heads/main' && needs.publish-working.outputs.outcome == 'success' }}
+    needs: [build-working]
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -238,7 +57,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -267,9 +86,4 @@ jobs:
           node scripts/ops/check-privai-guide.mjs
           node scripts/ops/sync-living-book-guides.mjs --check
 
-  # Canonical HTTPS publication is reconciled locally by the existing ONA
-  # calendar and owner broker. This workflow retains preview generation and
-  # independent qualification; it no longer dispatches deployment by SSH.
-
-# Publishing these PUBLIC WORKING previews is not freezing an edition.
-# Do not modify any projects/*/projections or frozen site/book assets.
+# No workflow here commits projections, activates a site or freezes an edition.
