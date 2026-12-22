@@ -282,8 +282,8 @@ def receive_ci_artifact(run):
         }
 
 
-def verify_transfer(repo, revision, artifact, run):
-    built = verify_run(run, repo, revision)
+def verify_build(repo, revision, artifact, built):
+    """Common build receipt, source provenance and byte checks, independent of transport."""
     receipt = json.loads((artifact / "build-receipt.json").read_bytes())
     if (receipt.get("schema") != "living-book.resource-ci/v2"
             or receipt.get("outcome") != "BUILD_VERIFIED"
@@ -338,8 +338,35 @@ def verify_transfer(repo, revision, artifact, run):
         projections[book] = pr
     freshness = prove_equivalent_inputs(repo, built, revision, projections)
     return receipt, projections, {"build_revision": built, "composition_revision": revision,
-                                 "freshness": freshness, "ci_run_id": run["id"],
-                                 "ci_run_attempt": run["run_attempt"]}
+                                 "freshness": freshness}
+
+
+def verify_transfer(repo, revision, artifact, run):
+    built = verify_run(run, repo, revision)
+    receipt, projections, delivery = verify_build(repo, revision, artifact, built)
+    return receipt, projections, {**delivery, "ci_run_id": run["id"],
+                                  "ci_run_attempt": run["run_attempt"]}
+
+
+def verify_local_artifact(repo, revision, artifact, expected_receipt_sha256):
+    """Local custody, exact canonical source only; no fabricated provider attestation."""
+    if release.git(repo, "rev-parse", "origin/main").decode().strip() != revision:
+        raise ValueError("Composition revision is not current origin/main")
+    if not re.fullmatch(r"[a-f0-9]{64}", expected_receipt_sha256 or ""):
+        raise ValueError("Expected local build receipt SHA-256 required")
+    if artifact.is_symlink() or not artifact.is_dir():
+        raise ValueError("Invalid local artifact directory")
+    for entry in artifact.rglob("*"):
+        if entry.is_symlink() or not (entry.is_file() or entry.is_dir()):
+            raise ValueError("Nonregular local artifact member")
+    actual = release.digest((artifact / "build-receipt.json").read_bytes())
+    if actual != expected_receipt_sha256:
+        raise ValueError("Local build receipt digest mismatch")
+    receipt, projections, delivery = verify_build(repo, revision, artifact, revision)
+    return receipt, projections, {**delivery, "transport": {
+        "provider": "local-filesystem", "receipt_sha256": actual,
+        "execution_attestation": "not_inferred_from_files",
+        "grants_authority": False}}
 
 
 def activation_request(book, host, current, base, out, result, adapter):
@@ -371,7 +398,14 @@ def activation_request(book, host, current, base, out, result, adapter):
 
 
 def consume(repo, revision, artifact, out, previous_dir, run, webroot=Path("/srv/www"), selected_books=None):
-    receipt, projections, delivery = verify_transfer(repo, revision, artifact, run)
+    verified = verify_transfer(repo, revision, artifact, run)
+    return prepare_verified(repo, revision, artifact, out, previous_dir, verified,
+                            webroot=webroot, selected_books=selected_books)
+
+
+def prepare_verified(repo, revision, artifact, out, previous_dir, verified,
+                     webroot=Path("/srv/www"), selected_books=None):
+    receipt, projections, delivery = verified
     books = receipt["books"]
     if selected_books:
         selected = set(selected_books)
@@ -489,6 +523,10 @@ def main():
     source=parser.add_mutually_exclusive_group(required=True)
     source.add_argument("--run", type=int)
     source.add_argument("--latest-successful",action="store_true",help="Discover a successful canonical CI run and verify its current dependencies")
+    source.add_argument("--local-artifact", type=Path,
+                        help="Prepare from an exact-revision locally held verified build")
+    parser.add_argument("--local-receipt-sha256",
+                        help="Expected SHA-256 of local build-receipt.json")
     parser.add_argument("--out", type=Path)
     parser.add_argument("--publish", action="store_true", help="Submit selected existing working publications to their enrolled owner route")
     parser.add_argument("--previous-receipts", type=Path,
@@ -497,6 +535,20 @@ def main():
     parser.add_argument("--book", action="append", choices=sorted(SITES),
                         help="Prepare selected books after verifying the complete CI artifact")
     args = parser.parse_args()
+    if args.local_artifact is not None:
+        if args.publish:parser.error("Local artifact preparation does not authorize publication")
+        if not args.local_receipt_sha256:parser.error("--local-receipt-sha256 required")
+        if args.out is None:parser.error("--out required for local preparation")
+        repo = args.repo.resolve(strict=True)
+        revision = release.git(repo, "rev-parse", "origin/main").decode().strip()
+        artifact = args.local_artifact.absolute()
+        verified = verify_local_artifact(repo, revision, artifact, args.local_receipt_sha256)
+        result = prepare_verified(repo, revision, artifact, args.out,
+                                  args.previous_receipts.resolve(strict=True), verified,
+                                  selected_books=args.book)
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+        return
+    if args.local_receipt_sha256:parser.error("Local receipt requires --local-artifact")
     if args.publish:
         if not args.book:parser.error("--publish requires an explicit --book")
         if args.out is None:args.out=PUBLICATION_INBOX

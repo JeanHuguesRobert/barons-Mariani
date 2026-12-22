@@ -52,6 +52,24 @@ def check(root):
            "event": "push", "status": "completed", "conclusion": "success",
            "id": 1, "run_attempt": 1}
     assert m.verify_run(run, root, built) == built
+    # Local custody uses the same content verifier, not a fabricated CI run.
+    with tempfile.TemporaryDirectory(prefix="local-build-fixture-") as directory:
+        artifact = Path(directory)
+        receipt = artifact / "build-receipt.json"
+        receipt.write_text("{}")
+        digest = m.release.digest(receipt.read_bytes())
+        reject(lambda: m.verify_local_artifact(root, built, artifact, "0" * 64),
+               "receipt digest mismatch")
+        reject(lambda: m.verify_local_artifact(root, built, artifact, None),
+               "SHA-256 required")
+        alias = artifact / "alias"
+        alias.symlink_to(receipt)
+        reject(lambda: m.verify_local_artifact(root, built, artifact, digest),
+               "Nonregular local artifact member")
+        alias.unlink()
+        # A matching transport digest alone never establishes a valid build.
+        reject(lambda: m.verify_local_artifact(root, built, artifact, digest),
+               "CI receipt revision or contract mismatch")
     assert m.prove_equivalent_inputs(root, built, built, pr) == "EXACT_REVISION"
     write("previews/en-preparation/manifest.json", "{}")
     write("llms.txt", "generated index\n")
