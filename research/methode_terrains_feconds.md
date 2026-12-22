@@ -1367,8 +1367,8 @@ Un terrain de recherche commun peut ainsi porter sur les écarts entre droits ou
 - [Liberté, Égalité, Fraternité : histoire, valeur constitutionnelle et exigence d'effectivité](devise_republicaine/histoire_devise_double_lecture_consolidation_v2_2.md)
 - [Liberté, Égalité, Fraternité : histoire, valeur constitutionnelle et exigence d'effectivité](devise_republicaine/histoire_devise_double_lecture_consolidation_v2_4.md)
 - [Liberté, Égalité, Fraternité : histoire, valeur constitutionnelle et exigence d'effectivité](devise_republicaine/histoire_devise_double_lecture_consolidation_v2_5.md)
-- [Liberté, Égalité, Fraternité : histoire, valeur constitutionnelle et exigence d'effectivité](devise_republicaine/histoire_devise_effectivite_autonomie.md)
 - [Liberté, Égalité, Fraternité : histoire, valeur constitutionnelle et exigence d'effectivité](devise_republicaine/histoire_devise_effectivite_autonomie_review_draft_2026-10-21.md)
+- [Liberté, Égalité, Fraternité : histoire, valeur constitutionnelle et exigence d'effectivité](devise_republicaine/histoire_devise_effectivite_autonomie.md)
 - [Lire Contre l'Académie](manifeste_possibiliste_note_analytique.md)
 - [Mariano da Gaggio — autonomie corse, tradition Mariani et chaîne documentaire](autonomia/mariano_da_gaggio_tradition_mariani.md)
 - [Pacte Républicain d'Effectivité — Autonomie de Capacité et République](../projects/capable/doctrine/pacte-republicain-effectivite.md)
@@ -1378,7 +1378,7 @@ Un terrain de recherche commun peut ainsi porter sur les écarts entre droits ou
 - [The Booster Principle](booster_principle.md)
 - [Trois Machines, une boucle de correction](../projects/capable/manuscript/05-machines-et-correction.md)
 - [Self-Contained Documents in an Interconnected Corpus](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/self_contained_documents.md)
-- For researchers
+- [For researchers](https://github.com/JeanHuguesRobert/FractaVolta/blob/main/docs/for-researchers.md)
 - [Convictions et finalités — comprendre la démarche](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/CONVICTIONS.md)
 - [Corpus Start Here — Carte globale du Corpus](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/research/corpus-map.md)
 - [Jean Hugues Noël Robert, baron Mariani](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/README.md)

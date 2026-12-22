@@ -1243,8 +1243,7 @@ Kudos ne contourne pas la question monétaire.
 - [Le Réseau Inconscient](https://github.com/JeanHuguesRobert/FractaVolta/blob/main/research/LE_RESEAU_INCONSCIENT.md)
 - [The Unconscious Grid](https://github.com/JeanHuguesRobert/FractaVolta/blob/main/research/UNCONSCIOUS_GRID.md)
 - [État du corpus](https://github.com/acorsica/gouvernance/blob/main/etat-du-corpus.md)
-- COP/Accounting — Resource, Budget, Mandate, and Ledger Semantics
-- Jean Hugues Noël Robert, baron Mariani — Dossier de presse
+- [COP/Accounting — Resource, Budget, Mandate, and Ledger Semantics](https://github.com/JeanHuguesRobert/inseme/blob/main/packages/cop-core/COP_ACCOUNTING.md)
 - [Initiatives liées à l’Institut Mariani](https://github.com/acorsica/institut-mariani/blob/main/initiatives.md)
 - [Jean Hugues Noël Robert, baron Mariani](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/README.md)
 - [Jean Hugues Noël Robert, baron Mariani — Dossier de presse](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/PRESS.md)

@@ -1206,7 +1206,6 @@ Robert, J. H. N. (2026). *Cogentia Commons — Method Packets, Continuations, an
 - [La démocratie spectaculaire](la_democratie_spectaculaire.md)
 - [La seconde méthode comme généralisation prudente de l’agile](agile.md)
 - [Mauvaise calibration métacognitive face aux intelligences xénoformes](alien_academic.md)
-- [Projet #1755](autonomia/projet_1755.md)
 - [Qu'est-ce que la politique ? — Cahier des Charges Motivé](../projects/capable/research/ccm-quest-ce-que-la-politique.md)
 - [Rendre capable — noyau doctrinal provisoire](noyau_doctrinal_rendre_capable.md)
 - [Research Index — barons-Mariani](index.md)
@@ -1215,8 +1214,7 @@ Robert, J. H. N. (2026). *Cogentia Commons — Method Packets, Continuations, an
 - [Trail — Capable](trails/capable.md)
 - [Verticalisation de la Chrétienté](christianity_verticalization.md)
 - [Pipeline](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/pipeline.md)
-- COP/Accounting — Resource, Budget, Mandate, and Ledger Semantics
-- Jean Hugues Noël Robert, baron Mariani — Dossier de presse
+- [COP/Accounting — Resource, Budget, Mandate, and Ledger Semantics](https://github.com/JeanHuguesRobert/inseme/blob/main/packages/cop-core/COP_ACCOUNTING.md)
 - [Jean Hugues Noël Robert, baron Mariani](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/README.md)
 - [Jean Hugues Noël Robert, baron Mariani — Dossier de presse](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/PRESS.md)
 <!-- END_AUTO: backlinks -->

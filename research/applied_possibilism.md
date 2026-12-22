@@ -435,7 +435,7 @@ The goal is not to maximize anything — it is to explore what's possible, with 
 - [Possibilism: Notes Toward a Research Program on Possibility Exploration](possibilism_04_2026.md)
 - [Research Index — barons-Mariani](index.md)
 - [Grille des Quatre Discours (G4D)](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/grille_quatre_discours.md)
-- COP Core — Cognitive Orchestration Protocol
+- [COP Core — Cognitive Orchestration Protocol](https://github.com/JeanHuguesRobert/inseme/blob/main/packages/cop-core/README.md)
 - [Possibilism](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/POSSIBILISM.md)
 - [Generic Model Selector Design](https://github.com/JeanHuguesRobert/operium/blob/main/research/model-selector-design.md)
 <!-- END_AUTO: backlinks -->
