@@ -1,10 +1,10 @@
 ---
-title: "Pouvez-vous quitter votre intelligence artificielle ?"
-subtitle: "Un test simple à comprendre, une liberté difficile à garantir : emporter son jumeau numérique"
-description: "Proposition éditoriale PrivAI : distinguer export des conversations, portabilité de la mémoire et continuité vérifiable de l'agence personnelle."
+title: "Et si demain votre intelligence artificielle disparaissait ?"
+subtitle: "Après les photos perdues et les téléphones volés, le risque de perdre sa mémoire de travail"
+description: "Proposition éditoriale PrivAI : restaurer sa mémoire de travail et sa capacité d’agir après une perte soudaine d’accès à son assistant habituel."
 author: "Jean Hugues Noël Robert, baron Mariani — attribution candidate, non validée"
 date: "2026-12-22"
-version: "0.1-candidate"
+version: "0.2-candidate"
 language: fr
 license: CC BY-SA 4.0
 document_role: adapted
@@ -44,31 +44,37 @@ continuations:
   - https://github.com/JeanHuguesRobert/ubikia/issues/45
 ---
 
-# Pouvez-vous quitter votre intelligence artificielle ?
+# Et si demain votre intelligence artificielle disparaissait ?
 
-Imaginez que demain, pour une raison quelconque, vous décidiez de changer d'assistant d'intelligence artificielle.
+Presque chacun d'entre nous a connu, directement ou dans son entourage, cette mésaventure : un album de photos a disparu. Un disque dur est tombé en panne, un téléphone a été perdu ou volé. Et il n'existait pas de copie exploitable.
 
-Le nouvel assistant est excellent. Il est peut-être même meilleur que le précédent.
+Racheter un téléphone est facile. Retrouver les photos de vingt années de vie l'est beaucoup moins.
+
+Imaginez maintenant que demain matin, vous ne puissiez plus accéder à votre assistant d'intelligence artificielle habituel.
+
+Une panne, un compte devenu inaccessible, un service interrompu : peu importe la cause. Vous ne pouvez même plus lui demander de vous remettre ce qu'il sait de vous.
+
+Vous pouvez ouvrir un compte auprès d'un autre fournisseur. Le nouvel assistant est peut-être excellent.
 
 Mais il ne vous connaît pas.
 
 Il ignore les projets sur lesquels vous travaillez depuis des mois, les décisions que vous avez prises, vos méthodes, les tâches que vous avez suspendues et les limites que vous aviez fixées à son prédécesseur.
 
-**Changer d'intelligence artificielle ne devrait pas signifier recommencer sa vie numérique.**
+**Le jour où l'on perd l'accès à son intelligence artificielle, il est trop tard pour lui demander de sauvegarder sa mémoire.**
 
-## Posséder sa mémoire ne suffit pas
+## Retrouver ses capacités, pas seulement ses fichiers
 
-Exporter ses conversations est utile. Mais une archive de conversations n'est pas encore un assistant capable de reprendre un travail.
+Lorsqu'un téléphone est correctement sauvegardé, son remplacement permet de retrouver une partie essentielle de son environnement familier : contacts, photos, applications et réglages. Encore faut-il pouvoir restaurer cette sauvegarde.
 
-Imaginez que vous changiez de secrétaire. Lui remettre les archives de votre ancien secrétaire est une chose. Lui permettre de savoir ce qui est en cours, ce qui a été décidé, ce qu'il a le droit de faire et ce qu'il ne doit plus faire en est une autre.
+Pour un assistant personnel, le problème est plus vaste. Exporter ses conversations est utile. Mais une archive de conversations n'est pas encore un assistant capable de reprendre un travail.
 
-La différence devient fondamentale lorsque l'assistant commence à agir en votre nom, avec des outils, des responsabilités et des limites.
+Imaginez que vous deviez remplacer soudainement votre secrétaire. Lui remettre les archives de son prédécesseur est une chose. Lui permettre de savoir ce qui est en cours, ce qui a été décidé, ce qu'il a le droit de faire et ce qu'il ne doit plus faire en est une autre.
 
 C'est précisément le problème que nous étudions dans le cadre de PrivAI, à l'Institut Mariani.
 
-L'objectif n'est pas de construire une intelligence artificielle qui serait la seule à pouvoir vous comprendre. C'est de vous permettre de mobiliser plusieurs intelligences artificielles sans abandonner votre propre continuité.
+La sauvegarde doit exister avant la panne, rester accessible indépendamment du service perdu et permettre une restauration vérifiée.
 
-## Huit choses à emporter
+## Huit choses à sauvegarder
 
 Notre proposition expérimentale, PrivAI Migration-Tested v0.1, identifie huit éléments dont la conservation doit être vérifiée lorsque vous changez d'environnement :
 
@@ -81,32 +87,34 @@ Notre proposition expérimentale, PrivAI Migration-Tested v0.1, identifie huit �
 - Les capacités et les canaux : les outils disponibles et les permissions effectivement accordées.
 - Les dépendances résiduelles : ce qui ne peut pas être transféré, ce qui doit être remplacé et ce qui sera perdu.
 
-Il ne s'agit pas de rendre deux modèles identiques. Ils ne répondront pas nécessairement de la même façon.
+Il ne s'agit pas de rendre deux modèles identiques. Il s'agit de retrouver vos propres capacités, sans que la restauration rétablisse par erreur une permission que vous aviez révoquée.
 
-Il s'agit de vérifier que le changement de modèle ne vous fait pas perdre votre mémoire, votre autorité ni votre capacité d'agir.
+## Une épreuve à réaliser avant le sinistre
 
-## Une épreuve à réaliser, pas une promesse à croire
+Le premier scénario à éprouver est celui de la perte soudaine d'accès. Un changement volontaire de fournisseur est un autre scénario, plus favorable puisque l'ancien assistant peut encore participer à la migration.
 
-Le test proposé est reproductible en principe : partir d'un agent synthétique, lui faire accomplir un acte réversible, suspendre un travail et révoquer une autorisation ; exporter son état ; le restaurer ailleurs ; vérifier l'intégrité de la mémoire, reprendre le travail et constater que l'autorisation révoquée demeure révoquée.
+Pour simuler la disparition sans perdre réellement quoi que ce soit, partons d'un agent synthétique. Faisons-lui accomplir un acte réversible, suspendre un travail et révoquer une autorisation. Préparons une sauvegarde indépendante. Puis, sans consulter l'environnement d'origine, restaurons le paquet dans un autre environnement.
 
-Les pertes et les dépendances non transférables doivent être déclarées, pas dissimulées.
+Vérifions l'intégrité de la mémoire, reprenons le travail et constatons que l'autorisation révoquée demeure révoquée. Mesurons aussi ce qui a été perdu et le temps nécessaire pour retrouver une capacité de travail utile.
 
-À ce stade, le dossier public décrit le protocole candidat. Il ne contient pas encore de reçu attestant une migration complète réussie. C'est cette preuve que nous cherchons à obtenir, et à rendre reproductible par d'autres.
+À ce stade, le dossier public décrit le protocole candidat. Il ne contient pas encore de reçu attestant une migration complète réussie. La simulation d'une perte d'accès est une application proposée de cette épreuve, et non un résultat déjà obtenu.
 
-## Faites vous-même le premier pas
+## Faites le test avec votre propre assistant
 
-Si vous utilisez régulièrement un assistant IA, choisissez un projet sur lequel vous travaillez déjà. Demandez-lui de vous remettre, dans un format que vous pourrez conserver hors de sa plateforme, un état du travail : sources, décisions, tâches restantes et autorisations. Relisez cet état, retirez les informations confidentielles inutiles et essayez de le reprendre dans un autre environnement.
+Choisissez un projet sur lequel vous travaillez déjà. Demandez à votre assistant habituel de vous remettre un état du travail que vous pourrez conserver hors de sa plateforme : sources, décisions, tâches restantes et autorisations.
 
-Qu'avez-vous conservé ? Qu'avez-vous perdu ? Qu'avez-vous dû réexpliquer ?
+Relisez cet état, retirez les informations confidentielles inutiles et conservez-en une copie accessible indépendamment de votre compte. Essayez ensuite de reprendre le travail avec un autre assistant, sans solliciter le premier.
 
-Ce petit exercice n'est pas la certification d'un jumeau numérique. Il permet de commencer à observer votre dépendance réelle.
+Combien de temps vous faut-il pour redevenir opérationnel ? Qu'avez-vous perdu depuis la dernière sauvegarde ? Que devez-vous réexpliquer ?
 
-Vous pouvez également demander à votre assistant d'explorer [notre Corpus public](https://corpus.fractavolta.com/) et de retrouver le protocole PrivAI Migration-Tested. Demandez-lui de distinguer ce qui est proposé de ce qui a été démontré, puis de rechercher les travaux voisins et les moyens de les faire coopérer.
+Ce petit exercice ne constitue pas une qualification complète de votre jumeau numérique. Mais il vous permet de mesurer dès aujourd'hui une partie de votre dépendance réelle.
+
+Vous pouvez également demander à un assistant d'explorer [notre Corpus public](https://corpus.fractavolta.com/) et de retrouver le protocole PrivAI Migration-Tested. Demandez-lui de distinguer ce qui est proposé de ce qui a été démontré, puis de rechercher les travaux voisins et les moyens de les faire coopérer.
 
 - [Le cas de portabilité du jumeau numérique](https://github.com/JeanHuguesRobert/barons-Mariani/blob/105ddb7c8bc60e2fb9bdd42da7de192638682a6b/projects/privai/cases/case-01-migration-tested-twin.md)
 - [Le protocole ouvert PrivAI Migration-Tested v0.1](https://github.com/acorsica/privai/blob/main/conformance/migration_tested_v0.1.md)
 - [Contribuer à nos travaux](https://corpus.fractavolta.com/contribuer)
 
-Si vous avez déjà expérimenté la migration d'un assistant ou une mémoire commune à plusieurs modèles, votre expérience nous intéresse. Nous cherchons des partenaires, des contre-exemples et des améliorations reproductibles.
+Si vous avez déjà perdu l'accès à un assistant ou expérimenté une restauration indépendante, votre expérience nous intéresse. Nous cherchons des partenaires, des contre-exemples et des améliorations reproductibles.
 
-**L'indépendance ne consiste pas à se passer des intelligences artificielles. Elle consiste à pouvoir en changer sans perdre ses propres capacités.**
+**Votre assistant est remplaçable. Ce que vous avez construit avec lui doit pouvoir lui survivre.**
