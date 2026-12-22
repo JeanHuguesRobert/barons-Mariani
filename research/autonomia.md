@@ -1032,12 +1032,12 @@ Le Révélateur observe les empêchements et les erreurs de cadrage ; les Machin
 - [Le Réseau Inconscient](https://github.com/JeanHuguesRobert/FractaVolta/blob/main/research/LE_RESEAU_INCONSCIENT.md)
 - [The Unconscious Grid](https://github.com/JeanHuguesRobert/FractaVolta/blob/main/research/UNCONSCIOUS_GRID.md)
 - Jean Hugues Noël Robert, baron Mariani — Dossier de presse
-- Jean Hugues Noël Robert, baron Mariani — Dossier de presse
-- Jean Hugues Noël Robert, baron Mariani — Dossier de presse
 - [Agent Brief — Representing Jean Hugues Noël Robert](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/research/agent_brief.md)
 - [Corpus Start Here — Carte globale du Corpus](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/research/corpus-map.md)
 - [Jean Hugues Noël Robert, baron Mariani](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/README.md)
+- [Jean Hugues Noël Robert, baron Mariani — Dossier de presse](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/PRESS.md)
 - [Pacte anti-capture solaire et inférentielle](https://github.com/JeanHuguesRobert/marenostrum/blob/main/research/pacte_anti_capture_solaire_inferentielle.md)
+- [DNS Provider Portability and Reversible Migration](https://github.com/JeanHuguesRobert/operium/blob/main/docs/dns-provider-portability.md)
 <!-- END_AUTO: backlinks -->
 ---
 

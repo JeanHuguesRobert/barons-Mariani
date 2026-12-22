@@ -1195,6 +1195,7 @@ Robert, J. H. N. (2026). *Cogentia Commons — Method Packets, Continuations, an
 
 *These documents link to this file:*
 - [Alien, l’IA et les intelligences xénoformes](alien_blogpost.md)
+- [Banc d'essai des grammaires génératives — comparaison inter-agents et Kudocracy](../projects/2038/annexes/banc-essai-grammaires.md)
 - [Barons Mariani](../README.md)
 - [Capable — Carte doctrinale](../projects/capable/doctrine.md)
 - [Clarifications doctrinales — Possibilisme, souveraineté et Capable](../projects/capable/doctrine/clarifications-possibilisme-souverainete.md)
@@ -1216,7 +1217,6 @@ Robert, J. H. N. (2026). *Cogentia Commons — Method Packets, Continuations, an
 - [Pipeline](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/pipeline.md)
 - COP/Accounting — Resource, Budget, Mandate, and Ledger Semantics
 - Jean Hugues Noël Robert, baron Mariani — Dossier de presse
-- Jean Hugues Noël Robert, baron Mariani — Dossier de presse
-- Jean Hugues Noël Robert, baron Mariani — Dossier de presse
 - [Jean Hugues Noël Robert, baron Mariani](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/README.md)
+- [Jean Hugues Noël Robert, baron Mariani — Dossier de presse](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/PRESS.md)
 <!-- END_AUTO: backlinks -->

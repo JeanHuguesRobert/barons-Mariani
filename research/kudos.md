@@ -1232,6 +1232,7 @@ Kudos ne contourne pas la question monétaire.
 - [Capable — Recherches nouvelles, provenance, objections et décisions de publication (13 novembre 2026)](../projects/capable/annexes/2026-11-13-recherches-decisions-et-objections.md)
 - [Communs ouverts, moyens partagés et coût marginal](../projects/capable/manuscript/09-communs-et-moyens.md)
 - [Concept Index — barons-Mariani](concepts.md)
+- [Le principe Rossignol](principe_rossignol.md)
 - [Rendre capable — noyau doctrinal provisoire](noyau_doctrinal_rendre_capable.md)
 - [Research Index — barons-Mariani](index.md)
 - [Suicide Corse — Architecture éditoriale](../projects/suicide-corse/editorial-architecture.md)
@@ -1244,10 +1245,9 @@ Kudos ne contourne pas la question monétaire.
 - [État du corpus](https://github.com/acorsica/gouvernance/blob/main/etat-du-corpus.md)
 - COP/Accounting — Resource, Budget, Mandate, and Ledger Semantics
 - Jean Hugues Noël Robert, baron Mariani — Dossier de presse
-- Jean Hugues Noël Robert, baron Mariani — Dossier de presse
-- Jean Hugues Noël Robert, baron Mariani — Dossier de presse
 - [Initiatives liées à l’Institut Mariani](https://github.com/acorsica/institut-mariani/blob/main/initiatives.md)
 - [Jean Hugues Noël Robert, baron Mariani](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/README.md)
+- [Jean Hugues Noël Robert, baron Mariani — Dossier de presse](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/PRESS.md)
 - [Kudos - l'argent du troc au don](https://github.com/acorsica/Kudos/blob/main/README.md)
 - [Research Index - Kudos](https://github.com/acorsica/Kudos/blob/main/research/index.md)
 - [Statut du dépôt `acorsica/Kudos`](https://github.com/acorsica/Kudos/blob/main/STATUT.md)
