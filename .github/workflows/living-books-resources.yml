@@ -9,6 +9,10 @@ on:
 permissions:
   contents: read
 
+# Keep input checkouts free of interpreter-generated files.
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+
 concurrency:
   group: living-books-resource-builds-main
   cancel-in-progress: false
@@ -24,7 +28,6 @@ jobs:
         run: |
           echo "RESOURCE_CACHE=$RUNNER_TEMP/living-book-resources" >> "$GITHUB_ENV"
           echo "RESOURCE_PLAN=$RUNNER_TEMP/living-book-resource-plan.json" >> "$GITHUB_ENV"
-          echo "RESOURCE_RESULT=$RUNNER_TEMP/living-book-resource-result.json" >> "$GITHUB_ENV"
       - name: Checkout exact Corpus revision with source history
         uses: actions/checkout@v4
         with:
@@ -93,20 +96,16 @@ jobs:
           key: lbf-resources-v1-${{ steps.plan.outputs.fingerprint }}
           restore-keys: |
             lbf-resources-v1-
-      - name: Build only changed books and verify cache hits
+      # tract-layer-required/v1
+      # tract-biography-required/v1
+      - name: Execute provider-neutral build and verify all declared outputs
         shell: bash
         run: |
           set -euo pipefail
-          node factory/scripts/living-book.js build-resources corpus --out "$RESOURCE_CACHE" > "$RESOURCE_RESULT"
-          python3 corpus/scripts/ops/living-books-resource-ci.py finish "$RESOURCE_PLAN" "$RESOURCE_RESULT" "$RESOURCE_CACHE" "$RUNNER_TEMP/lbf-resource-artifacts" "$GITHUB_SHA" "$(git -C factory rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
-      - name: Build declared working format layers using the same Factory
-        run: python3 corpus/scripts/ops/living-book-working-layer.py --repo corpus --factory factory --artifact "$RUNNER_TEMP/lbf-resource-artifacts"
-      - name: Verify declared editorial indexes against rendered release inputs
-        run: LIVING_BOOK_FACTORY_REPO="$PWD/factory" python3 corpus/scripts/ops/check-editorial-indexes.py --repo corpus --artifact "$RUNNER_TEMP/lbf-resource-artifacts"
-      # tract-layer-required/v1
-      # tract-biography-required/v1
-      - name: Generate the contribution tract of every declared Living Book
-        run: python3 corpus/scripts/ops/build-living-book-tract-models.py --repo corpus --factory factory --out "$RUNNER_TEMP/lbf-tract-models" --artifact "$RUNNER_TEMP/lbf-resource-artifacts"
+          python3 -B corpus/scripts/ops/living-books-resource-ci.py build \
+            --repo corpus --factory factory --cache "$RESOURCE_CACHE" \
+            --planned "$RESOURCE_PLAN" --artifact "$RUNNER_TEMP/lbf-resource-artifacts" \
+            --tracts "$RUNNER_TEMP/lbf-tract-models" >> "$GITHUB_STEP_SUMMARY"
       - name: Archive non-singularized tract models
         uses: actions/upload-artifact@v4
         with:

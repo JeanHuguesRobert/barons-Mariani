@@ -1,11 +1,16 @@
 #!/usr/bin/env python3
-"""CI adapter: reuse Factory batch, bound cache, export verified public pages."""
+"""Provider-neutral resource build and verified artifact assembly."""
+import argparse
 import hashlib
+import importlib.util
+import os
 import json
 from pathlib import Path
 import re
 import shutil
 import sys
+import subprocess
+import tempfile
 
 BOOK = re.compile(r"[a-z0-9][a-z0-9-]*\Z")
 SHA = re.compile(r"[a-f0-9]{64}\Z")
@@ -89,8 +94,93 @@ def finish(plan_path, result_path, cache, output, corpus_revision, factory_revis
     return result
 
 
+def git_revision(root):
+    return subprocess.check_output(["git", "-C", str(root), "rev-parse", "HEAD"], text=True).strip()
+
+
+def require_clean_inputs(root):
+    if subprocess.check_output(["git", "-C", str(root), "status", "--porcelain",
+                                "--untracked-files=normal"], text=True).strip():
+        raise ValueError("Build requires committed input trees: " + str(root))
+
+
+def build(repo, factory, cache, artifact, tracts, planned=None):
+    """Run the same build locally or remotely; never publish or select a provider."""
+    repo, factory = (Path(p).resolve(strict=True) for p in (repo, factory))
+    cache, artifact, tracts = (Path(p).absolute() for p in (cache, artifact, tracts))
+    for root in (repo, factory):
+        require_clean_inputs(root)
+    revision, factory_revision = git_revision(repo), git_revision(factory)
+    spec = importlib.util.spec_from_file_location("build_verifier",
+        repo / "scripts/ops/prepare-living-book-ci-releases.py")
+    verifier = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(verifier)
+    if verifier.pinned_factory(repo, revision) != factory_revision:
+        raise ValueError("Factory checkout differs from committed pin")
+    paths = [p.resolve() for p in (cache, artifact, tracts)]
+    for i, p in enumerate(paths):
+        if any(p == q or p.is_relative_to(q) or q.is_relative_to(p)
+               for q in [repo, factory, *paths[:i]]):
+            raise ValueError("Build paths must be separate, outside the input trees")
+    if artifact.exists() or artifact.is_symlink() or tracts.exists() or tracts.is_symlink():
+        raise ValueError("Build outputs must be new")
+    cache.mkdir(parents=True, exist_ok=True)
+    if cache.is_symlink() or any(p.is_symlink() or not p.is_dir() or
+        not re.fullmatch(r"[a-z0-9][a-z0-9-]*-[a-f0-9]{64}", p.name) for p in cache.iterdir()):
+        raise ValueError("Expected a dedicated resource cache")
+    env = {**os.environ, "LIVING_BOOK_FACTORY_REPO": str(factory)}
+    node = ["node", str(factory / "scripts/living-book.js"), "build-resources", str(repo),
+            "--out", str(cache)]
+    def run(args, output=None):
+        subprocess.run(args, cwd=repo, env=env, check=True,
+                       stdout=output if output is not None else sys.stderr)
+    # A failed run cannot expose a final build receipt at the requested destination.
+    with tempfile.TemporaryDirectory(prefix=".resource-build-", dir=artifact.parent) as tmp, \
+         tempfile.TemporaryDirectory(prefix=".tract-build-", dir=tracts.parent) as tt:
+        root = Path(tmp)
+        stage, tract_stage = root / "artifact", Path(tt) / "tracts"
+        if planned is None:
+            planned = root / "plan.json"
+            with planned.open("xb") as f:
+                run([*node, "--plan"], f)
+        else:
+            planned = Path(planned).resolve(strict=True)
+        result = root / "result.json"
+        with result.open("xb") as f:
+            run(node, f)
+        finish(planned, result, cache, stage, revision, factory_revision)
+        ops = repo / "scripts/ops"
+        run([sys.executable, "-B", str(ops / "living-book-working-layer.py"),
+             "--repo", str(repo), "--factory", str(factory), "--artifact", str(stage)])
+        run([sys.executable, "-B", str(ops / "check-editorial-indexes.py"),
+             "--repo", str(repo), "--artifact", str(stage)])
+        run([sys.executable, "-B", str(ops / "build-living-book-tract-models.py"),
+             "--repo", str(repo), "--factory", str(factory), "--out", str(tract_stage),
+             "--artifact", str(stage)])
+        for source in (repo, factory):
+            require_clean_inputs(source)
+        if git_revision(repo) != revision or git_revision(factory) != factory_revision:
+            raise ValueError("Build input revision changed")
+        receipt, _, _ = verifier.verify_build(repo, revision, stage, revision)
+        digest = hashlib.sha256((stage / "build-receipt.json").read_bytes()).hexdigest()
+        # The artifact is the completion marker, published last. A retry uses
+        # new destinations if interrupted between the two directory renames.
+        tract_stage.rename(tracts)
+        stage.rename(artifact)
+        return {"outcome": receipt["outcome"], "corpus_revision": revision,
+                "factory_revision": factory_revision, "receipt_sha256": digest,
+                "books": len(receipt["books"]), "publication": "not_attempted"}
+
+
 if __name__ == "__main__":
-    if len(sys.argv) == 3 and sys.argv[1] == "plan":
+    if len(sys.argv) > 1 and sys.argv[1] == "build":
+        parser = argparse.ArgumentParser(description=build.__doc__)
+        for arg in ("repo", "factory", "cache", "artifact", "tracts"):
+            parser.add_argument("--" + arg, required=True, type=Path)
+        parser.add_argument("--planned", type=Path)
+        args = parser.parse_args(sys.argv[2:])
+        print(json.dumps(build(**vars(args)), sort_keys=True))
+    elif len(sys.argv) == 3 and sys.argv[1] == "plan":
         print("fingerprint=" + plan(sys.argv[2]))
     elif len(sys.argv) == 8 and sys.argv[1] == "finish":
         result = finish(*sys.argv[2:])

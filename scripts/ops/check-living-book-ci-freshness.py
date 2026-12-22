@@ -52,6 +52,18 @@ def check(root):
            "event": "push", "status": "completed", "conclusion": "success",
            "id": 1, "run_attempt": 1}
     assert m.verify_run(run, root, built) == built
+    build_spec = importlib.util.spec_from_file_location(
+        "builder", Path(__file__).with_name("living-books-resource-ci.py"))
+    builder = importlib.util.module_from_spec(build_spec)
+    build_spec.loader.exec_module(builder)
+    builder.require_clean_inputs(root)
+    write(source, "unpublished")
+    reject(lambda: builder.require_clean_inputs(root), "committed input trees")
+    git("checkout", "--", source)
+    write("untracked.md", "unpublished")
+    reject(lambda: builder.require_clean_inputs(root), "committed input trees")
+    (root / "untracked.md").unlink()
+    builder.require_clean_inputs(root)
     # Local custody uses the same content verifier, not a fabricated CI run.
     with tempfile.TemporaryDirectory(prefix="local-build-fixture-") as directory:
         artifact = Path(directory)
