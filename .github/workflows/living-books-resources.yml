@@ -1,9 +1,8 @@
 name: Living Books — incremental resource builds
 
-# Any committed Corpus path can be a declared resource dependency.
+# Routine builds are reconciled locally by ONA on Fracta2.
+# Retain remote compute on explicit demand, with the same production program.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:

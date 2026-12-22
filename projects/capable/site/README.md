@@ -62,6 +62,21 @@ La contrainte P0 liée au dépôt de la requête au Conseil constitutionnel éta
 - export machine-readable de la matrice ;
 - pour l'Observatoire, ne jamais assimiler contact, intérêt, intention, promesse, envoi et validation officielle.
 
+## Publication canonique locale — 22 décembre 2026
+
+La fabrication des ressources et la convergence de la publication canonique
+sont désormais deux travaux du calendrier ONA de Fracta2. Le consommateur
+`--latest-local --book capable --publish` utilise le résultat durable vérifié
+et le broker propriétaire existant. Les formats de travail convergent sans
+modifier les éditions gelées. Le Reality Test de publication et la reprise
+automatique ont été vérifiés (Operium #87, Barons-Mariani #112).
+
+Le workflow de fabrication des ressources reste mobilisable sur demande.
+Le workflow des aperçus publics conserve sa génération et ses tests, mais
+ne déclenche plus de déploiement SSH. Les instructions historiques de
+provisionnement ci-dessous documentent l'ancien chemin, non le chemin actif.
+Ne pas réinstaller cette ancienne délégation.
+
 ## Publication canonique automatisable — 13 novembre 2026
 
 **Objet :** faire apparaître dans `https://capable.acorsica.org/` la dernière projection publique **« en préparation »**, sans écraser les fichiers durables `book.*` ni les éditions datées. L'accueil et `en-preparation.html` doivent conduire à `candidate.html` ; la release expose également `candidate.pdf`, `candidate.epub`, `candidate-manifest.json`, `candidate-formats.json` et `candidate-deploy.json`.
