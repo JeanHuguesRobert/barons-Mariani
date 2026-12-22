@@ -465,10 +465,12 @@ LOCAL_ADAPTER = Path("/srv/cogentia/repos/operium/scripts/ops/reconcile-living-b
 def require_current_local_source(repo, revision):
     """The executable checkout and its profile/Factory bindings must be canonical."""
     if (Path(__file__).resolve().parents[2] != repo or
-            release.git(repo, "rev-parse", "HEAD").decode().strip() != revision or
             release.git(repo, "symbolic-ref", "--short", "HEAD").decode().strip() != "main"):
         raise ValueError("Local publication requires canonical main checkout")
-    if subprocess.run(["git", "-C", str(repo), "diff", "--quiet", "HEAD", "--",
+    # The assembler reads content from immutable Git blobs. Independent
+    # editorial WIP or a content-only advance need not block it. Its actual
+    # executable scripts and Factory binding must match the published revision.
+    if subprocess.run(["git", "-C", str(repo), "diff", "--quiet", revision, "--",
                        "scripts", WORKFLOW], check=False).returncode:
         raise ValueError("Local publication implementation differs from main")
     remote = release.git(repo, "ls-remote", "--exit-code", "origin", "refs/heads/main").decode().split()
