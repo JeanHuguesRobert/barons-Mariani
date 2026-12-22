@@ -62,6 +62,7 @@ on:
       - "scripts/ops/living-book-news-selections.json"
       - "scripts/test-living-books-preview-reconciliation.py"
       - "scripts/build-living-books-working-formats.py"
+      - "scripts/ops/build-living-books-previews.py"
       - "scripts/ops/deploy-capable-working.py"
       - "scripts/ops/capable-deploy-trigger.sh"
       - "scripts/ops/check-deploy-capable-working.py"
@@ -125,25 +126,9 @@ jobs:
             source_sha=$(git rev-parse HEAD 2>living-books-diagnostics/source.log)
             phase=render
             code=RENDER_FAILED
-            python3 scripts/build-living-books-news-previews.py >living-books-diagnostics/render.log 2>&1 && \
-              python3 scripts/build-living-books-working-formats.py >>living-books-diagnostics/render.log 2>&1
+            python3 -B scripts/ops/build-living-books-previews.py >living-books-diagnostics/render.log 2>&1
             rc=$?
             if [ "$rc" -eq 0 ]; then
-              phase=validate
-              code=VALIDATION_FAILED
-              (
-                set -e
-                for name in index capable 1755 rise-and-fall suicide-corse; do
-                  test -s "previews/en-preparation/$name.html"
-                done
-                test -s previews/en-preparation/capable.pdf
-                test -s previews/en-preparation/capable.epub
-                python3 -m json.tool previews/en-preparation/capable-formats.json >/dev/null
-                python3 -m json.tool previews/en-preparation/manifest.json >/dev/null
-                python3 scripts/test-living-books-preview-reconciliation.py
-              ) >living-books-diagnostics/validate.log 2>&1
-              rc=$?
-              if [ "$rc" -eq 0 ]; then
                 if [ "$REF_NAME" = "refs/heads/main" ]; then
                   phase=publish
                   code=PUBLISH_FAILED
@@ -164,25 +149,7 @@ jobs:
                       source_sha=$(git rev-parse HEAD 2>>living-books-diagnostics/source.log)
                       phase=render
                       code=RENDER_FAILED
-                      python3 scripts/build-living-books-news-previews.py >living-books-diagnostics/render.log 2>&1 && \
-              python3 scripts/build-living-books-working-formats.py >>living-books-diagnostics/render.log 2>&1
-                      rc=$?
-                      if [ "$rc" -ne 0 ]; then
-                        break
-                      fi
-                      phase=validate
-                      code=VALIDATION_FAILED
-                      (
-                        set -e
-                        for name in index capable 1755 rise-and-fall suicide-corse; do
-                          test -s "previews/en-preparation/$name.html"
-                        done
-                        test -s previews/en-preparation/capable.pdf
-                test -s previews/en-preparation/capable.epub
-                python3 -m json.tool previews/en-preparation/capable-formats.json >/dev/null
-                python3 -m json.tool previews/en-preparation/manifest.json >/dev/null
-                        python3 scripts/test-living-books-preview-reconciliation.py
-                      ) >living-books-diagnostics/validate.log 2>&1
+                      python3 -B scripts/ops/build-living-books-previews.py >living-books-diagnostics/render.log 2>&1
                       rc=$?
                       if [ "$rc" -ne 0 ]; then
                         break
@@ -225,7 +192,6 @@ jobs:
                   code=NOT_PUBLISHED
                   phase=complete
                 fi
-              fi
             fi
           fi
           export PHASE="$phase" RESULT="$result" ERROR_CODE="$code" SOURCE_SHA="$source_sha" PUBLICATION="$publication"
