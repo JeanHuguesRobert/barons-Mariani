@@ -74,3 +74,38 @@ with tempfile.TemporaryDirectory() as td:
     finally:
         m.PUBLICATION_INBOX=old_inbox
 print('LIVING_BOOK_OWNER_ROUTE_TEST_PASS')
+
+# Local custody is selected by the exact canonical revision, not a mutable
+# latest pointer. Keep the existing producer lock while reading the artifact.
+import os
+if os.name == 'posix':
+    import fcntl
+    with tempfile.TemporaryDirectory() as td:
+        root=Path(td)
+        rev='a'*40
+        result=root/'builds'/rev
+        artifact=result/'artifact'
+        artifact.mkdir(parents=True)
+        (root/'build.lock').touch()
+        adapter=root/'fixture_adapter.py'
+        adapter.write_text(
+            'def directory(path):\n    assert path.is_dir()\n'
+            'def verified_result(path, revision, pin):\n'
+            '    return {"receipt_sha256":"b"*64} if (path/"artifact").is_dir() else None\n')
+        pin=m.pinned_factory; verify=m.verify_local_artifact
+        m.pinned_factory=lambda repo, revision:'c'*40
+        m.verify_local_artifact=lambda repo, revision, path, digest:(revision,path,digest)
+        try:
+            with m.receive_local_build(root,rev,root=root,adapter=adapter) as (path, proof):
+                assert path==artifact and proof==(rev,artifact,'b'*64)
+                with (root/'build.lock').open('rb') as lock:
+                    try:fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+                    except BlockingIOError:pass
+                    else:raise AssertionError('Producer lock was not held')
+            try:
+                with m.receive_local_build(root,'d'*40,root=root,adapter=adapter):pass
+            except ValueError as e:assert 'not verified' in str(e)
+            else:raise AssertionError('Accepted missing exact result')
+        finally:
+            m.pinned_factory=pin;m.verify_local_artifact=verify
+    print('LIVING_BOOK_LOCAL_CUSTODY_TEST_PASS')

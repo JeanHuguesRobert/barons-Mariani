@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Consume a successful canonical CI run and prepare only changed site releases.
+"""Consume a verified local or remote build and prepare only changed site releases.
 
-No root, no activation, no new renderer. Uses the existing release assembler.
+No root or new renderer. Explicit publication uses the existing owner broker.
 The caller supplies the receipt of each already deployed resource release.
 """
 import argparse
 from contextlib import contextmanager
 import hashlib
+import os
 import importlib.util
 import json
 from pathlib import Path
@@ -457,6 +458,66 @@ def prepare_verified(repo, revision, artifact, out, previous_dir, verified,
 
 PUBLICATION_INBOX = Path("/var/lib/cogentia-publication/inbox")
 
+LOCAL_COMPUTE = Path("/var/lib/cogentia/state/living-books-compute")
+LOCAL_ADAPTER = Path("/srv/cogentia/repos/operium/scripts/ops/reconcile-living-books-build.py")
+
+
+def require_current_local_source(repo, revision):
+    """The executable checkout and its profile/Factory bindings must be canonical."""
+    if (Path(__file__).resolve().parents[2] != repo or
+            release.git(repo, "rev-parse", "HEAD").decode().strip() != revision or
+            release.git(repo, "symbolic-ref", "--short", "HEAD").decode().strip() != "main"):
+        raise ValueError("Local publication requires canonical main checkout")
+    if subprocess.run(["git", "-C", str(repo), "diff", "--quiet", "HEAD", "--",
+                       "scripts", WORKFLOW], check=False).returncode:
+        raise ValueError("Local publication implementation differs from main")
+    remote = release.git(repo, "ls-remote", "--exit-code", "origin", "refs/heads/main").decode().split()
+    if remote != [revision, "refs/heads/main"]:
+        raise ValueError("Published main advanced; reconcile before publication")
+
+
+@contextmanager
+def receive_local_build(repo, revision, *, root=LOCAL_COMPUTE, adapter=LOCAL_ADAPTER):
+    """Read the fixed ONA result under its existing custody lock.
+
+    No compute admission, build, or publication authority is inferred from this read.
+    An older or incomplete output is not selected as a substitute.
+    """
+    import fcntl
+    spec = importlib.util.spec_from_file_location("local_compute", adapter)
+    local = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(local)
+    if not re.fullmatch(r"[a-f0-9]{40}", revision or ""):
+        raise ValueError("Invalid local build revision")
+    local.directory(root)
+    with os.fdopen(os.open(root / "build.lock", os.O_RDONLY | os.O_NOFOLLOW), "rb") as lock:
+        fcntl.flock(lock, fcntl.LOCK_SH | fcntl.LOCK_NB)
+        local.directory(root / "builds")
+        result = root / "builds" / revision
+        r = local.verified_result(result, revision, pinned_factory(repo, revision))
+        if not r:
+            raise ValueError("Current local build not verified; reconcile compute first")
+        artifact = result / "artifact"
+        verified = verify_local_artifact(repo, revision, artifact, r["receipt_sha256"])
+        yield artifact, verified
+
+
+def publication_destination(args, parser):
+    if args.publish:
+        if not args.book:parser.error("--publish requires an explicit --book")
+        if args.out is None:args.out=PUBLICATION_INBOX
+        if args.out.resolve()!=PUBLICATION_INBOX:parser.error("--publish requires the dedicated publication inbox")
+    elif args.out is None:parser.error("--out required for preparation without publication")
+
+
+def complete_publication(result, args):
+    if args.publish:
+        result["publication_attempts"] = publish_prepared(result,args.out)
+        result["publication"] = "attempted"
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+    if args.publish and not all(x["ok"] for x in result["publication_attempts"]):
+        raise SystemExit(1)
+
 
 def publish_prepared(result, out, *, run=subprocess.run):
     """Submit exact prepared ordinary releases to the existing owner broker."""
@@ -523,6 +584,8 @@ def main():
     source=parser.add_mutually_exclusive_group(required=True)
     source.add_argument("--run", type=int)
     source.add_argument("--latest-successful",action="store_true",help="Discover a successful canonical CI run and verify its current dependencies")
+    source.add_argument("--latest-local", action="store_true",
+                        help="Consume the exact current verified ONA build")
     source.add_argument("--local-artifact", type=Path,
                         help="Prepare from an exact-revision locally held verified build")
     parser.add_argument("--local-receipt-sha256",
@@ -549,13 +612,19 @@ def main():
         print(json.dumps(result, ensure_ascii=False, indent=2))
         return
     if args.local_receipt_sha256:parser.error("Local receipt requires --local-artifact")
-    if args.publish:
-        if not args.book:parser.error("--publish requires an explicit --book")
-        if args.out is None:args.out=PUBLICATION_INBOX
-        if args.out.resolve()!=PUBLICATION_INBOX:parser.error("--publish requires the dedicated publication inbox")
-    elif args.out is None:parser.error("--out required for preparation without publication")
+    publication_destination(args, parser)
     repo = args.repo.resolve(strict=True)
     revision = release.git(repo, "rev-parse", "origin/main").decode().strip()
+    if args.latest_local:
+        require_current_local_source(repo, revision)
+        with receive_local_build(repo, revision) as (artifact, verified):
+            result = prepare_verified(repo, revision, artifact, args.out,
+                                      args.previous_receipts.resolve(strict=True), verified,
+                                      selected_books=args.book)
+        if args.publish:
+            require_current_local_source(repo, revision)
+        complete_publication(result, args)
+        return
     if args.latest_successful:args.run=latest_successful_run(repo,revision)
     run = json.loads(subprocess.check_output(
         ["gh", "api", f"repos/{REPO}/actions/runs/{args.run}"]))
@@ -568,12 +637,7 @@ def main():
         result["delivery"]["transport"] = transport
     result["ci_run_id"] = args.run
     result["ci_run_attempt"] = run["run_attempt"]
-    if args.publish:
-        result["publication_attempts"] = publish_prepared(result,args.out)
-        result["publication"] = "attempted"
-    print(json.dumps(result, ensure_ascii=False, indent=2))
-    if args.publish and not all(x["ok"] for x in result["publication_attempts"]):
-        raise SystemExit(1)
+    complete_publication(result, args)
 
 
 if __name__ == "__main__":
