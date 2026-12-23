@@ -4,7 +4,7 @@ author: unknown
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-11"
-last_modified_at: "2026-12-11"
+last_modified_at: "2026-12-23"
 status: working-paper
 version: "0.1"
 document_role: source
@@ -40,9 +40,13 @@ La proposition distingue deux vocations dominantes : vie permanente et accueil t
 
 ## Une semaine de quatre jours
 
-Le rapprochement de ces catégories avec une semaine de quatre jours vise à faciliter une vie multipolaire : par exemple, quatre jours de présence professionnelle regroupés en ville, trois jours complets au village, et quatre nuits au village pour trois en ville. Ce scénario n'exige pas nécessairement le télétravail. La durée totale du travail, les rémunérations, l'organisation des services, la scolarité et la coordination familiale restent des paramètres de l'expérimentation.
+Imaginons une personne qui habite au village et travaille en ville, à 50 km de chez elle. En rentrant chaque soir, elle parcourt 100 km par jour. Cinq allers-retours par semaine représentent 500 km. Avec quatre jours de travail et un retour chaque soir, elle parcourt encore 400 km.
 
-Pour un trajet de 50 km aller simple, cinq allers-retours quotidiens représentent 500 km par semaine ; quatre jours avec trois nuits sur place représentent un aller-retour de 100 km. L'économie théorique est de 400 km, soit 80 % des trajets interurbains, avant de compter les déplacements locaux et le coût du second logement. Comparer les coûts complets et les émissions plutôt que présumer un bénéfice net.
+Que change un logement près du travail ? La personne quitte le village le lundi matin et y revient le jeudi soir. Elle passe trois nuits en ville, près de son travail, et les quatre autres nuits au village. Elle ne fait plus qu’un aller-retour entre le village et la ville, soit 100 km par semaine.
+
+L’économie théorique de 400 km, soit 80 % des trajets interurbains, se décompose en 100 km liés au jour de présence en moins et 300 km liés aux trois nuits en ville. Pour évaluer le gain réel, il faut compter les trajets locaux, le coût de la chambre et les émissions associées aux deux lieux de vie.
+
+Ce scénario laisse trois journées complètes au village, du vendredi au dimanche. Il peut être étudié même pour un métier incompatible avec le télétravail. La durée totale du travail, les rémunérations, l’organisation des services, la scolarité et la coordination familiale restent à examiner.
 
 ## Questions à éprouver
 
