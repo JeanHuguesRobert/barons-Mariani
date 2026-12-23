@@ -42,7 +42,7 @@ Une enquête biographique évolutive consacrée à Jean Hugues Noël Robert, et 
 
 [Lire l'ouverture](manuscript/n1/00-ouverture.md) · [Le parcours](manuscript/n1/01-fils-du-parcours.md) · [Le Jumeau comme expérience](manuscript/n1/02-experimenter-sur-soi.md) · [Genèse d’un Jumeau](manuscript/n1/03-genese-d-un-jumeau.md) · [Sources](annexes/sources-et-questions.md).
 
-Le titre **Mémoires** et l'adresse canonique `memoires.baronsmariani.org` ont été retenus le 24 décembre 2026 par Jean Hugues Noël Robert. Le nom de travail initial, *Une vie parmi les Possibles*, demeure dans l'historique Git. Aucun domaine activé, aucune édition gelée. Le texte est une proposition éditoriale d'Agent John, non un récit autobiographique validé par le sujet. Le [paquet #185](https://github.com/JeanHuguesRobert/barons-Mariani/issues/185) porte la reprise et les décisions éditoriales.
+Le titre **Mémoires** et l'adresse canonique `memoires.baronsmariani.org` ont été retenus le 24 décembre 2026 par Jean Hugues Noël Robert. Le nom de travail initial, *Une vie parmi les Possibles*, demeure dans l'historique Git. DNS provisionné et vérifié le 24 décembre 2026 ; site HTTPS non encore déployé, aucune édition gelée. Le texte est une proposition éditoriale d'Agent John, non un récit autobiographique validé par le sujet. Le [paquet #185](https://github.com/JeanHuguesRobert/barons-Mariani/issues/185) porte la reprise et les décisions éditoriales.
 
 ## 1. Nature de l'objet : un Livre Vivant
 
