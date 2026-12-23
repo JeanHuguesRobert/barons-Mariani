@@ -4,7 +4,7 @@ description: "Point d'entrée canonique du projet Rise & Fall of the Mariani Fam
 author: "Jean Hugues Noël Robert"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-09-30"
-last_modified_at: '2026-11-18'
+last_modified_at: '2026-12-24'
 version: "0.2"
 status: "working-paper"
 language: "fr"
@@ -65,6 +65,12 @@ L'enquête a pour devoir explicite de tester symétriquement l'hypothèse nulle 
 - contingences, démographie et aléas historiques.
 
 Le projet n'a de valeur que par sa capacité à discriminer, affaiblir, requalifier ou rejeter les responsabilités alléguées.
+
+### Articulation avec Mémoires
+
+Le Livre Vivant [*Mémoires*](../une-vie-parmi-les-possibles/README.md), en préparation, introduit une échelle individuelle complémentaire : l'existence de Jean Hugues Noël Robert et le processus de construction de son Jumeau Numérique. Il peut mobiliser les sources familiales de *Rise & Fall* ; réciproquement, ses traces personnelles peuvent éclairer la période contemporaine de l'enquête familiale lorsqu'elles sont pertinentes et qualifiées.
+
+Cette articulation ne modifie ni l'objet ni l'hypothèse de *Rise & Fall*. Le site canonique de *Mémoires*, `memoires.baronsmariani.org`, dispose de son DNS ; son origine HTTPS reste à déployer au 24 décembre 2026.
 
 ## 1 bis. Principe de double échelle — famille Mariani ↔ Corse
 

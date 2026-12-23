@@ -44,6 +44,12 @@ Une enquête biographique évolutive consacrée à Jean Hugues Noël Robert, et 
 
 Le titre **Mémoires** et l'adresse canonique `memoires.baronsmariani.org` ont été retenus le 24 décembre 2026 par Jean Hugues Noël Robert. Le nom de travail initial, *Une vie parmi les Possibles*, demeure dans l'historique Git. DNS provisionné et vérifié le 24 décembre 2026 ; site HTTPS non encore déployé, aucune édition gelée. Le texte est une proposition éditoriale d'Agent John, non un récit autobiographique validé par le sujet. Le [paquet #185](https://github.com/JeanHuguesRobert/barons-Mariani/issues/185) porte la reprise et les décisions éditoriales.
 
+## Une existence dans une histoire familiale
+
+[*Rise & Fall of the Mariani Family*](../rise-and-fall/README.md) ([site public](https://riseandfall.baronsmariani.org/)) étudie les trajectoires et les bifurcations de capacité de la famille Mariani à l'échelle intergénérationnelle. *Mémoires* prend pour objet une existence particulière au sein de cette histoire : les héritages reçus, les choix propres au sujet, les capacités acquises ou perdues et ce qui pourra être transmis.
+
+Les deux enquêtes se complètent par référence aux mêmes sources lorsque celles-ci sont pertinentes, sans dupliquer les dossiers ni déduire mécaniquement une trajectoire individuelle de la trajectoire familiale. La reconstitution des héritages et l'exploration des transmissions possibles relèvent des deux regards de Janus.
+
 ## 1. Nature de l'objet : un Livre Vivant
 
 Ce projet applique la doctrine du **Livre Vivant** (*JeanHuguesRobert/barons-Mariani/research/livre_vivant.md*).
