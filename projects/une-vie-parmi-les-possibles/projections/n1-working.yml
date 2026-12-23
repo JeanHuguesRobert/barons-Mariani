@@ -1,0 +1,14 @@
+schema: living-book.selection/v0
+id: n1-working
+status: working
+frozen: false
+title: "Une vie parmi les Possibles — numéro 1 en préparation"
+updated: "2026-12-23"
+chapters:
+  - manuscript/n1/00-ouverture.md
+  - manuscript/n1/01-fils-du-parcours.md
+  - manuscript/n1/02-experimenter-sur-soi.md
+magazine:
+  - magazine/2026-12-23-naissance-du-projet.md
+annexes:
+  - annexes/sources-et-questions.md

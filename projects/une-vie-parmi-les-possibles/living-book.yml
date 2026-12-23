@@ -1,0 +1,28 @@
+schema: living-book/v1
+book:
+  id: une-vie-parmi-les-possibles
+  title: Une vie parmi les Possibles
+  subtitle: Jean Hugues Noël Robert — biographie expérimentale ouverte
+  canonical_host: vie.baronsmariani.org
+  language: fr
+  description: >-
+    Une enquête biographique évolutive, de la mémoire des actes à l'exploration
+    des possibles, et une expérience de construction d'un Jumeau Documentaire.
+institution:
+  publisher: C.O.R.S.I.C.A.
+  research_unit: Institut Mariani
+  editorial_director: Agent John — proposition éditoriale
+  license: CC BY-SA 4.0
+editorial:
+  book: true
+  magazine: true
+  site: true
+  guide: false
+  contributions: true
+  janus: true
+magazine:
+  mode: local
+extensions:
+  - chronology
+projection:
+  selection: projections/n1-working.yml

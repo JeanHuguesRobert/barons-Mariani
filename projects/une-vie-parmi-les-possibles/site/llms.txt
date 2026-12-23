@@ -1,0 +1,6 @@
+# Une vie parmi les Possibles
+> Une enquête biographique évolutive, de la mémoire des actes à l'exploration des possibles, et une expérience de construction d'un Jumeau Documentaire.
+
+- Canonical: https://vie.baronsmariani.org/
+- Corpus: https://github.com/JeanHuguesRobert/barons-Mariani/tree/main/projects/une-vie-parmi-les-possibles
+- License: CC BY-SA 4.0

@@ -1,0 +1,73 @@
+---
+author: Agent John — proposition éditoriale
+affiliation: Institut Mariani / C.O.R.S.I.C.A.
+date: '2026-12-23'
+license: CC BY-SA 4.0
+language: fr
+status: working-paper
+visibility: public
+lifecycle_state: working
+update_policy: UP-DEFAULT-REVIEWED
+generated_by: Cogentia Living Book Factory
+provenance:
+  origin_type: generated
+  origin_repository: JeanHuguesRobert/cogentia
+  origin_ref: unknown
+  origin_date: '2026-12-23'
+  derived_from:
+    - scripts/lib/living-book-factory/scaffold.js
+    - living-book.yml
+review:
+  status: unreviewed
+  reviewed_by: []
+title: Une vie parmi les Possibles
+subtitle: Jean Hugues Noël Robert — biographie expérimentale ouverte
+description: >-
+  Une enquête biographique évolutive, de la mémoire des actes à l'exploration des possibles, et une
+  expérience de construction d'un Jumeau Documentaire.
+version: '0.1'
+canonical_url: https://vie.baronsmariani.org/
+document_role: index
+document_kind: project-index
+---
+
+# Une vie parmi les Possibles
+
+> *Jean Hugues Noël Robert — biographie expérimentale ouverte*
+
+Une enquête biographique évolutive, de la mémoire des actes à l'exploration des possibles, et une expérience de construction d'un Jumeau Documentaire.
+
+
+## Numéro 1 — En préparation
+
+[Lire l'ouverture](manuscript/n1/00-ouverture.md) · [Le parcours](manuscript/n1/01-fils-du-parcours.md) · [Le Jumeau comme expérience](manuscript/n1/02-experimenter-sur-soi.md) · [Sources](annexes/sources-et-questions.md).
+
+Le titre et l'hôte `vie.baronsmariani.org` sont des propositions de travail. Aucun domaine activé, aucune édition gelée. Le texte est une proposition éditoriale d'Agent John, non un récit autobiographique validé par le sujet. Le [paquet #185](https://github.com/JeanHuguesRobert/barons-Mariani/issues/185) porte la reprise et les décisions éditoriales.
+
+## 1. Nature de l'objet : un Livre Vivant
+
+Ce projet applique la doctrine du **Livre Vivant** (*JeanHuguesRobert/barons-Mariani/research/livre_vivant.md*).
+
+Ce n'est ni un simple livre électronique mis à jour, ni un fil sans mémoire : c'est un **Corpus d'enquête et de recherche relié au Réel**. Il produit des projections lisibles continues et peut sceller périodiquement des **éditions figées et immuables**.
+
+- **Le fond a une mémoire obligatoire** : toute révision ou correction est un contenu de premier ordre, tracé avec sa provenance.
+- **La forme a une liberté permanente** : chaque projection ou édition peut adapter sa maquette et ses styles sans réécrire l'histoire des formes.
+
+## 2. Le triptyque éditorial
+
+> **Le corps principal raconte. Le magazine actualise. Les annexes démontrent.**
+
+- **Livre (Manuscrit durable)** : synthèse de fond, récit, concepts et modélisations articulées.
+- **Magazine (Deltas vivants)** : actualité de la recherche, veille, controverses, réponses du Réel et flux fédéré.
+- **Annexes & Sources (Preuves)** : pièces justificatives, actes, études de cas, protocoles et chronologie.
+
+## 3. Navigation et surfaces du projet
+
+- [Manuscrit du Livre](manuscript/README.md)
+- [Magazine](magazine/README.md)
+- [Architecture technique](architecture.md)
+- [Architecture éditoriale](editorial-architecture.md)
+- [Registre des éditions](editions/index.md)
+- [Manifeste de corpus](corpus.yml)
+- Guide conversationnel non activé
+- [Maquette du site (non déployée)](site/index.html)

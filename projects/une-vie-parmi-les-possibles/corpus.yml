@@ -1,0 +1,38 @@
+schema: une-vie-parmi-les-possibles.corpus.v0
+project: "Une vie parmi les Possibles"
+slug: une-vie-parmi-les-possibles
+status: working
+language: fr
+visibility: public
+updated: "2026-12-23"
+source_of_truth: "repository files under projects/une-vie-parmi-les-possibles, and the referenced sources; this manifest points at them and does not replace them"
+target_identity: "https://vie.baronsmariani.org"
+target_identity_status: "prepared name only; DNS, TLS and deployment have not been independently checked for vie.baronsmariani.org; not a live deployment and not a frozen edition"
+institutional_frame: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
+
+architecture:
+  implementation: projects/une-vie-parmi-les-possibles/architecture.md
+  editorial: projects/une-vie-parmi-les-possibles/editorial-architecture.md
+  project_index: projects/une-vie-parmi-les-possibles/README.md
+  manuscript: projects/une-vie-parmi-les-possibles/manuscript/
+  magazine: projects/une-vie-parmi-les-possibles/magazine/
+  annexes: projects/une-vie-parmi-les-possibles/annexes/
+  editions: projects/une-vie-parmi-les-possibles/editions/index.md
+  projections: projects/une-vie-parmi-les-possibles/projections/
+  deploy: projects/une-vie-parmi-les-possibles/deploy/README.md
+  guide_profile: null
+  site: projects/une-vie-parmi-les-possibles/site/
+
+realities:
+  - id: public-host
+    status: prepared
+    statement: "The hostname vie.baronsmariani.org is a provisional proposal only. Deployment architecture documented in deploy/README.md. Operium owns deployment authority."
+  - id: janus-separation
+    status: active
+    statement: "Past documentary reconstruction and future prospective scenarios follow strictly distinct proof regimes."
+
+sources:
+  - id: livre-vivant
+    path: research/livre_vivant.md
+    role: editorial-grammar
+    required: true
