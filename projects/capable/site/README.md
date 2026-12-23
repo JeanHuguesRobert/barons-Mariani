@@ -64,16 +64,23 @@ La contrainte P0 liée au dépôt de la requête au Conseil constitutionnel éta
 
 ## Publication canonique locale — 22 décembre 2026
 
-La fabrication des ressources et la convergence de la publication canonique
-sont désormais deux travaux du calendrier ONA de Fracta2. Le consommateur
+Les aperçus publics, la fabrication des ressources et la convergence de la
+publication canonique constituent une chaîne de travaux SPF sur Fracta2.
+Chaque résultat vérifié réveille son successeur via le journal durable
+d'ONA. Un résultat déjà transmis est dédupliqué. Le webhook GitHub de
+Barons-Mariani, inscrit le 23 décembre 2026, transmet les observations de
+push sur main au premier consommateur ; il ne confère aucune autorité de
+publication. Les contrôles périodiques servent de réconciliation subsidiaire.
+La qualification de bout en bout du premier push est suivie dans Operium #87. Le consommateur
 `--latest-local --book capable --publish` utilise le résultat durable vérifié
 et le broker propriétaire existant. Les formats de travail convergent sans
 modifier les éditions gelées. Le Reality Test de publication et la reprise
 automatique ont été vérifiés (Operium #87, Barons-Mariani #112).
 
-Le workflow de fabrication des ressources reste mobilisable sur demande.
-Le workflow des aperçus publics conserve sa génération et ses tests, mais
-ne déclenche plus de déploiement SSH. Les instructions historiques de
+Les deux workflows de fabrication restent mobilisables sur demande, en
+lecture seule pour le code source. Le calcul ordinaire et les commits de
+projections sont effectués sur Fracta2 ; le runner distant ne déclenche
+plus de déploiement SSH et ne publie plus les projections dans Git. Les instructions historiques de
 provisionnement ci-dessous documentent l'ancien chemin, non le chemin actif.
 Ne pas réinstaller cette ancienne délégation.
 
