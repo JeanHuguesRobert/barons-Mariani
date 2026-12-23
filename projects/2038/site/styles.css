@@ -169,3 +169,8 @@ header.site nav a {margin:0}
  .living-book-landing .landing-main .hero-lead {font-size:1.04rem;line-height:1.42}
  .living-book-landing .landing-main .hero-description {font-size:.96rem;line-height:1.4}
 }
+
+#contenu textarea, #contenu input[type="text"] {display:block;width:100%;margin:.5rem 0 1rem;padding:.65rem;font:inherit}
+#contenu button {font:inherit;padding:.45rem .7rem;max-width:100%;white-space:normal;cursor:pointer}
+#ask button[type="submit"] {background:var(--accent);color:white;border:0;border-radius:.3rem}
+#log {overflow-wrap:anywhere}

@@ -11,10 +11,10 @@
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="site">
   <p class="mark"><a href="index.html">Corsica2038</a></p>
-  <nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="book.html">Livre</a><a href="magazine.html">Magazine</a><a href="annexes.html">Sources</a><a href="contribuer.html">Contribuer</a></nav>
+  <nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="book.html">Livre</a><a href="magazine.html">Magazine</a><a href="annexes.html">Sources</a><a href="guide.html" aria-current="page">Guide</a><a href="contribuer.html">Contribuer</a></nav>
 </header>
 <main id="contenu">
-<h1>Guide public — Corsica2038</h1>
+<h1>Interroger Corsica2038</h1>
 <p class="lede">Si le Guide ne répond pas, <a href="ressources/index.html">consultez les documents</a> ou <a href="contribuer.html">écrivez à l’Institut Mariani</a>. </p><p>Chaque question envoyée est transmise au service distant ; la durée de conservation par Cogentia et ses fournisseurs reste à vérifier. Aucune publication ou contribution automatique.</p>
 <div class="call"><p>Les réponses doivent distinguer sources publiques, hypothèses et faits inconnus. Le Guide ne remplace ni votre jugement ni une décision humaine.</p></div>
 <fieldset aria-label="Mode de conversation">
@@ -36,8 +36,8 @@
 <div id="log" class="log" aria-live="polite"></div>
 <label><input type="checkbox" id="send-guide-history"> Transmettre volontairement les messages précédents lors de la prochaine question</label>
 <form id="ask">
-<label for="question">Votre question :</label>
-<textarea id="question" rows="3" maxlength="1200" required></textarea>
+<label for="question">Votre question</label>
+<textarea id="question" placeholder="Par exemple, combien de kilomètres économiserais-je en dormant trois nuits en ville ?" rows="3" maxlength="1200" required></textarea>
 <button type="submit">Interroger le Guide</button>
 <button type="button" id="cancel-guide">Annuler la réponse en cours</button>
 </form>
@@ -74,6 +74,7 @@
 <label for="draft-body">Corps du brouillon</label>
 <textarea id="draft-body" rows="8"></textarea>
 <button type="button" id="copy-draft">Copier le brouillon</button>
+<p>Après avoir copié votre texte, <a href="mailto:institutmariani@gmail.com?subject=Corsica2038%20%E2%80%94%20Contribution">ouvrez votre messagerie</a> et collez-le dans le courriel à l’Institut Mariani. Vous choisissez de l’envoyer.</p>
 <p id="draft-status" role="status"></p>
 </section>
 </main>

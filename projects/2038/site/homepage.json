@@ -20,16 +20,20 @@
       "href": "annexes.html"
     },
     {
+      "label": "Guide",
+      "href": "guide.html"
+    },
+    {
       "label": "Contribuer",
       "href": "contribuer.html"
     }
   ],
   "kicker": "2026 – 2038 · Une Corse capable",
   "headline": "De quoi voulons-nous être capables en 2038 ?",
-  "lead": "En Corse, comment vivre au village en travaillant en ville, produire notre électricité et garder la main sur les décisions qui nous engagent ?",
-  "introduction": "Douze ans pour essayer, mesurer et corriger. À 50 km du travail, comment passer de 500 à 100 km par semaine ?",
+  "lead": "Corsica2038 invite les habitants à tester des idées pour vivre au village, produire leur électricité et décider ensemble.",
+  "introduction": "Vous travaillez à 50 km du village. Pourriez-vous passer de 500 à 100 km par semaine ? À quel prix ?",
   "primary_action": {
-    "label": "Comparer trois semaines",
+    "label": "Comparer trois scénarios",
     "href": "ressources/quatre-jours.html"
   },
   "secondary_action": {
@@ -54,7 +58,8 @@
   ],
   "paths_heading": {
     "eyebrow": "Trois enquêtes ouvertes",
-    "title": "Par où commencer ?"
+    "title": "Par où commencer ?",
+    "text": "Choisissez une idée, vérifiez ses hypothèses et dites-nous ce qui changerait dans votre commune."
   },
   "paths": [
     {
@@ -65,7 +70,7 @@
     },
     {
       "title": "Produire ici",
-      "description": "Quelle part de l’électricité d’une école pourrait venir de son toit, y compris les jours sans soleil ?",
+      "description": "Une école produit 80 kWh sur son toit et consomme 100 kWh dans la journée. Pourquoi pourrait-elle encore devoir en acheter 50 ?",
       "label": "Faire le calcul",
       "href": "energie/index.html"
     },
@@ -231,7 +236,7 @@
       "reading_links": [
         {
           "label": "Le programme de recherche",
-          "href": "book.html#chapitre-5"
+          "href": "ressources/sources-et-programme.html"
         },
         {
           "label": "Proposer une expérience",

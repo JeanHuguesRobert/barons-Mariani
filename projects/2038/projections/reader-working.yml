@@ -1,11 +1,13 @@
 schema: living-book.selection/v0
 status: working
 frozen: false
-updated: '2026-12-11'
+updated: '2026-12-23'
 chapters:
 - manuscript/01-ouverture.md
 - manuscript/02-habitat-et-temps.md
 - manuscript/03-capacites-territoriales.md
 - manuscript/04-trajectoire.md
+magazine:
+- magazine/2026-12-20-quatre-jours-en-ville.md
 annexes:
 - annexes/sources-et-programme.md
