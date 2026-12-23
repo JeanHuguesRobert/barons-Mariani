@@ -2,7 +2,7 @@
 title: Barons Mariani
 author: unknown
 date: '2026-07-12'
-last_modified_at: '2026-11-29'
+last_modified_at: '2026-12-23'
 document_role: source
 document_kind: documentation
 visibility: public
@@ -82,6 +82,8 @@ Journal de bord : [Les Carnets du Baron Mariani](https://jeanhugues.substack.com
 **Presse :** [Dossier de presse permanent du Baron Mariani](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/PRESS.md) — identité, parcours, actualité et dossiers spécialisés.
 
 ## Orientation rapide
+
+- [U Pertitellu — Corte](https://pertitellu.baronsmariani.org/) : site documentaire rétabli le 23 décembre 2026 sur Fracta2, donnant accès aux archives municipales et aux travaux historiques. La restauration des fonctions de participation citoyenne est suivie dans [Inseme #59](https://github.com/JeanHuguesRobert/inseme/issues/59).
 
 - [`research/index.md`](research/index.md) — catalogue généré des documents du dépôt
 - [`research/corpus-status.md`](research/corpus-status.md) — état généré du corpus, backlinks et contrôles de navigation
