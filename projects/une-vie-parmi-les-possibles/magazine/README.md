@@ -20,12 +20,12 @@ provenance:
 review:
   status: unreviewed
   reviewed_by: []
-title: Une vie parmi les Possibles — Le Magazine
+title: Mémoires — Le Magazine
 description: Chronique continue des deltas, retours du Réel et flux fédéré.
 document_role: index
 ---
 
-# Une vie parmi les Possibles — Le Magazine
+# Mémoires — Le Magazine
 
 > *Le corps principal raconte. Le magazine actualise. Les annexes démontrent.*
 

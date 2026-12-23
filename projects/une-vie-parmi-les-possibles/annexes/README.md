@@ -20,11 +20,11 @@ provenance:
 review:
   status: unreviewed
   reviewed_by: []
-title: Une vie parmi les Possibles — Annexes & Sources
+title: Mémoires — Annexes & Sources
 document_role: index
 ---
 
-# Une vie parmi les Possibles — Annexes & Sources
+# Mémoires — Annexes & Sources
 
 > *Le corps principal raconte. Le magazine actualise. Les annexes démontrent.*
 

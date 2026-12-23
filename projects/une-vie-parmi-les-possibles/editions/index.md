@@ -20,11 +20,11 @@ provenance:
 review:
   status: unreviewed
   reviewed_by: []
-title: Une vie parmi les Possibles — Registre des éditions
+title: Mémoires — Registre des éditions
 document_role: index
 ---
 
-# Registre des éditions — Une vie parmi les Possibles
+# Registre des éditions — Mémoires
 
 ## Statut courant
 

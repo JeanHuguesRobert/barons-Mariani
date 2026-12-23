@@ -20,13 +20,13 @@ provenance:
 review:
   status: unreviewed
   reviewed_by: []
-title: Une vie parmi les Possibles — Architecture technique
+title: Mémoires — Architecture technique
 subtitle: Structure des dossiers, contrats de projection et outillage d'inspection
 version: '0.1'
 document_role: operational
 ---
 
-# Une vie parmi les Possibles — Architecture technique
+# Mémoires — Architecture technique
 
 ## 1. Arborescence du projet
 

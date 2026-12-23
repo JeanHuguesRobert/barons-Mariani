@@ -2,8 +2,8 @@ schema: living-book.selection/v0
 id: n1-working
 status: working
 frozen: false
-title: "Une vie parmi les Possibles — numéro 1 en préparation"
-updated: "2026-12-23"
+title: "Mémoires — numéro 1 en préparation"
+updated: "2026-12-24"
 chapters:
   - manuscript/n1/00-ouverture.md
   - manuscript/n1/01-fils-du-parcours.md

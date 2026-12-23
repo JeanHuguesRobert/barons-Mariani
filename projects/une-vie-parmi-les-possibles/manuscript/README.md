@@ -20,11 +20,11 @@ provenance:
 review:
   status: unreviewed
   reviewed_by: []
-title: Une vie parmi les Possibles — Manuscrit
+title: Mémoires — Manuscrit
 document_role: index
 ---
 
-# Une vie parmi les Possibles — Manuscrit
+# Mémoires — Manuscrit
 
 Ce répertoire abrite la synthèse durable du Livre Vivant.
 

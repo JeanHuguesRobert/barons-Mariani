@@ -1,9 +1,9 @@
 schema: living-book/v1
 book:
   id: une-vie-parmi-les-possibles
-  title: Une vie parmi les Possibles
-  subtitle: Jean Hugues Noël Robert — biographie expérimentale ouverte
-  canonical_host: vie.baronsmariani.org
+  title: Mémoires
+  subtitle: Le Livre Vivant d’une existence
+  canonical_host: memoires.baronsmariani.org
   language: fr
   description: >-
     Une enquête biographique évolutive, de la mémoire des actes à l'exploration

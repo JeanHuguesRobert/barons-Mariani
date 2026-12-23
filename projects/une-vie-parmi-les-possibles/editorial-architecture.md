@@ -20,14 +20,14 @@ provenance:
 review:
   status: unreviewed
   reviewed_by: []
-title: Une vie parmi les Possibles — Architecture éditoriale
+title: Mémoires — Architecture éditoriale
 subtitle: Publication continue, éditions immuables, asymétrie fond/forme et triptyque éditorial
 version: '0.1'
 document_role: operational
 document_kind: working-note
 ---
 
-# Une vie parmi les Possibles — Architecture éditoriale
+# Mémoires — Architecture éditoriale
 
 ## 1. Modèle général
 

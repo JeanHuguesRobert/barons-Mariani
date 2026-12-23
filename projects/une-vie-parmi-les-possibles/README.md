@@ -20,29 +20,29 @@ provenance:
 review:
   status: unreviewed
   reviewed_by: []
-title: Une vie parmi les Possibles
-subtitle: Jean Hugues Noël Robert — biographie expérimentale ouverte
+title: Mémoires
+subtitle: Le Livre Vivant d’une existence
 description: >-
   Une enquête biographique évolutive, de la mémoire des actes à l'exploration des possibles, et une
   expérience de construction d'un Jumeau Documentaire.
 version: '0.1'
-canonical_url: https://vie.baronsmariani.org/
+canonical_url: https://memoires.baronsmariani.org/
 document_role: index
 document_kind: project-index
 ---
 
-# Une vie parmi les Possibles
+# Mémoires
 
-> *Jean Hugues Noël Robert — biographie expérimentale ouverte*
+> *Le Livre Vivant d’une existence*
 
-Une enquête biographique évolutive, de la mémoire des actes à l'exploration des possibles, et une expérience de construction d'un Jumeau Documentaire.
+Une enquête biographique évolutive consacrée à Jean Hugues Noël Robert, et une expérience de construction d'un Jumeau Documentaire. Le pluriel du titre réunit le récit personnel, la diversité des souvenirs et des traces, ainsi que les regards d'autrui. L'expérience vise une capacité accessible à chacun : constituer et transmettre ses propres Mémoires tout au long de sa vie.
 
 
 ## Numéro 1 — En préparation
 
 [Lire l'ouverture](manuscript/n1/00-ouverture.md) · [Le parcours](manuscript/n1/01-fils-du-parcours.md) · [Le Jumeau comme expérience](manuscript/n1/02-experimenter-sur-soi.md) · [Sources](annexes/sources-et-questions.md).
 
-Le titre et l'hôte `vie.baronsmariani.org` sont des propositions de travail. Aucun domaine activé, aucune édition gelée. Le texte est une proposition éditoriale d'Agent John, non un récit autobiographique validé par le sujet. Le [paquet #185](https://github.com/JeanHuguesRobert/barons-Mariani/issues/185) porte la reprise et les décisions éditoriales.
+Le titre **Mémoires** et l'adresse canonique `memoires.baronsmariani.org` ont été retenus le 24 décembre 2026 par Jean Hugues Noël Robert. Le nom de travail initial, *Une vie parmi les Possibles*, demeure dans l'historique Git. Aucun domaine activé, aucune édition gelée. Le texte est une proposition éditoriale d'Agent John, non un récit autobiographique validé par le sujet. Le [paquet #185](https://github.com/JeanHuguesRobert/barons-Mariani/issues/185) porte la reprise et les décisions éditoriales.
 
 ## 1. Nature de l'objet : un Livre Vivant
 
