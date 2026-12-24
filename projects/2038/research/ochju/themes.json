@@ -945,6 +945,52 @@
         "T03"
       ],
       "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-29c27d275b75c2e7a656ef58",
+      "url": "https://www.corsenetinfos.corsica/Logement-etudiant-Le-Crous-de-Corse-pose-la-premiere-pierre-d-une-nouvelle-residence-universitaire_a53189.html",
+      "title": "Logement étudiant : Le Crous de Corse pose la première pierre d’une nouvelle résidence universitaire",
+      "publisher": "Corse Net Infos",
+      "published": "2020-10-21",
+      "period": "2020 ; échéance initiale septembre 2022",
+      "scope": "Corte, résidence Sambucucciu d’Alandu",
+      "kind": "reported_event",
+      "locator": "Nicole Mari, cérémonie du 21 octobre 2020, sections Un emplacement idéal et Un CROUS exemplaire",
+      "relevance": "Pose symbolique de briques factices en plastique, 108 studios annoncés, livraison prévue en septembre 2022 ; le directeur évalue alors la demande non satisfaite à 400–500 logements sociaux par an. Ce calendrier annoncé ne constitue pas une preuve de livraison.",
+      "question": "Reconstituer l’évolution du calendrier et des coûts jusqu’à l’ouverture effective de la résidence.",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        6,
+        7,
+        9
+      ],
+      "topics": [
+        "T03"
+      ],
+      "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-32d9e8ebeda5d734c301bfa6",
+      "url": "https://www.corsenetinfos.corsica/Logement-etudiant-le-Crous-de-Corse-va-acquerir-82-logements-supplementaires_a90893.html",
+      "title": "Logement étudiant : le Crous de Corse va acquérir 82 logements supplémentaires",
+      "publisher": "Corse Net Infos",
+      "published": "2026-05-28",
+      "period": "Mai 2026 ; livraison annoncée fin 2026",
+      "scope": "Corte, acquisition Pasquale Paoli et calendrier Sambucucciu d’Alandu",
+      "kind": "reported_event",
+      "locator": "Article du 28 mai 2026, paragraphe relatif à la livraison attendue des 100 logements neufs",
+      "relevance": "La livraison de Sambucucciu d’Alandu est désormais attendue à la fin de l’année, après l’échéance de rentrée 2026 rapportée en août 2025. Distinguer annonce, livraison et mise en service.",
+      "question": "Vérifier la date effective de mise en service et les causes des reports successifs.",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        6,
+        7,
+        9
+      ],
+      "topics": [
+        "T03"
+      ],
+      "status": "reference_checked_not_conclusion"
     }
   ]
 }
