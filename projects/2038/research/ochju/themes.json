@@ -666,6 +666,98 @@
         "T01"
       ],
       "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-d3ff35d02d9794c8a0be42b7",
+      "url": "https://www.bonifacio-mairie.fr/rencontre-autour-de-la-fiabilite-des-liaisons-maritimes-entre-la-corse-et-la-sardaigne/",
+      "title": "Rencontre autour de la fiabilité des liaisons maritimes entre la Corse et la Sardaigne",
+      "publisher": "Mairie de Bonifacio",
+      "published": "2025-05-27",
+      "period": "Réunion du 27 mai 2025",
+      "scope": "Liaisons maritimes Corse–Sardaigne, fiabilité, tarifs et accès au quai",
+      "kind": "public_document",
+      "locator": "Compte rendu de la réunion de travail",
+      "relevance": "Identifie les besoins de service et les contraintes portuaires avant le choix des infrastructures.",
+      "question": "Mesurer les annulations, les temps de trajet porte à porte et les besoins par catégorie de trafic.",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        7,
+        9,
+        12
+      ],
+      "topics": [
+        "T11"
+      ],
+      "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-ff165769197ef99f23ebadd3",
+      "url": "https://www.regione.sardegna.it/notizie/trasporti-assessora-barbara-manca-subito-una-soluzione-per-la-santa-teresa-bonifacio-e-una-strategia-comune-tra-sardegna-e-corsica",
+      "title": "Trasporti, assessora Barbara Manca: Subito una soluzione per la Santa Teresa - Bonifacio e una strategia comune tra Sardegna e Corsica",
+      "publisher": "Regione Autonoma della Sardegna",
+      "published": "2025-05-28",
+      "period": "Réunion bilatérale, mai 2025",
+      "scope": "Continuité territoriale interinsulaire, routes complémentaires et proposition de tunnel",
+      "kind": "public_document",
+      "locator": "Communiqué institutionnel du 28 mai 2025",
+      "relevance": "Atteste la proposition d’étudier un tunnel et la recherche simultanée de solutions maritimes complémentaires en cas de météo défavorable.",
+      "question": "Comparer les niveaux de service, les scénarios réversibles et la faisabilité d’un ouvrage fixe.",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        7,
+        9,
+        12
+      ],
+      "topics": [
+        "T11"
+      ],
+      "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-c7941d96906e569fd8a172c7",
+      "url": "https://www.regione.sardegna.it/atti-bandi-archivi/atti-amministrativi/bandi/175040256854161",
+      "title": "Manifestazione di interesse e richiesta di autorizzazione all’esercizio del servizio di collegamento marittimo di persone e merci in continuità territoriale sulla linea Santa Teresa Gallura – Bonifacio (Corsica)",
+      "publisher": "Regione Autonoma della Sardegna",
+      "published": "2025-06-20",
+      "period": "2025–2027 ; décision de renouvellement du 22 septembre 2026",
+      "scope": "Obligations de service public et autorisations maritimes",
+      "kind": "public_document",
+      "locator": "Dossier administratif, détermination 522/16978 du 22/09/2026 listée",
+      "relevance": "Établit le renouvellement des autorisations et les documents disponibles pour analyser l’offre de référence.",
+      "question": "Extraire les obligations, compensations, capacités, réalisations et motifs d’annulation avant toute comparaison chiffrée.",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        7,
+        9,
+        13
+      ],
+      "topics": [
+        "T11"
+      ],
+      "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-2b9db25b19aa5c44362100bf",
+      "url": "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-steps-regulatory-framework-innovative-air-mobility",
+      "title": "EASA steps up regulatory framework for Innovative Air Mobility",
+      "publisher": "EASA",
+      "published": "2025-07-09",
+      "period": "Cadre européen 2024–2025",
+      "scope": "Aéronefs habités à décollage et atterrissage vertical",
+      "kind": "public_document",
+      "locator": "Communiqué sur AMC/GM, règlement UE 2024/1111",
+      "relevance": "Distingue le cadre de mobilité aérienne habitée d’une capacité locale de transport de passagers démontrée.",
+      "question": "Identifier les autorisations, types certifiés, météo exploitable et infrastructures nécessaires pour une liaison interinsulaire.",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        7,
+        8,
+        9
+      ],
+      "topics": [
+        "T11"
+      ],
+      "status": "reference_checked_not_conclusion"
     }
   ]
 }
