@@ -113,6 +113,58 @@ Propositions de travail, non nouveau sommaire adopté. Le manuscrit actuel et sa
 
 Ces deux esquisses peuvent accueillir les chapitres existants et des développements à écrire. Elles diffèrent par leur principe de composition, sans supposer de nouveaux événements biographiques ni imposer d'abandonner la structure Janus. Une future exploration pourra repartir des intentions de Mémoires sans présenter le sommaire existant comme contrainte.
 
-## 7. Suite de l'expérience
+## 7. Fabrication expérimentale — deux compositions du même Livre
+
+Les deux expressions révisées ont été substituées successivement au quatrième chapitre dans une copie temporaire de Mémoires. La Factory (révision cbcca3bdca4b851f8096764d416b99f7b6b3ad8f) a fabriqué chacune des compositions en HTML, PDF et EPUB, sans changer le manifeste ni la sélection du projet réel. Révision des sources de l'essai : a74afaa5. Date explicite du rendu : 24 décembre 2026.
+
+| Variante | HTML (octets) | PDF (octets) | EPUB (octets) | Temps de fabrication (s) |
+| --- | ---: | ---: | ---: | ---: |
+| recit | 50047 | 35968 | 13914 | 0.27 |
+| questions | 49917 | 35631 | 13862 | 0.302 |
+
+Les tailles et empreintes SHA-256 déclarées par la Factory ont été vérifiées sur les octets réellement produits. Le passage d'ouverture propre à chaque variante est présent dans le HTML et l'EPUB ; l'archive EPUB est lisible et le PDF possède une signature PDF valide. Pas de revue visuelle indépendante ni de qualification finale d'édition. Ces temps mesurent la fabrication, pas l'inférence de rédaction. Les sorties temporaires sont supprimées après l'essai ; les entrées versionnées et le relevé ci-dessous permettent de reconstruire les compositions.
+
+```json
+[
+  {
+    "variant": "recit",
+    "elapsed_seconds": 0.27,
+    "formats": {
+      "html": {
+        "bytes": 50047,
+        "sha256": "c59b3abea780c19997bd50329e2ed3701465221503a28ed87f1ed19df5086db1"
+      },
+      "pdf": {
+        "bytes": 35968,
+        "sha256": "3dcd1fb224d47710ffa5542582ab96f11e471c8478d1cdd76d0b41924fd22690"
+      },
+      "epub": {
+        "bytes": 13914,
+        "sha256": "27f2899a6cffd9ab68e5ac2ed7b16c0b0f839dfbd42482ae975665ee437f91f6"
+      }
+    }
+  },
+  {
+    "variant": "questions",
+    "elapsed_seconds": 0.302,
+    "formats": {
+      "html": {
+        "bytes": 49917,
+        "sha256": "3fc7c5d59c4b499ac5d00f3059673a7609b37426ad1bea88d400352114a22161"
+      },
+      "pdf": {
+        "bytes": 35631,
+        "sha256": "4638b7c9ce04268061b900139d4bc0cfbc8d145353076a409e9b265bc49edfeb"
+      },
+      "epub": {
+        "bytes": 13862,
+        "sha256": "7931591c24cc4231ffe84b75bb1973de66d27f602a1f23412145a6def67a2f3b"
+      }
+    }
+  }
+]
+```
+
+## 8. Suite de l'expérience
 
 Présenter les réalisations et demander à l'auteur d'apprécier les propriétés qu'il souhaite conserver, puis éprouver les opérations sur une recomposition à l'échelle du Livre. Le manuscrit et la sélection de l'édition en préparation ne sont pas modifiés. Le modèle fractal n'est pas encore implémenté.
