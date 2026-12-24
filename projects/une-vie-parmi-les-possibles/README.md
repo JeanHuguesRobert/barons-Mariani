@@ -58,6 +58,8 @@ Les deux enquêtes se complètent en mobilisant les mêmes sources lorsqu'elles 
 
 [Atelier 002 — Recomposer Mémoires](journals/atelier-002/README.md) : deux compositions des mêmes chapitres, fabriquées dans les trois formats, sans duplication du manuscrit.
 
+[Atelier 003 — Changer le Quoi](journals/atelier-003/README.md) : deux intentions générales, deux squelettes, analyse d'impact sur les chapitres et deux fragments d'ouverture.
+
 ## 1. Nature de l'objet : un Livre Vivant
 
 Ce projet applique la doctrine du **Livre Vivant** (*JeanHuguesRobert/barons-Mariani/research/livre_vivant.md*). Mémoires sert de cas expérimental à [L'Atelier du Livre Vivant](../../research/atelier_du_livre_vivant.md), guide de conception, de création et d'édition à l'usage des humains et de leurs agents.

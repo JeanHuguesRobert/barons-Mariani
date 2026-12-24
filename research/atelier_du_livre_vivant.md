@@ -6,7 +6,7 @@ author: "Agent John — proposition éditoriale issue des orientations de Jean H
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-24"
 last_modified_at: "2026-12-24"
-version: "0.1.2"
+version: "0.1.3"
 status: working-paper
 language: fr
 license: CC BY-SA 4.0
@@ -39,7 +39,7 @@ review:
 
 *Guide de conception, de création et d'édition à l'usage des humains et de leurs agents.*
 
-Version de travail 0.1.2 — 24 décembre 2026.
+Version de travail 0.1.3 — 24 décembre 2026.
 
 ## 1. Une œuvre que l'on peut cultiver
 
@@ -166,6 +166,10 @@ Cette expérience est réalisable dans une conversation ordinaire. Elle ne dépe
 ### 7.1 Retour d'expérience — Atelier 001
 
 La [première expérience complète sur Mémoires](../projects/une-vie-parmi-les-possibles/journals/atelier-001/README.md) a produit une description reconstruite du chapitre, deux réalisations de genres différents, puis une intention locale révisée et sa propagation dans les deux textes. Comparer les passages hors périmètre permet de vérifier leur conservation mécanique ; contrôler les invariants de sens relève d'une revue éditoriale, distincte. Un même agent a réalisé et revu l'essai ; l'arbitrage de l'auteur et une reproduction par d'autres agents restent ouverts. Il n'a fallu ni schéma nouveau ni modification du manuscrit sélectionné.
+
+### 7.2 Retour d'expérience — recomposition et reconception
+
+[Atelier 002](../projects/une-vie-parmi-les-possibles/journals/atelier-002/README.md) a fabriqué deux ordonnancements des mêmes chapitres sans nouvelle inférence sur leur contenu. [Atelier 003](../projects/une-vie-parmi-les-possibles/journals/atelier-003/README.md) fait varier l'intention générale : distinguer le squelette envisagé (qui peut comprendre des unités inexistantes), la composition réalisable (références aux unités disponibles) et sa matérialisation. Un changement du Quoi invite à examiner la fonction, la couverture et les dépendances des réalisations : conserver, déplacer, remodeler, subdiviser ou créer selon la nouvelle intention. Les lacunes de sources deviennent des besoins documentaires, non une permission d'inventer. Il peut suffire de réaliser un fragment témoin pour apprécier une conception ; ne pas fabriquer systématiquement toutes les œuvres imaginées. Les deux essais restent des propositions et expériences, non des choix éditoriaux adoptés.
 
 ## 8. Fabriquer et faire vivre le Livre
 
