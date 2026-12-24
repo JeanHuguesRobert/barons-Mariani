@@ -551,6 +551,75 @@
         "T02"
       ],
       "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-1bb533b1b8c6ddf4dda36b5d",
+      "url": "https://www.senat.fr/rap/l26-085/l26-0856.html",
+      "title": "Projet de loi constitutionnelle pour une Corse autonome au sein de la République — audition de Françoise Gatel",
+      "publisher": "Sénat",
+      "published": "2026-10-21",
+      "period": "Audition du 13 octobre 2026",
+      "scope": "Relations financières État–Corse et financement des compétences dans le débat constitutionnel",
+      "kind": "public_document",
+      "locator": "Échange avec Jean-Jacques Panunzi sur les flux entrants et sortants",
+      "relevance": "Le sénateur demande un état des flux ; la ministre reconnaît ne pas pouvoir répondre à cet instant et considère possible un travail des commissions des finances.",
+      "question": "Rechercher les suites documentaires et la publication d’un panorama consolidé ; distinguer promesse et livraison.",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        9,
+        12,
+        13
+      ],
+      "topics": [
+        "T01"
+      ],
+      "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-ac12b010cacad35c31204ad1",
+      "url": "https://blog.insee.fr/ventiler-pib-national-au-niveau-regional/",
+      "title": "Ventiler le PIB national au niveau des régions, « façon puzzle »",
+      "publisher": "Insee",
+      "published": "2022-10-21",
+      "period": "Méthodologie et exemple des entreprises mono- ou quasi mono-régionales en 2019",
+      "scope": "Régionalisation de la valeur ajoutée des entreprises multi-établissements en métropole",
+      "kind": "statistics",
+      "locator": "Sections sur la masse salariale, ses limites et figure 1",
+      "relevance": "Explique la ventilation selon les salaires, les limites liées au capital et aux actifs immatériels et la part de 87 % de la valeur ajoutée corse produite en 2019 par des entreprises mono- ou quasi mono-régionales.",
+      "question": "Distinguer PIB estimé, assiette fiscale, flux de revenus et destination effective des bénéfices ; mesurer les biais sans supposer leur sens pour la Corse.",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        1,
+        9,
+        13
+      ],
+      "topics": [
+        "T01",
+        "T02"
+      ],
+      "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-70e96f830ea0c28703c537b6",
+      "url": "https://www.cada.fr/202405710",
+      "title": "Avis 202405710 — séance du 31 octobre 2024",
+      "publisher": "Commission d’accès aux documents administratifs",
+      "published": "2024-10-31",
+      "period": "Avis de 2024, jurisprudences de 2020 et 2024",
+      "scope": "Règle générale de communicabilité des extractions automatisées de données administratives ; affaire distincte de la Corse",
+      "kind": "public_document",
+      "locator": "Motifs sur les traitements automatisés d’usage courant et la charge de travail",
+      "relevance": "Distingue la création d’un document nouveau et l’extraction réalisable avec un traitement automatisé courant ; l’appréciation de la charge doit être objective.",
+      "question": "Identifier les extractions agrégées existantes et les demandes précises susceptibles de les rendre communicables, sans présumer une obligation de créer une comptabilité nouvelle.",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        9,
+        12
+      ],
+      "topics": [
+        "T01"
+      ],
+      "status": "reference_checked_not_conclusion"
     }
   ]
 }
