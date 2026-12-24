@@ -804,6 +804,55 @@
         "T11"
       ],
       "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-7cb3f7106fe6a96b96be7448",
+      "url": "https://www.iea.org/commentaries/islands-need-resilient-power-systems-more-than-ever-clean-energy-can-deliver",
+      "title": "Islands need resilient power systems more than ever. Clean energy can deliver",
+      "publisher": "International Energy Agency",
+      "published": "2024-07-12",
+      "period": "2024",
+      "scope": "Résilience des systèmes électriques insulaires et production renouvelable locale",
+      "kind": "research",
+      "locator": "Islands experience unique energy challenges ; Distributed energy resources and energy efficiency",
+      "relevance": "L'AIE documente la dépendance aux combustibles importés et les possibilités de renforcer la résilience des systèmes insulaires grâce aux renouvelables, au stockage et aux réseaux locaux.",
+      "question": "Comment évaluer la continuité des services civils essentiels en situation de rupture des approvisionnements ?",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        7,
+        8,
+        9
+      ],
+      "topics": [
+        "T05",
+        "T06",
+        "T10"
+      ],
+      "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-fa6b0d1ccc95cfc8c9d952ae",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/joint-communication-strengthen-security-and-resilience-submarine-cables",
+      "title": "Joint Communication to strengthen the security and resilience of submarine cables",
+      "publisher": "Commission européenne",
+      "published": "2025-02-21",
+      "period": "2025",
+      "scope": "Résilience des connexions sous-marines et coopération européenne",
+      "kind": "public_document",
+      "locator": "Présentation de la communication conjointe du 21 février 2025",
+      "relevance": "La communication distingue prévention, détection, réponse et réparation des incidents. La connectivité doit être étudiée séparément de l'autonomie énergétique.",
+      "question": "Comment maintenir les services numériques civils locaux pendant des interruptions de connectivité et restaurer les échanges ?",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        7,
+        8,
+        9
+      ],
+      "topics": [
+        "T10",
+        "T12"
+      ],
+      "status": "reference_checked_not_conclusion"
     }
   ]
 }
