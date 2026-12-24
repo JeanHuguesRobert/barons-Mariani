@@ -6,7 +6,7 @@ author: "Agent John — proposition éditoriale issue des orientations de Jean H
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-24"
 last_modified_at: "2026-12-24"
-version: "0.1.1"
+version: "0.1.2"
 status: working-paper
 language: fr
 license: CC BY-SA 4.0
@@ -39,7 +39,7 @@ review:
 
 *Guide de conception, de création et d'édition à l'usage des humains et de leurs agents.*
 
-Version de travail 0.1.1 — 24 décembre 2026.
+Version de travail 0.1.2 — 24 décembre 2026.
 
 ## 1. Une œuvre que l'on peut cultiver
 
@@ -192,6 +192,31 @@ L'ambition est de rapprocher progressivement la conception littéraire du rendu 
 L'atelier peut produire par anticipation, sur sollicitation, par révision incrémentale, par adaptation individuelle ou avec l'agent du lecteur. Aucune stratégie ne convient à tous les cas. Persister les résultats réutilisables, préserver leurs dépendances et leur provenance ; ne pas confondre cache et autorité. Une modification de mise en page ne devrait pas nécessiter de réécrire le texte. Une transformation radicale de l'œuvre peut au contraire justifier un investissement important en inférence.
 
 Mesurer séparément le volume d'inférence effectivement observé, son coût, le délai jusqu'au premier rendu utile, le délai jusqu'au résultat complet et l'attention humaine. Un modèle de coût estimé n'est pas un relevé de consommation. Le parallélisme, les rendus progressifs, les continuations et l'annulation des travaux devenus inutiles sont des pistes à qualifier ; ne pas inventer une nouvelle infrastructure lorsqu'une composition des moyens existants suffit.
+
+### 9.1 Rétention des artefacts — proposition de politique, 24 décembre 2026
+
+Le Principal demande d'éviter l'explosion des besoins de stockage lors de la multiplication des réalisations génératives. La politique de la Factory conserve déjà les entrées souveraines, les éditions gelées, la version publique active et les reçus durables, et élimine les matérialisations temporaires devenues inutiles. Le présent approfondissement propose d'appliquer cette règle à la CAO d'œuvres multimédias, en réutilisant [FractaCache, refroidissement et adressage des dérivations](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/locality_principle.md), ainsi que la [politique de cycle de vie des artefacts](../AGENTS.md#living-books-common-editorial-architecture). Il ne constitue pas une autorisation générale d'effacement.
+
+**Conserver la capacité de produire plutôt que systématiquement tout ce qui a été produit.** Distinguer la valeur propre d'une réalisation, sa valeur de preuve, son rôle dans un travail en cours et son coût de reconstitution. Un prompt, une graine ou une empreinte ne garantissent pas la récupération exacte d'une création générative. Lorsque les octets précis, ou une expression particulière, constituent un acquis à préserver, conserver la réalisation elle-même. Ne pas confondre reconstruction exacte, équivalence fonctionnelle ou sémantique suffisante pour l'usage, et création d'une nouvelle variante.
+
+| Classe de rétention proposée | Exemples | Règle de conservation |
+| --- | --- | --- |
+| Patrimoine | Sources originales, intentions et décisions significatives, réalisations retenues, éditions gelées, preuves nécessaires | Conservation durable selon leur politique propre ; emplacement plus froid si compatible avec l'accès et les obligations |
+| Travail actif | Variantes à arbitrer, éléments d'une composition en cours, candidat de publication, dépendances d'une continuation | Conserver jusqu'à la décision ou la fin de la dépendance ; revoir ensuite leur classe |
+| Cache reconstructible | Rendus HTML/PDF/EPUB non historiques, vignettes, transcodages, sorties intermédiaires dont l'équivalence est suffisante | Budget borné ; conserver si la réutilisation attendue justifie stockage et maintenance ; évincer sinon |
+| Éphémère | Aperçus non retenus, essais sans enseignement distinct, staging redondant | Supprimer les matérialisations propres au travail après évaluation et capitalisation utile, dans le mandat effectif |
+
+La classe est déterminée par la fonction de l'objet, pas par son extension, son origine humaine ou artificielle, ni par son âge seul. Une variante refusée peut porter un enseignement précieux sans que tous ses octets méritent conservation ; une réalisation non sélectionnée peut, au contraire, avoir une valeur créative ou probante propre. Conserver alors le résultat ou l'extrait pertinent, selon le besoin. Une édition déjà gelée et une réalisation encore référencée ne deviennent pas jetables parce qu'elles sont peu consultées.
+
+**Contrat de cycle de vie.** Avant une production significative, résoudre la finalité, le responsable, le lieu de matérialisation, le budget et la condition de réexamen ou de fin de rétention. Après appréciation, promouvoir les acquis utiles, conserver les traces et recettes nécessaires, puis retirer les copies temporaires dont aucune dépendance ne subsiste. Rechercher une matérialisation admissible déjà disponible avant de régénérer. Le reçu ou paquet existant peut porter ces informations ; éviter un second registre ou un nouveau schéma obligatoire. Pour une dérivation reconstruisible, identifier les versions des entrées, la recette, l'environnement pertinent, le niveau d'équivalence requis, et, si nécessaire, les références des dépendances et l'empreinte du résultat observé. Une empreinte seule ne conserve pas le résultat.
+
+**Économie de rétention.** Comparer le coût total de conservation (volume, durée, redondance nécessaire, maintenance, transfert) au coût attendu de récupération ou de recalcul (inférence, énergie, latence, attention humaine), en tenant compte de la probabilité de réutilisation et de la valeur irremplaçable. Les budgets et la durée de rétention doivent être adaptés à la localité et au type de travail ; ne pas imposer de durée universelle. Les caches peuvent être évincés selon leur utilité et leur coût de reconstruction, sous les garanties d'accès requises. Distinguer éviction locale, déplacement vers une conservation froide ou glaciaire et effacement effectif de la dernière copie.
+
+**Git et objets volumineux.** Git convient aux textes, descriptions, recettes, sélections et traces de décisions ; il conserve aussi les anciens blobs après suppression d'un fichier du répertoire courant. Ne pas committer systématiquement les fichiers binaires générés, ni toutes les variantes éphémères. Pour les médias lourds qui méritent conservation, privilégier les capacités existantes de stockage d'objets ou d'archivage adressable, avec références stables, intégrité et récupération vérifiées. La déduplication exacte évite les copies identiques, non l'accumulation de variantes distinctes. Ne pas réécrire l'histoire Git pour appliquer une politique de cache.
+
+**Premier cas.** Atelier 001 a conservé deux textes distincts, leur description, leur évolution et le reçu de fabrication. Les six sorties HTML/PDF/EPUB temporaires ont été supprimées après vérification ; les textes et le relevé restent dans Git. Cette décision n'implique pas que les octets des PDF puissent être reproduits à l'identique. Le dossier de travail occupe 32 Kio de blocs sur Fracta2 au constat du 24 décembre ; ce n'est pas une mesure de son coût historique Git. Les futures expériences devront suivre séparément les octets uniques retenus, les matérialisations actives, les caches, les sorties évincées et les coûts de reconstruction lorsque mesurables.
+
+Cette politique reste une proposition à éprouver, notamment sur des médias volumineux et des générations non déterministes. Aucun nettoyage global, nouveau service de stockage, quota ou délai automatique n'est introduit par ce texte.
 
 ## 10. Où en sommes-nous ?
 
