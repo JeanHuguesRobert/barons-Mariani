@@ -256,7 +256,9 @@
         "robots.txt",
         "sitemap.xml",
         "assistants.html",
-        "homepage.css"
+        "homepage.css",
+        "guide.html",
+        "guide.js"
       ],
       "editorial_readers": [
         "/book.html"

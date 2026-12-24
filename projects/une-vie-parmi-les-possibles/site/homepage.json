@@ -20,6 +20,10 @@
       "href": "annexes.html"
     },
     {
+      "label": "Guide",
+      "href": "guide.html"
+    },
+    {
       "label": "Avec mon IA",
       "href": "assistants.html"
     },
@@ -70,6 +74,12 @@
       "description": "Chronologie, documents, écrits et archives.",
       "label": "Les Annexes",
       "href": "annexes.html"
+    },
+    {
+      "title": "Interroger le Guide",
+      "description": "Dialogue documentaire expérimental avec le service commun des Livres Vivants. Retrouvez les sources et préparez vos contributions.",
+      "label": "Ouvrir le Guide",
+      "href": "guide.html"
     },
     {
       "title": "Interroger avec mon IA",
@@ -147,7 +157,11 @@
         "href": "https://grok.com/"
       }
     ],
-    "prompt": "Je souhaite explorer Mémoires, le Livre Vivant de Jean Hugues Noël Robert, et éventuellement entreprendre le Livre de ma propre vie.\n\nAccueil : https://memoires.baronsmariani.org/\nLivre : https://memoires.baronsmariani.org/book.html\nMagazine : https://memoires.baronsmariani.org/magazine.html\nAnnexes : https://memoires.baronsmariani.org/annexes.html\nChronologie : https://memoires.baronsmariani.org/ressources/chronologie.html\n\nLis les pages accessibles ; si tu ne peux pas les consulter, demande-moi les extraits utiles. Distingue faits, souvenirs attribués, interprétations, fictions et projets. Cite les documents consultés. N’invente pas d’événement ni de citation. Ne parle pas au nom de Jean Hugues Robert. Propose-moi trois parcours : découvrir une existence, explorer une question ou commencer mes propres Mémoires. Je reste libre du choix de mes questions et de ce que je souhaite partager."
+    "prompt": "Je souhaite explorer Mémoires, le Livre Vivant de Jean Hugues Noël Robert, et éventuellement entreprendre le Livre de ma propre vie.\n\nAccueil : https://memoires.baronsmariani.org/\nLivre : https://memoires.baronsmariani.org/book.html\nMagazine : https://memoires.baronsmariani.org/magazine.html\nAnnexes : https://memoires.baronsmariani.org/annexes.html\nChronologie : https://memoires.baronsmariani.org/ressources/chronologie.html\n\nLis les pages accessibles ; si tu ne peux pas les consulter, demande-moi les extraits utiles. Distingue faits, souvenirs attribués, interprétations, fictions et projets. Cite les documents consultés. N’invente pas d’événement ni de citation. Ne parle pas au nom de Jean Hugues Robert. Propose-moi trois parcours : découvrir une existence, explorer une question ou commencer mes propres Mémoires. Je reste libre du choix de mes questions et de ce que je souhaite partager.",
+    "guide": {
+      "label": "Ouvrir le Guide de Mémoires",
+      "href": "guide.html"
+    }
   },
   "footer": {
     "text": "Institut Mariani / C.O.R.S.I.C.A. · CC BY-SA 4.0",
@@ -170,6 +184,7 @@
     "magazine.html",
     "annexes.html",
     "contribuer.html",
-    "mentions.html"
+    "mentions.html",
+    "guide.html"
   ]
 }

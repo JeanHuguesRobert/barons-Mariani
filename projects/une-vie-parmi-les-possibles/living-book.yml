@@ -17,7 +17,7 @@ editorial:
   book: true
   magazine: true
   site: true
-  guide: false
+  guide: true
   contributions: true
   janus: true
 magazine:

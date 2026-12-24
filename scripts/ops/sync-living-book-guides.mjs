@@ -12,7 +12,7 @@ import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const source = path.join(root, "scripts/lib/living-book-guide/client.js");
-const targets = ["capable", "privai"].map(id =>
+const targets = ["capable", "privai", "une-vie-parmi-les-possibles"].map(id =>
   path.join(root, "projects", id, "site", "guide.js"));
 const args = process.argv.slice(2);
 if (args.some(x => !["--check","--write"].includes(x)) ||

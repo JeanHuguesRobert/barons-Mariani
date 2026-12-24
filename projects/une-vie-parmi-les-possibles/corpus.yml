@@ -20,7 +20,7 @@ architecture:
   editions: projects/une-vie-parmi-les-possibles/editions/index.md
   projections: projects/une-vie-parmi-les-possibles/projections/
   deploy: projects/une-vie-parmi-les-possibles/deploy/README.md
-  guide_profile: null
+  guide_profile: projects/une-vie-parmi-les-possibles/guide-profile.yml
   site: projects/une-vie-parmi-les-possibles/site/
 
 realities:

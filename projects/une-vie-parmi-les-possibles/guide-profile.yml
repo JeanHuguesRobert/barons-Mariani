@@ -3,7 +3,7 @@ profile: memoires
 name: "Guide public — Mémoires"
 base_url: "https://cogentia.fractavolta.com"
 endpoint: "/guide/chat"
-status: prepared
+status: experimental
 corpus_manifest: "projects/une-vie-parmi-les-possibles/corpus.yml"
 sources:
   - "projects/une-vie-parmi-les-possibles/manuscript/n1/00-ouverture.md"
