@@ -6,7 +6,7 @@ author: "Agent John — proposition éditoriale issue des orientations de Jean H
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-24"
 last_modified_at: "2026-12-24"
-version: "0.1.4"
+version: "0.1.5"
 status: working-paper
 language: fr
 license: CC BY-SA 4.0
@@ -39,7 +39,7 @@ review:
 
 *Guide de conception, de création et d'édition à l'usage des humains et de leurs agents.*
 
-Version de travail 0.1.4 — 24 décembre 2026.
+Version de travail 0.1.5 — 24 décembre 2026.
 
 ## 1. Une œuvre que l'on peut cultiver
 
@@ -200,6 +200,12 @@ Distinguer le rendu de travail, l'édition éditorialement achevée et gelée, l
 Le papier doit rester intelligible sans interaction numérique obligatoire. Une carte interactive peut devenir une carte imprimée, une vidéo une série d'images commentées, un parcours à embranchements une composition choisie. Les renvois et identifiants peuvent enrichir l'objet physique, notamment permettre au lecteur de contribuer à l'édition suivante. Réutiliser la distinction entre édition et exemplaire, le registre 3Code et la [Living Book Press](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/living_book_press_architecture.md), sans reproduire leurs fonctions dans la Factory.
 
 La boucle économique (prix effectivement perçu, coût de fabrication, distribution, résultat net) reste distincte de la boucle documentaire (lecture, circulation, contributions). L'objectif économique est de contribuer à la viabilité du Musée, non de confondre chiffre d'affaires et financement net. Une politique de petits tirages ou de fabrication à la demande mérite d'être éprouvée pour réduire les stocks physiques, comme la rétention sélective réduit les stocks numériques. Conserver les maîtres des éditions gelées et les spécifications utiles à leur reproduction. Aucune commande, dépense, fixation de prix ou mise en vente ne résulte de ce guide.
+
+### 8.2 Contrôle des fuites éditoriales
+
+Le Principal réaffirme le 24 décembre 2026 la nécessité de séparer le contenu destiné à un lecteur qui découvre l'œuvre des commentaires de l'atelier. Appliquer la consolidation du [corps principal](livre_vivant.md#31-corps-principal) : les instructions aux rédacteurs, décisions de composition, états de fabrication et continuations restent dans les notes éditoriales ; les faits, récits, explications et incertitudes utiles au lecteur prennent place dans l'œuvre. Un récit de la genèse d'une œuvre peut être du contenu à part entière si cette genèse est son sujet ; un journal des tâches ne le devient pas pour autant.
+
+Utiliser la séparation existante dans la sélection de travail : chapters, magazine, annexes et editorial_notes. Les notes éditoriales sont des entrées de fabrication, non des chapitres. Vérifier la lisibilité par un lecteur vierge, puis la non-projection effective des notes dans les formats rendus ; la séparation des fichiers n'est pas à elle seule une preuve d'absence de fuite dans le texte rédigé. L'inachèvement d'une œuvre ne dispense pas de consolider chaque édition.
 
 ## 9. L'interactivité et le coût
 

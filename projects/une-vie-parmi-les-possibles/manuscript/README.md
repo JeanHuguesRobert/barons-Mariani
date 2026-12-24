@@ -28,16 +28,16 @@ document_role: index
 
 Ce répertoire abrite la synthèse durable du Livre Vivant.
 
-## Structure Janus
-
-1. **Partie I — Reconstitution du Passé**
-   - Documents d'archives, actes, faits établis et chronologie.
-2. **Partie II — Scénarios du Futur**
-   - Perspectives, hypothèses possibilistes et modèles de transformation.
-
 ## Numéro 1 — En préparation
 
-- [Une existence en construction](n1/00-ouverture.md)
+Le récit part de l'héritage et du parcours, présente les convictions et les projets contemporains, puis aborde la création du Jumeau et la transmission.
+
+- [Le Livre de ma vie](n1/00-ouverture.md)
+- [Ce que l’on reçoit](n1/04-heritages.md)
 - [Des fils plutôt qu’un destin](n1/01-fils-du-parcours.md)
-- [Expérimenter sur soi](n1/02-experimenter-sur-soi.md)
+- [Les bifurcations d’une vie](n1/08-bifurcations.md)
+- [Ce que je crois](n1/05-convictions.md)
+- [Ce que je construis](n1/06-projets.md)
 - [Genèse d’un Jumeau](n1/03-genese-d-un-jumeau.md)
+- [Expérimenter sur soi](n1/02-experimenter-sur-soi.md)
+- [Ce que je souhaite transmettre](n1/07-transmission.md)

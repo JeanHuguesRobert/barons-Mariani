@@ -16,17 +16,34 @@ provenance:
   derived_from:
   - https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/twin/README.md
   - https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/CONVICTIONS.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/research/atelier_du_livre_vivant.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/research/livre_vivant.md
 review:
   status: unreviewed
   reviewed_by: []
+last_modified_at: '2026-12-24'
 ---
 
 # Expérimenter sur soi
 
-Le projet du Jumeau Numérique personnel donne à cette démarche une dimension expérimentale. Le sujet vivant reste la personne humaine. Une représentation documentaire organise des sources à son sujet ; un agent informatique peut utiliser ces sources et des capacités déléguées. Ces trois réalités ne sont pas interchangeables.
+## Le premier utilisateur
 
-Le Livre Vivant offre une manière de rendre la représentation lisible, discutable et révisable. Une interprétation de l'agent n'est pas une déclaration de la personne. Une déclaration n'est pas une preuve indépendante de l'événement décrit. Un désaccord peut demeurer visible sans qu'il soit nécessaire de le résoudre immédiatement.
+Les informaticiens parlent parfois de dogfooding pour désigner l'usage de leurs propres créations. Un outil n'est plus seulement une promesse pour un utilisateur imaginaire : son concepteur s'en sert et rencontre lui-même ses limites.
 
-L'enjeu du dogfooding est ici de mettre à l'épreuve sur le premier sujet volontaire les méthodes que le projet destine à d'autres. Une expérience utile ne devrait pas seulement améliorer la représentation de Jean Hugues Noël Robert : elle devrait aussi permettre à d'autres personnes de construire et de gouverner la leur.
+Dans la construction d'un Jumeau Numérique personnel, l'expérience prend une dimension particulière. L'utilisateur est également le sujet que les documents cherchent à représenter. Il peut apprécier les réponses de l'agent, découvrir des erreurs, apporter ses souvenirs, préciser ses intentions et transformer les méthodes de travail.
 
-Pour cela, la qualité des méthodes devra être évaluée par leur fidélité aux sources, leur aptitude à recevoir des corrections, leur capacité à conserver la mémoire des changements et leur réutilisabilité au-delà de ce premier cas.
+Cette relation n'est pas un miroir parfait. La personne peut changer d'avis ; ses souvenirs peuvent être partiels ; d'autres personnes peuvent avoir perçu les mêmes événements autrement. Une représentation utile n'est donc pas celle qui produit constamment une image flatteuse du sujet. C'est une représentation que l'on peut interroger et corriger.
+
+## Le Livre comme atelier de création
+
+Mémoires permet aussi de mettre à l'épreuve une autre façon d'écrire. Un livre peut être conçu comme une œuvre modelable, dont on distingue ce que l'on veut dire et la façon de le dire. Son plan, ses chapitres et ses passages peuvent être développés à différentes échelles.
+
+Cette conception assistée par ordinateur, comparable dans son principe à la CAO des architectes, ne retire pas à l'auteur sa liberté créatrice. Elle lui permet d'explorer des variantes, de déplacer des éléments, de changer de style ou de public et d'imaginer d'autres expressions de la même intention.
+
+L'atelier pourrait à terme produire des illustrations, des récits sonores, des vidéos, des pages interactives ou des livres imprimés. La nature du média devient un choix de création parmi d'autres.
+
+## L'œuvre et ses lecteurs
+
+Les intentions d'un auteur ne sont pas prisonnières des formes qu'il a produites. Il peut transformer son projet tout en conservant la mémoire des états précédents. Les éditions successives d'un Livre Vivant permettent de matérialiser cette liberté.
+
+Le lecteur participe à sa manière à cette évolution. Il peut signaler une erreur, apporter un document, poser une question ou proposer un autre regard. Un exemplaire papier identifié pourrait ainsi devenir le support d'une histoire propre, circuler et susciter des contributions à l'œuvre dont il est issu.

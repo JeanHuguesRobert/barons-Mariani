@@ -1,12 +1,12 @@
 ---
-title: Sources et questions ouvertes
+title: Repères et sources
 author: Agent John — proposition éditoriale
 date: '2026-12-23'
 license: CC BY-SA 4.0
 language: fr
 status: working-paper
 document_role: derived
-document_kind: working-note
+document_kind: book-annex
 visibility: public
 lifecycle_state: working
 update_policy: UP-DEFAULT-REVIEWED
@@ -16,22 +16,49 @@ provenance:
   derived_from:
   - https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/README.md
   - https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/TIMELINE.md
-  - https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/PRESS.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/research/biographie/premiers_programmes_vic20_lse_2026-12-18.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/research/perform_fixbugsfirst_technical_debt_negotiation_power.md
+  - https://github.com/JeanHuguesRobert/cogentia/blob/4bf1a35c37c612f574a84b4729a6404f0949cc19/research/d2lab_wikis_are_here_to_stay.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/research/archives-audiovisuelles/2007/README.md
+  - https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/CONVICTIONS.md
+  - https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/POSSIBILISM.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/identity/INTENT_KERNEL.md#ma-part-dhistoire
+  - https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/PROJECTS.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/projects/rise-and-fall/README.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/projects/musee/manuscript/n1/01-minesteggio-et-patrimoine.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/projects/suicide-corse/README.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/projects/2038/manuscript/01-ouverture.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/projects/privai/manuscript/n1/00-qui-restera-souverain.md
+  - https://github.com/JeanHuguesRobert/cogentia/blob/e3bd400e5c1edf5ef3efc615f58142efba94ff40/research/publications/2026-07-04_construire_mon_jumeau_numerique_avant_le_27_septembre.md
   - https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/twin/README.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/research/atelier_du_livre_vivant.md
+  - https://github.com/JeanHuguesRobert/inseme/issues/59#issuecomment-8011176672
 review:
   status: unreviewed
   reviewed_by: []
+last_modified_at: '2026-12-24'
 ---
 
-# Sources et questions ouvertes
+# Repères et sources
 
-- [Profil public](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/README.md) : présentation et témoignage personnel.
-- [Chronologie](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/TIMELINE.md) : repères et souvenirs attribués ; les preuves indépendantes sont indiquées dans le document lorsqu'elles existent.
-- [Dossier de presse](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/PRESS.md) : index documentaire, non source indépendante de tous les faits.
-- [Définition publique du Jumeau](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/twin/README.md) : distinction sujet, TwinRoot et Agent John.
-- [Remise en ligne d'U Pertitellu](https://github.com/JeanHuguesRobert/inseme/issues/59#issuecomment-8011176672) : observation technique datée.
-- [Doctrine du Livre Vivant](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/livre_vivant.md) : méthode éditoriale.
+Les témoignages personnels, documents de projet et observations techniques éclairent des aspects différents de cette existence. Les dates d'intention ne sont pas des dates de réalisation. Les souvenirs de parcours sont attribués à leur auteur ; les documents de projet décrivent des finalités et des états de travail.
 
-Questions ouvertes : quels épisodes contredisent la continuité supposée du parcours ? Quels témoignages ou documents indépendants peuvent en préciser les contours ? Quels enseignements sont propres au sujet, et lesquels peuvent être réutilisés par d'autres personnes ?
-
-Les documents non publics ne font pas partie de cette sélection. Aucun témoignage de tiers n'est créé ou sollicité par cette première projection.
+- [Profil public](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/README.md)
+- [Chronologie personnelle](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/TIMELINE.md)
+- [Premiers programmes au lycée Montaury](https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/research/biographie/premiers_programmes_vic20_lse_2026-12-18.md)
+- [Perform et SAGE](https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/research/perform_fixbugsfirst_technical_debt_negotiation_power.md)
+- [D2Lab et les wikis](https://github.com/JeanHuguesRobert/cogentia/blob/4bf1a35c37c612f574a84b4729a6404f0949cc19/research/d2lab_wikis_are_here_to_stay.md)
+- [Archives audiovisuelles de 2007](https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/research/archives-audiovisuelles/2007/README.md)
+- [Convictions et finalités](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/CONVICTIONS.md)
+- [Possibilisme](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/POSSIBILISM.md)
+- [Ma part d’Histoire](https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/identity/INTENT_KERNEL.md#ma-part-dhistoire)
+- [Les projets](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/PROJECTS.md)
+- [Rise & Fall](https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/projects/rise-and-fall/README.md)
+- [Minesteggio](https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/projects/musee/manuscript/n1/01-minesteggio-et-patrimoine.md)
+- [Suicide Corse](https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/projects/suicide-corse/README.md)
+- [Corsica2038](https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/projects/2038/manuscript/01-ouverture.md)
+- [PrivAI](https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/projects/privai/manuscript/n1/00-qui-restera-souverain.md)
+- [Construire mon jumeau numérique avant le 27 septembre](https://github.com/JeanHuguesRobert/cogentia/blob/e3bd400e5c1edf5ef3efc615f58142efba94ff40/research/publications/2026-07-04_construire_mon_jumeau_numerique_avant_le_27_septembre.md)
+- [Définition publique du Jumeau](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/twin/README.md)
+- [Atelier du Livre Vivant](https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/research/atelier_du_livre_vivant.md)
+- [Retour d’U Pertitellu](https://github.com/JeanHuguesRobert/inseme/issues/59#issuecomment-8011176672)

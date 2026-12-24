@@ -24,38 +24,41 @@ provenance:
 review:
   status: unreviewed
   reviewed_by: []
+last_modified_at: '2026-12-24'
 ---
 
 # Genèse d’un Jumeau
 
-Le Jumeau Numérique de Jean Hugues Noël Robert n'est pas apparu en une seule fois. L'enquête devra reconstruire les étapes par lesquelles un ensemble d'outils informatiques, d'écrits et d'interactions est devenu un projet de continuité cognitive personnelle. Le récit ne doit pas faire passer une architecture actuelle pour une intention présente dès l'origine.
+## Une mémoire que l'on peut mobiliser
 
-## Retrouver les étapes
+Les expériences de coordination assistée par l'intelligence artificielle que Jean Hugues Noël Robert mène depuis 2022 éclairent l'émergence de son projet de Jumeau Numérique. Celui-ci n'est pas apparu en une seule fois. La multiplication des écrits, des conversations et des outils fait naître un besoin de continuité : retrouver une idée sans recommencer toute la recherche, reprendre un dossier, relier une décision à ses raisons.
 
-La [chronologie personnelle](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/TIMELINE.md) situe depuis 2022 plusieurs expériences de coordination assistée par l'IA. Elle rapproche ensuite le projet du Jumeau des questions de transmission et de souveraineté cognitive. Ce repère autobiographique appelle une enquête sur les outils effectivement employés, leurs dates, les traces conservées et les changements de finalité.
+Le 4 juillet 2026, un texte intitulé [Construire mon jumeau numérique avant le 27 septembre](https://github.com/JeanHuguesRobert/cogentia/blob/e3bd400e5c1edf5ef3efc615f58142efba94ff40/research/publications/2026-07-04_construire_mon_jumeau_numerique_avant_le_27_septembre.md) précise un objectif : transformer un corpus personnel en capacité d'action sous mandat.
 
-Le 4 juillet 2026, un texte intitulé [Construire mon jumeau numérique avant le 27 septembre](https://github.com/JeanHuguesRobert/cogentia/blob/e3bd400e5c1edf5ef3efc615f58142efba94ff40/research/publications/2026-07-04_construire_mon_jumeau_numerique_avant_le_27_septembre.md) présente un objectif concret : transformer un corpus personnel en capacité d'action sous mandat. Il distingue l'IA sans corpus, le corpus sans IA et leur articulation sous contrôle humain. Il décrit également le changement de fonction de GitHub, devenu atelier de travail, mémoire et registre d'actes. L'échéance annoncée est une intention datée, pas une preuve de réalisation.
+Trois phrases de ce texte résument le déplacement recherché :
 
-Le [bilan documentaire du 4 juillet](https://github.com/JeanHuguesRobert/cogentia/blob/e3bd400e5c1edf5ef3efc615f58142efba94ff40/research/snapshots/2026-07-04_github_activity_and_digital_twin_progress.md) propose une lecture de la transformation des dépôts pendant les deux mois précédents. Cette interprétation devra être confrontée à l'histoire Git et aux documents contemporains, plutôt que reprise comme une explication définitive.
+> Avec une IA sans corpus, il bavarde.
+>
+> Avec un corpus sans IA, il archive.
+>
+> Avec un jumeau numérique sous mandat, il commence à augmenter réellement sa capacité d'action.
 
-La [définition publique du Jumeau](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/twin/README.md) distingue aujourd'hui le sujet humain, sa continuité cognitive organisée et Agent John. Les [apprentissages consignés](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/twin/AGENT_JOHN_LEARNINGS_FR.md) et la [feuille de route évolutive](https://github.com/JeanHuguesRobert/cogentia/blob/e3bd400e5c1edf5ef3efc615f58142efba94ff40/docs/digital-twin-agile-roadmap.md) offrent des sources pour étudier comment les exigences de confiance, de portabilité, de contrôle et de reprise ont été formulées. Les exigences déclarées ne suffisent pas à établir leur effectivité.
+Le texte fixe un objectif pour septembre ; il n'établit pas à lui seul que cet objectif a été atteint.
 
-## Une histoire des transformations
+Imaginons la reprise d'un dossier interrompu depuis plusieurs mois. Une archive permet de retrouver des documents. Un assistant qui ne les connaît pas peut suggérer une méthode générale. Un agent qui dispose de la mémoire pertinente et d'un mandat pourrait retrouver les décisions, rapprocher les pièces, préparer une synthèse et proposer les actions utiles. La personne reste libre de corriger cette synthèse et de décider de la suite.
 
-L'enquête suivra les changements de pratique : passer de conversations dispersées à une mémoire durable ; rendre les sources mobilisables ; transmettre un travail entre agents ; déléguer des actes délimités ; observer les effets et corriger les méthodes. Pour chaque étape, il s'agira de retrouver le problème initial, la solution essayée, ce qui a réellement changé et les limites constatées.
+## Le changement de fonction des outils
 
-Cette histoire n'est pas un manuel technique. Les procédures opérationnelles restent dans les dépôts qui les maintiennent. Mémoires cherchera à expliquer comment une personne apprend à travailler avec son Jumeau, et comment l'instrument se transforme en retour.
+GitHub, initialement associé au développement de logiciels, devient dans cette démarche un atelier de connaissances. Les modifications laissent des traces datées. Les travaux encore ouverts peuvent être décrits de manière à être repris par une autre personne ou un autre agent.
 
-## Le Design in the Open
+Le Jumeau personnel se distingue de la personne elle-même. La définition publique du projet distingue le sujet humain, sa continuité cognitive organisée et Agent John, un agent artificiel susceptible de mobiliser les connaissances et d'effectuer des tâches confiées. Une représentation documentaire peut exister sans agent autonome ; un agent n'est pas pour autant investi de toutes les responsabilités de son sujet.
 
-Le 24 décembre 2026, Jean Hugues Noël Robert explicite la démarche de cette enquête : construire son propre Jumeau, documenter sa construction en cours, puis tenter de généraliser les capacités acquises. Il inscrit cette démarche dans le **Design in the Open**, déjà mentionné dans le [document de présentation de Cogentia](https://github.com/JeanHuguesRobert/cogentia/blob/e3bd400e5c1edf5ef3efc615f58142efba94ff40/research/cogentia-digital-twin.md) daté d'avril 2026.
+Le projet vise à rendre cette mémoire et ces capacités portables, corrigibles et transmissibles. La dépendance envers un seul fournisseur d'IA serait contradictoire avec la liberté recherchée.
 
-L'expérience informatique du sujet lui permet de transformer ses instruments lorsqu'ils se révèlent insuffisants. Elle constitue un avantage pour ce premier cas, non une condition à imposer aux suivants. La généralisation restera une hypothèse tant qu'une autre personne n'aura pas pu réutiliser effectivement les méthodes et les outils.
+## Concevoir en ouvrant l'atelier
 
-La conception ouverte donne accès au cheminement, et pas seulement aux résultats stabilisés : les états intermédiaires, les hypothèses, les bifurcations et les corrections deviennent des matériaux de coopération. L'ouverture de la méthode n'implique pas l'ouverture de toutes les données personnelles du sujet. Mémoires en documente les dimensions partageables ; Cogentia conserve les mécanismes techniques réutilisables.
+Le document de présentation de Cogentia d'avril 2026 évoque déjà le Design in the Open, la conception ouverte. Le 24 décembre, le Baron Mariani explicite la démarche : construire son propre Jumeau, rendre sa construction intelligible et tenter de généraliser les capacités acquises.
 
-## Du cas particulier à une capacité partageable
+L'ouverture des méthodes permet à d'autres de comprendre les choix, de critiquer les résultats et de reprendre ce qui leur est utile. Elle ne requiert pas de publier la totalité des données personnelles qui nourrissent le Jumeau.
 
-La construction d'un Livre Vivant consacré à son propre parcours constitue elle-même une nouvelle expérience. La mémoire documentaire peut être utile sans agent autonome ; un agent peut ensuite mobiliser cette mémoire selon les choix du sujet. Le chemin n'a pas à être identique pour tous.
-
-Les prochains travaux devront retrouver les premiers échanges, les bifurcations et les échecs à partir de traces attribuées, puis distinguer ce qui est particulier à cette existence de ce qui peut aider d'autres personnes à constituer leurs propres Mémoires.
+Le parcours d'un informaticien lui donne un avantage : il peut modifier ses instruments lorsqu'ils se révèlent insuffisants. La véritable transmission de cette expérience consisterait à rendre de telles capacités accessibles à des personnes qui n'ont pas eu la même formation.

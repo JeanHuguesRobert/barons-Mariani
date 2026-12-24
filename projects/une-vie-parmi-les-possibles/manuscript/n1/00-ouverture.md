@@ -1,5 +1,5 @@
 ---
-title: Une existence en construction
+title: Le Livre de ma vie
 author: Agent John — proposition éditoriale
 date: '2026-12-23'
 license: CC BY-SA 4.0
@@ -17,21 +17,23 @@ provenance:
   - https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/README.md
   - https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/CONVICTIONS.md
   - https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/livre_vivant.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/research/livre_vivant.md
 review:
   status: unreviewed
   reviewed_by: []
+last_modified_at: '2026-12-24'
 ---
 
-# Une existence en construction
+# Le Livre de ma vie
 
-Pourquoi consacrer un livre à une personne encore vivante ? Non pour établir son importance, mais pour comprendre comment se construit une existence : ce qui a été reçu, ce qui a été choisi, les contraintes rencontrées, les chemins abandonnés et ce qui reste possible.
+Le 25 décembre 1965, à midi, naissait à Nîmes Jean Hugues Noël Robert, baron Mariani. Soixante et un ans plus tard, une question donne naissance à ce livre : pourquoi attendre la fin d'une existence pour commencer à la raconter ?
 
-Le 24 décembre 2026, Jean Hugues Noël Robert en précise l'ambition : « Le Livre de ma vie », mais aussi une expérience dont les acquis permettraient à chacun d'écrire le sien. Il s'agit d'une œuvre qui accompagne une existence plutôt que d'attendre son terme pour en dresser le bilan. Ses éditions pourront être achevées ; elle restera, elle, ouverte. Même après la mort de son auteur, les découvertes, les témoignages et le travail attribuable de son Jumeau Numérique pourront en renouveler les expressions. Ce sera alors la continuation de l'Œuvre, non celle de la vie biologique.
+Une vie est faite de ce que l'on reçoit, de ce que l'on choisit, des personnes que l'on rencontre et des circonstances auxquelles on doit répondre. Les chemins abandonnés lui appartiennent autant que ceux que l'on a parcourus. Le présent ne donne pas au passé une signification définitive ; il offre un nouveau point de vue pour le comprendre.
 
-Jean Hugues Noël Robert est le sujet de cette enquête et l'un de ses contributeurs. Son témoignage a une valeur propre ; il n'épuise pas le regard que d'autres peuvent porter sur son parcours. Un livre n'est pas son sujet, pas davantage qu'une carte n'est son territoire.
+L'homme dont il est ici question a travaillé dans l'informatique, entrepris, fondé une association en Corse et développé une réflexion sur la coopération et la liberté. Il a entrepris de constituer un Jumeau Numérique personnel : non une copie de lui-même, mais un ensemble de connaissances et d'instruments permettant de retrouver ses écrits, de poursuivre ses travaux et de transmettre une partie de son patrimoine intellectuel.
 
-Ce livre se construit à partir de documents, de souvenirs attribués, de traces d'actes et de témoignages. Il ne cherche pas à faire de chaque épisode ancien la préfiguration nécessaire d'une conviction actuelle. Il laisse une place aux contradictions et aux incertitudes.
+Ce livre ne se confond pas avec son sujet. Il associe les souvenirs de l'intéressé, ses écrits et le regard de ceux qui les rapprochent. Le lecteur peut rencontrer une personne sans avoir à adopter ses convictions.
 
-Le passé demande une reconstruction attentive ; l'avenir demande l'exploration des possibles. Les deux regards se rencontrent dans le présent, où des choix produisent des conséquences qui pourront, à leur tour, être documentées.
+Mémoires appartient à une forme particulière d'œuvre : le Livre Vivant. Les éditions successives fixent des états de l'œuvre, tandis que celle-ci continue d'évoluer. Des découvertes, des corrections, des expériences et d'autres regards peuvent enrichir le récit. Une édition peut s'achever alors même que la vie qu'elle raconte se poursuit.
 
-La question de fond n'est donc pas seulement : qui est Jean Hugues Noël Robert ? Elle est aussi : que peut apprendre une personne de l'effort entrepris pour rendre son existence intelligible et transmissible ?
+Il y a enfin dans cette entreprise une ambition qui dépasse cette existence particulière : que chacun puisse, s'il le souhaite, écrire le Livre de sa vie.

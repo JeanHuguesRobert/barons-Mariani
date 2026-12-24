@@ -2,14 +2,21 @@ schema: living-book.selection/v0
 id: n1-working
 status: working
 frozen: false
-title: "Mémoires — numéro 1 en préparation"
-updated: "2026-12-24"
+title: Mémoires — numéro 1 en préparation
+updated: '2026-12-24'
 chapters:
-  - manuscript/n1/00-ouverture.md
-  - manuscript/n1/01-fils-du-parcours.md
-  - manuscript/n1/02-experimenter-sur-soi.md
-  - manuscript/n1/03-genese-d-un-jumeau.md
+- manuscript/n1/00-ouverture.md
+- manuscript/n1/04-heritages.md
+- manuscript/n1/01-fils-du-parcours.md
+- manuscript/n1/08-bifurcations.md
+- manuscript/n1/05-convictions.md
+- manuscript/n1/06-projets.md
+- manuscript/n1/03-genese-d-un-jumeau.md
+- manuscript/n1/02-experimenter-sur-soi.md
+- manuscript/n1/07-transmission.md
 magazine:
-  - magazine/2026-12-23-naissance-du-projet.md
+- magazine/2026-12-23-naissance-du-projet.md
 annexes:
-  - annexes/sources-et-questions.md
+- annexes/sources-et-questions.md
+editorial_notes:
+- journals/n1-preparation-2026-12-25.md

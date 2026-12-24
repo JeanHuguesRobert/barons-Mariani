@@ -42,7 +42,9 @@ Le 24 décembre 2026, Jean Hugues Noël Robert caractérise cette entreprise com
 
 ## Numéro 1 — En préparation
 
-[Lire l'ouverture](manuscript/n1/00-ouverture.md) · [Le parcours](manuscript/n1/01-fils-du-parcours.md) · [Le Jumeau comme expérience](manuscript/n1/02-experimenter-sur-soi.md) · [Genèse d’un Jumeau](manuscript/n1/03-genese-d-un-jumeau.md) · [Sources](annexes/sources-et-questions.md).
+Objectif de gel : 25 décembre 2026, 61e anniversaire du sujet. [Préparation éditoriale](journals/n1-preparation-2026-12-25.md).
+
+[Le Livre de ma vie](manuscript/n1/00-ouverture.md) · [Ce que l’on reçoit](manuscript/n1/04-heritages.md) · [Des fils plutôt qu’un destin](manuscript/n1/01-fils-du-parcours.md) · [Les bifurcations d’une vie](manuscript/n1/08-bifurcations.md) · [Ce que je crois](manuscript/n1/05-convictions.md) · [Ce que je construis](manuscript/n1/06-projets.md) · [Genèse d’un Jumeau](manuscript/n1/03-genese-d-un-jumeau.md) · [Expérimenter sur soi](manuscript/n1/02-experimenter-sur-soi.md) · [Ce que je souhaite transmettre](manuscript/n1/07-transmission.md) · [Sources](annexes/sources-et-questions.md).
 
 Le titre **Mémoires** et l'adresse canonique `memoires.baronsmariani.org` ont été retenus le 24 décembre 2026 par Jean Hugues Noël Robert. Le nom de travail initial, *Une vie parmi les Possibles*, demeure dans l'historique Git. DNS provisionné et vérifié le 24 décembre 2026 ; site HTTPS non encore déployé, aucune édition gelée. Le texte est une proposition éditoriale d'Agent John, non un récit autobiographique validé par le sujet. Le [paquet #185](https://github.com/JeanHuguesRobert/barons-Mariani/issues/185) porte la reprise et les décisions éditoriales.
 
