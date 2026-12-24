@@ -23,6 +23,14 @@ document_function: parliamentary-amendment-candidate-and-working-note
 review:
   status: unreviewed
   reviewed_by: []
+provenance:
+  origin_type: repository
+  origin_repository: JeanHuguesRobert/barons-Mariani
+  origin_ref: 6ed283bef03a46242f1d3c57812f28c41158b8e8
+  origin_date: unknown
+  derived_from: []
+---
+
 ## Passerelle historique — Paoli, Révolution et effectivité
 
 [Étude historique Paoli : rupture institutionnelle et principe d'effectivité](paoli_france_revolutionnaire_effectivite.md). Cette passerelle ouvre un dossier probatoire autonome : elle ne constitue pas une preuve d'influence constitutionnelle directe ni une assimilation des normes de 1793 aux normes actuelles.

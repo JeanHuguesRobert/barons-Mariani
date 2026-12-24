@@ -10,10 +10,11 @@ visibility: public
 lifecycle_state: stable
 update_policy: UP-DEFAULT-REVIEWED
 version: '1.0'
-canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/le_pere_noel_revient.md
+canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/le-pere-noel-revient.md
 license: CC BY-SA 4.0
 provenance:
-  origin_type: authored
+  origin_type: repository
+  intellectual_origin: authored
   origin_repository: JeanHuguesRobert/barons-Mariani
   origin_path: research/le_pere_noel_revient.md
   derived_from: []
