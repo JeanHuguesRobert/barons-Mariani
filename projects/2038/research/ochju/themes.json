@@ -1060,6 +1060,30 @@
         "T03"
       ],
       "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-de546147ddd92bbba7567094",
+      "url": "https://www.ccomptes.fr/fr/publications/centre-departemental-de-gestion-de-la-fonction-publique-territoriale-de-la-corse-du",
+      "title": "Centre départemental de gestion de la fonction publique territoriale de la Corse-du-Sud",
+      "publisher": "Chambre régionale des comptes de Corse",
+      "published": "2026-12-22",
+      "period": "Exercices 2020 et suivants",
+      "scope": "CDG 2A, gouvernance, comptabilité, cotisations et gestion des ressources humaines",
+      "kind": "institutional_report",
+      "locator": "Synthèse officielle publiée le 22 décembre 2026 ; constats sur les décisions, délégations, comptabilité et recommandations",
+      "relevance": "La CRC relève des défauts de formalisation et de conservation des décisions, des actes sans délégation du conseil, des taux de cotisations non fixés par le conseil, des irrégularités de gestion et 16 rappels au droit et trois recommandations. Certaines mesures correctrices ont été engagées selon la chambre.",
+      "question": "Comment rendre les décisions, délégations, cotisations et suites des contrôles vérifiables en continu, avec protection des données non publiques ?",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        7,
+        9,
+        13
+      ],
+      "topics": [
+        "T01",
+        "T12"
+      ],
+      "status": "reference_checked_not_conclusion"
     }
   ]
 }
