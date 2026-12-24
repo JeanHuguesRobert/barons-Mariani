@@ -33,6 +33,14 @@ provenance:
   - https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/twin/README.md
   - https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/research/atelier_du_livre_vivant.md
   - https://github.com/JeanHuguesRobert/inseme/issues/59#issuecomment-8011176672
+  - https://github.com/acorsica/Kudos/blob/2d88ec94a4cc9430e3e4d29017d9b1ea2e2a5192/dossier-de-soumission/biographie_auteur.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/9f68af001a727f9665c4ffd7b3cb20a958c8f812/research/logique_capacitaire_jhr_forth_linkos_fractanet.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/9f68af001a727f9665c4ffd7b3cb20a958c8f812/research/virteal_yanug_bouders_biographical_history.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/9f68af001a727f9665c4ffd7b3cb20a958c8f812/hosted/digipees/HISTORY.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/9f68af001a727f9665c4ffd7b3cb20a958c8f812/research/institut_mariani.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/9f68af001a727f9665c4ffd7b3cb20a958c8f812/research/kudocracy.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/9f68af001a727f9665c4ffd7b3cb20a958c8f812/research/biographie/attrition_financiere_depossession_reconstruction_capacitaire_2026-11-07.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/9f68af001a727f9665c4ffd7b3cb20a958c8f812/research/backup_blogpost.md
 review:
   status: unreviewed
   reviewed_by: []
@@ -62,3 +70,11 @@ Les témoignages personnels, documents de projet et observations techniques écl
 - [Définition publique du Jumeau](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/twin/README.md)
 - [Atelier du Livre Vivant](https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/research/atelier_du_livre_vivant.md)
 - [Retour d’U Pertitellu](https://github.com/JeanHuguesRobert/inseme/issues/59#issuecomment-8011176672)
+- [Biographie de l’auteur de Kudos](https://github.com/acorsica/Kudos/blob/2d88ec94a4cc9430e3e4d29017d9b1ea2e2a5192/dossier-de-soumission/biographie_auteur.md)
+- [De Forth à FractaNet](https://github.com/JeanHuguesRobert/barons-Mariani/blob/9f68af001a727f9665c4ffd7b3cb20a958c8f812/research/logique_capacitaire_jhr_forth_linkos_fractanet.md)
+- [Virteal, YanUg et les Bouders](https://github.com/JeanHuguesRobert/barons-Mariani/blob/9f68af001a727f9665c4ffd7b3cb20a958c8f812/research/virteal_yanug_bouders_biographical_history.md)
+- [Les Digipees](https://github.com/JeanHuguesRobert/barons-Mariani/blob/9f68af001a727f9665c4ffd7b3cb20a958c8f812/hosted/digipees/HISTORY.md)
+- [L’histoire de l’Institut Mariani](https://github.com/JeanHuguesRobert/barons-Mariani/blob/9f68af001a727f9665c4ffd7b3cb20a958c8f812/research/institut_mariani.md)
+- [Kudocracy](https://github.com/JeanHuguesRobert/barons-Mariani/blob/9f68af001a727f9665c4ffd7b3cb20a958c8f812/research/kudocracy.md)
+- [Trajectoire financière — témoignage du 7 novembre 2026](https://github.com/JeanHuguesRobert/barons-Mariani/blob/9f68af001a727f9665c4ffd7b3cb20a958c8f812/research/biographie/attrition_financiere_depossession_reconstruction_capacitaire_2026-11-07.md)
+- [Backup — publication du 30 octobre 2025](https://github.com/JeanHuguesRobert/barons-Mariani/blob/9f68af001a727f9665c4ffd7b3cb20a958c8f812/research/backup_blogpost.md)

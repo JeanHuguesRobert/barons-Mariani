@@ -34,3 +34,11 @@ La note de fabrication figure dans editorial_inputs du reçu mais pas parmi les 
 Relevé de travail (prévisualisations, non gelées) : HTML 72 835 octets, PDF 69 351 octets, EPUB 24 556 octets. Rendus temporaires retirés après contrôle, conformément à la politique de rétention. Pas de revue visuelle complète ni d'arbitrage humain définitif. Aucun gel ni déploiement effectué.
 
 Les opérations du premier essai interrompu ont échoué avant écriture (syntaxe, puis longueur du script) ; les écritures suivantes ont été reprises et vérifiées. Trace de contrôle hct_dc0fb506-9aef-4632-8ef6-2a5d7a6b01a7.
+
+## Enrichissement biographique — deuxième passage du 24 décembre
+
+Le numéro contient maintenant quinze chapitres et 6 459 mots de récit (comptage par espaces hors métadonnées). Six chapitres nouveaux : jeunesse informatique, Virteal et graphisme, voyage immobile et hospitalité, démocratie liquide et Institut Mariani, reconstruction capacitaire, fiction Backup de 2025. Les passages Montaury et vidéos de 2007 ont été déplacés dans les nouvelles unités ; le parcours professionnel est enrichi, notamment par Fix Bugs First et les filiations de collaborateurs. Les sources sont publiques et versionnées. Le récit Backup est explicitement traité comme fiction, non comme biographie accomplie.
+
+Contrôle : 43 références Git épinglées présentes ; 17 textes destinés à la lecture (15 chapitres, Magazine, annexe), une note éditoriale exclue. Factory 0adf81cea1c4728323e08d9f37fc104cc235bfa8 ; HTML 95 656 octets, PDF 103 227 octets (27 pages), EPUB 36 201 octets. Vérification des empreintes, de la présence des titres ajoutés, de l'intégrité de l'EPUB et de l'absence du marqueur éditorial dans le texte extrait du PDF, du HTML et de l'EPUB. Aucun avertissement de résolution. Rendus temporaires retirés. Trace hct_c31730a3-abbf-48bf-bc2f-8f06a9c797f2. Contrôle non indépendant, sans revue graphique complète.
+
+Les lacunes restent notamment les années d'enfance, la formation au-delà de Montaury, les souvenirs personnels et familiaux, la vie quotidienne et les réalisations artistiques et littéraires. Ne pas les combler par des inventions. Préférer les traces et les textes originaux à une inflation de synthèses doctrinales. Pas de gel ni de publication du site à ce stade.
