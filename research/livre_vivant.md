@@ -5,7 +5,7 @@ description: "Définition source du concept de Livre Vivant : cinq faces complé
 author: "Jean Hugues Noël Robert, baron Mariani"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-10-02"
-last_modified_at: "2026-12-21"
+last_modified_at: "2026-12-24"
 version: "0.6"
 status: "working-paper"
 license: "CC BY-SA 4.0"
@@ -843,6 +843,14 @@ Règle candidate :
 Une page, un concept, une Personne, une source, une chronologie ou une application peut être réutilisée ou projetée dans plusieurs Livres sans que chaque Livre en devienne la source.
 
 Une projection locale peut apporter son contexte propre tout en conservant un pointeur stable vers l'objet référencé.
+
+**Autonomie de lecture et pluralité des expressions — clarification du Principal, 24 décembre 2026.**
+
+La règle « Link, don't clone » porte sur l'identité, la provenance et la maintenance des sources souveraines ; elle n'est pas une règle d'économie des contenus éditoriaux. Chaque Livre Vivant doit pouvoir être le premier contact d'un lecteur avec l'ensemble de nos travaux. Supposer par défaut un lecteur qui ne connaît encore ni nos autres Livres, ni notre vocabulaire, ni notre histoire. Lui donner dans le Livre lui-même les éléments nécessaires à sa compréhension ; un lien vers un autre Livre approfondit la lecture, il ne dispense pas de cette intelligibilité.
+
+La présence des mêmes informations dans plusieurs Livres n'est pas un défaut en soi, même pour un lecteur qui les connaît déjà. Les présenter autrement — par le style, le point de vue, l'échelle, le contexte, le récit ou la pédagogie — peut enrichir leur compréhension. La capacité de l'IA à produire cette diversité d'expressions à partir de connaissances communes est précisément une richesse de notre démarche. Ne pas imposer non plus la variation pour elle-même : la reprise d'un passage identique est légitime lorsqu'elle sert le lecteur.
+
+**Critère éditorial :** juger la pertinence et l'intelligibilité pour le lecteur de chaque œuvre, non l'absence de recoupements entre œuvres. Conserver les liens de provenance et la qualification des faits dans les différentes expressions. L'autonomie de lecture n'exige pas de reproduire intégralement le Corpus ni d'abolir les annexes.
 
 ### 12.2. Trois niveaux
 

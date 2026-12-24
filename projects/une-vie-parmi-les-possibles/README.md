@@ -48,7 +48,7 @@ Le titre **Mémoires** et l'adresse canonique `memoires.baronsmariani.org` ont �
 
 [*Rise & Fall of the Mariani Family*](../rise-and-fall/README.md) ([site public](https://riseandfall.baronsmariani.org/)) étudie les trajectoires et les bifurcations de capacité de la famille Mariani à l'échelle intergénérationnelle. *Mémoires* prend pour objet une existence particulière au sein de cette histoire : les héritages reçus, les choix propres au sujet, les capacités acquises ou perdues et ce qui pourra être transmis.
 
-Les deux enquêtes se complètent par référence aux mêmes sources lorsque celles-ci sont pertinentes, sans dupliquer les dossiers ni déduire mécaniquement une trajectoire individuelle de la trajectoire familiale. La reconstitution des héritages et l'exploration des transmissions possibles relèvent des deux regards de Janus.
+Les deux enquêtes se complètent en mobilisant les mêmes sources lorsqu'elles sont pertinentes, sans créer de sources souveraines concurrentes ni déduire mécaniquement une trajectoire individuelle de la trajectoire familiale. Chacune peut raconter les mêmes faits dans son propre contexte, avec un style ou un angle différent, pour rester intelligible à un lecteur qui découvre nos travaux. Voir la [doctrine commune : autonomie de lecture et pluralité des expressions](../../research/livre_vivant.md#121-link-dont-clone). La reconstitution des héritages et l'exploration des transmissions possibles relèvent des deux regards de Janus.
 
 ## 1. Nature de l'objet : un Livre Vivant
 
