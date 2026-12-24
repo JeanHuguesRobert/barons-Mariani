@@ -38,6 +38,8 @@ document_kind: project-index
 Une enquête biographique évolutive consacrée à Jean Hugues Noël Robert, et une expérience de construction d'un Jumeau Documentaire. Le pluriel du titre réunit le récit personnel, la diversité des souvenirs et des traces, ainsi que les regards d'autrui. L'expérience vise une capacité accessible à chacun : constituer et transmettre ses propres Mémoires tout au long de sa vie.
 
 
+Le 24 décembre 2026, Jean Hugues Noël Robert caractérise cette entreprise comme **« Le Livre de ma vie »**, avec pour ambition de permettre à terme à chacun d'écrire le sien. Il ne s'agit pas d'attendre la fin d'une existence pour la raconter : le Livre l'accompagne, se nourrit de son passé et participe à l'exploration de ses possibles. Il est donc par nature inachevé, même si ses éditions successives peuvent être achevées et gelées. Après la mort du sujet, l'Œuvre pourra se poursuivre autrement, notamment grâce à son Jumeau Numérique et aux contributions documentaires ultérieures, sans attribuer rétroactivement au sujet leurs nouveaux actes ou paroles.
+
 ## Numéro 1 — En préparation
 
 [Lire l'ouverture](manuscript/n1/00-ouverture.md) · [Le parcours](manuscript/n1/01-fils-du-parcours.md) · [Le Jumeau comme expérience](manuscript/n1/02-experimenter-sur-soi.md) · [Genèse d’un Jumeau](manuscript/n1/03-genese-d-un-jumeau.md) · [Sources](annexes/sources-et-questions.md).
