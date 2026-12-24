@@ -6,7 +6,7 @@ author: "Agent John — proposition éditoriale issue des orientations de Jean H
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-24"
 last_modified_at: "2026-12-24"
-version: "0.1"
+version: "0.1.1"
 status: working-paper
 language: fr
 license: CC BY-SA 4.0
@@ -39,7 +39,7 @@ review:
 
 *Guide de conception, de création et d'édition à l'usage des humains et de leurs agents.*
 
-Version de travail 0.1 — 24 décembre 2026.
+Version de travail 0.1.1 — 24 décembre 2026.
 
 ## 1. Une œuvre que l'on peut cultiver
 
@@ -153,15 +153,19 @@ Prenons [Genèse d'un Jumeau](../projects/une-vie-parmi-les-possibles/manuscript
 
 **Expression narrative accessible :**
 
-> Le Jumeau Numérique ne s'est pas construit d'un seul coup. Des écrits, des outils et des conversations ont peu à peu pris place dans un projet commun. En juillet 2026, un objectif se précise : ne plus seulement conserver des connaissances, mais pouvoir les mobiliser pour agir, selon des missions confiées par la personne concernée. C'est l'histoire de ce passage que nous voulons raconter.
+> Le Jumeau Numérique ne s'est pas construit d'un seul coup. Des écrits, des outils et des conversations ont peu à peu pris place dans un projet commun. En juillet 2026, un objectif se précise : ne plus seulement conserver des connaissances, mais pouvoir les mobiliser pour agir, selon des missions confiées par la personne concernée. L'objectif annoncé ne dit pas encore dans quelle mesure cette capacité est devenue effective. C'est l'histoire de ce passage que nous voulons raconter.
 
 **Expression conceptuelle condensée :**
 
 > La construction du Jumeau est une genèse progressive : des traces et instruments dispersés vers un Corpus mobilisable par une capacité d'action sous mandat. L'objectif explicité le 4 juillet 2026 ne constitue pas, en lui-même, une preuve d'effectivité.
 
-La première expression privilégie une progression accessible. La seconde explicite plus directement la distinction entre intention et effectivité. Pour une version grand public rigoureuse qui reprendrait la date de l'objectif, il serait utile d'expliciter également que celui-ci reste à confronter aux réalisations. Aucun de ces passages ne remplace le chapitre complet. L'auteur peut choisir, corriger ou combiner leurs propriétés ; l'atelier peut faire remonter les corrections vers une description de ce qu'il souhaite exprimer.
+La première expression privilégie une progression accessible. La seconde explicite plus directement la distinction entre intention et effectivité. Les deux préservent cette distinction, qui faisait partie des invariants de la demande. Elle avait été insuffisamment exprimée dans la première variante de la version initiale du guide : la correction illustre la nécessité de contrôler chaque invariant dans chaque réalisation. Aucun de ces passages ne remplace le chapitre complet. L'auteur peut choisir, corriger ou combiner leurs propriétés ; l'atelier peut faire remonter les corrections vers une description de ce qu'il souhaite exprimer.
 
 Cette expérience est réalisable dans une conversation ordinaire. Elle ne dépend pas encore d'une interface de CAO spécialisée. L'étape suivante est de mesurer la fidélité des variantes, leur utilité et le coût de leur production ; cette section montre des résultats textuels, pas un benchmark d'inférence.
+
+### 7.1 Retour d'expérience — Atelier 001
+
+La [première expérience complète sur Mémoires](../projects/une-vie-parmi-les-possibles/journals/atelier-001/README.md) a produit une description reconstruite du chapitre, deux réalisations de genres différents, puis une intention locale révisée et sa propagation dans les deux textes. Comparer les passages hors périmètre permet de vérifier leur conservation mécanique ; contrôler les invariants de sens relève d'une revue éditoriale, distincte. Un même agent a réalisé et revu l'essai ; l'arbitrage de l'auteur et une reproduction par d'autres agents restent ouverts. Il n'a fallu ni schéma nouveau ni modification du manuscrit sélectionné.
 
 ## 8. Fabriquer et faire vivre le Livre
 

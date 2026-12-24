@@ -52,6 +52,10 @@ Le titre **Mémoires** et l'adresse canonique `memoires.baronsmariani.org` ont �
 
 Les deux enquêtes se complètent en mobilisant les mêmes sources lorsqu'elles sont pertinentes, sans créer de sources souveraines concurrentes ni déduire mécaniquement une trajectoire individuelle de la trajectoire familiale. Chacune peut raconter les mêmes faits dans son propre contexte, avec un style ou un angle différent, pour rester intelligible à un lecteur qui découvre nos travaux. Voir la [doctrine commune : autonomie de lecture et pluralité des expressions](../../research/livre_vivant.md#121-link-dont-clone). La reconstitution des héritages et l'exploration des transmissions possibles relèvent des deux regards de Janus.
 
+## L'Atelier — expérimentations éditoriales
+
+[Atelier 001 — Genèse d'un Jumeau](journals/atelier-001/README.md) : analyse du chapitre, deux expressions, modification locale d'intention et propagation vérifiée ; deux esquisses de composition à l'échelle du Livre. Ces matériaux ne constituent pas une nouvelle sélection éditoriale ni une édition.
+
 ## 1. Nature de l'objet : un Livre Vivant
 
 Ce projet applique la doctrine du **Livre Vivant** (*JeanHuguesRobert/barons-Mariani/research/livre_vivant.md*). Mémoires sert de cas expérimental à [L'Atelier du Livre Vivant](../../research/atelier_du_livre_vivant.md), guide de conception, de création et d'édition à l'usage des humains et de leurs agents.

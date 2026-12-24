@@ -38,7 +38,11 @@ La définition publique distingue trois éléments : la personne elle-même, l'o
 
 ## À quel moment la mémoire devient-elle une capacité d'action ?
 
-Un texte du 4 juillet 2026, [Construire mon jumeau numérique avant le 27 septembre](https://github.com/JeanHuguesRobert/cogentia/blob/e3bd400e5c1edf5ef3efc615f58142efba94ff40/research/publications/2026-07-04_construire_mon_jumeau_numerique_avant_le_27_septembre.md), énonce l'objectif : articuler un corpus personnel et l'assistance de l'IA pour augmenter la capacité d'action sous mandat. GitHub est alors décrit comme un atelier, une mémoire et un registre d'actes. L'annonce d'une échéance ne permet pas de conclure à son respect.
+Un texte du 4 juillet 2026, [Construire mon jumeau numérique avant le 27 septembre](https://github.com/JeanHuguesRobert/cogentia/blob/e3bd400e5c1edf5ef3efc615f58142efba94ff40/research/publications/2026-07-04_construire_mon_jumeau_numerique_avant_le_27_septembre.md), énonce l'objectif : articuler un corpus personnel et l'assistance de l'IA pour augmenter la capacité d'action sous mandat.
+
+Prenons un cas hypothétique : reprendre un dossier interrompu depuis plusieurs mois. Une archive permet de retrouver les documents ; un assistant sans accès à cette mémoire propose une méthode générale ; un Jumeau mobilisant les documents et les décisions antérieures pourrait préparer une synthèse contextualisée, selon la mission confiée. La personne peut ensuite corriger la synthèse et décider de la suite. Le mandat désigne ici ce qu'elle lui a confié, non un transfert automatique de sa responsabilité.
+
+GitHub est alors décrit comme un atelier, une mémoire et un registre d'actes. L'annonce d'une échéance ne permet pas de conclure à son respect. L'exemple illustre l'objectif : il ne prouve pas qu'une telle opération a été réalisée.
 
 ## Comment retrouver la genèse de cette idée ?
 

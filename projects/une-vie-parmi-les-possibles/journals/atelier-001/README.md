@@ -74,6 +74,45 @@ La variante narrative place la bifurcation dans une chronologie ; la variante p�
 
 Cette observation propose une intention locale plus précise, qui reste à éprouver : faire comprendre concrètement la différence entre conserver des informations et mobiliser une capacité sous mandat, sans confondre exemple et acte attesté.
 
-## 4. Prochain geste
+## 4. Reconception locale et propagation effectivement réalisées
 
-Remodeler seulement l'unité bifurcation dans chacune des deux réalisations. Vérifier la préservation des autres unités par comparaison des fichiers et des propriétés par une revue éditoriale. Le manuscrit et la sélection de l'édition en préparation restent inchangés.
+Intention locale révisée (proposition de l'agent pour l'expérience, non arbitrage de l'auteur) : expliquer la différence entre une archive, un assistant sans accès au Corpus et un Jumeau mobilisant celui-ci sous mandat, à l'aide d'une situation concrète. Préserver la distinction entre projet annoncé et capacité démontrée, ainsi que l'autorité de la personne.
+
+Le cas choisi est hypothétique : la reprise d'un dossier interrompu depuis plusieurs mois. Il est dérivé des fonctions décrites dans le texte du 4 juillet, non d'une nouvelle affirmation biographique. Les deux réalisations ont été modifiées seulement dans leur unité bifurcation, en conservant leurs genres respectifs.
+
+Comparaison mécanique à la [révision initiale](https://github.com/JeanHuguesRobert/barons-Mariani/tree/1a8c2c7e4b97e244f527f40dde6a64460888f047/projects/une-vie-parmi-les-possibles/journals/atelier-001) (comptage par séparation d'espaces, sans métadonnées) :
+
+| Réalisation | Mots avant | Mots après | Delta de l'unité | Autres passages identiques octet pour octet |
+| --- | ---: | ---: | ---: | --- |
+| recit.md | 479 | 585 | +106 | Oui |
+| questions.md | 451 | 543 | +92 | Oui |
+
+## 5. Revue éditoriale de l'agent réalisateur
+
+| Propriété recherchée | Récit | Questions |
+| --- | --- | --- |
+| Genèse progressive et repères depuis 2022 | Présente | Présente |
+| Distinction entre archive, assistance et capacité sous mandat | Explicitée par le cas hypothétique | Explicitée par le même cas |
+| Objectif du 4 juillet et échéance non assimilée à une réalisation | Présent | Présent |
+| Sujet, continuité cognitive et Agent John distincts | Présent | Présent |
+| Design in the Open, avril et décembre 2026 | Présent | Présent |
+| Généralisation non démontrée, confidentialité préservée | Présent | Présent |
+| Genre distinct et reste du texte inchangé | Vérifié | Vérifié |
+
+La revue est celle du même agent qui a rédigé, non un contrôle indépendant. Elle ne constitue pas une preuve formelle d'équivalence sémantique. Les textes restent des condensés du chapitre initial : leurs métadonnées préservent les références, mais leur corps ne donne pas tous les liens documentaires ni tous les détails. Avant une éventuelle intégration, restituer les liens utiles au lecteur dans le corps ou les annexes. Les formulations pourront être appréciées et arbitrées par l'auteur.
+
+L'expérience a ainsi effectué analyse ascendante, deux synthèses, appréciation, reconception locale, deux transformations et comparaison des résultats. Elle a révélé une distinction utile : la conservation mécanique de passages et la préservation sémantique sont deux contrôles différents. La seconde exige un jugement. Le coût exact d'inférence de cette conversation n'est pas accessible ; les quantités de mots ne sont pas des mesures de consommation.
+
+## 6. À l'échelle de Mémoires : deux esquisses de composition
+
+Propositions de travail, non nouveau sommaire adopté. Le manuscrit actuel et sa sélection restent les quatre chapitres existants.
+
+**Possible A — une existence, regard de Janus.** Ouverture : Une existence en construction ; passé : héritages, formation, aventures professionnelles et autres expériences vécues (premier matériau : Des fils plutôt qu'un destin) ; présent : convictions et expérimentation sur soi ; futur : les projets, Genèse d'un Jumeau, transmission et ouverture des possibles. L'intérêt est de relier les trois temporalités, sans supposer que le présent était inscrit dans le passé.
+
+**Possible B — une vie par les capacités.** Ouverture : le Livre de ma vie ; capacités reçues et acquises (parcours et héritages) ; capacités perdues ou à reconquérir (sujets à documenter) ; apprendre et créer (expérimenter sur soi) ; concevoir et transmettre (Genèse d'un Jumeau et autres réalisations). Le récit est thématique plutôt que strictement chronologique ; des repères temporels peuvent traverser toutes les parties.
+
+Ces deux esquisses peuvent accueillir les chapitres existants et des développements à écrire. Elles diffèrent par leur principe de composition, sans supposer de nouveaux événements biographiques ni imposer d'abandonner la structure Janus. Une future exploration pourra repartir des intentions de Mémoires sans présenter le sommaire existant comme contrainte.
+
+## 7. Suite de l'expérience
+
+Présenter les réalisations et demander à l'auteur d'apprécier les propriétés qu'il souhaite conserver, puis éprouver les opérations sur une recomposition à l'échelle du Livre. Le manuscrit et la sélection de l'édition en préparation ne sont pas modifiés. Le modèle fractal n'est pas encore implémenté.

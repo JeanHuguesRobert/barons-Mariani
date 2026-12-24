@@ -38,7 +38,11 @@ Sa chronologie personnelle situe depuis 2022 plusieurs expériences de coordinat
 
 ## Le passage de la mémoire à l'action
 
-Le 4 juillet 2026, le texte [Construire mon jumeau numérique avant le 27 septembre](https://github.com/JeanHuguesRobert/cogentia/blob/e3bd400e5c1edf5ef3efc615f58142efba94ff40/research/publications/2026-07-04_construire_mon_jumeau_numerique_avant_le_27_septembre.md) donne un repère. Il ne s'agit plus seulement de conserver des écrits, mais de pouvoir mobiliser cette mémoire pour agir dans le cadre de missions confiées par la personne. Le texte présente GitHub comme une mémoire, un atelier et un registre d'actes. L'échéance qu'il annonce est un objectif à confronter aux réalisations, non une preuve qu'il a été atteint.
+Le 4 juillet 2026, le texte [Construire mon jumeau numérique avant le 27 septembre](https://github.com/JeanHuguesRobert/cogentia/blob/e3bd400e5c1edf5ef3efc615f58142efba94ff40/research/publications/2026-07-04_construire_mon_jumeau_numerique_avant_le_27_septembre.md) donne un repère. Il ne s'agit plus seulement de conserver des écrits, mais de pouvoir mobiliser cette mémoire pour agir dans le cadre de missions confiées par la personne.
+
+Imaginons une personne qui, après plusieurs mois d'interruption, souhaite reprendre un dossier. Une archive lui permet de retrouver ses documents. Un assistant sans accès à cette mémoire peut lui proposer une méthode générale. Un Jumeau qui dispose des connaissances pertinentes et d'un mandat pourrait retrouver les décisions prises, les rapprocher des pièces conservées, préparer une synthèse et signaler ce qui reste à faire. La personne garde la possibilité de corriger cette synthèse et de décider de la suite. Voilà la différence entre disposer d'une mémoire et pouvoir la mobiliser pour agir.
+
+C'est un exemple de la capacité recherchée, non le récit d'un acte attesté. Le texte de juillet présente GitHub comme une mémoire, un atelier et un registre d'actes. L'échéance qu'il annonce est un objectif à confronter aux réalisations, non une preuve qu'il a été atteint.
 
 ## Un instrument qui se transforme
 
