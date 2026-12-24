@@ -41,6 +41,11 @@ provenance:
   - https://github.com/JeanHuguesRobert/barons-Mariani/blob/9f68af001a727f9665c4ffd7b3cb20a958c8f812/research/kudocracy.md
   - https://github.com/JeanHuguesRobert/barons-Mariani/blob/9f68af001a727f9665c4ffd7b3cb20a958c8f812/research/biographie/attrition_financiere_depossession_reconstruction_capacitaire_2026-11-07.md
   - https://github.com/JeanHuguesRobert/barons-Mariani/blob/9f68af001a727f9665c4ffd7b3cb20a958c8f812/research/backup_blogpost.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/29d1ccf8a17ef861f1b1eee4522a649c0662d449/research/joie_jeu_capacite.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/29d1ccf8a17ef861f1b1eee4522a649c0662d449/research/lettre_descartes_joie_explorer_possible.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/29d1ccf8a17ef861f1b1eee4522a649c0662d449/research/rossignol.fr.md
+  - https://github.com/acorsica/Kudos/blob/2d88ec94a4cc9430e3e4d29017d9b1ea2e2a5192/introduction.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/29d1ccf8a17ef861f1b1eee4522a649c0662d449/research/le-pere-noel-revient.md
 review:
   status: unreviewed
   reviewed_by: []
@@ -78,3 +83,8 @@ Les témoignages personnels, documents de projet et observations techniques écl
 - [Kudocracy](https://github.com/JeanHuguesRobert/barons-Mariani/blob/9f68af001a727f9665c4ffd7b3cb20a958c8f812/research/kudocracy.md)
 - [Trajectoire financière — témoignage du 7 novembre 2026](https://github.com/JeanHuguesRobert/barons-Mariani/blob/9f68af001a727f9665c4ffd7b3cb20a958c8f812/research/biographie/attrition_financiere_depossession_reconstruction_capacitaire_2026-11-07.md)
 - [Backup — publication du 30 octobre 2025](https://github.com/JeanHuguesRobert/barons-Mariani/blob/9f68af001a727f9665c4ffd7b3cb20a958c8f812/research/backup_blogpost.md)
+- [Joie, jeu et accroissement de capacité](https://github.com/JeanHuguesRobert/barons-Mariani/blob/29d1ccf8a17ef861f1b1eee4522a649c0662d449/research/joie_jeu_capacite.md)
+- [Lettre à René Descartes](https://github.com/JeanHuguesRobert/barons-Mariani/blob/29d1ccf8a17ef861f1b1eee4522a649c0662d449/research/lettre_descartes_joie_explorer_possible.md)
+- [Rossignol](https://github.com/JeanHuguesRobert/barons-Mariani/blob/29d1ccf8a17ef861f1b1eee4522a649c0662d449/research/rossignol.fr.md)
+- [Le livre des Kudos — introduction](https://github.com/acorsica/Kudos/blob/2d88ec94a4cc9430e3e4d29017d9b1ea2e2a5192/introduction.md)
+- [Le Père Noël revient](https://github.com/JeanHuguesRobert/barons-Mariani/blob/29d1ccf8a17ef861f1b1eee4522a649c0662d449/research/le-pere-noel-revient.md)
