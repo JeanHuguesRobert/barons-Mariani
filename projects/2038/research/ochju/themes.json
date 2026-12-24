@@ -620,6 +620,52 @@
         "T01"
       ],
       "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-98e0e85f0469f21202127ccd",
+      "url": "https://www.insee.fr/fr/statistiques/8391990",
+      "title": "Compte des ménages par région de 2000 à 2023 — Comptes régionaux (base 2020)",
+      "publisher": "Insee",
+      "published": "2026-02-27",
+      "period": "2000–2023",
+      "scope": "Comptes des ménages par région ; méthode de régionalisation et périmètre",
+      "kind": "statistics",
+      "locator": "Méthodologie, comptes économiques régionaux des ménages ; fiche méthodologique 23 associée, février 2026",
+      "relevance": "Seuls les DROM disposent de la séquence complète des comptes des ménages ; les régions métropolitaines utilisent notamment des clés de répartition de totaux nationaux. Distinguer estimation et observation locale.",
+      "question": "Quelles données locales et quelle architecture statistique permettraient de compléter les comptes corses et de produire une matrice de comptabilité sociale ?",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        9,
+        12,
+        13
+      ],
+      "topics": [
+        "T01",
+        "T02"
+      ],
+      "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-f1130377a373fdd5f910a1cc",
+      "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/analyse/2024-06-17/470620",
+      "title": "Conseil d’État, 17 juin 2024, décision n° 470620",
+      "publisher": "Conseil d’État",
+      "published": "2024-06-17",
+      "period": "Droit d’accès aux documents administratifs, décision 2024",
+      "scope": "Extraction des bases de données administratives et limites du droit à communication",
+      "kind": "public_document",
+      "locator": "Résumé de la décision, 26-06-01-02-01",
+      "relevance": "La communication peut couvrir une simple extraction existante, sous condition de charge raisonnable ; elle n’impose pas nécessairement la construction de nouveaux outils ou la réorganisation de bases.",
+      "question": "Distinguer les données existantes communicables des traitements nouveaux nécessaires au bilan territorial ; demander les fichiers, dictionnaires et capacités d’extraction existants.",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        9,
+        12
+      ],
+      "topics": [
+        "T01"
+      ],
+      "status": "reference_checked_not_conclusion"
     }
   ]
 }
