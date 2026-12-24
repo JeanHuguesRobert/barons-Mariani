@@ -254,7 +254,9 @@
         "styles.css",
         "llms.txt",
         "robots.txt",
-        "sitemap.xml"
+        "sitemap.xml",
+        "assistants.html",
+        "homepage.css"
       ],
       "editorial_readers": [
         "/book.html"

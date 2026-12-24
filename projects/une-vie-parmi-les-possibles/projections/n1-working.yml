@@ -26,8 +26,12 @@ chapters:
 - manuscript/n1/07-transmission.md
 magazine:
 - magazine/2026-12-23-naissance-du-projet.md
+- magazine/2026-12-24-retrouver-un-lieu-de-debat.md
+- magazine/2026-12-24-premiere-publication.md
 annexes:
 - annexes/sources-et-questions.md
+- annexes/chronologie.md
+- annexes/oeuvres-et-archives.md
 editorial_notes:
 - journals/n1-preparation-2026-12-25.md
 edition_identity: projections/edition-identity.json

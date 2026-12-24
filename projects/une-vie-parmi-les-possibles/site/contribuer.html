@@ -3,33 +3,102 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mémoires — Contribuer</title>
+<title>Mémoires — Un souvenir, une question, un autre regard</title>
+<meta name="description" content="Préparer une correction ou contribution au Livre Vivant.">
 <link rel="stylesheet" href="styles.css">
+<link rel="canonical" href="https://memoires.baronsmariani.org/contribuer.html">
 </head>
 <body>
-<a class="skip" href="#contenu">Aller au contenu</a>
+<a class="skip" href="#contenu">Aller au contenu principal</a>
 <header class="site">
   <p class="mark"><a href="index.html">Mémoires</a></p>
-  <nav aria-label="Navigation principale">
-    <a href="index.html">Accueil</a>
-    <a href="book.html">Livre</a>
-    <a href="magazine.html">Magazine</a>
-    <a href="annexes.html">Annexes</a>
-    <a href="contribuer.html" aria-current="page">Contribuer</a>
-
-    <a href="mentions.html">Mentions</a>
-  </nav>
+  <nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="book.html">Livre</a><a href="magazine.html">Magazine</a><a href="annexes.html">Annexes</a><a href="assistants.html">Avec mon IA</a><a href="contribuer.html" aria-current="page">Contribuer</a><a href="tract/">Tract</a><a href="mentions.html">Mentions</a></nav>
 </header>
 <main id="contenu">
-  <h1>Contribuer ou corriger</h1>
-  <p class="lede">Protocole de réception des retours du Réel, objections et signalements d'erreurs.</p>
-  <div class="call">
-    <h3>Règle d'engagement</h3>
-    <p>Une proposition de correction ou un apport de trace primaire fait l'objet d'une qualification critique. Le fond conserve la mémoire des corrections sans effacement furtif.</p>
-  </div>
+<h1>Un souvenir, une question, un autre regard</h1>
+<p class="lede">Avez-vous connu Jean Hugues Robert, participé à une expérience racontée ici, ou relevé un passage qui vous interroge ? Vous pouvez proposer un souvenir, une correction ou une question.</p><section id="cooperation" class="card">
+<h2>Construisons ensemble la suite</h2>
+<p>Ce Livre Vivant est un espace ouvert de connaissance et de coopération. Il n'est pas nécessaire de partager les convictions de ses initiateurs pour y participer.</p>
+<ul><li><a href="index.html">Découvrir</a> — lire, comprendre et interroger.</li>
+<li><a href="#contrib-form">Contribuer</a> — apporter une idée, une source, une expérience ou une objection.</li>
+<li><a href="#contrib-form" data-contribution-kind="Rencontre">Rencontrer</a> — proposer une mise en relation autour d'une question commune.</li>
+<li><a href="#contrib-form" data-contribution-kind="Coopération">Coopérer</a> — proposer une initiative ou un travail partagé.</li>
+<li>Transmettre — partager l'adresse publique du Livre : <a href="https://memoires.baronsmariani.org/">https://memoires.baronsmariani.org/</a>.</li></ul>
+<p>Une demande de rencontre n'est pas une rencontre réalisée. Les mises en relation sont volontaires ; toute transmission de coordonnées à d'autres personnes nécessite leur accord préalable.</p>
+<p>Sans compte GitHub : écrivez à <a href="mailto:institutmariani@gmail.com">institutmariani@gmail.com</a>. Indiquez le nom du Livre, votre question ou votre proposition. Vous pouvez aussi préparer votre message ci-dessous.</p></section>
+<section id="souvenir"><h2>Apporter un témoignage</h2><p>Décrivez ce dont vous vous souvenez, en indiquant si possible la période, le lieu et votre relation à l’événement. Précisez ce dont vous êtes certain et ce qui demeure incertain. Pour un document personnel, commencez par demander comment le transmettre plutôt que le publier sur un espace public.</p></section><section id="cogentia-waitlist" class="card">
+<h2>Découvrir le futur pilote Cogentia Personal</h2>
+<p>Vous pouvez contribuer sans compte ni inscription. Si vous souhaitez être informé de l’ouverture du pilote Cogentia Personal, rejoignez volontairement sa liste d’attente commune.</p>
+<p><a href="https://services.acorsica.org/waitlist?source=une-vie-parmi-les-possibles" rel="noreferrer">Rejoindre la file d’attente Cogentia</a></p>
+<p>Ce lien ne transmet ni adresse électronique ni contenu de contribution. Il ne crée ni compte ni inscription automatique.</p>
+</section>
+<p>Indiquez le passage, la question ou le document concerné. Les corrections documentées doivent laisser une trace de version ; une proposition n'est pas une décision adoptée.</p>
+
+<form id="contrib-form" data-book="Mémoires" data-origin="https://memoires.baronsmariani.org" data-email="institutmariani@gmail.com">
+<label for="kind">Nature de la contribution</label>
+<select id="kind"><option>Correction</option><option>Contradiction</option><option>Source ou témoignage</option><option>Proposition</option><option>Question</option><option>Droit de réponse</option><option>Rencontre</option><option>Coopération</option></select>
+<label for="target-case">Cible (facultative)</label>
+<select id="target-case"><option value="GENERAL">Observation générale sur le Livre</option><optgroup label="Votre contribution"><option value="BIOGRAPHIE">Un épisode de vie</option><option value="ARCHIVES">Un document ou une photographie</option><option value="CONVICTIONS">Une idée, une conviction</option><option value="ATELIER">Écrire ses propres Mémoires</option></optgroup></select>
+<label for="reference">Référence précise (page, chapitre, lien, citation)</label><input id="reference" type="text">
+<label for="author-info">Nom / affiliation (facultatif)</label><input id="author-info" type="text">
+<label for="trace-evidence">Source ou preuve (si disponible)</label><input id="trace-evidence" type="text">
+<label for="confidence">Niveau de confiance</label><select id="confidence"><option>Non précisé</option><option>Certain</option><option>Probable</option><option>Hypothèse</option></select>
+<label for="observation">Observation</label><textarea id="observation" rows="6" required></textarea>
+<label for="proposed-effect">Correction ou suite proposée (facultatif)</label><textarea id="proposed-effect" rows="3"></textarea>
+<p><input type="checkbox" id="meet"> <label for="meet">Je souhaite que l’équipe me propose une mise en relation ; demander mon accord avant de transmettre mes coordonnées.</label></p>
+<button type="submit" class="action-btn">Préparer le brouillon</button>
+</form>
+<section id="preview-section" class="card" hidden>
+<h2>Brouillon prêt à copier</h2>
+<p>Aucune donnée du formulaire n'a été transmise. Vous pouvez relire, copier puis transmettre vous-même votre texte. Une issue GitHub est publique : n'y placez pas de données confidentielles.</p>
+<textarea id="formatted-text" rows="10" readonly></textarea>
+<button type="button" class="action-btn" id="btn-copy">Copier le brouillon</button>
+<a id="btn-gh" href="https://github.com/JeanHuguesRobert/barons-Mariani/issues/new" target="_blank" rel="noopener noreferrer">Ouvrir une issue sur GitHub</a>
+<p>Destinataire : <strong>institutmariani@gmail.com</strong> · Objet : Contribution au Livre Vivant Mémoires</p><a id="btn-email" href="mailto:institutmariani@gmail.com">Ouvrir mon logiciel de messagerie</a>
+<p id="copy-status" role="status"></p>
+</section>
+
+<script>
+(() => {
+  const form=document.getElementById('contrib-form');
+  const field=id=>document.getElementById(id);
+  const target=field('target-case');
+  const selected=new URLSearchParams(location.search).get('case');
+  if (selected && Array.from(target.options).some(o=>o.value===selected)) target.value=selected;
+  const mail=field('btn-email');
+  for(const a of document.querySelectorAll('[data-contribution-kind]')) {
+    a.addEventListener('click',()=>{field('kind').value=a.dataset.contributionKind;});
+  }
+  form.addEventListener('submit', event=>{
+    event.preventDefault();
+    const parts=[
+      '### Contribution au Livre Vivant '+form.dataset.book,
+      '', '- **Nature :** '+field('kind').value,
+      '- **Cible :** '+target.value,
+      '- **Référence précise :** '+(field('reference').value||'Non renseignée'),
+      '- **Auteur :** '+(field('author-info').value||'Non renseigné'),
+      '- **Source / preuve :** '+(field('trace-evidence').value||'Non renseignée'),
+      '- **Confiance :** '+field('confidence').value,
+      '- **Mise en relation souhaitée :** '+(field('meet').checked?'Oui, me proposer une rencontre ; demander mon accord avant de transmettre mes coordonnées.':'Non demandée'),
+      '', '#### Observation', field('observation').value,
+      '', '#### Correction ou suite proposée', field('proposed-effect').value||'À examiner',
+      '', '---', 'Préparé depuis '+form.dataset.origin+'/contribuer.html'
+    ];
+    field('formatted-text').value=parts.join('\n');
+    if(mail) mail.href='mailto:'+form.dataset.email+'?subject='+encodeURIComponent('Contribution au Livre Vivant '+form.dataset.book)+'&body='+encodeURIComponent(field('formatted-text').value);
+    field('preview-section').hidden=false;
+    field('formatted-text').focus();
+  });
+  field('btn-copy').addEventListener('click',async ()=>{
+    const text=field('formatted-text');
+    try { await navigator.clipboard.writeText(text.value); field('copy-status').textContent='Brouillon copié.'; }
+    catch (_) { text.focus(); text.select(); field('copy-status').textContent='Texte sélectionné : copiez-le manuellement.'; }
+  });
+})();
+</script>
+
+
 </main>
-<footer>
-  <p>Mémoires · Direction éditoriale : Agent John — proposition éditoriale · Institut Mariani / C.O.R.S.I.C.A. · Licence CC BY-SA 4.0</p>
-</footer>
+<footer><p>Mémoires · Livre Vivant · <a href="mentions.html">Mentions et responsabilité éditoriale</a>.</p></footer>
 </body>
 </html>

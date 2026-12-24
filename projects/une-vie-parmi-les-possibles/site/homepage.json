@@ -1,0 +1,175 @@
+{
+  "schema": "living-book-homepage/v2",
+  "name": "Mémoires",
+  "canonical_base": "https://memoires.baronsmariani.org",
+  "navigation": [
+    {
+      "label": "Accueil",
+      "href": "index.html"
+    },
+    {
+      "label": "Livre",
+      "href": "book.html"
+    },
+    {
+      "label": "Magazine",
+      "href": "magazine.html"
+    },
+    {
+      "label": "Annexes",
+      "href": "annexes.html"
+    },
+    {
+      "label": "Avec mon IA",
+      "href": "assistants.html"
+    },
+    {
+      "label": "Contribuer",
+      "href": "contribuer.html"
+    },
+    {
+      "label": "Tract",
+      "href": "tract/"
+    },
+    {
+      "label": "Mentions",
+      "href": "mentions.html"
+    }
+  ],
+  "kicker": "LE LIVRE VIVANT D’UNE EXISTENCE",
+  "headline": "Le Livre de ma vie",
+  "lead": "Pourquoi attendre la fin d’une vie pour commencer à la raconter ?",
+  "introduction": "Né à Nîmes le 25 décembre 1965, Jean Hugues Noël Robert explore ses héritages, ses expériences et les possibles qu’il souhaite transmettre. Mémoires est aussi une invitation à écrire le Livre de sa propre vie. Premier numéro en préparation pour son 61e anniversaire.",
+  "primary_action": {
+    "label": "Lire Mémoires",
+    "href": "book.html"
+  },
+  "secondary_action": {
+    "label": "Découvrir le Magazine",
+    "href": "magazine.html"
+  },
+  "paths_heading": {
+    "eyebrow": "PARCOURIR L’ŒUVRE",
+    "title": "Plusieurs manières de découvrir Mémoires"
+  },
+  "paths": [
+    {
+      "title": "Lire une existence",
+      "description": "Le récit, de la jeunesse aux projets contemporains.",
+      "label": "Le Livre",
+      "href": "book.html"
+    },
+    {
+      "title": "Suivre les évolutions",
+      "description": "Les découvertes et événements au fil du temps.",
+      "label": "Le Magazine",
+      "href": "magazine.html"
+    },
+    {
+      "title": "Retrouver les traces",
+      "description": "Chronologie, documents, écrits et archives.",
+      "label": "Les Annexes",
+      "href": "annexes.html"
+    },
+    {
+      "title": "Interroger avec mon IA",
+      "description": "Utilisez votre assistant habituel pour explorer les sources, les questions et les idées.",
+      "label": "Explorer avec mon IA",
+      "href": "assistants.html"
+    },
+    {
+      "title": "Participer",
+      "description": "Un souvenir, une correction, une objection ou une question peuvent enrichir le récit.",
+      "label": "Contribuer",
+      "href": "contribuer.html"
+    },
+    {
+      "title": "Transmettre",
+      "description": "Imprimez ou partagez le tract pour inviter d’autres lecteurs.",
+      "label": "Le Tract Vivant",
+      "href": "tract/"
+    }
+  ],
+  "principles_heading": {
+    "eyebrow": "ŒUVRES COMPLÉMENTAIRES",
+    "title": "Une existence dans une histoire plus vaste",
+    "links": [
+      {
+        "label": "Rise & Fall",
+        "href": "https://riseandfall.baronsmariani.org/"
+      },
+      {
+        "label": "Le Musée",
+        "href": "https://museum.baronsmariani.org/"
+      },
+      {
+        "label": "Suicide Corse",
+        "href": "https://suicidecorse.baronsmariani.org/"
+      },
+      {
+        "label": "PrivAI",
+        "href": "https://privai.acorsica.org/"
+      }
+    ]
+  },
+  "principles": [
+    {
+      "title": "Une œuvre qui se poursuit",
+      "text": "Chaque édition conserve un état du récit ; les découvertes et les souvenirs peuvent ensuite le transformer."
+    },
+    {
+      "title": "Une vie, plusieurs regards",
+      "text": "Le lecteur peut retrouver les sources, apporter une autre perspective et se faire sa propre opinion."
+    },
+    {
+      "title": "Le Livre de chacun",
+      "text": "L’expérience cherche à rendre accessible à chacun la capacité de constituer et transmettre ses propres Mémoires."
+    }
+  ],
+  "assistant": {
+    "headline": "Explorer Mémoires avec votre assistant",
+    "lead": "Choisissez votre propre outil d’intelligence artificielle. Le contexte ci-dessous lui permet de commencer par les sources publiques, sans prétendre parler à la place du sujet.",
+    "providers": [
+      {
+        "label": "ChatGPT",
+        "href": "https://chatgpt.com/"
+      },
+      {
+        "label": "Claude",
+        "href": "https://claude.ai/"
+      },
+      {
+        "label": "Gemini",
+        "href": "https://gemini.google.com/"
+      },
+      {
+        "label": "Grok",
+        "href": "https://grok.com/"
+      }
+    ],
+    "prompt": "Je souhaite explorer Mémoires, le Livre Vivant de Jean Hugues Noël Robert, et éventuellement entreprendre le Livre de ma propre vie.\n\nAccueil : https://memoires.baronsmariani.org/\nLivre : https://memoires.baronsmariani.org/book.html\nMagazine : https://memoires.baronsmariani.org/magazine.html\nAnnexes : https://memoires.baronsmariani.org/annexes.html\nChronologie : https://memoires.baronsmariani.org/ressources/chronologie.html\n\nLis les pages accessibles ; si tu ne peux pas les consulter, demande-moi les extraits utiles. Distingue faits, souvenirs attribués, interprétations, fictions et projets. Cite les documents consultés. N’invente pas d’événement ni de citation. Ne parle pas au nom de Jean Hugues Robert. Propose-moi trois parcours : découvrir une existence, explorer une question ou commencer mes propres Mémoires. Je reste libre du choix de mes questions et de ce que je souhaite partager."
+  },
+  "footer": {
+    "text": "Institut Mariani / C.O.R.S.I.C.A. · CC BY-SA 4.0",
+    "links": [
+      {
+        "label": "Sources du Livre",
+        "href": "https://github.com/JeanHuguesRobert/barons-Mariani/tree/main/projects/une-vie-parmi-les-possibles"
+      },
+      {
+        "label": "Mentions",
+        "href": "mentions.html"
+      },
+      {
+        "label": "Contribuer",
+        "href": "contribuer.html"
+      }
+    ]
+  },
+  "managed_navigation_pages": [
+    "magazine.html",
+    "annexes.html",
+    "contribuer.html",
+    "mentions.html"
+  ]
+}

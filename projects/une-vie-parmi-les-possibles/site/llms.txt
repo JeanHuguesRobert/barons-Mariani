@@ -4,3 +4,9 @@
 - Canonical: https://memoires.baronsmariani.org/
 - Corpus: https://github.com/JeanHuguesRobert/barons-Mariani/tree/main/projects/une-vie-parmi-les-possibles
 - License: CC BY-SA 4.0
+
+- Livre: https://memoires.baronsmariani.org/book.html
+- Magazine: https://memoires.baronsmariani.org/magazine.html
+- Annexes: https://memoires.baronsmariani.org/annexes.html
+- Chronologie: https://memoires.baronsmariani.org/ressources/chronologie.html
+- Avec mon IA: https://memoires.baronsmariani.org/assistants.html

@@ -1,0 +1,49 @@
+{
+  "schema": "living-book.participation/v1",
+  "source_repository": "https://github.com/JeanHuguesRobert/barons-Mariani",
+  "source_path": "projects/une-vie-parmi-les-possibles",
+  "source_manifest": "living-book.yml",
+  "source_issue": 185,
+  "contact_email": "institutmariani@gmail.com",
+  "publisher_details": "Association C.O.R.S.I.C.A., fondée en 1995. Siège : 1 cours Paoli, F-20250 Corte.",
+  "hosting": "Site servi en HTTPS sur Fracta2, architecture opérée par Operium.",
+  "privacy_notes": [
+    "Le formulaire prépare un brouillon dans votre navigateur. Vous choisissez ensuite de le transmettre. Ne publiez pas de documents personnels ou de coordonnées de tiers sur GitHub."
+  ],
+  "contribution_intro": {
+    "title": "Un souvenir, une question, un autre regard",
+    "lead": "Avez-vous connu Jean Hugues Robert, participé à une expérience racontée ici, ou relevé un passage qui vous interroge ? Vous pouvez proposer un souvenir, une correction ou une question.",
+    "sections": [
+      {
+        "id": "souvenir",
+        "title": "Apporter un témoignage",
+        "paragraphs": [
+          "Décrivez ce dont vous vous souvenez, en indiquant si possible la période, le lieu et votre relation à l’événement. Précisez ce dont vous êtes certain et ce qui demeure incertain. Pour un document personnel, commencez par demander comment le transmettre plutôt que le publier sur un espace public."
+        ]
+      }
+    ]
+  },
+  "groups": [
+    {
+      "label": "Votre contribution",
+      "options": [
+        {
+          "value": "BIOGRAPHIE",
+          "label": "Un épisode de vie"
+        },
+        {
+          "value": "ARCHIVES",
+          "label": "Un document ou une photographie"
+        },
+        {
+          "value": "CONVICTIONS",
+          "label": "Une idée, une conviction"
+        },
+        {
+          "value": "ATELIER",
+          "label": "Écrire ses propres Mémoires"
+        }
+      ]
+    }
+  ]
+}

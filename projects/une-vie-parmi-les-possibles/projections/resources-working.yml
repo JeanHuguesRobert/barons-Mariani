@@ -9,3 +9,15 @@ resources:
 - id: magazine-n1
   route: /ressources/magazine-n1.html
   source: projects/une-vie-parmi-les-possibles/magazine/2026-12-23-naissance-du-projet.md
+- id: pertitellu-decembre
+  route: /ressources/pertitellu-decembre.html
+  source: projects/une-vie-parmi-les-possibles/magazine/2026-12-24-retrouver-un-lieu-de-debat.md
+- id: premiere-publication
+  route: /ressources/premiere-publication.html
+  source: projects/une-vie-parmi-les-possibles/magazine/2026-12-24-premiere-publication.md
+- id: chronologie
+  route: /ressources/chronologie.html
+  source: projects/une-vie-parmi-les-possibles/annexes/chronologie.md
+- id: oeuvres-et-archives
+  route: /ressources/oeuvres-et-archives.html
+  source: projects/une-vie-parmi-les-possibles/annexes/oeuvres-et-archives.md

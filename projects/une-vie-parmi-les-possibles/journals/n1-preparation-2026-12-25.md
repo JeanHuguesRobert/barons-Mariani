@@ -54,3 +54,7 @@ Priorité avant le 25 décembre : sécuriser l'identité d'édition et son 3Code
 ## Identité et préparation du site — 24 décembre
 
 Registre John : create_edition puis revise_edition, lecture de contrôle : n1 preparing, UUID 66d4a591-af72-4e1b-b962-4ec8e98453ca, 3Code 3P1-PQE-PQ8, révision 1. Projection Git de l'identité ; déclaration de publication dans les profils communs, sélection de deux ressources lecteur. Le gel et l'activation du site demeurent des actes distincts.
+
+## 24 décembre — effectivité des autres faces
+
+Le Principal constate que le Livre seul était substantiellement présenté. La première publication satisfaisait la vérification des octets mais pas l'effectivité éditoriale des autres faces. Réutilisation des déclarations génériques homepage, participation et editorial-indexes ; trois chroniques, trois annexes, six ressources autonomes issues de la même sélection. Formulaire contributif local avec courriel institutionnel déjà utilisé par les autres Livres ; parcours avec l'IA habituelle du lecteur via le générateur commun. Aucun nouveau moteur ni serveur. Le Guide conversationnel hébergé demeure désactivé : son profil serveur et sa qualification ne sont pas acquis. Les 19 chapitres du Livre restent inchangés. Le candidat anniversaire précédent est dépassé par cette nouvelle sélection et devra être refabriqué et contrôlé avant tout gel. Les notes de cette intervention restent hors des pages de lecture.
