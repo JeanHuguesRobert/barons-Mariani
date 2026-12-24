@@ -1,0 +1,15 @@
+schema: living-book.selection/v0
+id: atelier-002-parcours
+status: working
+frozen: false
+title: Mémoires — essai de composition parcours
+updated: '2026-12-24'
+chapters:
+- manuscript/n1/00-ouverture.md
+- manuscript/n1/01-fils-du-parcours.md
+- manuscript/n1/03-genese-d-un-jumeau.md
+- manuscript/n1/02-experimenter-sur-soi.md
+magazine:
+- magazine/2026-12-23-naissance-du-projet.md
+annexes:
+- annexes/sources-et-questions.md
