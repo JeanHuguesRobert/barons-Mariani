@@ -24,6 +24,7 @@ target_audience:
 document_function: "définition conceptuelle et architecture de référence"
 adapted_products:
   - "research/living_book.md"
+  - "research/atelier_du_livre_vivant.md"
 related_documents:
   - "projects/suicide-corse/editorial-architecture.md"
   - "projects/rise-and-fall/editorial-architecture.md"

@@ -54,7 +54,7 @@ Les deux enquêtes se complètent en mobilisant les mêmes sources lorsqu'elles 
 
 ## 1. Nature de l'objet : un Livre Vivant
 
-Ce projet applique la doctrine du **Livre Vivant** (*JeanHuguesRobert/barons-Mariani/research/livre_vivant.md*).
+Ce projet applique la doctrine du **Livre Vivant** (*JeanHuguesRobert/barons-Mariani/research/livre_vivant.md*). Mémoires sert de cas expérimental à [L'Atelier du Livre Vivant](../../research/atelier_du_livre_vivant.md), guide de conception, de création et d'édition à l'usage des humains et de leurs agents.
 
 Ce n'est ni un simple livre électronique mis à jour, ni un fil sans mémoire : c'est un **Corpus d'enquête et de recherche relié au Réel**. Il produit des projections lisibles continues et peut sceller périodiquement des **éditions figées et immuables**.
 

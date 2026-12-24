@@ -1,0 +1,227 @@
+---
+title: "L'Atelier du Livre Vivant"
+subtitle: "Guide de conception, de création et d'édition à l'usage des humains et de leurs agents"
+description: "Une méthode de création évolutive et multimédia, de l'intention aux réalisations, avec des opérations communes aux humains et aux agents IA."
+author: "Agent John — proposition éditoriale issue des orientations de Jean Hugues Noël Robert, baron Mariani"
+affiliation: "Institut Mariani / C.O.R.S.I.C.A."
+date: "2026-12-24"
+last_modified_at: "2026-12-24"
+version: "0.1"
+status: working-paper
+language: fr
+license: CC BY-SA 4.0
+canonical_url: "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/atelier_du_livre_vivant.md"
+document_role: derived
+document_kind: methodological-guide
+visibility: public
+lifecycle_state: working
+update_policy: UP-DEFAULT-REVIEWED
+target_audience:
+  - auteurs et éditeurs
+  - agents artificiels assistant les auteurs et éditeurs
+  - contributeurs et concepteurs d'outils
+provenance:
+  origin_type: conversation
+  origin_ref: "https://github.com/JeanHuguesRobert/barons-Mariani/issues/185"
+  origin_date: "2026-12-24"
+  derived_from:
+    - "https://github.com/JeanHuguesRobert/barons-Mariani/blob/66c6357e1b2f7f21a00c1300542af2c79b3ac2eb/research/livre_vivant.md"
+    - "https://github.com/JeanHuguesRobert/cogentia/blob/e3bd400e5c1edf5ef3efc615f58142efba94ff40/research/intent.md"
+    - "https://github.com/JeanHuguesRobert/cogentia/blob/e3bd400e5c1edf5ef3efc615f58142efba94ff40/research/derived_products.md"
+    - "https://github.com/JeanHuguesRobert/cogentia/blob/e3bd400e5c1edf5ef3efc615f58142efba94ff40/research/living_book_factory.md"
+    - "https://github.com/JeanHuguesRobert/operium/blob/dec4b3eb4ec2f3677b3167015c909868425deee9/docs/living-books-deployment.md"
+review:
+  status: unreviewed
+  reviewed_by: []
+---
+
+# L'Atelier du Livre Vivant
+
+*Guide de conception, de création et d'édition à l'usage des humains et de leurs agents.*
+
+Version de travail 0.1 — 24 décembre 2026.
+
+## 1. Une œuvre que l'on peut cultiver
+
+Imaginez un livre que vous commencez aujourd'hui et auquel vous revenez demain, non seulement pour ajouter quelques pages, mais pour le remodeler. Vous pourriez le condenser, le développer, en changer le plan, le raconter autrement, le transformer en bande dessinée, en récit sonore, en film ou en expérience interactive. Vous pourriez travailler seul ou avec des collaborateurs, humains et artificiels.
+
+C'est l'ambition du Livre Vivant. Il ne se définit pas par un support, mais par une œuvre reliée à un ensemble vivant de connaissances, à des intentions créatrices, à ses lecteurs et au monde qui lui répond. Il peut s'incarner dans un ouvrage imprimé, une publication numérique ou un ensemble de formes complémentaires.
+
+Un auteur peut achever une édition sans achever son œuvre. L'édition fixe un état ; l'œuvre demeure ouverte. Le passé nourrit l'avenir sans le capturer.
+
+Nous construisons les instruments de cette ambition par étapes. Ce guide expose une méthode utilisable dès maintenant avec un agent conversationnel et des documents ordinaires, ainsi que les capacités que nous voulons progressivement rendre plus effectives. Il est lui-même un produit décliné et évolutif de la [doctrine du Livre Vivant](livre_vivant.md), non une seconde doctrine souveraine.
+
+## 2. Un atelier pour deux sortes de collaborateurs
+
+Ce guide s'adresse autant à la personne qui conçoit l'œuvre qu'aux agents qu'elle mobilise. Une personne peut lire une section, décider et agir ; un agent peut lire la même section, identifier une opération et l'exécuter dans le cadre de son mandat. Nous cherchons une parité de compréhension et d'accès aux capacités, non une identité des responsabilités.
+
+La CAO littéraire est la conception assistée par ordinateur appliquée aux œuvres de l'esprit. L'auteur reste l'auteur. Comme un architecte ou un maître d'atelier, il peut dessiner lui-même, confier une réalisation à d'autres, apprécier les variantes et réviser son projet. L'agent peut aussi prendre des initiatives utiles dans l'espace qui lui est confié.
+
+Pour une personne, les paragraphes de ce guide expliquent le sens des opérations. Pour un agent, les contrats de la section 6 en précisent les entrées, les transformations et les résultats attendus. Les exemples structurés sont des conventions de travail lisibles, pas un format logiciel obligatoire ni une autorisation d'agir.
+
+L'éditeur fixe les décisions de publication et les responsabilités de l'œuvre. Un auteur, un éditeur, un documentaliste, un illustrateur et un lecteur peuvent être des personnes distinctes. Les agents peuvent assister ces fonctions sans se les attribuer automatiquement.
+
+## 3. Le Quoi et le Comment
+
+Trois objets sont à distinguer :
+
+- **Le Corpus** : les connaissances, traces, sources, concepts, incertitudes et, pour une fiction, les éléments d'univers et conventions narratives disponibles.
+- **L'intention** : ce que l'auteur veut dire, faire comprendre, faire ressentir ou donner à explorer.
+- **La réalisation** : la manière dont cette intention prend forme dans un contexte, pour un public et sur un support.
+
+Les connaissances disponibles excèdent ce que l'auteur choisit d'exprimer. Une même intention peut recevoir plusieurs réalisations. Une réalisation peut faire découvrir à l'auteur une intention qu'il n'avait pas encore formulée.
+
+Le Quoi et le Comment sont relatifs à l'échelle : un plan réalise une intention générale, mais la fonction attribuée à chaque chapitre devient une intention locale pour sa réalisation.
+
+Il faut pouvoir modifier indépendamment, autant que leur interdépendance le permet, les intentions, la structure, les connaissances mobilisées, l'épaisseur des développements, les formes d'expression et leur présentation. Une formulation précise peut être une propriété que l'auteur tient à conserver. Elle ne le devient pas simplement parce qu'elle existe.
+
+### 3.1 La liberté de recommencer autrement
+
+L'atelier doit permettre aussi bien de reprendre l'existant que de repartir des intentions et des sources sans être lié à une réalisation antérieure. Il doit également permettre de changer les intentions elles-mêmes.
+
+Conserver l'histoire permet de prendre des risques créatifs réversibles. La réutilisation économise des ressources ; elle ne doit pas réduire par défaut l'espace des Possibles. Ce principe rejoint [FractaCognition, transmission sans capture du futur](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/fractacognition_principles.md#83-transmission-against-capture-of-the-future-by-the-past-7-november-2026).
+
+## 4. Modeler l'œuvre à différentes résolutions
+
+Un livre peut être traité comme une structure de Lego que l'on recompose, et comme de la pâte à modeler dont on change progressivement les formes.
+
+Commencer par une esquisse si cela aide. Décrire un plan, les fonctions des parties, les intentions d'un chapitre ou la substance d'une section. Développer seulement ce qui mérite de l'être à ce stade. Il est également possible de commencer par un texte existant, un croquis, une scène ou un enregistrement, puis d'en analyser les propriétés.
+
+À chaque échelle, une unité de l'œuvre peut comporter une intention, des sources, des relations avec d'autres unités, des propriétés à préserver, des degrés de liberté et une ou plusieurs réalisations. Il n'est pas nécessaire de décomposer tout le livre jusqu'au paragraphe avant de commencer. Détailler au niveau où cela augmente la capacité de conception.
+
+L'analyse remonte de la réalisation vers une description ; la synthèse descend d'une description vers des réalisations possibles ; la traduction transforme une réalisation en une autre. Ces mouvements peuvent être répétés, combinés et interrompus. L'analyse n'est pas l'inverse mathématique exact de la synthèse : plusieurs intentions peuvent expliquer un même texte et plusieurs textes satisfaire une même intention. Distinguer une intention déclarée d'une intention reconstruite.
+
+Une modification locale peut avoir des conséquences ailleurs : transitions, chronologie, références, personnages, cohérence d'un argument. Vérifier ces dépendances, sans imposer une régénération générale lorsqu'elle n'apporte rien.
+
+## 5. La traduction généralisée
+
+Traduire, au sens large, c'est transposer un contenu vers un autre espace d'expression. La langue n'est qu'une dimension parmi d'autres : registre, genre, style, point de vue, niveau d'abstraction, degré de détail, densité sémantique, répertoire culturel et média.
+
+Détailler et délayer sont deux opérations différentes. Détailler peut ajouter des informations ; délayer peut expliciter les mêmes idées pour faciliter leur compréhension. Condenser peut préserver beaucoup de sens en peu de mots ou omettre des informations : annoncer ce qui change. Les références d'un lecteur expérimenté ne sont pas celles d'un lecteur novice.
+
+Par défaut, imaginer un lecteur qui ne connaît rien de nos travaux. Adapter l'expression à ses connaissances, sans supposer qu'il a lu un autre Livre Vivant. Les mêmes informations peuvent être reprises et enrichies par d'autres points de vue ; les liens entre œuvres complètent leur autonomie de lecture. Unité des sources, pluralité des expressions.
+
+L'œuvre peut être purement textuelle, illustrée, sonore, audiovisuelle ou interactive. Un récit peut engendrer une adaptation, un récit parallèle, une suite ou une préquelle. Distinguer une nouvelle expression de la même intention et une nouvelle intention qui partage certains éléments de l'univers. Les cartes, langues, chronologies et variantes de Tolkien, puis les adaptations de son œuvre, constituent un exemple fécond de cette pluralité.
+
+## 6. Le vocabulaire opérationnel commun
+
+Les opérations suivantes sont des capacités à exercer, pas des étapes imposées dans un ordre unique. L'humain peut les demander en langage naturel ; l'agent peut les combiner dans le cadre de l'objectif confié. Une même opération s'applique à un Livre, une partie, un chapitre, un passage ou une scène.
+
+| Opération | Entrée | Résultat et vérification |
+| --- | --- | --- |
+| Concevoir | Intention, Corpus, public | Esquisse ou plan ; vérifier la pertinence pour l'intention |
+| Analyser | Réalisation existante, axes d'analyse | Description, intentions inférées et incertitudes ; distinguer ce qui est constaté de ce qui est interprété |
+| Réaliser | Description, sources, liberté créative | Une ou plusieurs expressions ; vérifier la couverture des intentions |
+| Traduire | Réalisation, profil cible, invariants | Nouvelle expression ; identifier les changements de sens ou de couverture |
+| Remodeler | Unité, changement demandé, propriétés à préserver | Révision ou recomposition ; vérifier les dépendances affectées |
+| Explorer | Intention, sources, contraintes maintenues | Possibles alternatifs, éventuellement indépendants de l'existant |
+| Consolider | Réalisations, arbitrages, nouvelles connaissances | Œuvre cohérente ; conserver les acquis et traiter les contradictions |
+| Évaluer | Réalisation et critères pertinents | Observations, objections et améliorations proposées |
+| Capitaliser | Décision, découverte ou correction | Retour attribuable vers l'intention, les sources ou la méthode |
+| Fabriquer | Sélection éditoriale, formats, révision des entrées | Artefacts identifiables et reçu de fabrication |
+| Publier / geler | Candidat, décision et autorité applicables | État public vérifié / édition immuable identifiable |
+
+**Contrat minimal de transformation.** Avant un travail significatif, identifier l'objet et l'intention, les sources effectivement mobilisables, les propriétés à préserver, les libertés confiées et le résultat attendu. Le contexte existant peut déjà fournir ces éléments : ne pas imposer à l'auteur de remplir un formulaire. Ne demander un arbitrage que si une ambiguïté matérielle ne peut être résolue dans le mandat.
+
+Exemple de demande, formulable à l'identique par un humain ou un agent :
+
+```yaml
+operation: traduire
+objet: "Genèse d'un Jumeau — passage d'introduction"
+intention: "Expliquer comment un projet de Jumeau se constitue progressivement."
+sources:
+  - "Mémoires, chapitre Genèse d'un Jumeau, version de travail"
+preserver:
+  - "Distinction entre projet annoncé et capacité démontrée."
+  - "Caractère progressif de la démarche."
+liberte: "Changer les mots, la progression et les analogies."
+public: "Lecteur qui découvre entièrement le sujet."
+expression:
+  media: texte
+  registre: courant
+  detail: bref
+effet_demande: proposition
+```
+
+Le résultat doit rendre l'expression consultable et permettre de retrouver les sources, les choix significatifs, les éventuelles divergences et les questions encore ouvertes. Une proposition n'est pas une décision de publication. Les champs sont illustratifs : leur absence n'interdit pas de travailler si le sens et l'autorité sont clairs. Ne pas transformer cet exemple en nouveau schéma obligatoire avant d'en avoir éprouvé l'utilité.
+
+## 7. Un premier exercice réalisable aujourd'hui
+
+Prenons [Genèse d'un Jumeau](../projects/une-vie-parmi-les-possibles/manuscript/n1/03-genese-d-un-jumeau.md), chapitre de Mémoires en préparation. Le texte de départ décrit une construction progressive et l'objectif formulé le 4 juillet 2026 de transformer un corpus personnel en capacité d'action sous mandat. Il distingue cet objectif daté de la preuve de sa réalisation.
+
+À partir de ce matériau, voici deux réalisations nouvelles préparées pour ce guide, et non des citations de l'auteur.
+
+**Expression narrative accessible :**
+
+> Le Jumeau Numérique ne s'est pas construit d'un seul coup. Des écrits, des outils et des conversations ont peu à peu pris place dans un projet commun. En juillet 2026, un objectif se précise : ne plus seulement conserver des connaissances, mais pouvoir les mobiliser pour agir, selon des missions confiées par la personne concernée. C'est l'histoire de ce passage que nous voulons raconter.
+
+**Expression conceptuelle condensée :**
+
+> La construction du Jumeau est une genèse progressive : des traces et instruments dispersés vers un Corpus mobilisable par une capacité d'action sous mandat. L'objectif explicité le 4 juillet 2026 ne constitue pas, en lui-même, une preuve d'effectivité.
+
+La première expression privilégie une progression accessible. La seconde explicite plus directement la distinction entre intention et effectivité. Pour une version grand public rigoureuse qui reprendrait la date de l'objectif, il serait utile d'expliciter également que celui-ci reste à confronter aux réalisations. Aucun de ces passages ne remplace le chapitre complet. L'auteur peut choisir, corriger ou combiner leurs propriétés ; l'atelier peut faire remonter les corrections vers une description de ce qu'il souhaite exprimer.
+
+Cette expérience est réalisable dans une conversation ordinaire. Elle ne dépend pas encore d'une interface de CAO spécialisée. L'étape suivante est de mesurer la fidélité des variantes, leur utilité et le coût de leur production ; cette section montre des résultats textuels, pas un benchmark d'inférence.
+
+## 8. Fabriquer et faire vivre le Livre
+
+Les cinq faces de la doctrine décrivent des fonctions complémentaires. Le Livre transmet une œuvre intelligible, ses annexes permettent d'approfondir et vérifier ; le Magazine raconte le changement ; le Site donne accès aux ressources et interactions ; le Guide conversationnel facilite l'exploration ; la collecte permet de recevoir des contributions attribuables.
+
+Le présent guide s'adresse aux créateurs et aux agents de création. Il ne se confond pas avec le Guide conversationnel destiné aux lecteurs d'un Livre particulier. Un agent peut exercer plusieurs fonctions.
+
+Dans l'état actuel de la Factory, des manuscrits Markdown, un manifeste et une sélection explicite alimentent les projections HTML, PDF et EPUB. La rédaction et le jugement peuvent mobiliser l'inférence ; la fabrication de ces formats est informatique et déterministe quant au contenu, sous réserve des particularités des moteurs de rendu. Consulter une publication statique ne demande pas une nouvelle inférence.
+
+Pour les agents et opérateurs disposant de la Factory, les commandes existantes sont notamment :
+
+```sh
+node scripts/living-book.js validate /chemin/du/livre/living-book.yml
+node scripts/living-book.js inspect /chemin/du/livre
+node scripts/living-book.js render /chemin/du/livre --out /chemin/candidat-neuf --date 2026-12-24
+```
+
+Les chemins sont à adapter. Exécuter depuis le dépôt Cogentia avec ses dépendances disponibles et une destination nouvelle pour le rendu. Lire la [spécification de la Factory](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/living_book_factory.md) pour les options effectives. La fabrication, la revue, le gel et le déploiement sont des effets distincts. Vérifier les résultats plutôt que déduire une publication du succès de la fabrication.
+
+## 9. L'interactivité et le coût
+
+L'ambition est de rapprocher progressivement la conception littéraire du rendu interactif graphique. Pouvoir apprécier un plan, une esquisse, une variante ou un développement partiel avant le rendu intégral ; pouvoir changer d'avis sans perdre les réalisations utiles.
+
+L'atelier peut produire par anticipation, sur sollicitation, par révision incrémentale, par adaptation individuelle ou avec l'agent du lecteur. Aucune stratégie ne convient à tous les cas. Persister les résultats réutilisables, préserver leurs dépendances et leur provenance ; ne pas confondre cache et autorité. Une modification de mise en page ne devrait pas nécessiter de réécrire le texte. Une transformation radicale de l'œuvre peut au contraire justifier un investissement important en inférence.
+
+Mesurer séparément le volume d'inférence effectivement observé, son coût, le délai jusqu'au premier rendu utile, le délai jusqu'au résultat complet et l'attention humaine. Un modèle de coût estimé n'est pas un relevé de consommation. Le parallélisme, les rendus progressifs, les continuations et l'annulation des travaux devenus inutiles sont des pistes à qualifier ; ne pas inventer une nouvelle infrastructure lorsqu'une composition des moyens existants suffit.
+
+## 10. Où en sommes-nous ?
+
+État de référence au 24 décembre 2026, susceptible de changer. Les preuves détaillées restent dans les documents et reçus opérationnels, non dans ce tableau.
+
+| Capacité | État |
+| --- | --- |
+| Sources et manuscrits versionnés, choix éditoriaux explicites | Utilisés dans nos projets |
+| Fabrication HTML/PDF/EPUB, sélection de ressources, reçus | Réalisée par la Factory |
+| Réutilisation des sorties, convergence locale sur Fracta2 | Éprouvée sur plusieurs Livres |
+| Sites publics et publication de travail | Éprouvés notamment sur PrivAI et Capable |
+| Mémoires, premier manuscrit et variantes de travail | En préparation ; domaine DNS provisionné, site HTTPS non encore activé au dernier constat |
+| Analyse et synthèse à différentes échelles | Pratiquées dans des conversations ; méthode à éprouver systématiquement |
+| Modèle éditorial fractal persistant, modelage visuel et propagation sémantique | Orientation de recherche, non une interface opérationnelle qualifiée |
+| Composition audiovisuelle et interactive complète | Horizon de développement ; ne pas confondre des outils partiels avec un atelier intégré |
+
+Le [registre de déploiement d'Operium](https://github.com/JeanHuguesRobert/operium/blob/dec4b3eb4ec2f3677b3167015c909868425deee9/docs/living-books-deployment.md) rapporte, le 22 décembre, sur un lot de douze sorties, des fabrications en 2,82 secondes avec formats compagnons disponibles, 7,13 secondes avec rendu PDF/EPUB à froid et 2,14 secondes en réutilisation. Ces durées concernent la fabrication, pas la création du contenu par IA.
+
+Nous pouvons montrer les résultats intermédiaires sans attendre de disposer de tout l'atelier. Une prochaine expérience proposée : décrire le squelette d'un chapitre de Mémoires, en réaliser deux expressions de même intention, modifier une intention locale, puis vérifier les conséquences sur les expressions existantes. Utiliser les documents et mécanismes actuels avant d'introduire un modèle de données spécialisé. Généraliser ensuite ce qui a démontré son utilité.
+
+## 11. Le Livre de ma vie — une ambition partageable
+
+Mémoires est le cas expérimental d'une personne qui entreprend d'écrire le Livre de sa vie en construisant aussi son Jumeau Numérique. Nous voulons rendre la méthode progressivement accessible à chacun, sans exiger d'être informaticien ni de publier ses données personnelles.
+
+Le Livre accompagne l'existence, conserve des traces et permet d'explorer les possibles. Après la mort de l'auteur, il peut évoluer autrement par le travail de ses contributeurs et de son Jumeau selon les capacités et mandats réellement transmis. Une nouvelle interprétation ou réalisation reste attribuée à son véritable auteur.
+
+Le projet avance en Design in the Open : rendre le cheminement intelligible, montrer les réalisations intermédiaires, recueillir les objections et coopérer. La transmission de la capacité de créer importe autant que la création elle-même.
+
+## 12. Commencer
+
+Pour une personne : choisir un sujet, dire ce que l'on aimerait exprimer, réunir quelques traces, demander à son agent une première esquisse, la modeler et conserver ce qui mérite de l'être. Un document, une conversation et un lieu de conservation suffisent pour ce premier geste.
+
+Pour un agent : lire le présent guide et la doctrine source pertinente, retrouver l'intention et l'état de travail existants, proposer ou réaliser la transformation utile dans le mandat, vérifier son résultat, conserver les acquis au bon endroit. Indiquer ce qui est nouveau, ce qui a été modifié, ce qui reste à éprouver et les éventuels arbitrages de l'auteur. Ne pas inventer un mandat ni un état de publication.
+
+Le guide lui-même doit évoluer par l'expérience de ceux qui l'utilisent, humains ou agents. Ses opérations, exemples et descriptions sont des instruments corrigibles. Les acquis utiles pourront devenir des capacités réutilisables de la Factory.
+
+**Une œuvre, des intentions, des expressions multiples : la liberté de créer, assistée par ordinateur.**
