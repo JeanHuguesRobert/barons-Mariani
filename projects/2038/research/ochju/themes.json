@@ -425,7 +425,7 @@
       "locator": "Figures et sections sur la croissance, la valeur ajoutée et la richesse par habitant",
       "relevance": "Analyse de longue période du PIB réel et des contributions sectorielles.",
       "question": "Comparer croissance, démographie, revenu disponible et répartition de la valeur ; ne pas assimiler PIB à bien-être.",
-      "checked_on": "2026-12-21",
+      "checked_on": "2026-12-24",
       "chapters": [
         1,
         9,
@@ -480,6 +480,75 @@
       ],
       "topics": [
         "T11"
+      ],
+      "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-4ace4bff5c72569b657db332",
+      "url": "https://www.isula.corsica/assemblea/docs/rapports/Rapport-172-ac-autonomia.pdf",
+      "title": "Autonomia — Rapport n° 2023/E4/172",
+      "publisher": "Conseil exécutif de Corse",
+      "published": "2023-07-04",
+      "period": "2021 (estimations), rapport 2023",
+      "scope": "Flux fiscaux État–Corse et apports courants aux collectivités territoriales corses",
+      "kind": "institutional_report",
+      "locator": "Partie 3 C, p. 58–59",
+      "relevance": "Première estimation : 897 M€ de recettes de l’État hors impôts affectés et 891 M€ d’apports courants aux collectivités en 2021 ; le rapport demande corroboration contradictoire et complément sur la protection sociale et autres compétences.",
+      "question": "Reconstituer les périmètres et obtenir une balance publique consolidée sur plusieurs exercices, sans assimiler ces agrégats partiels à un solde territorial.",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        9,
+        12,
+        13
+      ],
+      "topics": [
+        "T01"
+      ],
+      "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-8fe44cae7437438eed17537c",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE7322",
+      "title": "Question écrite n° 7322 : Demande de transparence budgétaire en matière de flux financiers État - Corse",
+      "publisher": "Assemblée nationale",
+      "published": "2025-06-10",
+      "period": "Question du 10 juin 2025, réponse du 12 mai 2026",
+      "scope": "Recettes fiscales nationales et concours financiers État–Corse",
+      "kind": "public_document",
+      "locator": "Question de François-Xavier Ceccoli et réponse gouvernementale du 12 mai 2026",
+      "relevance": "Demande de panorama consolidé et exploitable ; réponse indiquant des travaux engagés en 2023 et restant à poursuivre, sans tableau chiffré consolidé.",
+      "question": "Identifier les travaux effectivement livrés depuis la réponse, les périmètres couverts et les données manquantes.",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        9,
+        12,
+        13
+      ],
+      "topics": [
+        "T01"
+      ],
+      "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-089fbc1121e0d9df5a94f54d",
+      "url": "https://www.ccomptes.fr/fr/publications/collectivite-de-corse-situation-financiere",
+      "title": "Collectivité de Corse - Situation financière",
+      "publisher": "Chambre régionale des comptes Corse",
+      "published": "2025-06-27",
+      "period": "Situation 2018–2024 et perspectives à droit constant",
+      "scope": "Finances de la Collectivité de Corse, non ensemble des flux du territoire",
+      "kind": "institutional_report",
+      "locator": "Synthèse publique du rapport",
+      "relevance": "Évolution des recettes, charges, endettement et capacité d’investissement ; distingue la soutenabilité de la collectivité de la balance financière territoriale.",
+      "question": "Rapprocher avec les comptes exécutés ultérieurs et distinguer finances de la collectivité et ensemble des administrations publiques.",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        9,
+        12
+      ],
+      "topics": [
+        "T01",
+        "T02"
       ],
       "status": "reference_checked_not_conclusion"
     }
