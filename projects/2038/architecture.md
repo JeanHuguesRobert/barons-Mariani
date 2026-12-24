@@ -48,6 +48,26 @@ projects/2038/
 └── site/                      # Projection statique pour le Web
 ```
 
+## Cartographie organique — clarification du Principal, 24 décembre 2026
+
+Les recherches entreprises dans le cadre des activités ordinaires enrichissent
+progressivement la carte documentaire de Corsica2038. Réutiliser l'Observatoire
+documentaire existant et les références canoniques : sources datées, observations,
+questions ouvertes et scénarios à comparer. Le Livre Vivant mobilise ces
+connaissances pour ses projections, sans assimiler une source nouvelle à une
+décision programmatique.
+
+La même logique s'applique au jumeau numérique territorial Olé Olé : les
+observations pertinentes peuvent alimenter les représentations territoriales
+par les voies d'ingestion déjà qualifiées, avec provenance, portée spatiale et
+temporelle, visibilité et incertitude. Ne pas dupliquer les stocks de référence
+ni affirmer un raccordement qui n'est pas encore réalisé.
+
+Le principe général est documenté dans
+[COP Memory — Map and Territory](https://github.com/JeanHuguesRobert/inseme/blob/main/research/cop_memory_map_territory.md#organic-cartography--principal-clarification-2026-12-24).
+La charge de capitalisation incombe autant que possible aux Agents, dans leurs
+mandats effectifs ; les décisions de fond restent distinctes.
+
 ## 2. Outillage Living Book Factory
 
 Ce projet est inspecté et validé via l'outil `living-book` :
