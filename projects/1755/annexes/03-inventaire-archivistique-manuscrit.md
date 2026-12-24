@@ -12,6 +12,16 @@ document_role: source
 document_kind: annex-document
 visibility: public
 level_of_evidence: Level A/B
+update_policy: UP-DEFAULT-REVIEWED
+provenance:
+  origin_type: repository
+  origin_repository: JeanHuguesRobert/barons-Mariani
+  origin_ref: 59d8eb4ccb90571a9157bcdcb26efd31b44f89b1
+  origin_date: unknown
+  derived_from: []
+review:
+  status: unreviewed
+  reviewed_by: []
 ---
 
 # Annexe 03 — Inventaire archivistique et protocole de vérification du manuscrit

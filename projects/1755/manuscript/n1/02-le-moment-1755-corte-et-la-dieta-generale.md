@@ -11,6 +11,16 @@ canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/proj
 document_role: source
 document_kind: book-chapter
 visibility: public
+update_policy: UP-DEFAULT-REVIEWED
+provenance:
+  origin_type: repository
+  origin_repository: JeanHuguesRobert/barons-Mariani
+  origin_ref: 59d8eb4ccb90571a9157bcdcb26efd31b44f89b1
+  origin_date: unknown
+  derived_from: []
+review:
+  status: unreviewed
+  reviewed_by: []
 ---
 
 # Chapitre 2 — Le moment 1755, Corte et la Dieta Generale

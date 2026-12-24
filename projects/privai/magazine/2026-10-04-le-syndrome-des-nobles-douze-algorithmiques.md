@@ -17,6 +17,16 @@ derived_from:
   - "projects/privai/doctrine/anti-demos.md"
   - "projects/1755/annexes/01-nobles-douze-et-faillite-corporatiste.md"
   - "projects/commons/annexes/nobles-douze-et-gouvernance-corse.md"
+update_policy: UP-DEFAULT-REVIEWED
+provenance:
+  origin_type: repository
+  origin_repository: JeanHuguesRobert/barons-Mariani
+  origin_ref: d9e5754cbe61312a225dc5e86d31b2cac4dceb79
+  origin_date: unknown
+  derived_from: []
+review:
+  status: unreviewed
+  reviewed_by: []
 ---
 
 # Le syndrome des Nobles Douze algorithmiques : quand les corps intermédiaires automatisés capturent la volonté générale
