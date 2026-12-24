@@ -991,6 +991,75 @@
         "T03"
       ],
       "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-742259171053e0b2de9db2e4",
+      "url": "https://aue.corsica/wp-content/uploads/2026/08/rapport_otle_2024.pdf",
+      "title": "Rapport OTLE 2024",
+      "publisher": "AUE et ADIL de Corse",
+      "published": "2024-12-31",
+      "period": "2024 ; données universitaires 2025",
+      "scope": "Centre Corse, logement et effectifs étudiants",
+      "kind": "public_document",
+      "locator": "P. 3, Nombre d'étudiants par année universitaire ; p. 34, conclusion. Date de publication affichée par le catalogue AUE. Texte PDF consulté ; rendu visuel indisponible.",
+      "relevance": "Le texte indique 5 204 étudiants en 2021-2022 et 4 764 en 2024, soit -440 (-8,45 %). La conclusion souligne la saisonnalité de la tension et ne démontre pas une causalité logement-baisse des inscriptions.",
+      "question": "Actualiser la série universitaire et mesurer les renoncements à l'inscription imputables au logement.",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        6,
+        7,
+        9
+      ],
+      "topics": [
+        "T03"
+      ],
+      "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-d2681d01c1d2d097127e6cd1",
+      "url": "https://www.isula.corsica/assemblea/file/246872/",
+      "title": "Délibération 26/014 AC — Acquisition par le CROUS de 80 logements à Corti",
+      "publisher": "Assemblée de Corse",
+      "published": "2026-02-04",
+      "period": "Séance du 30 janvier 2026",
+      "scope": "Logement étudiant à Corte et financement de l'acquisition",
+      "kind": "public_document",
+      "locator": "P. 2, considérants ; PDF texte consulté, rendu visuel indisponible.",
+      "relevance": "La motion constate une pénurie structurelle et des loyers privés élevés ; elle reconnaît le risque de renoncement ou de départ de Corse faute de logement abordable.",
+      "question": "Comparer la capacité nette produite aux besoins et mesurer les effets sur l'accès aux études.",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        6,
+        7,
+        9
+      ],
+      "topics": [
+        "T03"
+      ],
+      "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-d152bef39f39be0f4729628b",
+      "url": "https://www.ccomptes.fr/sites/default/files/2025-07/20250703-Soutien-public-logement-etudiants.pdf",
+      "title": "Le soutien public au logement des étudiants",
+      "publisher": "Cour des comptes",
+      "published": "2025-07-03",
+      "period": "2025",
+      "scope": "Évaluation nationale du soutien au logement étudiant",
+      "kind": "institutional_report",
+      "locator": "P. 96-97, choix d'orientation et renoncement ; PDF texte consulté, rendu visuel indisponible.",
+      "relevance": "Les difficultés de logement peuvent conduire à renoncer aux études ou à changer d'orientation ; le rapport distingue plusieurs facteurs et ne quantifie pas cet effet pour Corte.",
+      "question": "Construire une mesure locale des renoncements à l'inscription et des choix de mobilité liés au logement.",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        6,
+        7,
+        9
+      ],
+      "topics": [
+        "T03"
+      ],
+      "status": "reference_checked_not_conclusion"
     }
   ]
 }
