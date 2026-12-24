@@ -3,7 +3,7 @@ title: "Boutique Mobile du Musée — catalogue de préfiguration"
 author: "Jean Hugues Noël Robert, baron Mariani"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-11-15"
-last_modified_at: "2026-12-10"
+last_modified_at: "2026-12-24"
 status: working-paper
 language: fr
 license: CC BY-SA 4.0
@@ -52,6 +52,8 @@ Distinguer le titre, l'édition, le format matériel (livre et magazine réunis 
 Réutiliser la [Living Book Press](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/living_book_press_architecture.md), la Factory et le registre 3Code de John. Corti constitue un cas candidat aux côtés de 1755. Ce rapprochement ne crée ni offre commandable, ni prix, ni stock, ni engagement de fabrication. Les modalités de vente, de personnalisation et de livraison seront validées sur des exemplaires réels.
 
 Chantiers liés : [Corti #165](https://github.com/JeanHuguesRobert/barons-Mariani/issues/165), [Factory #112](https://github.com/JeanHuguesRobert/barons-Mariani/issues/112), [Press et tracts #353](https://github.com/JeanHuguesRobert/cogentia/issues/353).
+
+**Précision du Principal, 24 décembre 2026.** Les éditions papier demeurent un objectif de la conception des Livres Vivants et un débouché de la Boutique, appelée à contribuer au financement du Musée privé. Le niveau de production actuel ne lui paraît pas encore suffisant pour ce débouché. Les travaux numériques peuvent donc avancer et montrer des réalisations intermédiaires, tandis que la qualité éditoriale, graphique et matérielle des éditions imprimées est progressivement qualifiée. Voir [L'Atelier du Livre Vivant, édition papier](../../../research/atelier_du_livre_vivant.md#81-lédition-papier-un-débouché-à-part-entière). Le présent catalogue reste en préfiguration.
 
 ## Maturité, sur plusieurs axes
 

@@ -6,7 +6,7 @@ author: "Agent John — proposition éditoriale issue des orientations de Jean H
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-24"
 last_modified_at: "2026-12-24"
-version: "0.1.3"
+version: "0.1.4"
 status: working-paper
 language: fr
 license: CC BY-SA 4.0
@@ -39,7 +39,7 @@ review:
 
 *Guide de conception, de création et d'édition à l'usage des humains et de leurs agents.*
 
-Version de travail 0.1.3 — 24 décembre 2026.
+Version de travail 0.1.4 — 24 décembre 2026.
 
 ## 1. Une œuvre que l'on peut cultiver
 
@@ -189,6 +189,18 @@ node scripts/living-book.js render /chemin/du/livre --out /chemin/candidat-neuf 
 
 Les chemins sont à adapter. Exécuter depuis le dépôt Cogentia avec ses dépendances disponibles et une destination nouvelle pour le rendu. Lire la [spécification de la Factory](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/living_book_factory.md) pour les options effectives. La fabrication, la revue, le gel et le déploiement sont des effets distincts. Vérifier les résultats plutôt que déduire une publication du succès de la fabrication.
 
+### 8.1 L'édition papier, un débouché à part entière
+
+Le Principal réaffirme le 24 décembre 2026 que les éditions imprimées constituent un objectif du Livre Vivant, notamment pour alimenter la [Boutique du Musée Mariani des Possibles](../projects/musee/boutique/README.md) et contribuer à terme au financement de ce musée privé. Cette orientation prolonge sa décision du 10 décembre sur les exemplaires imprimés personnalisés ; elle ne subordonne pas la publication numérique à la disponibilité immédiate du papier.
+
+Distinguer le rendu de travail, l'édition éditorialement achevée et gelée, le fichier maître qualifié pour l'impression, et l'exemplaire physique effectivement fabriqué. La rapidité de fabrication observée dans nos essais ne démontre ni la qualité littéraire ni la qualité graphique, typographique et matérielle d'un livre destiné à la vente. La production actuelle est encore insuffisante pour cet objectif selon le Principal. Ne pas confondre une réalisation intermédiaire intéressante avec un produit commercialisable.
+
+**Parcours de qualification proposé.** Choisir une œuvre et un format de référence ; apprécier la cohérence du contenu, la lisibilité et la composition des pages ; vérifier les illustrations, les polices, les marges, la couverture et les spécifications du procédé retenu ; produire une épreuve physique en petite quantité ; apprécier le résultat et les coûts réels ; corriger avant d'étendre la fabrication. L'imprimeur, la reliure et la finition font partie du Comment. Il peut exister des expressions imprimées sobres et accessibles ainsi que des objets d'art ou de collection plus élaborés, issus de la même Œuvre. Ces possibilités ne constituent pas encore des offres.
+
+Le papier doit rester intelligible sans interaction numérique obligatoire. Une carte interactive peut devenir une carte imprimée, une vidéo une série d'images commentées, un parcours à embranchements une composition choisie. Les renvois et identifiants peuvent enrichir l'objet physique, notamment permettre au lecteur de contribuer à l'édition suivante. Réutiliser la distinction entre édition et exemplaire, le registre 3Code et la [Living Book Press](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/living_book_press_architecture.md), sans reproduire leurs fonctions dans la Factory.
+
+La boucle économique (prix effectivement perçu, coût de fabrication, distribution, résultat net) reste distincte de la boucle documentaire (lecture, circulation, contributions). L'objectif économique est de contribuer à la viabilité du Musée, non de confondre chiffre d'affaires et financement net. Une politique de petits tirages ou de fabrication à la demande mérite d'être éprouvée pour réduire les stocks physiques, comme la rétention sélective réduit les stocks numériques. Conserver les maîtres des éditions gelées et les spécifications utiles à leur reproduction. Aucune commande, dépense, fixation de prix ou mise en vente ne résulte de ce guide.
+
 ## 9. L'interactivité et le coût
 
 L'ambition est de rapprocher progressivement la conception littéraire du rendu interactif graphique. Pouvoir apprécier un plan, une esquisse, une variante ou un développement partiel avant le rendu intégral ; pouvoir changer d'avis sans perdre les réalisations utiles.
@@ -236,6 +248,7 @@ Cette politique reste une proposition à éprouver, notamment sur des médias vo
 | Analyse et synthèse à différentes échelles | Pratiquées dans des conversations ; méthode à éprouver systématiquement |
 | Modèle éditorial fractal persistant, modelage visuel et propagation sémantique | Orientation de recherche, non une interface opérationnelle qualifiée |
 | Composition audiovisuelle et interactive complète | Horizon de développement ; ne pas confondre des outils partiels avec un atelier intégré |
+| Éditions papier destinées à la Boutique du Musée | Objectif explicite ; qualité éditoriale et graphique, épreuve physique et économie de fabrication à qualifier |
 
 Le [registre de déploiement d'Operium](https://github.com/JeanHuguesRobert/operium/blob/dec4b3eb4ec2f3677b3167015c909868425deee9/docs/living-books-deployment.md) rapporte, le 22 décembre, sur un lot de douze sorties, des fabrications en 2,82 secondes avec formats compagnons disponibles, 7,13 secondes avec rendu PDF/EPUB à froid et 2,14 secondes en réutilisation. Ces durées concernent la fabrication, pas la création du contenu par IA.
 
