@@ -9,6 +9,32 @@ source = Path(__file__).with_name("build-living-books-news-previews.py")
 spec = importlib.util.spec_from_file_location("living_books_preview", source)
 module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)
+# Recover the old #112 impact resolver without duplicating the renderer.
+# Exact shared dependencies and unknown paths are conservative; this is only
+# an experimental plan, not evidence that omitted books may skip a build.
+books = {"a": {"edition": "projects/a/edition.md", "chapters": ["research/shared.md", "projects/a/chapter.md"]},
+         "b": {"edition": "projects/b/edition.md", "chapters": ["research/shared.md"]},
+         "c": {"edition": "projects/c/edition.md", "chapters": ["projects/c/chapter.md"]}}
+common = ["research/overview.md"]
+bindings = {"b": "projects/b/projections/reader-working.yml"}
+for paths, expected in [(["projects/a/chapter.md"], ["a"]),
+                        (["research/shared.md"], ["a", "b"]),
+                        ([bindings["b"]], ["b"]),
+                        (["projects/c/projections/edition-identity.json"], ["c"]),
+                        (["research/overview.md"], ["a", "b", "c"]),
+                        (["scripts/ops/living-book-news-selections.json"], ["a", "b", "c"]),
+                        (["scripts/unknown.py"], ["a", "b", "c"]),
+                        (["projects/a/unknown.md"], ["a", "b", "c"]),
+                        (["projects/a/chapter.md", "unknown"], ["a", "b", "c"]),
+                        ([], ["a", "b", "c"])]:
+    plan = module.plan_preview_impact(paths, books, common, bindings)
+    assert plan["selected_books"] == expected and plan["authorizes_skipping"] is False, plan
+# Real declarations: a chapter unique to 1755 must select precisely 1755.
+actual = module.BOOKS["1755"]["chapters"][0]
+plan = module.plan_preview_impact([actual], module.BOOKS, module.COMMON, {})
+assert plan["selected_books"] == ["1755"], plan
+print("PREVIEW_IMPACT_EXPERIMENT_PASS")
+
 # Distinct chapter and supporting research annexes.
 capable = module.BOOKS["capable"]
 assert 'projects/capable/manuscript/11-nouveau-contrat-social.md' in capable["chapters"]

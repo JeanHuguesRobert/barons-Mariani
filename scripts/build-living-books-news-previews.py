@@ -82,6 +82,64 @@ def load_selections(path=SELECTIONS):
 
 BOOKS, COMMON = load_selections()
 
+
+# Experimental impact observation, owned by Barons-Mariani #112.
+# This is a candidate plan, not a proof of complete input closure or authority
+# to skip a build. Unknown/shared changes deliberately select all books.
+def plan_preview_impact(changed, books, common, bindings):
+    dependencies = {}
+    for name, cfg in books.items():
+        paths = {cfg["edition"]}
+        for section in ("chapters", "magazine", "cases", "annexes"):
+            paths.update(cfg.get(section, []))
+        if bindings.get(name):
+            paths.add(bindings[name])
+        # Include optional inputs even when absent, so additions are visible.
+        paths.update(f"projects/{name}/projections/{file}" for file in
+                     ("edition-identity.json", "back-cover.json", "back-cover-qr.svg"))
+        if cfg.get("reader_profile") == "capable-reader":
+            paths.add("projects/capable/site/editorial-indexes.json")
+        for path in paths:
+            dependencies.setdefault(path, set()).add(name)
+    selected, reasons = set(), []
+    all_books = set(books)
+    paths = sorted(set(changed))
+    if not paths:
+        reasons.append({"path": None, "reason": "empty_change_set", "books": sorted(all_books)})
+        selected.update(all_books)
+    for path in paths:
+        if path in common or path == "scripts/ops/living-book-news-selections.json":
+            affected, reason = all_books, "shared_input"
+        elif path in dependencies:
+            affected, reason = dependencies[path], "declared_input"
+        else:
+            affected, reason = all_books, "unqualified_input"
+        selected.update(affected)
+        reasons.append({"path": path, "reason": reason, "books": sorted(affected)})
+    return {"schema": "living-books.preview-impact/v1", "mode": "experimental_observation",
+            "owner_packet": "https://github.com/JeanHuguesRobert/barons-Mariani/issues/112",
+            "selected_books": sorted(selected), "other_books": sorted(all_books - selected),
+            "reasons": reasons, "authorizes_skipping": False}
+
+
+def observe_preview_impact(base):
+    import subprocess
+    def git(*args):
+        return subprocess.check_output(["git", "-C", str(ROOT), *args])
+    if not re.fullmatch(r"[0-9a-f]{40}", base):
+        raise ValueError("Expected immutable base commit SHA")
+    head = git("rev-parse", "HEAD").decode().strip()
+    if git("status", "--porcelain", "--untracked-files=all"):
+        raise ValueError("Impact observation requires a clean source checkout")
+    subprocess.run(["git", "-C", str(ROOT), "merge-base", "--is-ancestor", base, head], check=True)
+    changed = [p.decode("utf-8") for p in git("diff", "--no-renames", "--name-only", "-z", base, head).split(b"\0") if p]
+    declarations = json.loads(SELECTIONS.read_text(encoding="utf-8"))["books"]
+    result = plan_preview_impact(changed, BOOKS, COMMON,
+                                 {name: cfg.get("selection") for name, cfg in declarations.items()})
+    if git("rev-parse", "HEAD").decode().strip() != head or git("status", "--porcelain", "--untracked-files=all"):
+        raise ValueError("Source checkout changed during impact observation")
+    return {**result, "base_revision": base, "source_revision": head}
+
 def md_body(raw):
     if raw.startswith("---\n"):
         _, sep, tail = raw.partition("\n---\n")
@@ -495,5 +553,12 @@ def main():
     print("Built", len(BOOKS), "public working edition pages in", OUT)
 
 if __name__ == "__main__":
-    main()
-    sync_capable_editorial_indexes()
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--plan-changed-from", metavar="SHA", help="Experimental read-only impact observation (#112); never skips production builds")
+    args = parser.parse_args()
+    if args.plan_changed_from:
+        print(json.dumps(observe_preview_impact(args.plan_changed_from), ensure_ascii=False, sort_keys=True))
+    else:
+        main()
+        sync_capable_editorial_indexes()
