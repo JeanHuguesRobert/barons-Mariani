@@ -239,6 +239,26 @@
         "capacites/index.html",
         "sitemap.xml"
       ]
+    },
+    "une-vie-parmi-les-possibles": {
+      "origin_slug": "memoires",
+      "canonical_host": "memoires.baronsmariani.org",
+      "bootstrap_site": "projects/une-vie-parmi-les-possibles/site",
+      "working_projection": true,
+      "managed_site_files": [
+        "index.html",
+        "magazine.html",
+        "annexes.html",
+        "contribuer.html",
+        "mentions.html",
+        "styles.css",
+        "llms.txt",
+        "robots.txt",
+        "sitemap.xml"
+      ],
+      "editorial_readers": [
+        "/book.html"
+      ]
     }
   }
 }

@@ -50,3 +50,7 @@ Quatre chapitres ajoutés : La Joie et le jeu, Un âne nommé Rossignol, Reconna
 Contrôle : 51 références Git épinglées présentes ; 21 textes lecteur (19 chapitres, Magazine, annexe), une note éditoriale exclue. HTML 109 384 octets, PDF 122 946 octets (31 pages), EPUB 43 193 octets. Vérification des empreintes et de la présence des titres, intégrité EPUB, absence du marqueur éditorial dans les trois surfaces de lecture. Aucun avertissement de résolution. Rendus temporaires retirés. Trace hct_2424a2e6-44d0-4c16-ba83-c9eafb062406. Ni gel ni déploiement ; revue graphique et éditoriale indépendante restant à effectuer.
 
 Priorité avant le 25 décembre : sécuriser l'identité d'édition et son 3Code selon la procédure existante, préparer le candidat, apprécier sa lisibilité, puis geler l'édition et vérifier sa mise à disposition. Les nouveaux enrichissements ne doivent pas compromettre ce chemin critique.
+
+## Identité et préparation du site — 24 décembre
+
+Registre John : create_edition puis revise_edition, lecture de contrôle : n1 preparing, UUID 66d4a591-af72-4e1b-b962-4ec8e98453ca, 3Code 3P1-PQE-PQ8, révision 1. Projection Git de l'identité ; déclaration de publication dans les profils communs, sélection de deux ressources lecteur. Le gel et l'activation du site demeurent des actes distincts.

@@ -29,7 +29,7 @@ document_role: index
 ## Statut courant
 
 - **Éditions gelées :** Aucune édition n'est encore gelée.
-- **État actif :** Projection de travail vivante (Phase 1).
+- **État actif :** Numéro 1 en préparation. Identité permanente : `66d4a591-af72-4e1b-b962-4ec8e98453ca` ; 3Code **3P1-PQE-PQ8** ; registre John, révision 1. Objectif de gel : 25 décembre 2026.
 
 Règle du Livre Vivant :
 > Une édition n'est scellée qu'après arrêt d'un jalon éditorial, vérification complète de couverture et calcul des empreintes SHA-256 des artefacts publiés.

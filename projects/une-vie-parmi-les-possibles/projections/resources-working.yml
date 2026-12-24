@@ -1,0 +1,11 @@
+schema: living-book.selection/v0
+status: working
+frozen: false
+updated: '2026-12-24'
+resources:
+- id: sources
+  route: /ressources/sources.html
+  source: projects/une-vie-parmi-les-possibles/annexes/sources-et-questions.md
+- id: magazine-n1
+  route: /ressources/magazine-n1.html
+  source: projects/une-vie-parmi-les-possibles/magazine/2026-12-23-naissance-du-projet.md
