@@ -758,6 +758,52 @@
         "T11"
       ],
       "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-9aef4d8cf52c7cb2f06ba17b",
+      "url": "https://www.assemblee-nationale.fr/dyn/opendata/AVISANR5L17B3344-tVI.html",
+      "title": "Avis n° 3344, tome VI — Transports aériens, PLF 2027",
+      "publisher": "Assemblée nationale",
+      "published": "2026-10-15",
+      "period": "2025–2026",
+      "scope": "Continuité territoriale aérienne et maritime ; modèle corse",
+      "kind": "institutional_report",
+      "locator": "II, 2, a — Le modèle corse ; encadré",
+      "relevance": "Dotation annuelle de 187 M€ gelée depuis 2009, compléments exceptionnels dont 50 M€ en 2025 ; 116,7 M€ versés aux délégataires aériens en 2025, 2,44 millions de passagers sur douze liaisons, environ 45 % des habitants accrédités au tarif résident.",
+      "question": "Reconstituer les coûts et performances par liaison, distinguer compensation du service public et résultat d'exploitation des compagnies.",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        7,
+        9,
+        13
+      ],
+      "topics": [
+        "T11"
+      ],
+      "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-5ac24aef8fd4fba9c5ad7227",
+      "url": "https://www.ccomptes.fr/fr/publications/office-des-transports-de-la-corse-otc-la-competence-dorganisation-de-la-continuite",
+      "title": "Office des transports de la Corse — La compétence d’organisation de la continuité territoriale dans le secteur aérien",
+      "publisher": "Chambre régionale des comptes Corse",
+      "published": "2023-03-06",
+      "period": "2015–2023 (constats historiques du contrôle)",
+      "scope": "Organisation, compensation, offre et utilisation du service aérien conventionné",
+      "kind": "institutional_report",
+      "locator": "Synthèse publique du rapport",
+      "relevance": "Le contrôle relevait une hausse des coûts annuels des DSP après 2020, notamment liée au tarif résident, et une capacité inutilisée ; les constats anciens ne décrivent pas automatiquement la situation en 2026.",
+      "question": "Comparer les constats historiques aux données récentes par liaison et saison ; mesurer simultanément accessibilité, fréquence, capacité et coûts.",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        7,
+        9,
+        13
+      ],
+      "topics": [
+        "T11"
+      ],
+      "status": "reference_checked_not_conclusion"
     }
   ]
 }
