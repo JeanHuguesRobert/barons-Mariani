@@ -853,6 +853,98 @@
         "T12"
       ],
       "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-7b9dfc0f1416f34998f68207",
+      "url": "https://www.corsenetinfos.corsica/Corti-100-logements-etudiants-pour-le-CROUS-dans-l-ancien-dispensaire-de-la-ville_a36817.html",
+      "title": "Corti : 100 logements étudiants pour le CROUS dans l’ancien dispensaire de la ville",
+      "publisher": "Corse Net Infos",
+      "published": "2018-11-27",
+      "period": "2018",
+      "scope": "Corte, parc CROUS et projet de construction",
+      "kind": "reported_event",
+      "locator": "Article de José Fanchi, chiffres de capacité et description du projet",
+      "relevance": "Le directeur annonce 862 logements existants et un projet de 100 studios, dont 90 pour étudiants et 10 pour enseignants ou chercheurs. Une annonce ne vaut pas livraison.",
+      "question": "Reconstituer la capacité nette effectivement ajoutée depuis 2018 et le devenir des projets annoncés.",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        6,
+        7,
+        9
+      ],
+      "topics": [
+        "T03"
+      ],
+      "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-d778a8b10e95f038f0857187",
+      "url": "https://www.corsenetinfos.corsica/Corte-un-mois-avant-la-rentree-le-Crous-a-deja-attribue-tous-ses-logements-etudiants_a85674.html",
+      "title": "Corte : un mois avant la rentrée, le Crous a déjà attribué tous ses logements étudiants",
+      "publisher": "Corse Net Infos",
+      "published": "2025-08-03",
+      "period": "Rentrée 2025",
+      "scope": "Corte, demandes CROUS, attributions et marché privé",
+      "kind": "reported_event",
+      "locator": "Article de Léana Serve, déclarations du directeur et projet de 200 logements supplémentaires",
+      "relevance": "Environ 2 000 demandes et 420 logements disponibles ; report vers le privé, hausse des prix évoquée par le directeur, insuffisance des données de loyers. Les demandes ne mesurent pas directement le déficit net.",
+      "question": "Mesurer la tension, les délais de recherche, le coût des loyers et les besoins insatisfaits de tous les locataires.",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        6,
+        7,
+        9
+      ],
+      "topics": [
+        "T03"
+      ],
+      "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-2afa046e148aae0926dca06a",
+      "url": "https://www.banquedesterritoires.fr/realisations/acquisition-residence-etudiante-82-logements-corte",
+      "title": "Acquisition d’une résidence étudiante de 82 logements à Corte",
+      "publisher": "Banque des Territoires",
+      "published": "2026-10-23",
+      "period": "Acquisition du 30 juin 2026 ; publication mise à jour le 14 décembre 2026",
+      "scope": "Résidence Pasquale Paoli, parc existant et financement",
+      "kind": "public_document",
+      "locator": "Frise chronologique, ensemble immobilier mixte, plan de financement, chiffres clés",
+      "relevance": "Montant d'acquisition annoncé 6,9 M€, prêt 3,839 M€, subventions 2,86 M€ ; 82 logements existants dans un immeuble de 1995 occupé à 97 %, comprenant aussi 450 m² de bureaux. Le terme logements créés dans les chiffres clés ne doit pas être confondu avec une construction nette. Cent studios neufs distincts annoncés.",
+      "question": "Comparer ajout net de capacité physique, extension du parc social, loyers avant/après, coûts complets et solutions alternatives ; rapprocher de la demande CRPA du 7 septembre 2026.",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        6,
+        7,
+        9
+      ],
+      "topics": [
+        "T03"
+      ],
+      "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-b003be4e543bc294fc9f7357",
+      "url": "https://aue.corsica/actualites/logement-des-etudiants-lotle-presente-son-deuxieme-rapport/",
+      "title": "Logement des étudiants : l’OTLE présente son deuxième rapport",
+      "publisher": "Agence d’urbanisme et d’énergie de la Corse",
+      "published": "2026-11-16",
+      "period": "Année universitaire 2025–2026 ; présentation le 16 novembre 2026",
+      "scope": "Centre Corse, logement étudiant",
+      "kind": "public_document",
+      "locator": "Extrait public indexé de la présentation des conclusions ; page intégrale non obtenue",
+      "relevance": "Plus de 400 répondants ; tension saisonnière et difficultés déclarées selon le type de logement. Deux mille demandes pour 400 logements disponibles. Date retenue : présentation des conclusions, date de mise en ligne non confirmée.",
+      "question": "Obtenir le rapport complet, la méthode de sélection des répondants et les indicateurs pour les locataires non étudiants.",
+      "checked_on": "2026-12-24",
+      "chapters": [
+        6,
+        7,
+        9
+      ],
+      "topics": [
+        "T03"
+      ],
+      "status": "reference_checked_not_conclusion"
     }
   ]
 }
