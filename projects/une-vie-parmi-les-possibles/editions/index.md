@@ -38,6 +38,6 @@ document_role: index
 
 ## Numéro 2 — En préparation
 
-Identité : `6a6f0c9b-1b5c-48fc-90e9-c8c7ccb74faa` ; 3Code **3MN-35E-JG2** ; registre révision 0. Le successeur est créé atomiquement lors du gel. La [sélection vivante](../projections/reader-working.yml) hérite de celle du numéro 1, sans duplication des chapitres.
+Identité : `6a6f0c9b-1b5c-48fc-90e9-c8c7ccb74faa` ; 3Code **3MN-35E-JG2** ; registre révision 1. Le successeur est créé atomiquement lors du gel. La [sélection vivante](../projections/reader-working.yml) hérite de celle du numéro 1, sans duplication des chapitres.
 
 Règle : geler l’édition, jamais la projection suivante. Les artefacts et le tag du numéro 1 demeurent inchangés.
