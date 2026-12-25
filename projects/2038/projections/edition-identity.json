@@ -1,0 +1,10 @@
+{
+  "schema": "living-book.edition-identity/v1",
+  "book_id": "2038",
+  "edition": "n1",
+  "edition_id": "d19d7366-7346-4ff7-923e-b47f09ec008d",
+  "code": "3AP-P8E-YBY",
+  "state": "preparing",
+  "registry_revision": 1,
+  "canonical_url": "https://2038.baronsmariani.org"
+}

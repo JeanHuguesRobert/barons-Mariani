@@ -14,3 +14,4 @@ magazine:
 - magazine/2026-12-25-connaissance-et-capacite.md
 annexes:
 - annexes/sources-et-programme.md
+edition_identity: projections/edition-identity.json

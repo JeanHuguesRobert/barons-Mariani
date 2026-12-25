@@ -28,7 +28,19 @@ review:
 
 # Une Corse capable
 
-2038 constitue un horizon d'observation : douze ans séparent le lancement de ce livre de son échéance. Le projet Corsica2038, porté par Jean Hugues Noël Robert, baron Mariani, explore les conditions d'une autonomie effective de la Corse : les capacités des personnes, des familles, des communes et du territoire, plutôt que le seul statut institutionnel.
+## Éditorial du 25 décembre 2026 — De quoi voulons-nous être capables ?
+
+Quatre cents kilomètres de voiture en moins par semaine. Bonne nouvelle ? Encore faut-il savoir où vous passerez les trois nuits loin du village, qui paiera le logement et qui ira chercher les enfants à l’école.
+
+Une même opération peut rendre du temps à l’un et en prendre à l’autre. Voilà pourquoi, avant de défendre une solution pour la Corse, nous voudrions pouvoir en raconter les effets sur une semaine de votre vie.
+
+La lecture de [Corsica Pruspettiva 2050](https://www.isula.corsica/assemblea/docs/CorsicaPruspettiva/CorsicaPruspettiva2050-Rapport011.pdf) nous a conduits à poser la question dans l’autre sens. Que pouvons-nous entreprendre aujourd’hui dont nous pourrons juger les effets en 2038 ? Douze ans nous séparent de ce rendez-vous.
+
+En ouvrant ce livre, choisissez une proposition. Cherchez le détail de votre vie qui la ferait échouer. Écrivez-nous ce détail. Il pourrait bien être le point de départ d’une meilleure idée.
+
+## L’horizon 2038
+
+Le projet Corsica2038, porté par Jean Hugues Noël Robert, baron Mariani, explore les conditions d'une autonomie effective de la Corse : les capacités des personnes, des familles, des communes et du territoire, plutôt que le seul statut institutionnel.
 
 ## L'avenir n'est pas écrit
 

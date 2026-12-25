@@ -51,15 +51,15 @@ Le rapport décrit aussi les difficultés de territorialisation fiscale et les d
 
 Les recettes attribuées au lieu de déclaration ne sont pas nécessairement les recettes liées à l'activité sur le territoire. Les comptes des ménages régionaux de l'[INSEE](https://www.insee.fr/fr/statistiques/8391990) illustrent les limites de la régionalisation des données nationales. Les comptes de la collectivité ne recouvrent pas l'ensemble des administrations et organismes sociaux.
 
-L'asymétrie d'accès aux informations peut avantager ceux qui possèdent les données et les moyens de les interpréter, tout en accroissant le coût de vérification pour les citoyens et les élus. Cette conséquence structurelle n'établit pas à elle seule une intention de dissimulation ni un bénéficiaire financier net.
+L’accès inégal aux données et aux moyens de calcul complique la vérification pour les citoyens et les élus. Il ne prouve ni dissimulation ni avantage financier net.
 
 ## D3 — La connaissance comme capacité territoriale
 
-La finalité proposée est une comptabilité territoriale intelligible, ouverte à la contradiction et accessible aux non-spécialistes, sans divulguer les situations fiscales individuelles. Le choix du périmètre et des conventions doit être explicite. Une balance des administrations publiques, une balance des revenus des résidents et une balance des échanges économiques répondent à des questions différentes : il ne faut pas les additionner sans réconciliation.
+Chacun doit pouvoir discuter les comptes sans exposer de situations fiscales individuelles. Précisons les conventions retenues. Administrations publiques, revenus des résidents et échanges économiques relèvent de périmètres différents. Les additionner sans rapprochement fausserait le résultat.
 
 ## D4 — Une reconstitution contributive
 
-Commençons par les données effectivement disponibles, plutôt que d'attendre un tableau parfait. Chaque contribution peut porter sur un seul montant, une source, une convention d'imputation, une anomalie ou une question.
+Une seule donnée vérifiable, une anomalie ou une question suffit pour commencer.
 
 Pour chaque flux, consigner exercice, organisme émetteur et destinataire, périmètre, unité, montant observé ou estimé, méthode d'attribution territoriale, source et localisation dans le document, risques de double compte, incertitude et statut de vérification. Publier les calculs reproductibles ; conserver les objections et corrections avec leur provenance. Une absence de données demeure une lacune, jamais un zéro.
 
@@ -77,4 +77,4 @@ La [Seconde Méthode et la G4D](../annexes/sources-et-programme.md) organisent l
 - [Chantier fiscal #181](https://github.com/JeanHuguesRobert/barons-Mariani/issues/181) : questions de méthode et preuves.
 - [Observatoire documentaire](../research/ochju/themes.json) : références et questions ouvertes.
 
-Une contribution publiée n'est pas automatiquement une conclusion validée. Cette chronique est une proposition de travail, non une balance territoriale achevée ni une édition gelée.
+Une contribution publiée n'est pas automatiquement une conclusion validée. Cette chronique est une proposition de travail, non une balance territoriale achevée.

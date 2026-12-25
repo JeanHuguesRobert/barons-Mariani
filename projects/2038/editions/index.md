@@ -29,7 +29,7 @@ document_role: index
 ## Statut courant
 
 - **Éditions gelées :** Aucune édition n'est encore gelée.
-- **État actif :** Projection de travail vivante (Phase 1).
+- **État actif :** N° 1 en préparation · 3AP-P8E-YBY · d19d7366-7346-4ff7-923e-b47f09ec008d.
 
 Règle du Livre Vivant :
 > Une édition n'est scellée qu'après arrêt d'un jalon éditorial, vérification complète de couverture et calcul des empreintes SHA-256 des artefacts publiés.

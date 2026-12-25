@@ -28,11 +28,11 @@ review:
 
 # De 2026 à 2038
 
-La trajectoire proposée distingue trois périodes de recherche et d'action : démontrer (2026–2028), relier (2028–2032), puis institutionnaliser sans capturer (2032–2038). Cette périodisation provient du contre-rapport. Elle décrit une proposition de démarche, non un calendrier prédictif ni une obligation de passer à l'étape suivante. Une possibilité nouvelle peut accélérer une expérimentation ; un échec, un changement de circonstances ou un choix collectif peut la réorienter ou l'arrêter.
+Le contre-rapport propose trois étapes. Un résultat inattendu, un échec ou une décision collective peut en accélérer, réorienter ou interrompre le cours.
 
-Le fil conducteur ne réside pas dans la réalisation de toutes les propositions énoncées en 2026, mais dans la capacité à en produire de meilleures au fur et à mesure que le Réel nous instruit. Pour chaque proposition, distinguer la question, les constats et leurs sources, les hypothèses causales, les finalités discutées, les solutions possibles, les objections et les conditions du choix. Publier les variantes, les conditions d'un éventuel vote humain, son résultat s'il a lieu et les suites effectivement données. Le Livre Vivant ne confère par lui-même ni compétence institutionnelle ni force décisionnelle à une consultation. Les décisions collectives relèvent des personnes et instances habilitées.
+En 2038, aurons-nous appris à formuler de meilleures propositions qu’en 2026 ? Pour en juger, gardons trace des constats sourcés, des causes supposées, des objectifs, des moyens et des objections. Publions les variantes et, en cas de vote, ses conditions, ses résultats et ses suites. Les décisions reviennent aux personnes et aux instances compétentes. Une consultation dans le Livre Vivant ne leur impose rien.
 
-Chaque mesure est à décrire par un diagnostic sourcé, son mécanisme, le niveau de compétence concerné, les coûts, les bénéficiaires et effets distributifs, les conditions d'une expérimentation et ses indicateurs. Le programme de recherche n'implique pas que toutes les hypothèses soient validées ni que les résultats soient déjà atteints.
+Chaque essai précisera qui peut agir, à quel coût, pour quels bénéficiaires et selon quels indicateurs.
 
 ## Démontrer (2026–2028)
 
