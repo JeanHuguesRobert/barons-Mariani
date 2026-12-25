@@ -4,7 +4,7 @@ slug: privai
 status: working
 language: fr
 visibility: public
-updated: "2026-12-16"
+updated: "2026-12-25"
 source_of_truth: "repository files under projects/privai, GitHub issue 107, and the referenced sources; this manifest points at them and does not replace them"
 issue: "https://github.com/JeanHuguesRobert/barons-Mariani/issues/107"
 target_identity: "https://privai.acorsica.org"
@@ -26,6 +26,8 @@ architecture:
   sources: projects/privai/sources/README.md
   observatory: projects/privai/magazine/2026-12-16-observatoire-liberte-cognitive.md
   manuscript_n1: projects/privai/manuscript/n1/00-qui-restera-souverain.md
+  theory_informationnelle: projects/privai/manuscript/n2/05b-theorie-informationnelle-liberte-pouvoir.md
+  maturation_2026_12_25: projects/privai/journals/2026-12-25-inversion-controle-transparence-maturation.md
   guide_profile: projects/privai/guide-profile.yml
   deploy: projects/privai/deploy/README.md
   site: projects/privai/site/
