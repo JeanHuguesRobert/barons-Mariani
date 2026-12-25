@@ -6,7 +6,7 @@ affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-11"
 last_modified_at: "2026-12-25"
 status: working-paper
-version: "0.3"
+version: "0.4"
 document_role: source
 document_kind: manuscript-chapter
 visibility: public
@@ -97,6 +97,10 @@ Directive du Principal du 21 décembre 2026 : l’objectif n’est ni de refaire
 
 Clarification du Principal : Corsica2038 vise un changement de méthode au service de l'autonomie effective des habitants et des territoires, non la production solitaire d'un programme exhaustif. L'OCHJU est une source de problématiques et de constats à éprouver ; les finalités et solutions de ses auteurs ne sont pas adoptées. L'hypothèse de difficulté relative D2/D4 par rapport à D1/D3 doit être éprouvée. Pour chaque thème, distinguer les connaissances sur l'objet des leçons sur la méthode, les compétences disponibles des compétences à mobiliser, les effets observés des effets attendus. Réutiliser la FractaCognition existante et la capacité territoriale d'expérimentation gouvernée. La coopération est ouverte sans exigence d'adhésion politique ; les décisions politiques demeurent humaines. Ne pas créer un chantier métacognitif autonome lorsqu'un retour local suffit.
 
+
+### Propositions, délibération et adaptation au Réel
+
+Clarification du Principal du 25 décembre 2026 : l'avenir reste largement imprévisible. Les propositions de Corsica2038 sont discutables, amendables et votables ; la priorité est la Méthode. Appliquer le pilote contributif existant et la G4D : identifier une proposition et sa version, distinguer les constats des finalités et des moyens, conserver les alternatives et objections, préciser le périmètre et la nature d'un éventuel vote humain, puis documenter les moyens, la réalisation et les effets si une décision est mise en œuvre. Un avis, une majorité consultative ou une validation éditoriale ne constitue pas en soi une décision publique opposable. Les contributions et les résultats négatifs doivent pouvoir conduire à la révision ou à l'abandon d'une proposition, ainsi qu'à l'amélioration de la Méthode. Le droit de désaccord ne dépend pas d'une adhésion globale à Corsica2038. Ne pas annoncer une capacité de votation opérationnelle avant qualification du dispositif.
 
 ### Pilote de coopération contributive
 

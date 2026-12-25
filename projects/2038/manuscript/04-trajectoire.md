@@ -6,7 +6,7 @@ affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-11"
 last_modified_at: "2026-12-25"
 status: working-paper
-version: "0.2"
+version: "0.3"
 document_role: source
 document_kind: manuscript-chapter
 visibility: public
@@ -28,7 +28,9 @@ review:
 
 # De 2026 à 2038
 
-La trajectoire proposée distingue trois périodes de recherche et d'action : démontrer (2026–2028), relier (2028–2032), puis institutionnaliser sans capturer (2032–2038). Cette périodisation provient du contre-rapport.
+La trajectoire proposée distingue trois périodes de recherche et d'action : démontrer (2026–2028), relier (2028–2032), puis institutionnaliser sans capturer (2032–2038). Cette périodisation provient du contre-rapport. Elle décrit une proposition de démarche, non un calendrier prédictif ni une obligation de passer à l'étape suivante. Une possibilité nouvelle peut accélérer une expérimentation ; un échec, un changement de circonstances ou un choix collectif peut la réorienter ou l'arrêter.
+
+Le fil conducteur ne réside pas dans la réalisation de toutes les propositions énoncées en 2026, mais dans la capacité à en produire de meilleures au fur et à mesure que le Réel nous instruit. Pour chaque proposition, distinguer la question, les constats et leurs sources, les hypothèses causales, les finalités discutées, les solutions possibles, les objections et les conditions du choix. Publier les variantes, les conditions d'un éventuel vote humain, son résultat s'il a lieu et les suites effectivement données. Le Livre Vivant ne confère par lui-même ni compétence institutionnelle ni force décisionnelle à une consultation. Les décisions collectives relèvent des personnes et instances habilitées.
 
 Chaque mesure est à décrire par un diagnostic sourcé, son mécanisme, le niveau de compétence concerné, les coûts, les bénéficiaires et effets distributifs, les conditions d'une expérimentation et ses indicateurs. Le programme de recherche n'implique pas que toutes les hypothèses soient validées ni que les résultats soient déjà atteints.
 

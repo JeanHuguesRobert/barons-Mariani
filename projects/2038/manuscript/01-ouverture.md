@@ -6,7 +6,7 @@ affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-11"
 last_modified_at: "2026-12-25"
 status: working-paper
-version: "0.2"
+version: "0.3"
 document_role: source
 document_kind: manuscript-chapter
 visibility: public
@@ -29,6 +29,14 @@ review:
 # Une Corse capable
 
 2038 constitue un horizon d'observation : douze ans séparent le lancement de ce livre de son échéance. Le projet Corsica2038, porté par Jean Hugues Noël Robert, baron Mariani, explore les conditions d'une autonomie effective de la Corse : les capacités des personnes, des familles, des communes et du territoire, plutôt que le seul statut institutionnel.
+
+## L'avenir n'est pas écrit
+
+2038 est un horizon, non une prédiction. Nous ignorons largement ce que seront les technologies, les ressources, les crises, les opportunités et les aspirations humaines dans douze ans. Cette imprévisibilité n'est pas une raison de renoncer à préparer l'avenir : elle est une raison de développer notre capacité à nous adapter.
+
+Corsica2038 formule des propositions, non un programme intangible dont il faudrait accepter toutes les mesures en bloc. Chacune peut être discutée, amendée, soumise au vote des personnes habilitées, expérimentée, corrigée ou abandonnée. On peut approuver une proposition et en rejeter une autre. Les désaccords, les alternatives et les résultats négatifs sont utiles à la recherche. Un vote n'établit pas la vérité d'un fait ; une expérimentation réussie ne décide pas à elle seule d'un choix collectif.
+
+**Ce qui importe le plus, c'est la Méthode : apprendre ensemble à construire un avenir que nous ne pouvons pas prévoir.**
 
 ## Transformer la manière de transformer
 

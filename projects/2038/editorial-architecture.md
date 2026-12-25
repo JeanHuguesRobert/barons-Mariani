@@ -22,7 +22,7 @@ review:
   reviewed_by: []
 title: Corsica2038 — Architecture éditoriale
 subtitle: Publication continue, éditions immuables, asymétrie fond/forme et triptyque éditorial
-version: '0.1'
+version: '0.2'
 document_role: operational
 document_kind: working-note
 ---
@@ -94,13 +94,19 @@ FUTUR
 > **Le passé se prouve par traces et documents ; le futur s'explore par hypothèses falsifiables et épreuves du Réel. Leurs régimes de preuve ne doivent jamais être fusionnés silencieusement.**
 
 
-## 5. Intelligibilité des ordres de grandeur
+## 5. La Méthode face à l'imprévisibilité
+
+Orientation explicite du Principal, 25 décembre 2026 : l'avenir demeure largement imprévisible ; Corsica2038 présente des propositions discutables et votables, et privilégie la Méthode plutôt que la fidélité à un catalogue de solutions. Dans chaque projection, distinguer scénario, proposition et décision effective. Ne pas présenter l'adhésion au projet comme une approbation en bloc. Permettre l'expression d'alternatives, d'amendements, d'objections et de désaccords ; rattacher un éventuel vote à la version précise de la proposition, à son périmètre et aux personnes ou instances habilitées. Distinguer consultation, vote décisionnel, mise en œuvre et effets observés. Ne jamais prétendre qu'un vote est ouvert ou qu'une décision a été prise si cela n'a pas été établi.
+
+Le Livre expose la démarche et les possibilités ; le Magazine rend compte de leur évolution ; les annexes conservent les sources, variantes, objections, épreuves et résultats. Les apprentissages peuvent aussi conduire à améliorer la Méthode elle-même. Réutiliser la Seconde Méthode, la G4D et le pilote contributif existant avant de créer de nouvelles procédures.
+
+## 6. Intelligibilité des ordres de grandeur
 
 Directive éditoriale du Principal, 25 décembre 2026 : accompagner les chiffres significatifs d'une unité que le lecteur peut rapporter à sa propre expérience. Un total territorial se lit aussi par habitant, par foyer, par entreprise, par commune ou par usage, selon sa nature ; une somme annuelle peut être ramenée au mois, un coût de transport au trajet, une énergie à l'usage utile. Conserver les valeurs agrégées pour le contrôle et la comparaison.
 
 Préciser le dénominateur, le périmètre et la période de référence. Distinguer une moyenne de la répartition effective, un habitant d'un bénéficiaire et une hypothèse illustrative d'une mesure. Si les données nécessaires manquent, signaler la lacune au lieu d'inventer une conversion. Ne pas convertir des dates, identifiants, citations ou paramètres techniques déjà intelligibles sans gain de compréhension. Les annexes gardent les calculs, unités originales, sources et incertitudes. Appliquer ce principe au manuscrit, au Magazine, aux annexes destinées à être lues et aux réponses du Guide.
 
-## 6. Frontière de contribution et non-substitution
+## 7. Frontière de contribution et non-substitution
 
 Le lecteur ou contributeur peut proposer des corrections, objections ou traces via les surfaces dédiées (`site/contribuer.html`).
 Ces propositions ne deviennent des modifications du Corpus qu'après qualification et Acte éditorial humain explicite.

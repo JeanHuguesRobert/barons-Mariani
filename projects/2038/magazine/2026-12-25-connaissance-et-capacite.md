@@ -33,6 +33,8 @@ Un assistant intelligent qui ne connaît pas les prix livrés en Corse, les comp
 
 Le manuscrit développe désormais cette possibilité : un courtage citoyen en information, qui aide les habitants et leurs assistants à mobiliser des connaissances fiables, sans leur dicter leurs décisions. L'enjeu va du panier de courses aux ressources énergétiques, en passant par les droits et les services publics.
 
+Ce n'est qu'une proposition parmi celles de Corsica2038. Nous ne savons pas ce que seront les besoins et les moyens disponibles en 2038. Cette piste doit pouvoir être discutée, amendée, soumise à un choix collectif et éprouvée ; elle pourra être transformée ou abandonnée. La Méthode compte davantage que la fidélité à cette première solution.
+
 La première question est simple : quelle information vous a manqué récemment pour mieux acheter, travailler, vous déplacer ou exercer un droit ? Quel temps ou quel coût une réponse fiable vous aurait-elle épargné ? Ces questions peuvent orienter nos premiers essais, sans présumer la solution.
 
 Pour donner un ordre de grandeur, 25 € de valeur créée par mois pour chacun de 200 000 bénéficiaires représenteraient 60 M€ par an ; dans une Corse hypothétique de 400 000 habitants, cela revient à 12,50 € par habitant et par mois. Ce n'est pas une prévision. Il faut commencer par mesurer quelques résultats réels, leurs coûts et leur répartition.
