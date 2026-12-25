@@ -1,5 +1,5 @@
 ---
-title: "1755 — Chapitre 4 : La réception transnationale, Boswell, Rousseau et l'Amérique"
+title: "La réception de Paoli en Europe et en Amérique"
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-10-04'
@@ -23,7 +23,7 @@ review:
   reviewed_by: []
 ---
 
-# Chapitre 4 — La réception transnationale, Boswell, Rousseau et l'Amérique
+# La réception de Paoli en Europe et en Amérique
 
 ## 1. La prophétie de Jean-Jacques Rousseau
 

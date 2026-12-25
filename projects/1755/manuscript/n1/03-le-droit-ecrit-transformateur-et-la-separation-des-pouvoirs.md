@@ -1,5 +1,5 @@
 ---
-title: "1755 — Chapitre 3 : Le droit écrit transformateur et la séparation des pouvoirs"
+title: "La loi écrite et le contrôle des pouvoirs"
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-10-04'
@@ -23,7 +23,7 @@ review:
   reviewed_by: []
 ---
 
-# Chapitre 3 — Le droit écrit transformateur et la séparation des pouvoirs
+# La loi écrite et le contrôle des pouvoirs
 
 ## 1. La mécanique institutionnelle paolienne
 

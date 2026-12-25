@@ -1,5 +1,5 @@
 ---
-title: "1755 — Introduction : Le fait constitutionnel corse comme objet d'histoire mondiale"
+title: "Introduction — La Corse dans l’histoire constitutionnelle"
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-10-04'
@@ -23,7 +23,7 @@ review:
   reviewed_by: []
 ---
 
-# Introduction — Le fait constitutionnel de 1755 comme objet d'histoire mondiale
+# Introduction — La Corse dans l’histoire constitutionnelle
 
 ## 1. L'angle mort de l'historiographie occidentale
 
