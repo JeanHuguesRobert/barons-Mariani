@@ -1,9 +1,9 @@
 {
   "schema": "living-book.edition-identity/v1",
   "book_id": "2038",
-  "edition": "n1",
-  "edition_id": "d19d7366-7346-4ff7-923e-b47f09ec008d",
-  "code": "3AP-P8E-YBY",
+  "edition": "n2",
+  "edition_id": "bd7a2087-e569-48cd-8396-6f73adc8c1c3",
+  "code": "3P8-NE7-QPS",
   "state": "preparing",
   "registry_revision": 1,
   "canonical_url": "https://2038.baronsmariani.org"

@@ -42,6 +42,20 @@
   },
   "focus_panels": [
     {
+      "id": "edition-1",
+      "eyebrow": "N° 1 · 25 décembre 2026",
+      "title": "Une Corse capable",
+      "text": "Du trajet entre ville et village aux comptes de la Corse, quatre chapitres et quatre chroniques ouvrent l’enquête. Retrouvez cette première édition de 18 pages sous le code 3AP-P8E-YBY. Le livre en ligne évolue avec vos contributions au n° 2.",
+      "action": {
+        "label": "Lire le n° 1 · PDF",
+        "href": "https://github.com/JeanHuguesRobert/barons-Mariani/releases/download/living-book/2038/2026-12-25-v1/book.pdf"
+      },
+      "source": {
+        "label": "EPUB, HTML et archives",
+        "href": "https://github.com/JeanHuguesRobert/barons-Mariani/releases/tag/living-book/2038/2026-12-25-v1"
+      }
+    },
+    {
       "id": "origine",
       "eyebrow": "Pourquoi 2038 ?",
       "title": "Douze ans pour mettre nos idées à l’épreuve",
