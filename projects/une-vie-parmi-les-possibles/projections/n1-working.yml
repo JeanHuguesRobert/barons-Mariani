@@ -3,7 +3,7 @@ id: n1-working
 status: working
 frozen: false
 title: Mémoires — numéro 1 en préparation
-updated: '2026-12-24'
+updated: '2026-12-25'
 chapters:
 - manuscript/n1/00-ouverture.md
 - manuscript/n1/04-heritages.md
@@ -19,9 +19,9 @@ chapters:
 - manuscript/n1/05-convictions.md
 - manuscript/n1/15-joie.md
 - manuscript/n1/06-projets.md
-- manuscript/n1/14-backup.md
 - manuscript/n1/03-genese-d-un-jumeau.md
 - manuscript/n1/02-experimenter-sur-soi.md
+- manuscript/n1/14-backup.md
 - manuscript/n1/18-babbu-natale.md
 - manuscript/n1/07-transmission.md
 magazine:

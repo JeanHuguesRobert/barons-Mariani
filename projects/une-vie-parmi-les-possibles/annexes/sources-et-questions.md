@@ -14,6 +14,7 @@ provenance:
   origin_type: cognitive-packet
   origin_ref: https://github.com/JeanHuguesRobert/barons-Mariani/issues/185
   derived_from:
+  - https://copainsdavant.linternaute.com/p/jean-hugues-jean-hugues-noel-robert-robert-2363144
   - https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/README.md
   - https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/TIMELINE.md
   - https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/research/biographie/premiers_programmes_vic20_lse_2026-12-18.md
@@ -49,13 +50,14 @@ provenance:
 review:
   status: unreviewed
   reviewed_by: []
-last_modified_at: '2026-12-24'
+last_modified_at: '2026-12-25'
 ---
 
 # Repères et sources
 
 Les témoignages personnels, documents de projet et observations techniques éclairent des aspects différents de cette existence. Les dates d'intention ne sont pas des dates de réalisation. Les souvenirs de parcours sont attribués à leur auteur ; les documents de projet décrivent des finalités et des états de travail.
 
+- [Profil autobiographique Copains d’avant : scolarité et goûts](https://copainsdavant.linternaute.com/p/jean-hugues-jean-hugues-noel-robert-robert-2363144) (consulté le 25 décembre 2026 ; dates déclaratives).
 - [Profil public](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/README.md)
 - [Chronologie personnelle](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/TIMELINE.md)
 - [Premiers programmes au lycée Montaury](https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/research/biographie/premiers_programmes_vic20_lse_2026-12-18.md)

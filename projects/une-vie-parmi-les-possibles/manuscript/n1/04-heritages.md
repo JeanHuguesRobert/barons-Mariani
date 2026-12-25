@@ -13,6 +13,7 @@ provenance:
   origin_type: cognitive-packet
   origin_ref: https://github.com/JeanHuguesRobert/barons-Mariani/issues/185
   derived_from:
+  - https://copainsdavant.linternaute.com/p/jean-hugues-jean-hugues-noel-robert-robert-2363144
   - https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/README.md
   - https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/projects/rise-and-fall/README.md
   - https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/projects/musee/manuscript/n1/01-minesteggio-et-patrimoine.md
@@ -20,7 +21,7 @@ review:
   status: unreviewed
   reviewed_by: []
 title: Ce que l’on reçoit
-last_modified_at: '2026-12-24'
+last_modified_at: '2026-12-25'
 ---
 
 # Ce que l’on reçoit
@@ -34,6 +35,12 @@ Il reprend également une phrase de sa marraine :
 > Quand on a beaucoup reçu, on doit beaucoup rendre.
 
 Cette maxime donne une clef de lecture à son rapport au patrimoine. Recevoir n'est pas simplement posséder. C'est disposer momentanément de ressources, de connaissances et d'une histoire dont on peut faire bénéficier d'autres personnes.
+
+## Les lieux de l'enfance
+
+Les premiers repères scolaires que Jean Hugues Robert a lui-même consignés sur Copains d'avant conduisent à Uzès, entre 1968 et 1971. Il ne se souvient pas avec certitude du nom de l'école. Plus tard, il fréquente l'école Gazelle à Nîmes, interrompant cette scolarité par une année à l'externat Sainte-Jeanne-d'Arc, à Sceaux (1974–1975).
+
+De 1977 à 1980, il est au collège Feuchères ; il termine son collège à Jean Rostand en 1981. Il indique y avoir appris l'anglais puis le russe. Avant les machines, il y eut donc déjà l'expérience de plusieurs lieux et de plusieurs langues. Les circonstances de ces déplacements et les souvenirs des personnes rencontrées restent à recueillir.
 
 ## Le nom et le lieu
 

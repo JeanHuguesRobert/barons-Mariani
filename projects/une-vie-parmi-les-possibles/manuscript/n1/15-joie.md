@@ -14,10 +14,12 @@ provenance:
   origin_type: cognitive-packet
   origin_ref: https://github.com/JeanHuguesRobert/barons-Mariani/issues/185
   derived_from:
+  - https://copainsdavant.linternaute.com/p/jean-hugues-jean-hugues-noel-robert-robert-2363144
   - https://github.com/JeanHuguesRobert/barons-Mariani/blob/29d1ccf8a17ef861f1b1eee4522a649c0662d449/research/joie_jeu_capacite.md
   - https://github.com/JeanHuguesRobert/barons-Mariani/blob/29d1ccf8a17ef861f1b1eee4522a649c0662d449/research/lettre_descartes_joie_explorer_possible.md
   - https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/README.md
   - https://github.com/acorsica/Kudos/blob/2d88ec94a4cc9430e3e4d29017d9b1ea2e2a5192/dossier-de-soumission/biographie_auteur.md
+last_modified_at: '2026-12-25'
 review:
   status: unreviewed
   reviewed_by: []
@@ -42,6 +44,10 @@ Le jeu permet d'explorer une situation sans devoir immédiatement lui donner tou
 Il en va ainsi de beaucoup d'expériences informatiques. On peut modifier une règle, observer une conséquence inattendue, revenir en arrière. L'enjeu est de disposer d'un espace dans lequel l'erreur ne soit pas nécessairement une catastrophe.
 
 L'exploration joyeuse du Possible associe cette liberté à une exigence de rigueur. Jouer avec un modèle ne suffit pas à démontrer que ce qu'il représente est réalisable. Mais un modèle peut donner envie de tenter une expérience que l'on n'aurait autrement jamais imaginée.
+
+## Des goûts qui ne se réduisent pas à l'informatique
+
+Dans son profil Copains d'avant, Jean Hugues Robert indique apprécier le jazz autant que la musique classique, les arts plastiques et le cinéma, les romans et la science-fiction, ainsi que l'histoire et les sciences humaines. Il mentionne aussi le jardinage et la cuisine. Ce portrait ancien donne un autre éclairage aux expériences de Minesteggio : la terre, les images, les livres et la musique y ont leur place à côté des programmes. Il ne suffit pas encore à dire quelles œuvres ou quelles rencontres ont le plus compté pour lui.
 
 ## Un correspondant qui ne répondra pas
 

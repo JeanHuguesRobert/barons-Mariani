@@ -44,7 +44,21 @@ Le 24 décembre 2026, Jean Hugues Noël Robert caractérise cette entreprise com
 
 Objectif de gel : 25 décembre 2026, 61e anniversaire du sujet. [Préparation éditoriale](journals/n1-preparation-2026-12-25.md).
 
-[Le Livre de ma vie](manuscript/n1/00-ouverture.md) · [Ce que l’on reçoit](manuscript/n1/04-heritages.md) · [Les machines de la jeunesse](manuscript/n1/09-premieres-machines.md) · [Des fils plutôt qu’un destin](manuscript/n1/01-fils-du-parcours.md) · [Virtual, almost Real, Virteal](manuscript/n1/10-virteal.md) · [Le voyage immobile](manuscript/n1/11-voyage-immobile.md) · [Un âne nommé Rossignol](manuscript/n1/16-rossignol.md) · [Apprendre à décider ensemble](manuscript/n1/12-democratie.md) · [Reconnaître ce que nous nous donnons](manuscript/n1/17-kudos.md) · [Les bifurcations d’une vie](manuscript/n1/08-bifurcations.md) · [Perdre et retrouver des capacités](manuscript/n1/13-reconstruire.md) · [Ce que je crois](manuscript/n1/05-convictions.md) · [La Joie et le jeu](manuscript/n1/15-joie.md) · [Ce que je construis](manuscript/n1/06-projets.md) · [Backup : une fiction sur la transmission](manuscript/n1/14-backup.md) · [Genèse d’un Jumeau](manuscript/n1/03-genese-d-un-jumeau.md) · [Expérimenter sur soi](manuscript/n1/02-experimenter-sur-soi.md) · [Babbu Natale, ou l’imagination retrouvée](manuscript/n1/18-babbu-natale.md) · [Ce que je souhaite transmettre](manuscript/n1/07-transmission.md) · [Sources](annexes/sources-et-questions.md).
+**Ouverture** — [Le Livre de ma vie](manuscript/n1/00-ouverture.md)
+
+**I — Ce que j’ai reçu** — [Ce que l’on reçoit](manuscript/n1/04-heritages.md)
+
+**II — Ce que j’ai découvert** — [Les machines de la jeunesse](manuscript/n1/09-premieres-machines.md) · [Des fils plutôt qu’un destin](manuscript/n1/01-fils-du-parcours.md) · [Virtual, almost Real, Virteal](manuscript/n1/10-virteal.md)
+
+**III — Ce que j’ai vécu** — [Le voyage immobile](manuscript/n1/11-voyage-immobile.md) · [Un âne nommé Rossignol](manuscript/n1/16-rossignol.md) · [Apprendre à décider ensemble](manuscript/n1/12-democratie.md) · [Reconnaître ce que nous nous donnons](manuscript/n1/17-kudos.md) · [Les bifurcations d’une vie](manuscript/n1/08-bifurcations.md) · [Perdre et retrouver des capacités](manuscript/n1/13-reconstruire.md)
+
+**IV — Ce que je crois** — [Ce que je crois](manuscript/n1/05-convictions.md) · [La Joie et le jeu](manuscript/n1/15-joie.md)
+
+**V — Ce que je construis** — [Ce que je construis](manuscript/n1/06-projets.md) · [Genèse d’un Jumeau](manuscript/n1/03-genese-d-un-jumeau.md) · [Expérimenter sur soi](manuscript/n1/02-experimenter-sur-soi.md)
+
+**VI — Ce que je souhaite transmettre** — [Backup : une fiction sur la transmission](manuscript/n1/14-backup.md) · [Babbu Natale, ou l’imagination retrouvée](manuscript/n1/18-babbu-natale.md) · [Ce que je souhaite transmettre](manuscript/n1/07-transmission.md)
+
+[Sources](annexes/sources-et-questions.md).
 
 Le titre **Mémoires** et l'adresse canonique `memoires.baronsmariani.org` ont été retenus le 24 décembre 2026 par Jean Hugues Noël Robert. Le nom de travail initial, *Une vie parmi les Possibles*, demeure dans l'historique Git. [Site public HTTPS](https://memoires.baronsmariani.org/) activé et vérifié le 24 décembre 2026 (22 fichiers conformes) ; aucune édition gelée. Le texte est une proposition éditoriale d'Agent John, non un récit autobiographique validé par le sujet. Le [paquet #185](https://github.com/JeanHuguesRobert/barons-Mariani/issues/185) porte la reprise et les décisions éditoriales.
 
@@ -87,5 +101,5 @@ Ce n'est ni un simple livre électronique mis à jour, ni un fil sans mémoire :
 - [Architecture éditoriale](editorial-architecture.md)
 - [Registre des éditions](editions/index.md)
 - [Manifeste de corpus](corpus.yml)
-- Guide conversationnel non activé
+- [Guide conversationnel public — expérimental](https://memoires.baronsmariani.org/guide.html)
 - [Site public](https://memoires.baronsmariani.org/) · [Sources du site](site/index.html)

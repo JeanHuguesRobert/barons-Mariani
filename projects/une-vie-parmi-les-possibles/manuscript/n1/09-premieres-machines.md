@@ -14,10 +14,12 @@ provenance:
   origin_type: cognitive-packet
   origin_ref: https://github.com/JeanHuguesRobert/barons-Mariani/issues/185
   derived_from:
+  - https://copainsdavant.linternaute.com/p/jean-hugues-jean-hugues-noel-robert-robert-2363144
   - https://github.com/JeanHuguesRobert/barons-Mariani/blob/9f68af001a727f9665c4ffd7b3cb20a958c8f812/research/biographie/premiers_programmes_vic20_lse_2026-12-18.md
   - https://github.com/JeanHuguesRobert/barons-Mariani/blob/9f68af001a727f9665c4ffd7b3cb20a958c8f812/research/logique_capacitaire_jhr_forth_linkos_fractanet.md
   - https://github.com/JeanHuguesRobert/barons-Mariani/blob/9f68af001a727f9665c4ffd7b3cb20a958c8f812/research/notes/source_technique_1980_2001.md
   - https://github.com/acorsica/Kudos/blob/2d88ec94a4cc9430e3e4d29017d9b1ea2e2a5192/dossier-de-soumission/biographie_auteur.md
+last_modified_at: '2026-12-25'
 review:
   status: unreviewed
   reviewed_by: []
@@ -34,6 +36,8 @@ Un écran de texte semblait limiter le dessin à une grille de caractères. En u
 Selon son témoignage du 18 décembre 2026, son professeur lui avait affirmé que ce tracé était impossible. Il réalisa néanmoins le programme. Il ne se souvient pas que le professeur ait vu le résultat. Ce qui lui est resté, en revanche, c'est le sentiment d'injustice éprouvé devant cette impossibilité affirmée par un adulte : il savait déjà, par ses propres essais sur le VIC-20, qu'il était possible de procéder autrement.
 
 En racontant l'épisode le 18 décembre 2026, il le rapproche lui-même de ses expériences ultérieures de recherche solitaire. Il n'avait pas fallu attendre une approbation pour écrire le programme. Le souvenir est autant celui d'une rencontre manquée entre un élève et son professeur que celui d'une découverte technique.
+
+Montaury (1981–1983) n'est que la première étape de sa formation informatique. Sur son ancien profil scolaire, il situe ensuite sa première et sa terminale au lycée Saint-Gabriel de Bagneux (1983–1985), dans la filière du baccalauréat H, puis ses études à l'IUT d'informatique d'Aix-en-Provence (1985–1987). Il y résume son attitude d'alors en quelques mots : « Empêcheur de tourner en rond. »
 
 ## Programmer son instrument
 

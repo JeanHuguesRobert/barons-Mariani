@@ -14,11 +14,13 @@ provenance:
   origin_type: cognitive-packet
   origin_ref: https://github.com/JeanHuguesRobert/barons-Mariani/issues/185
   derived_from:
+  - https://copainsdavant.linternaute.com/p/jean-hugues-jean-hugues-noel-robert-robert-2363144
   - https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/TIMELINE.md
   - https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/README.md
   - https://github.com/JeanHuguesRobert/barons-Mariani/blob/c0a2dc48890ec6f9afa13013a707a49675e23686/projects/une-vie-parmi-les-possibles/manuscript/n1/09-premieres-machines.md
   - https://github.com/JeanHuguesRobert/barons-Mariani/blob/c0a2dc48890ec6f9afa13013a707a49675e23686/projects/une-vie-parmi-les-possibles/manuscript/n1/11-voyage-immobile.md
   - https://github.com/JeanHuguesRobert/barons-Mariani/blob/c0a2dc48890ec6f9afa13013a707a49675e23686/projects/une-vie-parmi-les-possibles/manuscript/n1/12-democratie.md
+last_modified_at: '2026-12-25'
 review:
   status: unreviewed
   reviewed_by: []
@@ -31,7 +33,12 @@ Les dates ci-dessous donnent des repères pour relier les épisodes du récit. L
 | Date ou période | Événement |
 | --- | --- |
 | 25 décembre 1965 | Naissance à Nîmes, à midi, selon Jean Hugues Noël Robert. |
+| 1968–1971 | Scolarité à Uzès (école non identifiée avec certitude). |
+| 1974–1977 | Une année à Sceaux, puis retour à l'école Gazelle de Nîmes. |
+| 1977–1981 | Collèges Feuchères et Jean Rostand à Nîmes. |
 | Vers 1980 | Premières expériences de programmation, d'après ses souvenirs. |
+| 1981–1985 | Lycées Montaury à Nîmes et Saint-Gabriel à Bagneux ; filière informatique. |
+| 1985–1987 | IUT d'informatique à Aix-en-Provence. |
 | 1987–1997 | Travail chez Perform ; conception de SAGE. |
 | 1995 | Fondation de C.O.R.S.I.C.A. à Corte. |
 | 1998–2001 | Odisei puis 8x8, téléphonie par Internet. |
