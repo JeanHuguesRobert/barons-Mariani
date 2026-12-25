@@ -13,6 +13,7 @@ provenance:
   origin_type: cognitive-packet
   origin_ref: https://github.com/JeanHuguesRobert/barons-Mariani/issues/185
   derived_from:
+  - https://jeanhugues.substack.com/p/ce-que-je-crois
   - https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/CONVICTIONS.md
   - https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/POSSIBILISM.md
   - https://github.com/JeanHuguesRobert/barons-Mariani/blob/297423b31e88cd6f97ab5c7250978203b07b919d/identity/INTENT_KERNEL.md
@@ -20,12 +21,14 @@ review:
   status: unreviewed
   reviewed_by: []
 title: Ce que je crois
-last_modified_at: '2026-12-24'
+last_modified_at: '2026-12-25'
 ---
 
 # Ce que je crois
 
-Les convictions présentées dans ce chapitre sont une synthèse des déclarations et des écrits publics de Jean Hugues Noël Robert. Les citations donnent accès à ses propres formulations.
+Le 23 décembre 2026, Jean Hugues Noël Robert publie [*Ce que je crois — Du Possible, de la Liberté, de la Joie et de la Transmission*](https://jeanhugues.substack.com/p/ce-que-je-crois). Le texte à la première personne a été rédigé avec son assistant d'intelligence artificielle à partir de leurs échanges, puis validé et publié sous son nom. Cette démarche fait partie de l'expérience du Jumeau Numérique.
+
+Le présent chapitre propose quelques repères pour entrer dans cette lecture ; il ne remplace pas le texte intégral, auquel le lecteur peut accéder par le lien ci-dessus.
 
 ## La liberté comme capacité
 

@@ -14,6 +14,7 @@ provenance:
   origin_type: cognitive-packet
   origin_ref: https://github.com/JeanHuguesRobert/barons-Mariani/issues/185
   derived_from:
+  - https://jeanhugues.substack.com/p/ce-que-je-crois
   - https://jeanhugues.substack.com/p/backup
   - https://jeanhugues.substack.com/p/le-pere-noel-revient-et-cette-fois
   - https://jeanhugues.substack.com/p/contre-lacademie-lindependance-desprit
@@ -48,6 +49,8 @@ Une existence laisse des traces de natures différentes. Certains documents sont
 - [Lettre à René Descartes](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/lettre_descartes_joie_explorer_possible.md), 30 août 2026 : un dialogue imaginaire sur les possibles.
 
 - [Contre l’Académie — L’indépendance d’esprit d’abord](https://jeanhugues.substack.com/p/contre-lacademie-lindependance-desprit), 25 octobre 2026 : manifeste sur la liberté de chercher et la confrontation des idées à l’expérience.
+
+- [Ce que je crois — Du Possible, de la Liberté, de la Joie et de la Transmission](https://jeanhugues.substack.com/p/ce-que-je-crois), 23 décembre 2026 : texte à la première personne rédigé avec l’assistance de l’IA, validé et publié par Jean Hugues Noël Robert.
 
 Les liens vers les publications personnelles conduisent aux textes publics de leur auteur ; les dossiers de recherche donnent accès aux traces et interprétations qui éclairent ces créations.
 

@@ -16,7 +16,7 @@ update_policy: UP-DEFAULT-REVIEWED
 
 ## État de reprise — 25 décembre 2026
 
-Le site de travail est effectivement publié ; le numéro 1 demeure en préparation. Le Livre compte 19 chapitres, le Magazine trois articles et les annexes trois documents. Les états successifs, les décisions et les résultats de qualification sont suivis dans le [paquet CPS #185](https://github.com/JeanHuguesRobert/barons-Mariani/issues/185), notamment le [contrôle de préparation de l'archive](https://github.com/JeanHuguesRobert/barons-Mariani/issues/185#issuecomment-8064149361). L'intégration de la publication personnelle *Ce que je crois* reste ouverte. Aucun gel n'est attesté.
+Le site de travail est effectivement publié ; le numéro 1 demeure en préparation. Le Livre compte 19 chapitres, le Magazine trois articles et les annexes trois documents. Les états successifs, les décisions et les résultats de qualification sont suivis dans le [paquet CPS #185](https://github.com/JeanHuguesRobert/barons-Mariani/issues/185), notamment le [contrôle de préparation de l'archive](https://github.com/JeanHuguesRobert/barons-Mariani/issues/185#issuecomment-8064149361). Le chapitre *Ce que je crois* est une introduction éditoriale à la publication intégrale du 23 décembre, reliée par son permalien et assortie de sa provenance rédactionnelle : assistance de l’IA, validation et publication par le Principal. Ce choix de composition ne reproduit pas l’intégralité de cette publication dans le Livre. Une insertion intégrale demeure possible dans une édition ultérieure. Aucun gel n'est attesté.
 
 ## État initial — 24 décembre 2026 (historique)
 
