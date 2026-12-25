@@ -14,6 +14,14 @@ update_policy: UP-DEFAULT-REVIEWED
 
 # Préparation du numéro 1
 
+## État de reprise — 25 décembre 2026
+
+Le site de travail est effectivement publié ; le numéro 1 demeure en préparation. Le Livre compte 19 chapitres, le Magazine trois articles et les annexes trois documents. Les états successifs, les décisions et les résultats de qualification sont suivis dans le [paquet CPS #185](https://github.com/JeanHuguesRobert/barons-Mariani/issues/185), notamment le [contrôle de préparation de l'archive](https://github.com/JeanHuguesRobert/barons-Mariani/issues/185#issuecomment-8064149361). L'intégration de la publication personnelle *Ce que je crois* reste ouverte. Aucun gel n'est attesté.
+
+## État initial — 24 décembre 2026 (historique)
+
+Les paragraphes suivants conservent les constats et intentions datés de la première fabrication ; ils ne décrivent pas l'état courant.
+
 Le Principal souhaite le gel du premier numéro le 25 décembre 2026, date de son 61e anniversaire.
 
 MARQUEUR_ATELIER_MEMOIRES_N1_NON_LECTEUR
