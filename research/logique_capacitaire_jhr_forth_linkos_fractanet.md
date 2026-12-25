@@ -128,6 +128,7 @@ Forth sur VIC-20
 | Star X25 | réseau fermé ou risqué | authentification + call deflection | accès conditionnel contrôlé |
 | Sage/X / Emul | équipements hétérogènes | langage d'émulation et supervision | agir sur des systèmes disparates |
 | DashBoard | bascule Internet | SNMP, Java, Web | supervision réseau IP orientée performance |
+| Perform / Transpac (1993–1996) | projet soumis au risque de découverte tardive des erreurs | défense de délivrables intermédiaires et de boucles de retour | réduire le travail construit sur une erreur et livrer des capacités récupérables |
 | Odisei | téléphonie en mutation | IP-PBX logiciel | transformer l'appel en service programmable |
 | l8 (2014) | asynchronisme éclaté et acteurs distribués | Tasks, Steps, algèbre de Promises étendue avec `cancel`, closures sérialisées pour acteurs | composer dynamiquement des graphes de calcul et isoler l'état distribué (germe du *Packet Closure*) |
 | side.js (2016) | latences I/O bloquantes et complexité des callbacks | style synchrone sur non-bloquant, retry from top sur exception, cache de slots en RAM (µs) et delayed writes | persistance ultra-rapide et tolérance aux pannes sans enfer asynchrone |
@@ -167,6 +168,8 @@ Le point commun est la construction d'un médiateur programmable entre un opéra
 Odisei marque le passage du réseau transactionnel administré vers l'Internet des services logiciels distribués.
 
 La téléphonie IP, l'IP-PBX, la découverte de serveurs et le routage logiciel d'appels prolongent la logique antérieure : l'appel devient programmable, routable, découvrable et orchestrable.
+
+La note biographique [*Transpac et la généalogie de l'itération (1993–1996)*](biographie/transpac_genealogie_iteration_1993_1996.md) ajoute un jalon méthodologique à cette ligne. Dans sa relation de fournisseur avec Transpac, Jean Hugues Robert défendait déjà la livraison progressive de capacités et la réduction de la distance entre hypothèse et retour du réel. La continuité avec Odisei est une hypothèse biographique et architecturale utile ; elle ne doit pas être transformée en causalité historique démontrée.
 
 ## 8.1 l8 (2014) comme matrice de contrôle et germe du Packet Closure
 
