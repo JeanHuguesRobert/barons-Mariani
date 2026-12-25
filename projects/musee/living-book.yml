@@ -32,4 +32,4 @@ extensions:
 
 # Reuse the existing issue selection; the underlying manuscript remains sovereign.
 projection:
-  selection: projections/n1-working.yml
+  selection: projections/n2-working.yml

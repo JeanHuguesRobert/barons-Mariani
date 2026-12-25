@@ -60,7 +60,7 @@ Le registre de chaque objet matériel est séparé de l'identité de ses détent
 - **Source patrimoniale souveraine :** [sous-corpus Musée](../../musee-mariani/README.md).
 - **Doctrine Livre Vivant :** [source canonique](../../research/livre_vivant.md).
 - **Architecture éditoriale du présent livre :** [contrat](editorial-architecture.md).
-- **Manifeste et sélection :** [living-book.yml](living-book.yml), [corpus.yml](corpus.yml) et [n°1 en préparation](projections/n1-working.yml).
+- **Manifeste et sélection :** [living-book.yml](living-book.yml), [corpus.yml](corpus.yml) et [n°1 en préparation](projections/n2-working.yml).
 - **Éditions :** [registre](editions/index.md) — aucune édition gelée.
 - **Vitrine web :** [projection statique](site/index.html) disponible dans GitHub et publiée sur **[museum.baronsmariani.org](https://museum.baronsmariani.org/)**, unique domaine canonique sans alias. Accès HTTPS vérifié le 15 novembre 2026 ; [reçu de déploiement dans Operium](https://github.com/JeanHuguesRobert/operium/blob/main/docs/living-books-deployment.md).
 
