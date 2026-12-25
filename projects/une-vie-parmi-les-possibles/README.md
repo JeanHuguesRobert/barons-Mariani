@@ -40,9 +40,9 @@ Une enquête biographique évolutive consacrée à Jean Hugues Noël Robert, et 
 
 Le 24 décembre 2026, Jean Hugues Noël Robert caractérise cette entreprise comme **« Le Livre de ma vie »**, avec pour ambition de permettre à terme à chacun d'écrire le sien. Il ne s'agit pas d'attendre la fin d'une existence pour la raconter : le Livre l'accompagne, se nourrit de son passé et participe à l'exploration de ses possibles. Il est donc par nature inachevé, même si ses éditions successives peuvent être achevées et gelées. Après la mort du sujet, l'Œuvre pourra se poursuivre autrement, notamment grâce à son Jumeau Numérique et aux contributions documentaires ultérieures, sans attribuer rétroactivement au sujet leurs nouveaux actes ou paroles.
 
-## Numéro 1 — En préparation
+## Numéro 1 — Gelé le 25 décembre 2026
 
-Objectif de gel : 25 décembre 2026, 61e anniversaire du sujet. [Préparation éditoriale](journals/n1-preparation-2026-12-25.md).
+[Archive de l’édition anniversaire](https://github.com/JeanHuguesRobert/barons-Mariani/releases/tag/living-book/une-vie-parmi-les-possibles/2026-12-25-v1) · [PDF](https://github.com/JeanHuguesRobert/barons-Mariani/releases/download/living-book/une-vie-parmi-les-possibles/2026-12-25-v1/book.pdf) · [EPUB](https://github.com/JeanHuguesRobert/barons-Mariani/releases/download/living-book/une-vie-parmi-les-possibles/2026-12-25-v1/book.epub) · 3Code **3P1-PQE-PQ8**. [Registre des éditions](editions/index.md). Le numéro 2 en préparation hérite des chapitres ci-dessous (sources vivantes ; édition 1 conservée dans son archive).
 
 **Ouverture** — [Le Livre de ma vie](manuscript/n1/00-ouverture.md)
 
@@ -60,7 +60,7 @@ Objectif de gel : 25 décembre 2026, 61e anniversaire du sujet. [Préparation é
 
 [Sources](annexes/sources-et-questions.md).
 
-Le titre **Mémoires** et l'adresse canonique `memoires.baronsmariani.org` ont été retenus le 24 décembre 2026 par Jean Hugues Noël Robert. Le nom de travail initial, *Une vie parmi les Possibles*, demeure dans l'historique Git. [Site public HTTPS](https://memoires.baronsmariani.org/) activé et vérifié le 24 décembre 2026 (22 fichiers conformes) ; aucune édition gelée. Le texte est une proposition éditoriale d'Agent John, non un récit autobiographique validé par le sujet. Le [paquet #185](https://github.com/JeanHuguesRobert/barons-Mariani/issues/185) porte la reprise et les décisions éditoriales.
+Le titre **Mémoires** et l'adresse canonique `memoires.baronsmariani.org` ont été retenus le 24 décembre 2026 par Jean Hugues Noël Robert. Le nom de travail initial, *Une vie parmi les Possibles*, demeure dans l'historique Git. [Site public HTTPS](https://memoires.baronsmariani.org/) activé et vérifié le 24 décembre 2026 (22 fichiers conformes lors de la première publication). L’édition anniversaire est gelée ; la narration reste attribuée à Agent John, et les textes personnels à leurs auteurs. Le [paquet #185](https://github.com/JeanHuguesRobert/barons-Mariani/issues/185) porte la reprise et les décisions éditoriales.
 
 ## Une existence dans une histoire familiale
 

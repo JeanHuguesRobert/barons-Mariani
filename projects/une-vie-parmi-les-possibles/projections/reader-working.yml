@@ -1,8 +1,8 @@
 schema: living-book.selection/v0
-id: n1-working
+id: reader-working
 status: working
 frozen: false
-title: Mémoires — numéro 1 en préparation
+title: Mémoires — numéro 2 en préparation
 updated: '2026-12-25'
 chapters:
 - manuscript/n1/00-ouverture.md

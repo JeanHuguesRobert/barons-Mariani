@@ -1,7 +1,7 @@
 schema: living-book.selection/v0
 status: working
 frozen: false
-updated: '2026-12-24'
+updated: '2026-12-25'
 resources:
 - id: sources
   route: /ressources/sources.html
@@ -15,6 +15,9 @@ resources:
 - id: premiere-publication
   route: /ressources/premiere-publication.html
   source: projects/une-vie-parmi-les-possibles/magazine/2026-12-24-premiere-publication.md
+- id: apprendre-a-terminer
+  route: /ressources/apprendre-a-terminer.html
+  source: projects/une-vie-parmi-les-possibles/magazine/2026-12-25-apprendre-a-terminer.md
 - id: chronologie
   route: /ressources/chronologie.html
   source: projects/une-vie-parmi-les-possibles/annexes/chronologie.md

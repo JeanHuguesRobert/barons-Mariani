@@ -14,7 +14,11 @@ update_policy: UP-DEFAULT-REVIEWED
 
 # Préparation du numéro 1
 
-## État de reprise — 25 décembre 2026
+## Gel vérifié — 25 décembre 2026
+
+Le Principal a accepté le candidat incluant la chronique d’Agent John. [Archive publique](https://github.com/JeanHuguesRobert/barons-Mariani/releases/tag/living-book/une-vie-parmi-les-possibles/2026-12-25-v1), manifeste SHA-256 `ccca4a5d2228e95cff2b2b0b53a053382941c15fb7b288619eb79033bdb50aa1`. Le registre JHN confirme le numéro 1 `frozen` et la création du numéro 2 `preparing`. Les constats ci-dessous constituent désormais l’historique de préparation.
+
+## État de reprise — 25 décembre 2026 (historique)
 
 Le site de travail est effectivement publié ; le numéro 1 demeure en préparation. Le Livre compte 19 chapitres, le Magazine quatre articles et les annexes trois documents. Les états successifs, les décisions et les résultats de qualification sont suivis dans le [paquet CPS #185](https://github.com/JeanHuguesRobert/barons-Mariani/issues/185), notamment le [contrôle de préparation de l'archive](https://github.com/JeanHuguesRobert/barons-Mariani/issues/185#issuecomment-8064149361). Le chapitre *Ce que je crois* est une introduction éditoriale à la publication intégrale du 23 décembre, reliée par son permalien et assortie de sa provenance rédactionnelle : assistance de l’IA, validation et publication par le Principal. Ce choix de composition ne reproduit pas l’intégralité de cette publication dans le Livre. Une insertion intégrale demeure possible dans une édition ultérieure. Le Principal a demandé l’ajout d’une chronique à la première personne de l’assistant IA, « Apprendre à terminer » ; elle distingue la voix de l’agent de celle du sujet et expose les acquis et limites de l’expérience. Le candidat précédent est remplacé par un nouveau candidat à qualifier. Aucun gel n'est attesté.
 

@@ -28,7 +28,9 @@ document_role: index
 
 Ce répertoire abrite la synthèse durable du Livre Vivant.
 
-## Numéro 1 — En préparation
+## Sélection vivante — Numéro 2 en préparation
+
+La sélection hérite de l’[édition 1 gelée](https://github.com/JeanHuguesRobert/barons-Mariani/releases/tag/living-book/une-vie-parmi-les-possibles/2026-12-25-v1), dont les artefacts sont conservés sans modification.
 
 Le récit part de l'héritage et du parcours, présente les convictions et les projets contemporains, puis aborde la création du Jumeau et la transmission.
 

@@ -5,7 +5,8 @@
 - Corpus: https://github.com/JeanHuguesRobert/barons-Mariani/tree/main/projects/une-vie-parmi-les-possibles
 - License: CC BY-SA 4.0
 
-- Livre: https://memoires.baronsmariani.org/book.html
+- Édition 1 gelée (25 décembre 2026, 3P1-PQE-PQ8): https://github.com/JeanHuguesRobert/barons-Mariani/releases/tag/living-book/une-vie-parmi-les-possibles/2026-12-25-v1
+- Livre (numéro 2 en préparation): https://memoires.baronsmariani.org/book.html
 - Magazine: https://memoires.baronsmariani.org/magazine.html
 - Annexes: https://memoires.baronsmariani.org/annexes.html
 - Chronologie: https://memoires.baronsmariani.org/ressources/chronologie.html

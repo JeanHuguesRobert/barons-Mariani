@@ -25,4 +25,4 @@ magazine:
 extensions:
   - chronology
 projection:
-  selection: projections/n1-working.yml
+  selection: projections/reader-working.yml

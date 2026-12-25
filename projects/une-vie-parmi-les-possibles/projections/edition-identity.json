@@ -1,10 +1,10 @@
 {
   "schema": "living-book.edition-identity/v1",
   "book_id": "une-vie-parmi-les-possibles",
-  "edition": "n1",
-  "edition_id": "66d4a591-af72-4e1b-b962-4ec8e98453ca",
-  "code": "3P1-PQE-PQ8",
+  "edition": "n2",
+  "edition_id": "6a6f0c9b-1b5c-48fc-90e9-c8c7ccb74faa",
+  "code": "3MN-35E-JG2",
   "state": "preparing",
-  "registry_revision": 1,
+  "registry_revision": 0,
   "canonical_url": "https://memoires.baronsmariani.org"
 }
