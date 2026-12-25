@@ -4,9 +4,9 @@ author: unknown
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-11"
-last_modified_at: "2026-12-11"
+last_modified_at: "2026-12-25"
 status: working-paper
-version: "0.1"
+version: "0.2"
 document_role: source
 document_kind: manuscript-chapter
 visibility: public
@@ -39,5 +39,11 @@ La Grille des Quatre Discours distingue constats, causes, finalités et solution
 Le [contre-rapport à Corsica Pruspettiva 2050](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/autonomia/corsica2038_contre_rapport_pruspettiva2050.md) constitue un point de départ, et non une prévision certaine. L'ouvrage conserve la distinction entre faits établis, hypothèses de recherche, propositions et résultats observés.
 
 Le livre expose les trajectoires possibles ; le magazine suit leurs évolutions ; les annexes rassemblent les sources, les données, les textes et les expérimentations. Les contributions, corrections et travaux convergents sont bienvenus indépendamment de toute adhésion politique.
+
+## Ce que douze ans peuvent changer
+
+L'autonomie se mesure aussi dans une journée ordinaire : le prix d'un panier, le temps perdu dans un déplacement, la possibilité de trouver un artisan ou de faire valoir un droit. Une Corse plus capable est une Corse où ces difficultés peuvent être mieux comprises, puis effectivement réduites. Les ordres de grandeur territoriaux seront donc reliés à la vie des habitants : euros par personne ou foyer et par mois, heures par trajet, énergie par usage, selon la question posée. Une moyenne ne doit pas masquer les différences entre situations.
+
+L'intelligence artificielle ouvre une possibilité supplémentaire : chacun pourrait mobiliser un assistant pour raisonner selon ses propres besoins, à condition de disposer d'informations fiables sur le territoire. Une connaissance commune de nos ressources, capacités et besoins peut ainsi servir des décisions individuelles libres, sans exiger une intelligence unique ni une surveillance des habitants.
 
 Les échéances électorales de 2027 et 2028 sont des occasions de distinguer les leviers nationaux et territoriaux. L'horizon du livre demeure 2038, indépendamment de ces échéances.

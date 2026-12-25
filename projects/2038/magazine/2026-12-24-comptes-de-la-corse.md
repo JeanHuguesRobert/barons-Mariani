@@ -25,21 +25,23 @@ Combien la Corse rapporte-t-elle et combien coûte-t-elle ? Avant de répondre, 
 
 Le [rapport Autonomia du 4 juillet 2023](https://www.isula.corsica/assemblea/docs/rapports/Rapport-172-ac-autonomia.pdf), p. 54 imprimée, présente une estimation de recettes fiscales nationales pour 2021.
 
-| Ligne du tableau | M€ |
-|---|---:|
-| TVA | 361 |
-| IRPP | 321 |
-| TICPE | 184 |
-| IS et CS | 151 |
-| Prélèvements sociaux sur le capital | 74 |
-| Successions | 51 |
-| Taxes sur l'électricité | 42 |
-| Donations | 30 |
-| IFI | 11 |
-| Autres | 34 |
-| Somme arithmétique | 1 259 |
-| Total imprimé | 897 |
-| Écart | 362 |
+| Ligne du tableau | M€ (2021) | €/habitant/an (arrondi) |
+|---|---:|---:|
+| TVA | 361 | 1 039 |
+| IRPP | 321 | 923 |
+| TICPE | 184 | 529 |
+| IS et CS | 151 | 434 |
+| Prélèvements sociaux sur le capital | 74 | 213 |
+| Successions | 51 | 147 |
+| Taxes sur l'électricité | 42 | 121 |
+| Donations | 30 | 86 |
+| IFI | 11 | 32 |
+| Autres | 34 | 98 |
+| Somme arithmétique | 1 259 | 3 622 |
+| Total imprimé | 897 | 2 581 |
+| Écart | 362 | 1 041 |
+
+Rapportés aux [347 597 habitants recensés au 1er janvier 2021 par l'Insee](https://www.insee.fr/fr/statistiques/7740372), les 362 M€ d'écart représentent environ 1 041 €/habitant/an, soit 87 €/habitant/mois. Il s'agit de l'ordre de grandeur d'une différence entre deux calculs, non d'un montant dû, reçu ou payé par chaque habitant. Les chiffres originaux demeurent inchangés.
 
 Hors TVA, la somme est de 898 M€. La proximité de l'écart avec la ligne TVA appelle une vérification du fichier de calcul et des conventions de périmètre : chevauchement, exclusion intentionnelle, arrondis ou omission. Il ne faut ni corriger silencieusement le document ni présenter 1 259 M€ comme le montant réel des recettes. Le rapprochement p. 58 avec les 891 M€ d'apports courants aux collectivités reste à expliquer.
 

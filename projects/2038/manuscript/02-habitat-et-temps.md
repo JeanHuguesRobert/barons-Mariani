@@ -4,9 +4,9 @@ author: unknown
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-11"
-last_modified_at: "2026-12-23"
+last_modified_at: "2026-12-25"
 status: working-paper
-version: "0.1"
+version: "0.2"
 document_role: source
 document_kind: manuscript-chapter
 visibility: public
@@ -47,6 +47,8 @@ Que change un logement près du travail ? La personne quitte le village le lundi
 L’économie théorique de 400 km, soit 80 % des trajets interurbains, se décompose en 100 km liés au jour de présence en moins et 300 km liés aux trois nuits en ville. Pour évaluer le gain réel, il faut compter les trajets locaux, le coût de la chambre et les émissions associées aux deux lieux de vie.
 
 Ce scénario laisse trois journées complètes au village, du vendredi au dimanche. Il peut être étudié même pour un métier incompatible avec le télétravail. La durée totale du travail, les rémunérations, l’organisation des services, la scolarité et la coordination familiale restent à examiner.
+
+À l'échelle de cette personne, les 400 km évités représentent, à titre illustratif, 8 heures de conduite par semaine si la vitesse moyenne effective est de 50 km/h. Avec un coût kilométrique évitable supposé de 0,25 €/km, le gain brut serait de 100 € par semaine, soit environ 430 € pour un mois moyen de 4,33 semaines travaillées. Trois nuits à 25 € chacune absorberaient 75 € par semaine : il resterait 25 €, avant les autres coûts et sans valoriser le temps libéré. Ce ne sont ni des tarifs observés ni une économie garantie. Le coût réellement évitable diffère du coût complet d'une voiture ; il faut aussi compter le nombre effectif de semaines travaillées. La question décisive devient concrète : pour cette personne et son foyer, le temps et l'argent récupérés compensent-ils le coût et les contraintes de l'hébergement ?
 
 ## Questions à éprouver
 

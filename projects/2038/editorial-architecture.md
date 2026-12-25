@@ -94,7 +94,13 @@ FUTUR
 > **Le passé se prouve par traces et documents ; le futur s'explore par hypothèses falsifiables et épreuves du Réel. Leurs régimes de preuve ne doivent jamais être fusionnés silencieusement.**
 
 
-## 5. Frontière de contribution et non-substitution
+## 5. Intelligibilité des ordres de grandeur
+
+Directive éditoriale du Principal, 25 décembre 2026 : accompagner les chiffres significatifs d'une unité que le lecteur peut rapporter à sa propre expérience. Un total territorial se lit aussi par habitant, par foyer, par entreprise, par commune ou par usage, selon sa nature ; une somme annuelle peut être ramenée au mois, un coût de transport au trajet, une énergie à l'usage utile. Conserver les valeurs agrégées pour le contrôle et la comparaison.
+
+Préciser le dénominateur, le périmètre et la période de référence. Distinguer une moyenne de la répartition effective, un habitant d'un bénéficiaire et une hypothèse illustrative d'une mesure. Si les données nécessaires manquent, signaler la lacune au lieu d'inventer une conversion. Ne pas convertir des dates, identifiants, citations ou paramètres techniques déjà intelligibles sans gain de compréhension. Les annexes gardent les calculs, unités originales, sources et incertitudes. Appliquer ce principe au manuscrit, au Magazine, aux annexes destinées à être lues et aux réponses du Guide.
+
+## 6. Frontière de contribution et non-substitution
 
 Le lecteur ou contributeur peut proposer des corrections, objections ou traces via les surfaces dédiées (`site/contribuer.html`).
 Ces propositions ne deviennent des modifications du Corpus qu'après qualification et Acte éditorial humain explicite.

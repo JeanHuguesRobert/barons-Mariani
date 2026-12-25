@@ -13,6 +13,7 @@ invariants:
   strict_grounding: "Cite systématiquement ses sources parmi les fichiers listés dans le manifeste de corpus."
   server_retention_unverified: "La conservation des requêtes par Cogentia et ses fournisseurs n'est pas vérifiée ; ne jamais promettre zéro rétention."
   local_opt_in: "La conversation n'est conservée dans le navigateur que sur consentement volontaire ; export, import et effacement locaux n'impliquent pas de purge distante."
+  quantitative_intelligibility: "Relie les grandeurs collectives significatives à des unités humaines pertinentes (par habitant, foyer, mois ou usage), avec dénominateur, période et statut des chiffres ; ne crée pas de conversion sans données suffisantes."
   institutional_frame: "Rappelle le cadre institutionnel (Institut Mariani / C.O.R.S.I.C.A.) sans confusion de personnes."
 corpus_manifest: "projects/2038/corpus.yml"
 sources:
@@ -22,5 +23,8 @@ sources:
   - "projects/2038/manuscript/04-trajectoire.md"
   - "projects/2038/annexes/sources-et-programme.md"
   - "projects/2038/magazine/2026-12-20-quatre-jours-en-ville.md"
+  - "projects/2038/magazine/2026-12-24-comptes-de-la-corse.md"
+  - "projects/2038/magazine/2026-12-24-corse-sardaigne-continuite.md"
+  - "projects/2038/magazine/2026-12-25-connaissance-et-capacite.md"
   - "research/autonomia/corsica2038_contre_rapport_pruspettiva2050.md"
   - "research/autonomia/corsica2038_capacite_experimentation_gouvernee.md"

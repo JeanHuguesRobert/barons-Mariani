@@ -4,9 +4,9 @@ author: unknown
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-11"
-last_modified_at: "2026-12-20"
+last_modified_at: "2026-12-25"
 status: working-paper
-version: "0.2"
+version: "0.3"
 document_role: source
 document_kind: manuscript-chapter
 visibility: public
@@ -152,3 +152,24 @@ Recette initiale : six références des recherches du 21 décembre, puis
 rejeu identique sans écriture (6 reused). Deux tests automatisés couvrent
 la déduplication, les conflits, les rattachements, le verrou et la
 prévisualisation.
+
+
+## Courtage citoyen en information : programme d'épreuve
+
+Le manuscrit explore le Citizen Data Brokerage comme capacité informationnelle au service des habitants et de leurs agents, non comme institution déjà créée. Les ressources existantes sont à mobiliser avant de dupliquer : [Olé Olé, observations territoriales](https://github.com/JeanHuguesRobert/inseme/issues/75), [Missions et atlas biodiversité](https://github.com/JeanHuguesRobert/inseme/issues/78), [covoiturage de Corte](https://github.com/JeanHuguesRobert/cogentia/issues/373), [FractaVolta Seconde Vie](https://github.com/JeanHuguesRobert/FractaVolta/blob/main/research/fractavolta_seconde_vie_corse.md), [DIASPORA](https://github.com/JeanHuguesRobert/barons-Mariani/issues/96), [PrivAI](https://github.com/acorsica/privai). Le rapprochement ne démontre ni intégration technique ni demande solvable.
+
+Premier protocole : consigner un besoin informationnel volontairement exprimé, chercher une source existante, estimer le coût de production du complément, produire et qualifier l'information, constater son usage et son résultat. Comparer à une situation de référence, à qualité comparable ; mesurer les coûts de mise à jour et de contrôle. Tester la possibilité de réutilisation et de correction. La demande insatisfaite et les échecs de rapprochement sont des résultats à conserver. Ne collecter que ce qui est nécessaire à la finalité.
+
+### Échelle humaine et calcul reproductible
+
+Pour une population hypothétique de 400 000 habitants en 2038, un taux de bénéficiaires de 50 % et une valeur brute hypothétique de 25 €/bénéficiaire/mois :
+
+| Indicateur | Par bénéficiaire et par mois | Par habitant et par mois | Total annuel |
+|---|---:|---:|---:|
+| Valeur brute | 25 € | 12,50 € | 60 M€ |
+| Financement du service (20 %) | 5 € | 2,50 € | 12 M€ |
+| Valeur restante avant autres coûts | 20 € | 10 € | 48 M€ |
+
+Formule : population × proportion de bénéficiaires × gain mensuel × 12. Le financement est une recette brute du service et non son bénéfice. Les 400 000 habitants sont une hypothèse de scénario ; les autres paramètres ne sont pas des estimations mesurées. Ne pas additionner économies, temps valorisé et gains de productivité lorsque leurs effets se recouvrent. À titre d'échelle, 1 €/habitant/mois pour 400 000 habitants représente 4,8 M€/an. Les pilotes doivent établir la distribution des gains et les coûts, pas seulement la moyenne.
+
+Le relevé des comptes de 2021 utilise quant à lui la population municipale de référence de 347 597 habitants au 1er janvier 2021 ([Insee Flash Corse n° 83](https://www.insee.fr/fr/statistiques/7740372)). Une division d'un agrégat fiscal par la population donne un ordre de grandeur territorial, non un impôt individuel ni une balance nette. Voir [la chronique sur les comptes](../magazine/2026-12-24-comptes-de-la-corse.md).
