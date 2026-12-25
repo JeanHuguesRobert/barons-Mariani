@@ -267,6 +267,16 @@ Il a démontré quelque chose de plus limité mais plus robuste :
 
 C’est cette démonstration limitée qui peut être généralisée avec prudence.
 
+## 3.5. Généalogie autobiographique : Transpac (1993–1996)
+
+Une trace autobiographique antérieure au vocabulaire de l’agile est conservée dans la note [*Transpac et la généalogie de l’itération (1993–1996)*](biographie/transpac_genealogie_iteration_1993_1996.md).
+
+Entre 1993 et 1996, alors qu’il fournissait des terminaux de supervision pour l’offre de réseau privatif X.25 de Transpac, Jean Hugues Robert défendit devant le directeur technique de l’entreprise une organisation par délivrables intermédiaires. Son argument ne niait pas que les erreurs tardives coûtent cher ; il contestait l’idée que cette constatation impose nécessairement une longue préparation suivie d’une livraison unique. Des cycles plus courts réduisent la distance entre hypothèse et usage, limitent le travail construit sur une erreur et laissent des capacités partielles utilisables.
+
+L’épisode est une généalogie personnelle de la Seconde Méthode : non pas le refus de l’industrialisation, mais le refus de confondre industrialisation, planification lourde et qualité effective. L’envoi ultérieur d’un ouvrage intitulé, selon le souvenir puis l’identification provisoire, *La Qualité des logiciels — Du bricolage à l’industrialisation*, donne à cette divergence une dimension symbolique. Le fait de l’envoi et l’interprétation vécue de son intention sont conservés séparément.
+
+La suite de la trajectoire, chez Odisei, vers le PBX as a Service et la voix sur IP, prolonge ce motif dans une autre couche technique. Elle ne constitue pas une preuve que la discussion avec Transpac aurait causé le déclin ultérieur de l’entreprise ou du modèle télécom national.
+
 ---
 
 # 4. Diffusion hors logiciel : ressemblances de famille
