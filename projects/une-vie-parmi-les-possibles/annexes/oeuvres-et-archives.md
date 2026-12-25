@@ -14,11 +14,16 @@ provenance:
   origin_type: cognitive-packet
   origin_ref: https://github.com/JeanHuguesRobert/barons-Mariani/issues/185
   derived_from:
+  - https://jeanhugues.substack.com/p/backup
+  - https://jeanhugues.substack.com/p/le-pere-noel-revient-et-cette-fois
+  - https://jeanhugues.substack.com/p/contre-lacademie-lindependance-desprit
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/08b40e7281e50ed55c240a74629dc06aff0f6517/research/generative_graphic_design_lineage.md
   - https://github.com/JeanHuguesRobert/barons-Mariani/blob/c0a2dc48890ec6f9afa13013a707a49675e23686/projects/une-vie-parmi-les-possibles/annexes/sources-et-questions.md
   - https://github.com/JeanHuguesRobert/barons-Mariani/blob/c0a2dc48890ec6f9afa13013a707a49675e23686/research/archives-audiovisuelles/2007/README.md
   - https://github.com/JeanHuguesRobert/barons-Mariani/blob/c0a2dc48890ec6f9afa13013a707a49675e23686/hosted/digipees/HISTORY.md
   - https://github.com/JeanHuguesRobert/barons-Mariani/blob/c0a2dc48890ec6f9afa13013a707a49675e23686/research/backup_blogpost.md
   - https://github.com/JeanHuguesRobert/barons-Mariani/blob/c0a2dc48890ec6f9afa13013a707a49675e23686/research/le-pere-noel-revient.md
+last_modified_at: '2026-12-25'
 review:
   status: unreviewed
   reviewed_by: []
@@ -34,11 +39,17 @@ Une existence laisse des traces de natures différentes. Certains documents sont
 - [Archives audiovisuelles de 2007](https://github.com/JeanHuguesRobert/barons-Mariani/tree/main/research/archives-audiovisuelles/2007) : documents relatifs aux vidéos, à leurs représentations et à leurs sujets.
 - [Virteal, YanUg et les Bouders](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/virteal_yanug_bouders_biographical_history.md) : rapprochement de traces sur ces expériences.
 
+- [YanUg, Jana et Digipees : histoire du graphisme génératif](https://github.com/JeanHuguesRobert/barons-Mariani/blob/08b40e7281e50ed55c240a74629dc06aff0f6517/research/generative_graphic_design_lineage.md) : dossier rétrospectif des formes et de leurs transformations.
+
 ## Écrits et imaginaire
 
-- [Backup — Virtual, almost Real, Virteal](https://open.substack.com/pub/jeanhugues/p/backup), 30 octobre 2025 : un récit de fiction sur la continuité après la mort.
-- [Le Père Noël revient](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/le-pere-noel-revient.md), 18 juillet 2026 : l'imagination et l'assistance artificielle racontées à travers les lutins et les angelots.
+- [Backup — Virtual, almost Real, Virteal](https://jeanhugues.substack.com/p/backup), 30 octobre 2025 : un récit de fiction sur la continuité après la mort.
+- [Le Père Noël revient — et cette fois, il aide les adultes](https://jeanhugues.substack.com/p/le-pere-noel-revient-et-cette-fois), 18 juillet 2026 : l'imagination et l'assistance artificielle racontées à travers les lutins et les angelots.
 - [Lettre à René Descartes](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/lettre_descartes_joie_explorer_possible.md), 30 août 2026 : un dialogue imaginaire sur les possibles.
+
+- [Contre l’Académie — L’indépendance d’esprit d’abord](https://jeanhugues.substack.com/p/contre-lacademie-lindependance-desprit), 25 octobre 2026 : manifeste sur la liberté de chercher et la confrontation des idées à l’expérience.
+
+Les liens vers les publications personnelles conduisent aux textes publics de leur auteur ; les dossiers de recherche donnent accès aux traces et interprétations qui éclairent ces créations.
 
 ## Histoire familiale et territoriale
 

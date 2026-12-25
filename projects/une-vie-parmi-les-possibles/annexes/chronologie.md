@@ -14,6 +14,9 @@ provenance:
   origin_type: cognitive-packet
   origin_ref: https://github.com/JeanHuguesRobert/barons-Mariani/issues/185
   derived_from:
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/08b40e7281e50ed55c240a74629dc06aff0f6517/research/generative_graphic_design_lineage.md
+  - https://github.com/JeanHuguesRobert/barons-Mariani/blob/08b40e7281e50ed55c240a74629dc06aff0f6517/research/lettre_descartes_joie_explorer_possible.md
+  - https://jeanhugues.substack.com/p/contre-lacademie-lindependance-desprit
   - https://copainsdavant.linternaute.com/p/jean-hugues-jean-hugues-noel-robert-robert-2363144
   - https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/TIMELINE.md
   - https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/README.md
@@ -45,13 +48,17 @@ Les dates ci-dessous donnent des repères pour relier les épisodes du récit. L
 | 2 juin 2006 | Constitution de D2Lab au Luxembourg, avec quatre autres fondateurs. |
 | 2006–2009 | Archives des premiers accueils documentés de scouts et de voyageurs à Minesteggio. |
 | 2007 | Virteal, YanUg, créations graphiques et audiovisuelles. |
+| Décembre 2010 | Jean Vincent réalise une version paramétrable de YanUg autour de SimpliWiki. |
 | 2011 | Expression du « voyage immobile » dans les archives. |
 | 2014 | Diffusion publique de Kudocracy et rencontres sur la démocratie liquide. |
 | 2016–2018 | Suvranu, initiatives démocratiques corses et affirmation du nom Institut Mariani. |
+| 21 mai 2017 | Une animation Web de YanUg est attestée. |
 | Depuis 2021 | Développement d'Inox, puis expériences de coordination assistée par IA à partir de 2022. |
 | 30 octobre 2025 | Publication du récit de fiction *Backup*. |
 | 4 juillet 2026 | Objectif public de construction d'un Jumeau Numérique avant le 27 septembre. |
 | 18 juillet 2026 | Texte *Le Père Noël revient*. |
+| 30 août 2026 | Lettre imaginaire à René Descartes sur l’exploration des possibles. |
+| 25 octobre 2026 | Publication de *Contre l’Académie*. |
 | 23–24 décembre 2026 | Constitution de Mémoires et première mise en ligne. |
 
 **Pour approfondir :** la [chronologie personnelle](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/da7c9336dd14c1df163fe745336e81a337acbaaa/TIMELINE.md) donne des repères techniques et institutionnels plus détaillés ; le [document de constitution de D2Lab](https://memorialc.public.lu/memorial/2006/C/Pdf/c1696129.pdf) constitue une source indépendante pour cette société.
