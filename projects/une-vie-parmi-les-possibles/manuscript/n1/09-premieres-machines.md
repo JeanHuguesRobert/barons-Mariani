@@ -31,7 +31,9 @@ Au début des années 1980, au lycée Montaury de Nîmes, Jean Hugues Noël Robe
 
 Un écran de texte semblait limiter le dessin à une grille de caractères. En utilisant des caractères composés de petits motifs, il devenait pourtant possible de tracer des courbes avec une résolution supérieure : sur un écran de 80 colonnes et 25 lignes, des motifs de deux points sur trois donnaient une grille logique de 160 sur 75.
 
-Selon son témoignage du 18 décembre 2026, son professeur lui avait affirmé que ce tracé était impossible. Il réalisa néanmoins le programme. Il ne se souvient pas que le professeur ait vu le résultat. Ce souvenir est celui d'une possibilité découverte par l'expérience, plutôt que déduite des limites apparentes de l'instrument.
+Selon son témoignage du 18 décembre 2026, son professeur lui avait affirmé que ce tracé était impossible. Il réalisa néanmoins le programme. Il ne se souvient pas que le professeur ait vu le résultat. Ce qui lui est resté, en revanche, c'est le sentiment d'injustice éprouvé devant cette impossibilité affirmée par un adulte : il savait déjà, par ses propres essais sur le VIC-20, qu'il était possible de procéder autrement.
+
+En racontant l'épisode le 18 décembre 2026, il le rapproche lui-même de ses expériences ultérieures de recherche solitaire. Il n'avait pas fallu attendre une approbation pour écrire le programme. Le souvenir est autant celui d'une rencontre manquée entre un élève et son professeur que celui d'une découverte technique.
 
 ## Programmer son instrument
 

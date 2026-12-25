@@ -39,6 +39,8 @@ En octobre 2007, Jean Hugues Robert propose de rendre réutilisables les créati
 
 Parallèlement apparaît YanUg, un visage solaire inspiré du yin-yang. Son nom est documenté en mars 2007 ; une représentation vectorielle figure dans les archives de mai. L'emblème devient expressif : un même visage peut sourire, s'étonner ou manifester son désaccord. Il ne représente pas uniquement une identité fixe, mais une famille de formes possibles.
 
+En décembre 2010, au cours d'une discussion autour de SimpliWiki, Jean Vincent propose de reconstruire le visage à l'aide de quelques figures géométriques. Il en réalise une version dont les paramètres peuvent être modifiés dans le programme. En 2017, Jean Hugues Robert évoque encore une animation du YanUg sur le Web. Le petit soleil a ainsi poursuivi son existence sous des formes successives, grâce aussi au travail d'un autre.
+
 Le nom Virteal associe le virtuel et le réel. Après avoir envisagé VirtReal, Jean Hugues Robert choisit Virteal malgré une prononciation anglaise moins immédiatement explicite. La formule qui l'accompagne est Almost Real.
 
 À travers ces créations se dessine un intérêt pour la relation entre les représentations et ce qu'elles représentent. Une image, un personnage ou un monde numérique peuvent être des objets d'imagination ; ils peuvent aussi permettre des rencontres et produire des effets dans la vie matérielle.
@@ -48,6 +50,8 @@ Le nom Virteal associe le virtuel et le réel. Après avoir envisagé VirtReal, 
 « On est pas content, on est pas content. »
 
 La devise de la Secte des Bouders, conservée avec son orthographe d'origine, donne le ton d'une expérience de sociabilité numérique apparue en 2007. Son nom provocateur ne désigne pas une religion : les traces retrouvées évoquent une page wiki, puis des groupes sur des réseaux sociaux, ainsi qu'une manière ironique de parler du mécontentement.
+
+Le 20 mars 2007, un message intitulé « On boude » mêle des nouvelles de Corse, de la neige, de Minesteggio, des yourtes et des visites estivales à une invitation à découvrir la page des Bouders. Le 18 mai, la présentation du réseau évoque la transformation de l'énergie négative en énergie positive par la méditation. On découvre ainsi, derrière les projets sérieux de l'informaticien, le goût d'une sociabilité où une plaisanterie peut devenir une expérience collective.
 
 Derrière la plaisanterie apparaît une question sérieuse. Pourquoi se résigner à une situation que l'on trouve absurde ? Il faut pouvoir exprimer son désaccord, distinguer ce que l'on peut changer de ce qui échappe à notre action, puis chercher une autre manière de faire. Être mécontent ne suffit évidemment pas à avoir raison. Cela peut cependant être le début d'une enquête.
 
