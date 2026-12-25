@@ -1,9 +1,15 @@
 # 1755 — La Constitution corse
-> Enquête ouverte de l’Institut Mariani, Corte. Édition de travail en préparation.
+> Enquête ouverte de l’Institut Mariani, Corte. Le n° 1 du 25 décembre 2026 fixe six chapitres de l’enquête. La transcription reste partielle.
+
+## Édition gelée
+- [Archive du n° 1 · 3GF-QVQ-EY6](https://github.com/JeanHuguesRobert/barons-Mariani/releases/tag/living-book/1755/2026-12-25-v1)
+- [PDF daté de 13 pages](https://github.com/JeanHuguesRobert/barons-Mariani/releases/download/living-book/1755/2026-12-25-v1/book.pdf)
+- [EPUB](https://github.com/JeanHuguesRobert/barons-Mariani/releases/download/living-book/1755/2026-12-25-v1/book.epub)
+- [HTML](https://github.com/JeanHuguesRobert/barons-Mariani/releases/download/living-book/1755/2026-12-25-v1/book.html)
 
 ## Parcours
 - [Accueil](https://1755.acorsica.org/)
-- [Livre en six chapitres](https://1755.acorsica.org/book.html)
+- [N° 2 en préparation · 343-DVZ-CJA](https://1755.acorsica.org/book.html)
 - [Onze vues du manuscrit 1 J 7/1](https://1755.acorsica.org/vues.html) — Archives du Pumonti. Lectures partielles, vue 0016 relative à la provenance.
 - [Annexes](https://1755.acorsica.org/annexes.html) — L’annexe 02 contient des reconstitutions non authentifiées. Ne pas les citer comme texte original.
 - [Chronologie](https://1755.acorsica.org/chronologie.html)
