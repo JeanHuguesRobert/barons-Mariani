@@ -29,7 +29,7 @@ review:
 
 ## La joie de pouvoir
 
-Que ressent-on lorsqu'une chose qui semblait inaccessible devient possible ? Le jeune programmeur qui découvre comment tracer des courbes sur un écran de caractères connaît une satisfaction qui ne tient pas seulement à la courbe obtenue. Il a découvert une capacité dont il pourra se servir autrement. Le champ de ce qu'il peut entreprendre s'est agrandi.
+Que ressent-on lorsqu'une chose qui semblait inaccessible devient possible ? Dans le souvenir du lycée Montaury, Jean Hugues Robert insiste sur le sentiment d'injustice né du désaccord avec son professeur. L'épisode révèle aussi, indépendamment de ce sentiment, la découverte d'une capacité nouvelle : il pouvait tracer des courbes là où l'écran de caractères semblait l'en empêcher. Le champ de ce qu'il pouvait entreprendre s'était agrandi.
 
 Cette expérience offre une manière de comprendre la place de la Joie dans la pensée du Baron Mariani. Une note datée du 10 août 2026 propose cette formulation :
 

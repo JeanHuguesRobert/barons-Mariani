@@ -40,7 +40,7 @@ Cette maxime donne une clef de lecture à son rapport au patrimoine. Recevoir n'
 
 Les premiers repères scolaires que Jean Hugues Robert a lui-même consignés sur Copains d'avant conduisent à Uzès, entre 1968 et 1971. Il ne se souvient pas avec certitude du nom de l'école. Plus tard, il fréquente l'école Gazelle à Nîmes, interrompant cette scolarité par une année à l'externat Sainte-Jeanne-d'Arc, à Sceaux (1974–1975).
 
-De 1977 à 1980, il est au collège Feuchères ; il termine son collège à Jean Rostand en 1981. Il indique y avoir appris l'anglais puis le russe. Avant les machines, il y eut donc déjà l'expérience de plusieurs lieux et de plusieurs langues. Les circonstances de ces déplacements et les souvenirs des personnes rencontrées restent à recueillir.
+De 1977 à 1980, il est au collège Feuchères ; il termine son collège à Jean Rostand en 1981. Il indique y avoir appris l'anglais puis le russe. Au cours de sa jeunesse, la découverte de plusieurs lieux et de plusieurs langues a ainsi précédé ou accompagné ses premiers apprentissages informatiques. Les circonstances de ces déplacements et les souvenirs des personnes rencontrées restent à recueillir.
 
 ## Le nom et le lieu
 

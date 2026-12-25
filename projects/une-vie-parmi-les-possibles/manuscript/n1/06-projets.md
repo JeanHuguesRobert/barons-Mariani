@@ -22,7 +22,7 @@ review:
   status: unreviewed
   reviewed_by: []
 title: Ce que je construis
-last_modified_at: '2026-12-24'
+last_modified_at: '2026-12-25'
 ---
 
 # Ce que je construis
@@ -37,7 +37,7 @@ FractaVolta et MareNostrum relient notamment les ressources énergétiques au ca
 
 ## La démocratie et les instruments de coopération
 
-Kudocracy explore la démocratie liquide, dans laquelle les personnes peuvent participer directement aux décisions ou déléguer des voix selon des règles définies. Inseme étudie plus largement les outils numériques de coopération.
+Aux expériences de démocratie liquide racontées plus haut s'ajoutent les travaux d'Inseme sur les outils numériques de coopération. Il s'agit de prolonger les expériences de participation collective par des instruments réutilisables dans d'autres contextes.
 
 Ces recherches s'inscrivent dans une conception de la démocratie où les citoyens doivent disposer de moyens concrets pour comprendre les questions, confronter les propositions et prendre part aux décisions. Un logiciel ne suffit pas à produire cette démocratie ; il peut rendre certaines formes de participation plus praticables.
 
