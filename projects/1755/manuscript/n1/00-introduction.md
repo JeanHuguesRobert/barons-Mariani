@@ -29,11 +29,9 @@ review:
 
 Dans la généalogie dominante des démocraties constitutionnelles modernes, la séquence canonique est solidement balisée : Déclaration d'indépendance américaine de 1776, Constitution des États-Unis de 1787, Déclaration des droits de l'homme et du citoyen et Constitution française de 1791. Dans ce grand récit des Révolutions atlantiques, la Méditerranée occidentale est généralement reléguée au rang de marge prémoderne, oscillant entre despotisme éclairé, féodalité résiduelle et coutumes claniques.
 
-Pourtant, un quart de siècle avant Philadelphie et trente-six ans avant Paris, un événement singulier bouleverse cette chronologie : les 16, 17 et 18 novembre 1755, au cœur de la montagne corse, dans la petite cité de Corte, une assemblée générale de représentants élus par les communautés paysannes adopte par acclamation une **Constitution écrite** instituant la République souveraine de Corse sous la conduite de Pascal Paoli.
+En novembre 1755, à Corte, la Diète générale adopte une Constitution sous la conduite de Pascal Paoli. Vingt et un ans la séparent de la Déclaration d’indépendance américaine et trente-six ans de la Constitution française de 1791. Que nous apprend cette expérience sur la capacité d’un peuple à se gouverner ?
 
-Ce texte ne constitue pas un édit d'arbitrage de plus dans une guerre coloniale. Il proclame dans un style juridique d'une saisissante modernité :
-
-> « La Diète générale du Peuple Corse, légitimement maîtresse d’elle-même, convoquée par le Général selon les formes établies dans la Consulte générale de Saint-Antoine de Casabianca [...] voulant donner à son gouvernement une forme durable et constante, en le transformant en une constitution propre à assurer la félicité de la Nation... »
+**Note au lecteur, 25 décembre 2026.** Cette première édition fixe un état de notre enquête. Nous proposons une interprétation historique. La transcription intégrale du document des Archives du Pumonti, coté 1 J 7/1, reste à établir. Pour comparer une lecture à la pièce ou proposer une correction, consultez les [onze vues du manuscrit](https://1755.acorsica.org/vues.html). Le Magazine et les annexes en ligne continuent d’évoluer.
 
 ## 2. Ni sanctification locale, ni amnésie mondiale
 
@@ -44,19 +42,19 @@ La question posée par ce Livre Vivant refuse deux écueils symétriques :
 
 Le Projet 1755 pose une thèse claire, argumentée et vérifiable : **la Corse de 1755 ne demande pas une faveur mémorielle, mais un réexamen scientifique transnational.**
 
-## 3. Les trois ruptures constitutionnelles de Corte
+## 3. Trois hypothèses de lecture
 
-L'examen attentif du texte constitutionnel de 1755 et des institutions mises en œuvre sous le gouvernement de Pascal Paoli fait apparaître trois ruptures conceptuelles décisives :
+Nous examinons trois aspects de l’expérience paolienne à partir des textes et de la pratique des institutions.
 
 - **La souveraineté constituante immanente :** Le pouvoir n'émane ni du droit divin d'une monarchie héréditaire, ni de la concession gracieuse d'une puissance impériale (la République de Gênes). Il appartient au Peuple assemblé, qui s'autodétermine et fixe lui-même les limites du mandat conféré à ses gouvernants.
 - **La primauté de la loi écrite transformatrice :** Face à l'arbitraire coutumier des vendettas privées et au labyrinthe discrétionnaire des ordonnances génoises, Paoli érige la loi écrite votée par l'assemblée en règle publique égale pour tous. La loi n'est plus un privilège concédé, elle devient l'armure civique du faible.
-- **La séparation et le contrôle des pouvoirs :** Loin du césarisme ou de la dictature militaire si fréquente dans les insurrections de libération, la Constitution sépare expressément le pouvoir délibératif suprême (la *Dieta Generale*), le pouvoir exécutif responsable (le Général secondé par son Conseil d'État révocable) et institue un organe permanent de surveillance judiciaire et politique des magistrats : le *Sindacato*.
+- **Le contrôle des pouvoirs.** Comment la Diète, le Général et le Conseil d’État se répartissent-ils les décisions ? Pour déterminer les pouvoirs du *Sindacato*, il faudra comparer les règles successives et les recours dont on retrouve la trace.
 
 ## 4. La racine matérielle : l'alliance avec les Communs
 
 Enfin, ce Livre Vivant apporte un éclairage fondamental hérité du chantier jumeau **Commons** : la révolution paolienne de 1755 n'a pas été conçue dans le confort intellectuel abstrait d'un salon parisien ou londonien. Elle a été portée, votée et défendue par des paysans et des bergers pour préserver leur subsistance collective.
 
-En garantissant les communaux de la *Terra di Comune* contre la captation des grands propriétaires terriens et la rapacité des collecteurs génois, la Constitution de 1755 a ancré la démocratie politique dans la justice économique des biens communs.
+Nous faisons l’hypothèse que la défense des usages collectifs a nourri les revendications politiques des communautés. Pour apprécier ce lien, il faudra distinguer les règles locales, les doléances et les garanties que l’on peut effectivement lire dans le texte de 1755.
 
 
 ## Repère historiographique — Gaffori avant Paoli

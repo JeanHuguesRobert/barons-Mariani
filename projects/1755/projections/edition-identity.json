@@ -1,0 +1,10 @@
+{
+  "schema": "living-book.edition-identity/v1",
+  "book_id": "1755",
+  "edition": "n1",
+  "edition_id": "d2fcf6a2-85d4-4d03-b75b-cd37fb165d74",
+  "code": "3GF-QVQ-EY6",
+  "state": "preparing",
+  "registry_revision": 1,
+  "canonical_url": "https://1755.acorsica.org"
+}

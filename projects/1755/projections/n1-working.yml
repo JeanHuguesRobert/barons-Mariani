@@ -3,7 +3,8 @@ projection_id: n1-working
 project: "1755"
 status: working
 frozen: false
-updated: "2026-12-21"
+updated: "2026-12-25"
+edition_identity: projections/edition-identity.json
 source_scope: corpus-public
 chapters:
   - projects/1755/manuscript/n1/00-introduction.md
