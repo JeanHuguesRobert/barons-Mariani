@@ -326,6 +326,10 @@
         {
           "path": "projects/1755/editions/2026-10-09-rc1-en-preparation.md",
           "sha256": "87509f909176d7770cbacd1af14f3a3b89cf6542e0be2c583ad966670bc636e4"
+        },
+        {
+          "path": "projects/1755/projections/edition-identity.json",
+          "sha256": "f264fd85de3c7d34b3ff167fc19b8d6142dadd8fad503d273720381eed4891e6"
         }
       ],
       "editorial_inputs": [
@@ -333,7 +337,17 @@
           "path": "projects/1755/editions/2026-10-09-rc1-en-preparation.md",
           "sha256": "87509f909176d7770cbacd1af14f3a3b89cf6542e0be2c583ad966670bc636e4"
         }
-      ]
+      ],
+      "edition_identity": {
+        "schema": "living-book.edition-identity/v1",
+        "book_id": "1755",
+        "edition": "n1",
+        "edition_id": "d2fcf6a2-85d4-4d03-b75b-cd37fb165d74",
+        "code": "3GF-QVQ-EY6",
+        "state": "preparing",
+        "registry_revision": 1,
+        "canonical_url": "https://1755.acorsica.org"
+      }
     },
     {
       "id": "rise-and-fall",
