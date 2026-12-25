@@ -3,7 +3,8 @@ id: n1-working
 status: working
 frozen: false
 language: fr
-updated: "2026-11-15"
+updated: "2026-12-25"
+edition_identity: projections/edition-identity.json
 title: "Musée Mariani des Possibles n°1 — Construire le Musée"
 subtitle: "Le Musée en train de se faire"
 question: "Comment le Musée peut-il conserver les traces du passé tout en expérimentant la réactivation de capacités anciennes ?"
@@ -14,7 +15,9 @@ chapters:
   - projects/musee/manuscript/n1/02-ateliers-et-experiences.md
   - projects/musee/manuscript/n1/03-boutique-et-bouteilles.md
   - projects/musee/manuscript/n1/04-observer-et-corriger.md
-magazine: projects/musee/magazine/README.md
+magazine:
+  - magazine/2026-11-15-lancement-du-livre-vivant.md
+  - magazine/2026-11-15-etat-initial-des-activites.md
 boutique_catalogue: projects/musee/boutique/catalogue.yml
 boutique_public_page: projects/musee/site/boutique.html
 annexes: projects/musee/annexes/README.md

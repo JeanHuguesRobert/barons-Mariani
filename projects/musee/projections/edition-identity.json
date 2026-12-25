@@ -1,0 +1,10 @@
+{
+  "schema": "living-book.edition-identity/v1",
+  "book_id": "musee",
+  "edition": "n1",
+  "edition_id": "e7e77655-e2f1-4309-aa7b-13ec38f72088",
+  "code": "37D-BM0-7WY",
+  "state": "preparing",
+  "registry_revision": 1,
+  "canonical_url": "https://museum.baronsmariani.org"
+}
