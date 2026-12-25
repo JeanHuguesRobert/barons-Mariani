@@ -37,3 +37,6 @@ Le Magazine accueille le delta vivant de l'enquête : nouvelles observations, ve
 - **Flux fédéré :** articles et deltas syndiqués depuis les Livres Vivants frères, avec préservation stricte de la provenance et de l'autorité source.
 
 - [23 décembre 2026 — Naissance d’une enquête](2026-12-23-naissance-du-projet.md)
+- [23 décembre 2026 — Retrouver un lieu de débat](2026-12-24-retrouver-un-lieu-de-debat.md)
+- [24 décembre 2026 — Mémoires ouvre ses portes](2026-12-24-premiere-publication.md)
+- [25 décembre 2026 — Apprendre à terminer](2026-12-25-apprendre-a-terminer.md)
