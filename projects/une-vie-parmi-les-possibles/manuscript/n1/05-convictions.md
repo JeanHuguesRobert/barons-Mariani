@@ -26,7 +26,7 @@ last_modified_at: '2026-12-25'
 
 # Ce que je crois
 
-Le 23 décembre 2026, Jean Hugues Noël Robert publie [*Ce que je crois — Du Possible, de la Liberté, de la Joie et de la Transmission*](https://jeanhugues.substack.com/p/ce-que-je-crois). Le texte à la première personne a été rédigé avec son assistant d'intelligence artificielle à partir de leurs échanges, puis validé et publié sous son nom. Cette démarche fait partie de l'expérience du Jumeau Numérique.
+Le 23 décembre 2026, Jean Hugues Noël Robert publie [Ce que je crois — Du Possible, de la Liberté, de la Joie et de la Transmission](https://jeanhugues.substack.com/p/ce-que-je-crois). Le texte à la première personne a été rédigé par son assistant d'intelligence artificielle à partir de leurs échanges, puis validé et publié sous son nom. Cette démarche fait partie de l'expérience du Jumeau Numérique.
 
 Le présent chapitre propose quelques repères pour entrer dans cette lecture ; il ne remplace pas le texte intégral, auquel le lecteur peut accéder par le lien ci-dessus.
 
