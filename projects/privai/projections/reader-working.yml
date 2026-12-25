@@ -3,7 +3,7 @@ status: working
 frozen: false
 editorial_edit: true
 edition_identity: projections/edition-identity.json
-updated: '2026-12-22'
+updated: '2026-12-25'
 chapters:
 - manuscript/n1/00-qui-restera-souverain.md
 - manuscript/n1/01-mauvais-scenario-science-fiction.md
@@ -11,6 +11,7 @@ chapters:
 - manuscript/n1/03-personne-morale-augmentee.md
 - manuscript/n1/04-liberte-formelle-capacite-reelle.md
 - manuscript/n1/05-pathologie-du-secret.md
+- manuscript/n2/05b-theorie-informationnelle-liberte-pouvoir.md
 - manuscript/n1/06-prouver-face-a-une-machine-institutionnelle.md
 - manuscript/n1/07-jumeau-numerique-souverain.md
 - manuscript/n1/07b-patrimoine-cognitif-personnel.md
@@ -24,5 +25,6 @@ magazine:
 - magazine/2026-12-16-du-droit-aux-certifications.md
 - magazine/2026-12-16-exil-et-confiance-capacitaire.md
 - magazine/2026-12-16-observatoire-liberte-cognitive.md
+- magazine/2026-12-25-transparence-procedurale.md
 annexes:
 - sources/README.md
