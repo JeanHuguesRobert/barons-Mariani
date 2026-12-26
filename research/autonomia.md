@@ -4,9 +4,9 @@ subtitle: Capacités collectives, capital territorial et flexibilité d’usage 
 description: Contribution à une théorie opératoire de l’autonomie territoriale
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani — C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
-version: '0.15'
+version: '0.16'
 date: '2026-09-26'
-last_modified_at: '2026-11-12'
+last_modified_at: '2026-12-26'
 license: CC BY-SA 4.0
 status: working-paper — working paper
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/autonomia.md
@@ -58,17 +58,21 @@ Le prochain numéro en préparation du Livre Vivant [*Rise & Fall*, « Révoluti
 
 Statut : document source souverain en version de travail.
 
-Fonction dans le corpus : définir l'autonomie de capacité comme test opératoire de l'autonomie territoriale corse.
+Fonction dans le corpus : définir l'autonomie de capacité comme test opératoire de l'autonomie territoriale, à partir du cas corse.
+
+**Prolongement constitutionnel national — article 72.** La [proposition de révision constitutionnelle de l'article 72 portée par le Mouvement Capable](../projects/capable/doctrine/revision_constitutionnelle_article_72.md), publiée le 12 novembre 2026, généralise aux collectivités territoriales de l'article 72 le principe de subsidiarité effective, le droit à l'adaptation des normes et la responsabilité d'effectivité. Elle maintient les compétences normatives respectives du Parlement et du Gouvernement et ne crée aucun pouvoir législatif régional concurrent. C'est la référence canonique pour la proposition nationale dite « article 72 » ou « proposition de loi 72 ».
+
+**Chantier corse distinct — article 72-5.** L'[amendement d'effectivité relatif au futur article 72-5](autonomia/amendement_effectivite_article_72-5.md) appartient à la généalogie corse de cette recherche. Il ne doit pas être confondu avec la proposition nationale sur l'article 72. Le prolongement national ne remplace ni cette généalogie ni les questions propres à l'autonomie institutionnelle de la Corse.
 
 À lire avant : [Discours de la seconde méthode](second_method.md), puis éventuellement [Carte globale du Corpus](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/research/corpus-map.md) pour la situation inter-dépôts.
 
-À lire après : [Potentique territoriale](autonomia/potentique_territoriale.md), [Corse Laboratoire](autonomia/corse_laboratoire.md), [Projet #1755](autonomia/projet_1755.md), [Grammaire générative de l'Autonomie de Capacité](autonomia/grammaire_autonomie_de_capacite.md), [Amendement d’effectivité — article 72-5](autonomia/amendement_effectivite_article_72-5.md), [Corsica2038](autonomia/corsica2038_contre_rapport_pruspettiva2050.md).
+À lire après : [Potentique territoriale](autonomia/potentique_territoriale.md), [Corse Laboratoire](autonomia/corse_laboratoire.md), [Projet #1755](autonomia/projet_1755.md), [Grammaire générative de l'Autonomie de Capacité](autonomia/grammaire_autonomie_de_capacite.md), [Capable — Proposition nationale de révision de l'article 72](../projects/capable/doctrine/revision_constitutionnelle_article_72.md), [Amendement d’effectivité — article 72-5 (chantier corse)](autonomia/amendement_effectivite_article_72-5.md), [Corsica2038](autonomia/corsica2038_contre_rapport_pruspettiva2050.md).
 
 Dépend de : l'approche par les capabilités, le capital territorial, les communs et la doctrine de l'expérimentation publique documentée.
 
 Continuation : maintenir le texte comme source de doctrine ; les documents de campagne ou de programme doivent s'y rattacher sans le remplacer.
 
-Dernière consolidation : 2026-09-26 — ajout d’une continuation constitutionnelle documentée : publication d’une forme parlementaire candidate de l’amendement d’effectivité, issue du principe d’Autonomie de Capacité et maintenue distincte du présent texte source.
+Dernière consolidation : 2026-12-26 — clarification de l'articulation entre la proposition nationale du 12 novembre 2026 (article 72) et le chantier corse (article 72-5), dont une forme parlementaire candidate avait été publiée le 26 septembre 2026. Les deux textes normatifs restent distincts et inchangés.
 
 ## Capacités collectives, capital territorial et flexibilité d’usage dans le cas corse
 
@@ -87,6 +91,8 @@ Le débat corse sur l’autonomie est généralement structuré par des catégor
 Cet article propose la notion d’**autonomie de capacité**. Par cette expression, on désigne la faculté d’un territoire à convertir son capital territorial — ressources naturelles, infrastructures, institutions, savoir-faire, mémoire, réseaux sociaux, outils techniques et capacités d’organisation — en **capacités collectives effectives**, c’est-à-dire en possibilités réelles d’action, de production, de transmission et de décision pour ses habitants.
 
 L’autonomie de capacité ne se substitue pas à l’autonomie institutionnelle. Elle en constitue le test empirique. Une autonomie statutaire définit ce qu’un territoire a le droit de faire ; une autonomie de capacité mesure ce qu’il est réellement en mesure de faire.
+
+Au-delà du cas corse, cette recherche trouve une traduction constitutionnelle nationale dans la [proposition Capable de révision de l'article 72](../projects/capable/doctrine/revision_constitutionnelle_article_72.md). Cette voie recherche l'effectivité de l'autonomie territoriale dans le cadre des compétences normatives nationales, sans présupposer l'adoption d'une organisation fédérale. Elle est distincte du chantier relatif à l'article 72-5 corse.
 
 Cette mesure doit toutefois être située : capacité de qui, à faire quoi, à quelle échelle et dans quel horizon temporel ? Un gain de capacité institutionnelle ou territoriale n’implique pas automatiquement un gain équivalent pour les habitants, les communes, les organisations ou les autres sujets concernés ; une possibilité qui devient accessible hors du temps utile peut en outre avoir perdu son effectivité pour l’action considérée.
 
