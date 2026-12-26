@@ -2,6 +2,9 @@
   "schema": "living-book-homepage/v2",
   "name": "Capable",
   "canonical_base": "https://capable.acorsica.org",
+  "audience": {
+    "source_manifest": "manifest.yml"
+  },
   "kicker": "MOUVEMENT CIVIQUE ET POLITIQUE",
   "headline": "Liberté, Égalité, Fraternité. Pour de vrai.",
   "lead": "En 1789, les citoyens ont affirmé leur droit de faire la loi et de demander des comptes. Prenons la République au mot.",

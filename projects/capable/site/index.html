@@ -50,6 +50,39 @@
  <div class="principle-grid"><article><h3>Citoyen souverain</h3><p>Les décisions politiques appartiennent aux citoyens. Un outil ne devient pas souverain parce qu&#x27;il est intelligent.</p></article><article><h3>IA au service de la capacité</h3><p>Une IA bien utilisée peut aider à comprendre, comparer, formuler une proposition ou détecter un obstacle.</p></article><article><h3>Preuves et correction</h3><p>Une proposition doit rester discutable. Un pouvoir doit être contrôlable, et ses effets corrigibles.</p></article></div>
  <p class="reading-link">Pour approfondir : <a href="candidate.html">le Livre Vivant en préparation</a> · <a href="guide.html">son Guide</a> · <a href="https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/doctrine.md" target="_blank" rel="noopener noreferrer">la doctrine et ses sources</a></p>
 </section>
+<section id="audience" aria-labelledby="audience-title" data-book-id="capable">
+ <h2 id="audience-title">Audience du Livre Vivant</h2>
+ <h3>Public visé</h3><p>Tout public</p>
+ <h3>Audience observée</h3>
+ <p id="audience-status" role="status">Aucune mesure disponible pour le moment.</p>
+ <dl class="principle-grid"><div><dt>Accès aux pages</dt><dd id="audience-pages">—</dd></div><div><dt>Requêtes PDF</dt><dd id="audience-pdf">—</dd></div><div><dt>Requêtes EPUB</dt><dd id="audience-epub">—</dd></div></dl>
+ <p>Requêtes HTTP, non lecteurs uniques. Les robots peuvent être compris dans ces mesures.</p>
+ <h3>Lien du Livre Vivant</h3>
+ <p><label for="audience-link">Adresse canonique</label> <input id="audience-link" type="url" readonly value="https://capable.acorsica.org/"></p>
+ <div class="action-row"><button type="button" class="action-secondary" id="audience-copy">Copier le lien</button><button type="button" class="action-secondary" id="audience-share" hidden>Partager</button></div>
+ <p id="audience-share-status" role="status" aria-live="polite"></p>
+</section>
+<script>
+(() => {
+ const el=id=>document.getElementById(id);
+ const link=el('audience-link');
+ const status=el('audience-share-status');
+ el('audience-copy').addEventListener('click',async()=>{
+  try {await navigator.clipboard.writeText(link.value);status.textContent='Lien copié.';}
+  catch {link.focus();link.select();status.textContent='Lien sélectionné ; vous pouvez le copier.';}
+ });
+ if(typeof navigator.share==='function'){
+  const button=el('audience-share');button.hidden=false;
+  button.addEventListener('click',async()=>{try{await navigator.share({url:link.value});}catch{}});
+ }
+ const valid=n=>Number.isSafeInteger(n)&&n>=0;
+ fetch('/.well-known/living-book-audience.json',{cache:'no-store',credentials:'omit',redirect:'error'}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(x=>{
+  if(x.schema!=='living-book.audience/v1'||x.book_id!==el('audience').dataset.bookId||x.canonical_url!==link.value||!['observed','partial'].includes(x.state)||!Number.isFinite(Date.parse(x.observed_from))||!Number.isFinite(Date.parse(x.observed_until))||!Number.isFinite(Date.parse(x.generated_at))||Date.parse(x.observed_until)<Date.parse(x.observed_from)||Date.parse(x.generated_at)<Date.parse(x.observed_until)||Date.parse(x.generated_at)>Date.now()+60000||Date.now()-Date.parse(x.generated_at)>900000||!['pages','pdf','epub'].every(k=>valid(x.counts?.[k])))return;
+  for(const k of ['pages','pdf','epub'])el('audience-'+k).textContent=x.counts[k].toLocaleString('fr-FR');
+  el('audience-status').textContent='Période observée (UTC) : '+x.observed_from+' — '+x.observed_until+(x.state==='partial'?' · couverture partielle':'')+'.';
+ }).catch(()=>{});
+})();
+</script>
 </main>
 <footer class="landing-footer">
  <p><strong>Capable</strong> · Le citoyen reste souverain. Les idées restent discutables.</p>

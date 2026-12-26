@@ -65,7 +65,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: JeanHuguesRobert/cogentia
-          ref: d6ac5f6bf27c8d7810b7f71066044eb346adaa1d
+          ref: a109e0331a9ccb00ac5d016a3be0350a5e3a2e77
           path: factory
           persist-credentials: false
       - uses: pnpm/action-setup@v4
