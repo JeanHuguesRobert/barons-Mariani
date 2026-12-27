@@ -5,7 +5,7 @@ description: "Définition source du concept de Livre Vivant : cinq faces complé
 author: "Jean Hugues Noël Robert, baron Mariani"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-10-02"
-last_modified_at: "2026-12-24"
+last_modified_at: "2026-12-27"
 version: "0.6"
 status: "working-paper"
 license: "CC BY-SA 4.0"
@@ -816,6 +816,14 @@ Un éditeur peut être, selon le projet et sans préjuger de sa qualification ju
 - une autre entité éditoriale capable d'assumer effectivement le projet.
 
 ---
+
+### 10.1. Judgement délégué et responsabilité éditoriale — décision du 27 décembre 2026
+
+Le Principal précise que, pour les Livres Vivants dont il assume la responsabilité éditoriale, le premier *Judgement* rédactionnel est ordinairement exercé par l'agent : choix de l'angle, contextualisation et première formulation. L'éditeur, Jean Hugues Noël Robert, conserve la maîtrise de la ligne éditoriale et peut modifier, corriger ou retirer ces présentations. Cette délégation s'exerce dans le mandat existant ; elle ne requiert pas une validation humaine de chaque formulation ordinaire. Ne jamais présenter une rédaction déléguée comme un texte personnellement rédigé, relu ou approuvé par le Principal en l'absence de cette trace.
+
+La responsabilité éditoriale ne se confond ni avec la production des mots, ni avec l'hébergement, ni avec l'autorité technique de publier. La traçabilité Git et les sources éditoriales suffisent ordinairement pour une variante de présentation ; les décisions sensibles, changements de doctrine, engagements et validations formelles restent régis par leurs mandats propres. L'ours identifie les fonctions effectivement assumées. La qualification juridique de l'éditeur et du directeur de publication dépend du support et de la structure : notamment [articles 93-2 et 93-3 de la loi du 29 juillet 1982](https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006089720) pour les services de communication électronique, et [article 6 de la loi du 29 juillet 1881](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033971718) pour les journaux et écrits périodiques. Cette distinction ne constitue pas une nouvelle désignation juridique pour tous les supports.
+
+Application aux campagnes partagées : chaque Livre peut adapter l'intitulé de présentation et l'invitation contextualisée d'une campagne ou mission, sans modifier son identité, sa finalité et ses instructions communes. Le lecteur voit le contexte local et la définition commune. La liaison éditoriale versionnée est modifiable indépendamment du registre contributif. Une même contribution ne devient pas automatiquement un acquis éditorial de tous les Livres associés. Première rédaction de cette formalisation par l'agent, fidèle à la décision du Principal ; pas de relecture humaine du libellé présumée.
 
 ## 11. L'ours éditorial
 
