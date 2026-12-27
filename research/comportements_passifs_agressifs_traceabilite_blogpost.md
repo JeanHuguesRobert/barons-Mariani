@@ -22,7 +22,10 @@ review:
 publication:
   destination: "Les Carnets du baron Mariani"
   platform: substack
-  published: false
+  published: true
+  published_at: "2026-12-27T15:04:47.793Z"
+  post_id: "231107094"
+  url: "https://jeanhugues.substack.com/p/comportements-passif-agressif-qui"
   tags:
     - autonomie
     - corse
@@ -30,6 +33,12 @@ publication:
     - ia
     - pouvoir
     - transparence
+  social_shares:
+    facebook:
+      published: true
+      url: "https://www.facebook.com/jeanhuguesrobert/posts/pfbid0mrQWtdNHh2BEALB4xLTJ6y5H7pwqyfMnjHLgeiM4Rz4ZFoa5y4i9tCmqDG6HEfnl"
+      published_at_display: "27 décembre 2026, 17:43 — heure affichée par Facebook"
+      audience: "public"
 ---
 
 # Comportements passif agressif qui entravent la traçabilité des actes
