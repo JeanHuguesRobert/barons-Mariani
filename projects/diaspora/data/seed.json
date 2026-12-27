@@ -1709,10 +1709,18 @@
           "publication_url": "https://www.facebook.com/vincent.carlotti.3/posts/pfbid02RtLij5cszJ9F9ptmcbLZP8fXrXsrb6cDaXzNcSLKfHsbwFSAPAsgKwWYYGR61Nrpl",
           "subject": "publication de Vincent Carlotti sur Les Autres en Corse / mutations sociales corses",
           "summary": "Commentaire consacré à la transformation démographique et sociale de la Corse, au passage du « nous/eux » à la capacité d’intégration, à la transmission et à l’autonomie.",
-          "evidence": "conversation observation; Principal confirmed publication after preparing and reviewing the comment"
+          "evidence": "source-vincent-carlotti-facebook-interaction-2026-12-27"
         }
       ],
-      "updated_at": "2026-12-27"
+      "updated_at": "2026-12-27",
+      "corsican_links": [
+        {
+          "kind": "corsican_public_role",
+          "place_id": "place-corsica",
+          "role": "activité politique et civique publique en Corse, notamment à Aléria et dans la première Assemblée de Corse",
+          "declared_by": "source-vincent-carlotti-profile"
+        }
+      ]
     },
     {
       "id": "source-vincent-carlotti-profile",
@@ -1724,7 +1732,7 @@
       "verification_status": "fetched",
       "provenance": {
         "sources": [
-          "web-search-2026-12-27"
+          "source-vincent-carlotti-profile"
         ],
         "observed_at": "2026-12-27",
         "notes": "Biographie publique : ancien maire d’Aléria, ancien vice-président de la première Assemblée de Corse, fondateur de SITEC, blog Ma part de vérité."
@@ -1741,7 +1749,7 @@
       "verification_status": "fetched",
       "provenance": {
         "sources": [
-          "web-search-2026-12-27"
+          "source-vincent-carlotti-journal-corse"
         ],
         "observed_at": "2026-12-27",
         "notes": "Présente Vincent Carlotti comme ancien maire d’Aléria, ancien vice-président de la première Assemblée de Corse et engagé dans le collectif Maffia No’, a Vita Iè."
@@ -1758,10 +1766,27 @@
       "verification_status": "fetched",
       "provenance": {
         "sources": [
-          "web-search-2026-12-27"
+          "source-vincent-carlotti-maffia-no"
         ],
         "observed_at": "2026-12-27",
         "notes": "Article de 2020 documentant Vincent Carlotti comme co-fondateur de Maffia No’, a vita Iè et son activité publique sur les dérives mafieuses en Corse."
+      },
+      "updated_at": "2026-12-27"
+    },
+    {
+      "id": "source-vincent-carlotti-facebook-interaction-2026-12-27",
+      "type": "source",
+      "name": "Facebook — publication de Vincent Carlotti commentée le 27 décembre 2026",
+      "url": "https://www.facebook.com/vincent.carlotti.3/posts/pfbid02RtLij5cszJ9F9ptmcbLZP8fXrXsrb6cDaXzNcSLKfHsbwFSAPAsgKwWYYGR61Nrpl",
+      "visibility": "public",
+      "publication_status": "published",
+      "verification_status": "observed-browser",
+      "provenance": {
+        "sources": [
+          "source-vincent-carlotti-profile"
+        ],
+        "observed_at": "2026-12-27",
+        "notes": "Observation du fil Facebook par le Principal ; le commentaire préparé a été publié manuellement par le Principal."
       },
       "updated_at": "2026-12-27"
     }
