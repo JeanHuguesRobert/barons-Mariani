@@ -3,7 +3,7 @@ title: "DIASPORA"
 author: "Jean Hugues Noël Robert"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-09-30"
-last_modified_at: '2026-12-10'
+last_modified_at: "2026-12-27"
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/diaspora/README.md
 status: "working-paper"
 language: "fr"
@@ -34,7 +34,7 @@ review:
 **Accéder au Livre Vivant :** [Diaspora — site public](https://diaspora.acorsica.org/).
 
 
-DIASPORA est une initiative de C.O.R.S.I.C.A. dont la phrase directrice est : **mobiliser les Corses du monde entier.**
+DIASPORA est une initiative de C.O.R.S.I.C.A. dont la phrase directrice est : **mobiliser les Corses du monde entier.** Le 27 décembre 2026, le Principal étend cette intention par une mission complémentaire : **faire rayonner les savoir-faire locaux**. Annuaire et Rayonnement partagent les mêmes campagnes, missions volontaires et Bouteilles à la Mer. [Participer](web/campaigns.html) · [Liaisons des campagnes](data/campaigns.json) · [Dossier Rayonnement](annexes/rayonnement.md).
 
 
 Comme les autres Livres Vivants du Corpus, DIASPORA peut être lu avec une grammaire commune :

@@ -4,7 +4,7 @@ slug: diaspora
 status: working
 language: fr
 visibility: public
-updated: "2026-10-02"
+updated: "2026-12-27"
 source_of_truth: "repository files under projects/diaspora and GitHub issue 96; this manifest points at them and does not replace them"
 issue: "https://github.com/JeanHuguesRobert/barons-Mariani/issues/96"
 target_identity: "https://diaspora.acorsica.org"
@@ -17,6 +17,8 @@ architecture:
   editions: projects/diaspora/editions/index.md
   web: projects/diaspora/web/
   seed: projects/diaspora/data/seed.json
+  campaign_bindings: projects/diaspora/data/campaigns.json
+  rayonnement: projects/diaspora/annexes/rayonnement.md
   guide_profile: projects/diaspora/guide-profile.yml
   manuscript: projects/diaspora/manuscript/
   manuscript_corse_furtive: projects/diaspora/manuscript/01-la-corse-furtive.md

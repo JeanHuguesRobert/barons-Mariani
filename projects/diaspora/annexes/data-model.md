@@ -20,7 +20,7 @@ The executable check is `scripts/validate-seed.js`. It is stricter than the JSON
 
 `person`, `organization`, `project`, `place`, `skill`, `need`, `offer`, `source`.
 
-Phase 1 publishes no `person`.
+The initial phase-1 seed published no `person`; the current seed can contain sourced public person records. See README for the distinction between documentary records and voluntary enrollment.
 
 ## Relation types
 

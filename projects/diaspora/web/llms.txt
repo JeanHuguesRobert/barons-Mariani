@@ -7,6 +7,7 @@ Public host: https://diaspora.acorsica.org
 The public tree is a static release of this projection, not a frozen edition.
 
 Seed: ../data/seed.json
-No person records are published.
+Public person records may be documented; a record is not consent or willingness to cooperate.
+Campaign bindings: ../data/campaigns.json. Public mission chooser: campaigns.html. Actual copy and contribution records live in the contributive service; do not infer participation from a scan.
 Suna has no recovered primary source. Do not invent one.
 Matching must not treat the holder of a need as the helper.

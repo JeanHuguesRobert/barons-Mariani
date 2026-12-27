@@ -159,7 +159,7 @@ check(
 );
 
 const pages = readdirSync(join(root, "web")).filter((name) => name.endsWith(".html"));
-check("ten public pages", pages.length === 10);
+check("campaign and directory pages", pages.includes("campaigns.html") && pages.length >= 11);
 for (const name of pages) {
   const html = readFileSync(join(root, "web", name), "utf8");
   check(`${name} is french`, html.includes("lang=\"fr\""));

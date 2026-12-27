@@ -18,7 +18,11 @@ provenance:
 
 DIASPORA veut rendre la diaspora corse progressivement visible, cherchable, et capable d'agir ensemble.
 
-La phrase du projet est : **mobiliser les Corses du monde entier.**
+La phrase fondatrice demeure : **mobiliser les Corses du monde entier.** Elle s'articule désormais avec une deuxième mission : **faire rayonner les savoir-faire de la Corse dans le monde.**
+
+L'Annuaire rend visibles les capacités distribuées ; le Rayonnement transmet des connaissances reproductibles. Les deux s'alimentent : des Corses et Amis de la Corse peuvent contribuer volontairement, chacun dans son environnement, à une campagne. Les Bouteilles à la Mer matérialisent les missions sur des Exemplaires Singuliers dont les retours enrichissent le Corpus. Il ne suffit pas de compter les lecteurs ou les scans : l'effectivité est une capacité réellement acquise, un résultat documenté, une relation ou une contribution qualifiée.
+
+U Brucciu illustre cette intention : internationaliser la recette, localiser les productions. Le Figatellu et le patrimoine constitutionnel de 1755 constituent d'autres domaines de transmission. Voir [les campagnes](../web/campaigns.html) et [le dossier Rayonnement](../annexes/rayonnement.md).
 
 La règle de lecture est plus précise : passer de « qui est où ? » à « qui peut aider qui à faire quoi ? ». Un annuaire qui ne sait pas distinguer un lieu, une compétence, une offre et un besoin reste un carnet d'adresses. Un annuaire qui confond ces plans raconte plus que ses sources.
 

@@ -10,3 +10,6 @@ resources:
   - id: corse-furtive
     route: /ressources/corse-furtive.html
     source: projects/diaspora/magazine/2026-10-02-corse-furtive.md
+  - id: rayonnement
+    route: /ressources/rayonnement.html
+    source: projects/diaspora/annexes/rayonnement.md

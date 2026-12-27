@@ -7,7 +7,7 @@ status: registered
 version: "0.1"
 description: >
   Profil d'inférence borné pour l'exploration publique assistée du Livre Vivant DIASPORA,
-  du réseau mondial des compétences corses, de la Corse furtive et de l'annuaire de capacités.
+  du réseau mondial des compétences corses, de la Corse furtive, de l'annuaire et du rayonnement des savoir-faire. Il oriente vers les missions contributives sans prétendre les exécuter.
   Il répond exclusivement à partir des sources vérifiées et du graphe de données sans extrapolation
   hors corpus ni inférence d'identité non attestée.
 invariants:
@@ -25,6 +25,9 @@ sources:
   - "projects/diaspora/architecture.md"
   - "projects/diaspora/editorial-architecture.md"
   - "projects/diaspora/data/seed.json"
+  - "projects/diaspora/data/campaigns.json"
+  - "projects/diaspora/annexes/rayonnement.md"
+  - "projects/diaspora/magazine/2026-12-27-rayonnement.md"
   - "projects/diaspora/manuscript/00-ouverture.md"
   - "projects/diaspora/manuscript/01-la-corse-furtive.md"
   - "projects/diaspora/magazine/2026-09-30-bootstrap.md"

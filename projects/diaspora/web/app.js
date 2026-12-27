@@ -312,7 +312,7 @@ async function main() {
     initContribute();
     return;
   }
-  if (page === "book" || page === "privacy" || page === "magazine" || page === "guide") return;
+  if (page === "book" || page === "privacy" || page === "magazine" || page === "guide" || page === "campaigns") return;
   const slot = document.querySelector("[data-seed-status]");
   try {
     const seed = await loadSeed();

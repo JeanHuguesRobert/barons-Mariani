@@ -4,7 +4,7 @@ author: unknown
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 license: "CC BY-SA 4.0"
 date: "2026-09-30"
-last_modified_at: "2026-10-06"
+last_modified_at: "2026-12-27"
 status: "working-paper"
 language: "fr"
 document_role: "editorial-architecture"
@@ -71,6 +71,10 @@ Ici, la lecture candidate est :
 > **Pas de Révélateur sans perspective de stabilisation ; pas de Stabilisateur sans capacité de révéler ses propres échecs.**
 
 Un annuaire figé et opaque pourrait devenir lui-même Machine à Empêcher ; un graphe vivant doit donc pouvoir signaler ses données périmées, ses faux positifs et ses capacités devenues inaccessibles.
+
+## Deux missions, un seul mécanisme contributif
+
+Annuaire et Rayonnement sont deux finalités complémentaires, non deux annuaires. Une campagne définit une intention collective ; une mission donne une action volontaire à réaliser ; une incarnation peut transporter une mission, et les filiations de mission et d'incarnation restent distinctes. Réutiliser le service contributif Cogentia, le protocole Bouteille à la Mer, 3Code et les projections de biographie de la Factory. Le registre local `data/campaigns.json` est une liaison éditoriale aux UUID du service, non un deuxième registre d'exemplaires. La réception d'une contribution n'est ni sa qualification scientifique ni son intégration au Corpus. Mesurer les résultats observés et laisser les résultats inconnus explicitement inconnus.
 
 ## Triptyque
 
