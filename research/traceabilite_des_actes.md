@@ -4,9 +4,9 @@ subtitle: Mandat, imputabilité et contrôle des actes engageants dans les régi
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-05-27'
-last_modified_at: '2026-11-12'
+last_modified_at: '2026-12-27'
 status: working-paper — operational research version validated after reviewer critique
-version: 0.15.2-research
+version: 0.15.3-research
 license: CC BY-SA 4.0
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/traceabilite_des_actes.md
 ai_assisted_by:
@@ -43,6 +43,7 @@ version_history:
   - v0.15-research — operational revision after Grok review, with clearer thresholds and concrete YAML examples
   - 'v0.15.1-research — micro-amendment: reviewer role clarified, no v0.16-research needed before publication'
   - 'v0.15.2-research — trace négative reliée à la doctrine de parcimonie causale et d’escalade des hypothèses de Triangulation du Réel (§4.1).'
+  - v0.15.3-research — corollaire de la traçabilité des non-actes décidés (§3.1 ter).
 last_stamped_at: 2026-06-01T00:00:00.000Z
 document_role: source
 document_kind: research-paper
@@ -169,6 +170,21 @@ La trace négative empêche que l’absence d’acte, d’explication ou de corr
 L’interprétation causale d’une trace négative relève de la doctrine de **parcimonie causale et d’escalade des hypothèses** formulée dans [`Triangulation du Réel`, §4.1](triangulation_du_reel.md#41-parcimonie-causale-et-escalade-des-hypothèses). Une absence de réponse, une réponse incomplète ou une anomalie conservée comme trace ne doit donc pas être convertie directement en intention : il faut comparer les explications concurrentes et n’escalader vers une hypothèse intentionnelle ou concertée que lorsque les traces l’exigent.
 
 > **Tracer l’anomalie n’est pas expliquer sa cause.**
+
+### 3.1 ter. Traçabilité des non-actes décidés
+
+**La traçabilité des actes doit avoir pour corollaire la traçabilité des non-actes décidés.** Une décision de refus, d’abstention ou de report d’une action relevant d’un mandat peut constituer elle-même un acte engageant de jugement, même en l’absence d’effet technique exécuté. Le pouvoir de ne pas agir est aussi un pouvoir lorsqu’il affecte significativement les intérêts du mandant ou d’autrui.
+
+À la différence de la simple trace négative, qui constate une absence sans en présumer la cause, la trace du non-acte décidé rattache une décision identifiable à son auteur. Elle distingue notamment :
+
+- une interdiction normative établie, dont la règle applicable est identifiable ;
+- un obstacle technique observé, dont la réalité est attestée ;
+- une insuffisance d’autorité constatée au regard du mandat effectif ;
+- une abstention résultant du jugement du mandataire, dont le motif lui est imputable.
+
+Une restriction produite par l’interprétation du mandataire lui est imputable sur le plan décisionnel tant que son caractère obligatoire n’a pas été établi. Cette imputation ne préjuge ni d’une faute ni de la responsabilité juridique finale, notamment lorsque le mandataire est un système algorithmique dépourvu de personnalité juridique.
+
+La trace conserve proportionnellement à l’enjeu la demande, le mandat applicable, l’auteur de la décision, son motif, les éléments observables, les conséquences connues et les possibilités de réexamen. Il ne s’agit pas de journaliser toute inaction, mais de rendre contestables et corrigibles les décisions significatives de ne pas agir, au même titre que les décisions d’agir. Ce corollaire s’applique aux mandataires humains, institutionnels et algorithmiques.
 
 ### 3.2 Imputabilité
 
