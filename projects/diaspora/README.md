@@ -101,13 +101,13 @@ du protocole COP et, éventuellement, d'un hébergement Supabase ne transfère
 ni la souveraineté documentaire ni les mandats. Voir
 [Fractal plurality of maps](https://github.com/JeanHuguesRobert/inseme/blob/main/docs/provisional-twins-multi-instance.md#12-fractal-plurality-of-maps--principal-decision-2026-12-10).
 
-Le seed de phase 1 ne contient actuellement aucune entité de type person
-(9 organizations et 3 projects). Le raccordement Supabase et la résolution
-d'identité sont des travaux à réaliser, non une capacité déjà déployée.
-Commencer par une projection de quelques Subjects historiques sourcés,
-puis raccorder des organisations déjà présentes et enfin les contributions
-nominatives volontaires. Préserver la distinction entre documentation
-historique et mise en relation de personnes susceptibles de coopérer.
+Le seed de phase 1 contient désormais une première entité de type person, Liza Terrazzoni,
+comme **fiche documentaire publique sourcée** et non comme inscription relationnelle.
+La résolution d'identité inter-sources et la mise en relation volontaire restent distinctes.
+La fiche ne contient aucun contact privé et sépare explicitement personne, œuvres,
+compétences documentées et liens corses.
+Le prochain raccordement Supabase ne devra pas transformer cette présence documentaire
+en invitation ou en consentement à coopérer.
 
 ## Build and test
 

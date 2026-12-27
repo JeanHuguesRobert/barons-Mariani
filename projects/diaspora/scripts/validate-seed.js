@@ -24,7 +24,7 @@ if (!validation.ok) console.error(validation.errors.join("\n"));
 
 const counts = metrics(seed);
 console.log(JSON.stringify(counts));
-check("no people", counts.people === 0);
+check("at least one sourced public person", counts.people >= 1);
 check("at least four organizations", counts.organizations >= 4);
 check("at least two projects", counts.projects >= 2);
 check("one country of presence", counts.countries === 1 && counts.country_names[0] === "France");
@@ -35,6 +35,12 @@ check("search Bastia finds Corsica Diaspora", bastia.includes("org-corsica-diasp
 
 const bordeaux = searchEntities(seed, { q: "Bordeaux" }).map((entity) => entity.id);
 check("search Bordeaux finds the Eysines association", bordeaux.includes("org-amicale-corsica"));
+
+const terrazzoni = searchEntities(seed, { q: "Liza Terrazzoni", type: "person" }).map((entity) => entity.id);
+check("search Liza Terrazzoni finds the sourced person record", terrazzoni.includes("person-liza-terrazzoni"));
+
+const migrationSkill = searchEntities(seed, { q: "migrations relations interethniques", type: "skill" }).map((entity) => entity.id);
+check("search migration skill finds the documented expertise", migrationSkill.includes("skill-migrations-relations-interethniques-corse"));
 check("search Bordeaux does not treat Bastia as Bordeaux", !bordeaux.includes("org-corsica-diaspora"));
 
 const gironde = searchEntities(seed, { region: "Gironde", type: "organization" }).map((entity) => entity.id);

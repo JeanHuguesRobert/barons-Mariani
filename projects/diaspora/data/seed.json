@@ -1,7 +1,7 @@
 {
   "schema": "diaspora.seed.v0",
-  "description": "Public seed for the DIASPORA phase-1 directory. Facts are limited to sources named on each record. No person records are included.",
-  "updated_at": "2026-10-05",
+  "description": "Public seed for the DIASPORA directory. Facts are limited to named public sources. Person records are explicit, public, provenance-bound and contain no private contact data.",
+  "updated_at": "2026-12-27",
   "entities": [
     {
       "id": "source-cd-website-2026-09-30",
@@ -1519,6 +1519,157 @@
         "observed_at": "2026-10-04"
       },
       "updated_at": "2026-10-05"
+    },
+    {
+      "id": "source-corse-matin-terrazzoni-2026-12-27",
+      "type": "source",
+      "name": "Corse-Matin — « La Corse est confrontée à des mutations sociales »",
+      "url": "https://www.corsematin.com/article/societe/52774920327578/la-corse-est-confrontee-a-des-mutations-sociales",
+      "visibility": "public",
+      "publication_status": "published",
+      "verification_status": "fetched",
+      "provenance": {
+        "sources": [
+          "source-issue-96"
+        ],
+        "observed_at": "2026-12-27",
+        "notes": "Article publié le 27 décembre 2026. L’extrait accessible identifie Liza Terrazzoni, présente le chiffre de près d’un résident sur deux né hors de Corse et distingue explicitement les personnes nées hors de Corse des immigrés."
+      },
+      "updated_at": "2026-12-27"
+    },
+    {
+      "id": "source-albiana-terrazzoni-2019",
+      "type": "source",
+      "name": "Albiana — Les autres en Corse, Liza Terrazzoni",
+      "url": "https://www.albiana.fr/actualite-societe/1753-les-autres-en-corse-actualite-societe.html",
+      "visibility": "public",
+      "publication_status": "published",
+      "verification_status": "fetched",
+      "provenance": {
+        "sources": [
+          "source-issue-96"
+        ],
+        "observed_at": "2026-12-27",
+        "notes": "Fiche éditeur : ouvrage de 248 pages, paru chez Albiana en 2019, issu d’une enquête sociologique des années 2000 sur relations interethniques, immigration maghrébine, catégories « eux »/« nous », nationalisme et exclusion. Prix du livre insulaire Ouessant 2021 — littérature scientifique."
+      },
+      "updated_at": "2026-12-27"
+    },
+    {
+      "id": "source-musee-bastia-corsica-maghreb-2026",
+      "type": "source",
+      "name": "Musée de Bastia — Corsica-Maghreb, une histoire en miroir (1830-2026)",
+      "url": "https://musee.bastia.corsica/publication/corsica-maghreb-une-histoire-en-miroir-1830-2026/",
+      "visibility": "public",
+      "publication_status": "published",
+      "verification_status": "fetched",
+      "provenance": {
+        "sources": [
+          "source-issue-96"
+        ],
+        "observed_at": "2026-12-27",
+        "notes": "Page du Musée de Bastia sur l’exposition et son catalogue de 400 pages publié en juillet 2026. Liza Terrazzoni figure parmi les auteurs. Le projet met en miroir l’émigration corse au Maghreb et l’immigration maghrébine en Corse."
+      },
+      "updated_at": "2026-12-27"
+    },
+    {
+      "id": "source-insee-demographie-corse-2026-11",
+      "type": "source",
+      "name": "Insee — En Corse, un résident sur deux est né hors de l’île",
+      "url": "https://www.insee.fr/fr/statistiques/9111757",
+      "visibility": "public",
+      "publication_status": "published",
+      "verification_status": "fetched",
+      "provenance": {
+        "sources": [
+          "source-issue-96"
+        ],
+        "observed_at": "2026-12-27",
+        "notes": "Insee Flash Corse n°105 : en 2023, 160 300 habitants, soit 45 %, sont nés hors de l’île ; le solde naturel est négatif depuis 2013."
+      },
+      "updated_at": "2026-12-27"
+    },
+    {
+      "id": "source-insee-projection-corse-2070-2026",
+      "type": "source",
+      "name": "Insee — En Corse, 410 000 habitants à l’horizon 2070",
+      "url": "https://www.insee.fr/fr/statistiques/9142053",
+      "visibility": "public",
+      "publication_status": "published",
+      "verification_status": "fetched",
+      "provenance": {
+        "sources": [
+          "source-issue-96"
+        ],
+        "observed_at": "2026-12-27",
+        "notes": "Insee Flash Corse n°106, novembre 2026 : scénario central à 410 000 habitants en 2070 ; excédent migratoire compensant le déficit naturel ; âge moyen projeté à 52 ans."
+      },
+      "updated_at": "2026-12-27"
+    },
+    {
+      "id": "person-liza-terrazzoni",
+      "type": "person",
+      "name": "Liza Terrazzoni",
+      "display_name": "Liza Terrazzoni",
+      "summary": "Socio-anthropologue et psychanalyste ; autrice de Les autres en Corse ; travaux sur relations interethniques, migrations, identité et transformations sociales de la Corse et de la Méditerranée.",
+      "visibility": "public",
+      "publication_status": "published",
+      "verification_status": "multi-source-public-profile",
+      "works": [
+        "Les autres en Corse (Albiana, 2019)",
+        "Corsica-Maghreb, une histoire en miroir (1830-2026) (Musée de Bastia, 2026)"
+      ],
+      "corsican_links": [
+        {
+          "kind": "corsican_origin_or_link",
+          "place_id": "place-corsica",
+          "role": "recherche et intervention publique sur les transformations sociales de la Corse",
+          "declared_by": "source-corse-matin-terrazzoni-2026-12-27"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "source-corse-matin-terrazzoni-2026-12-27",
+          "source-albiana-terrazzoni-2019",
+          "source-musee-bastia-corsica-maghreb-2026"
+        ],
+        "observed_at": "2026-12-27",
+        "notes": "Fiche documentaire publique. Aucun téléphone, adresse personnelle ou autre donnée de contact privée n’est enregistré."
+      },
+      "updated_at": "2026-12-27"
+    },
+    {
+      "id": "skill-socio-anthropologie-mutations-corses",
+      "type": "skill",
+      "name": "Socio-anthropologie des mutations sociales corses",
+      "statement_status": "documented-public-expertise",
+      "visibility": "public",
+      "publication_status": "published",
+      "verification_status": "multi-source-publication",
+      "provenance": {
+        "sources": [
+          "source-corse-matin-terrazzoni-2026-12-27",
+          "source-albiana-terrazzoni-2019"
+        ],
+        "observed_at": "2026-12-27"
+      },
+      "updated_at": "2026-12-27"
+    },
+    {
+      "id": "skill-migrations-relations-interethniques-corse",
+      "type": "skill",
+      "name": "Migrations et relations interethniques en Corse et Méditerranée",
+      "statement_status": "documented-public-expertise",
+      "visibility": "public",
+      "publication_status": "published",
+      "verification_status": "multi-source-publication",
+      "provenance": {
+        "sources": [
+          "source-albiana-terrazzoni-2019",
+          "source-musee-bastia-corsica-maghreb-2026"
+        ],
+        "observed_at": "2026-12-27"
+      },
+      "updated_at": "2026-12-27"
     }
   ],
   "relations": [
@@ -2252,6 +2403,31 @@
           "source-anima-corsa-06-rna-2026-10-04"
         ],
         "observed_at": "2026-10-04"
+      }
+    },
+    {
+      "id": "rel-liza-skill-mutations",
+      "type": "HAS_SKILL",
+      "from": "person-liza-terrazzoni",
+      "to": "skill-socio-anthropologie-mutations-corses",
+      "provenance": {
+        "sources": [
+          "source-corse-matin-terrazzoni-2026-12-27"
+        ],
+        "observed_at": "2026-12-27"
+      }
+    },
+    {
+      "id": "rel-liza-skill-migrations",
+      "type": "HAS_SKILL",
+      "from": "person-liza-terrazzoni",
+      "to": "skill-migrations-relations-interethniques-corse",
+      "provenance": {
+        "sources": [
+          "source-albiana-terrazzoni-2019",
+          "source-musee-bastia-corsica-maghreb-2026"
+        ],
+        "observed_at": "2026-12-27"
       }
     }
   ]
