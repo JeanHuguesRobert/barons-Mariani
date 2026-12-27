@@ -27,6 +27,10 @@ La décision du Principal est de réaliser les deux missions de DIASPORA : recen
 
 Le modèle de campagne est lié au registre effectif par [data/campaigns.json](../data/campaigns.json). Les références d'exemplaire et les secrets restent dans les registres compétents ; pas de registre local parallèle. La [Bouteille à la Mer](../../../musee-mariani/methodes/bouteille_a_la_mer.md) porte une mission ; l'impression d'un PDF ne prouve pas sa fabrication ni sa circulation. La presse des Livres Vivants nécessite une édition précisément identifiée ; aucune édition Diaspora gelée n'est présumée. Le tract autonome permet un premier test sans attendre ce gel. La [Factory et ses liaisons contributives](https://github.com/JeanHuguesRobert/cogentia/blob/main/scripts/lib/living-book-factory/BIOGRAPHY.md) permettront de projeter les retours revus.
 
+## Liaison générique Livre Vivant ↔ campagne
+
+Le catalogue éditorial public `data/campaigns.json` représente les références et descriptions observées du service. Les sélections de chaque Livre sont explicites dans `projections/campaign-bindings.json` et les pages sont générées par la Factory. 1755 et Diaspora sélectionnent le même UUID de campagne, sans dupliquer les missions. L’association à un Livre n’attribue pas automatiquement la biographie des exemplaires : la liaison contributive individuelle demeure distincte.
+
 ## Mesure et seuils
 
 Compter séparément missions disponibles, déclarations d'exemplaires, matérialisations attestées, contributions reçues, qualifiées et effectivement intégrées. Un résultat ignoré demeure inconnu. Pas de profilage des détenteurs. Une reconnaissance scientifique ou institutionnelle se documente par sa source ; une reproduction locale par son protocole et ses observations. Le 27 décembre, quatre campagnes et seize missions ont été créées et relues via l'API ; aucun résultat de terrain n'est allégué. Le service reste un pilote ; les expériences humaines et les coopérations réelles doivent orienter les prochains incréments.

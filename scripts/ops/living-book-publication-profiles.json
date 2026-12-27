@@ -25,7 +25,8 @@
         "guide.js",
         "magazine.html",
         "annexes.html",
-        "manuscrit.html"
+        "manuscrit.html",
+        "campaigns.html"
       ]
     },
     "rise-and-fall": {
@@ -158,7 +159,18 @@
       "home_page": "web/index.html",
       "entry_route": "/web/index.html",
       "managed_site_files": [
-        "web/contribute.html"
+        "web/contribute.html",
+        "web/campaigns.html",
+        "web/index.html",
+        "web/book.html",
+        "web/magazine.html",
+        "web/guide.html",
+        "web/directory.html",
+        "web/entity.html",
+        "web/map.html",
+        "web/match.html",
+        "web/privacy.html",
+        "web/llms.txt"
       ]
     },
     "suicide-corse": {

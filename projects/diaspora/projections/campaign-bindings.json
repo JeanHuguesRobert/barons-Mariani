@@ -1,0 +1,24 @@
+{
+  "schema": "living-book.campaign-bindings/v1",
+  "book_id": "diaspora",
+  "catalog": "projects/diaspora/data/campaigns.json",
+  "surface": "web/campaigns.html",
+  "groups": [
+    {
+      "id": "annuaire",
+      "title": "Annuaire",
+      "campaigns": [
+        "600e74c6-5e1a-41ad-9646-d8045aa0e3f8"
+      ]
+    },
+    {
+      "id": "rayonnement",
+      "title": "Rayonnement",
+      "campaigns": [
+        "4790248d-d5d4-45fe-aaa5-333ded3dd865",
+        "62bc3aae-e6a9-4331-9305-af3c99cb8596",
+        "0e52d5e0-db9d-4b8d-bdb9-40d3fcbc4b66"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "living-book.campaign-bindings/v1",
+  "book_id": "1755",
+  "catalog": "projects/diaspora/data/campaigns.json",
+  "surface": "site/campaigns.html",
+  "groups": [
+    {
+      "id": "patrimoine",
+      "title": "Patrimoine constitutionnel",
+      "campaigns": [
+        "4790248d-d5d4-45fe-aaa5-333ded3dd865"
+      ]
+    }
+  ]
+}

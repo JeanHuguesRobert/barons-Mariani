@@ -183,3 +183,7 @@ Le Livre Vivant **1755** fait partie du périmètre scientifique du **Musée Mar
 Les résultats d'un chantier éclairent l'autre **sans jamais être substitués silencieusement**. La réception de reproductions de manuscrit ne vaut pas, à elle seule, authentification matérielle du document original.
 
 **Point de situation consolidé au 14 octobre 2026.** Selon le [dossier du chantier B](sources/chantier-b-etablissement-manuscrit.md), les Archives du Pumonti ont confirmé par écrit que la cote **1 J 7/1** correspond au manuscrit étudié par Dorothy Carrington ; une reproduction comportant onze TIFF a également été reçue et inventoriée, sous réserve de contrôle des feuillets, lacunes, statut matériel et conditions de réutilisation. Dans le [chantier A](sources/chantier-a-transmission-editions.md), Fontana 1907 est désormais consulté sur fac-similé pour les pages 161–164 ; Rossi 1900 reste un témoin éditorial non directement consulté. **Priorité effective : partir du manuscrit désormais localisé et documenté, en confronter un segment précis à Fontana et Carrington, puis approfondir Rossi seulement lorsque cela permet de résoudre une variante attribuable.** Les états anciens de ces dossiers sont des traces datées, pas l'état actuel.
+
+## Campagne contributive partagée
+
+La campagne historique et documentaire 1755 est associée à ce Livre et à Diaspora par une [liaison explicite](projections/campaign-bindings.json), sans dupliquer missions ni exemplaires. [Choisir une mission](site/campaigns.html).

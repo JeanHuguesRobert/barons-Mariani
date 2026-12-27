@@ -17,7 +17,8 @@ architecture:
   editions: projects/diaspora/editions/index.md
   web: projects/diaspora/web/
   seed: projects/diaspora/data/seed.json
-  campaign_bindings: projects/diaspora/data/campaigns.json
+  campaign_bindings: projects/diaspora/projections/campaign-bindings.json
+  campaign_catalog: projects/diaspora/data/campaigns.json
   rayonnement: projects/diaspora/annexes/rayonnement.md
   guide_profile: projects/diaspora/guide-profile.yml
   manuscript: projects/diaspora/manuscript/

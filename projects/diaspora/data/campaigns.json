@@ -1,12 +1,11 @@
 {
-  "schema": "diaspora.campaigns/v1",
+  "schema": "living-book.campaign-catalog/v1",
   "updated_at": "2026-12-27",
   "service_base": "https://services.acorsica.org/3code",
   "campaigns": [
     {
       "id": "D01",
       "slug": "i-corsi",
-      "branch": "Annuaire",
       "title": "I Corsi",
       "goal": "Recenser et relier volontairement les Corses du monde entier.",
       "description": "DIASPORA : Les Corses dans le monde. Les liens corses sont déclarés ou documentés, jamais déduits d’un patronyme. Les Amis de la Corse peuvent également contribuer.",
@@ -41,7 +40,6 @@
     {
       "id": "D02",
       "slug": "1755",
-      "branch": "Rayonnement",
       "title": "1755",
       "goal": "Faire découvrir et documenter le patrimoine constitutionnel corse de 1755.",
       "description": "Campagne historique et culturelle, reliée au Livre Vivant https://1755.acorsica.org/. Étudier les sources, les traductions et les interprétations, sans exiger d’adhésion politique.",
@@ -76,7 +74,6 @@
     {
       "id": "D03",
       "slug": "brucciu",
-      "branch": "Rayonnement",
       "title": "U Brucciu",
       "goal": "Faire connaître et partager le savoir-faire corse de valorisation du lactosérum.",
       "description": "Internationaliser la recette, localiser les productions. Le Puricciu, ajout de lait entier, ouvre une hypothèse Booster à expérimenter. La dénomination Brocciu AOP demeure attachée à son cahier des charges. Documentation : https://aop-brocciu.com/.",
@@ -111,7 +108,6 @@
     {
       "id": "D04",
       "slug": "figatellu",
-      "branch": "Rayonnement",
       "title": "U Figatellu",
       "goal": "Faire connaître le savoir-faire charcutier corse et la valorisation des ressources animales.",
       "description": "Partager les connaissances sur le Figatellu avec les traditions charcutières du monde, en distinguant recette, appellations protégées et exigences sanitaires. Le figatellu frais doit être cuit à cœur.",
