@@ -1,5 +1,6 @@
 ---
 title: "Comportements passif agressif qui entravent la traçabilité des actes"
+subtitle: "Pour que l’autonomie n’efface jamais la responsabilité"
 author: "Jean Hugues Noël Robert, baron Mariani"
 date: "2026-12-27"
 version: "1.0"
