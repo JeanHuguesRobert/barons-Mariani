@@ -9,8 +9,8 @@ license: CC BY-SA 4.0
 document_role: source
 document_kind: blogpost
 visibility: public
-lifecycle_state: working
-status: "Brouillon éditorial — revue humaine requise avant publication"
+lifecycle_state: active
+status: "Article publié par le Principal — apparition publique vérifiée"
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/double_paradoxe_delegation_blogpost.md
 ai_assisted_by:
   - ChatGPT
@@ -25,7 +25,10 @@ provenance:
 publication:
   destination: "Les Carnets du baron Mariani"
   platform: substack
-  published: false
+  published: true
+  published_at: "2026-12-27T20:10:06.778Z"
+  post_id: "231162851"
+  url: "https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation"
   tags:
     - autonomie
     - démocratie directe
