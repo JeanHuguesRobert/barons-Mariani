@@ -42,7 +42,7 @@ DIASPORA ne dit pas qu'elle arrive la première.
 
 ## Ce que cette ouverture peut déjà montrer
 
-Le premier jeu publié contient des organisations, des projets, des lieux, des compétences, des offres et des besoins. Il ne contient aucune personne. Une seule offre est marquée comme ouverte à l'aide : recevoir une correction sourcée de cet annuaire.
+Le premier jeu publié contenait des organisations, des projets, des lieux, des compétences, des offres et des besoins, sans personne. Depuis le 27 décembre 2026, il comprend aussi des fiches documentaires publiques de personnes, distinctes d’une inscription volontaire. Une seule offre est marquée comme ouverte à l'aide : recevoir une correction sourcée de cet annuaire.
 
 Une association peut être en Gironde et liée à la Corse sans que la Gironde devienne une commune corse, et sans qu'un village d'origine soit inventé.
 
