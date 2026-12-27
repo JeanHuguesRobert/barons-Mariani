@@ -1715,7 +1715,7 @@
       "updated_at": "2026-12-27",
       "corsican_links": [
         {
-          "kind": "corsican_public_role",
+          "kind": "corsican-link",
           "place_id": "place-corsica",
           "role": "activité politique et civique publique en Corse, notamment à Aléria et dans la première Assemblée de Corse",
           "declared_by": "source-vincent-carlotti-profile"
