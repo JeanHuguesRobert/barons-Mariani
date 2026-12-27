@@ -654,6 +654,38 @@ Les outils à explorer incluent :
 
 La question n’est pas seulement le prix du logement. C’est la capacité de la société corse à se reproduire sur son territoire.
 
+### 6.3.1. Justice territoriale de la sobriété foncière
+
+La sobriété foncière ne doit pas devenir une **récompense de la consommation passée**. Une règle qui distribuerait mécaniquement les possibilités futures en fonction de l’artificialisation historique pourrait avantager les territoires qui ont le plus construit et pénaliser ceux qui ont préservé leur foncier.
+
+Corsica2038 propose donc de distinguer deux choses :
+
+- **l'objectif collectif de sobriété**, qui doit bien réduire la consommation d'espaces naturels, agricoles et forestiers ;
+- **l'allocation territoriale de la capacité résiduelle**, qui doit être déterminée selon les besoins et les capacités présents et futurs du territoire.
+
+Une allocation de capacité foncière devrait notamment considérer :
+
+- le besoin de logements permanents et de logements abordables ;
+- la jeunesse et les trajectoires d'installation ou de retour ;
+- le parc vacant et le potentiel de réhabilitation avant ouverture de nouveaux sols ;
+- la capacité réelle des réseaux, équipements et services ;
+- les risques naturels et la capacité d'accueil environnementale ;
+- la revitalisation des villages de l'intérieur ;
+- les besoins agricoles et productifs ;
+- la pression touristique et la part de résidences non permanentes ;
+- les espaces naturels et agricoles à préserver ;
+- les résultats effectivement obtenus par la commune ou le bassin de vie.
+
+Le principe peut se formuler ainsi :
+
+> **Ne pas récompenser celui qui a le plus artificialisé ; ne pas punir celui qui a le mieux préservé.**
+
+Cette approche ne demande pas de renoncer au ZAN. Elle demande de rendre sa territorialisation plus capacitaire : la sobriété constitue la contrainte commune ; la capacité résiduelle doit être distribuée selon l'utilité territoriale mesurable.
+
+Elle trouve un prolongement concret dans le **foncier de résidence** déjà prévu par Corsica2038 : zones de résidence principale, foncières locales, baux réels solidaires, fiscalité différenciée et réhabilitation doivent être pensés ensemble avec les enveloppes d'urbanisation.
+
+Le droit positif ouvre d'ailleurs déjà des instruments pertinents : le code de l'urbanisme permet de délimiter dans les zones U et AU des secteurs où les logements nouveaux sont exclusivement destinés à la résidence principale ; en Corse, le PADDUC peut également délimiter de tels secteurs dans certaines communes selon les conditions prévues par le CGCT.
+
 ## 6.4. Capacité numérique et inférentielle
 
 La couverture numérique ne suffit pas. Avoir accès à Internet n’est pas contrôler les infrastructures numériques.
