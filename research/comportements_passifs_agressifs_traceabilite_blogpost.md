@@ -22,6 +22,13 @@ publication:
   destination: "Les Carnets du baron Mariani"
   platform: substack
   published: false
+  tags:
+    - autonomie
+    - corse
+    - démocratie directe
+    - ia
+    - pouvoir
+    - transparence
 ---
 
 # Comportements passif agressif qui entravent la traçabilité des actes
