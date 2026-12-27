@@ -75,3 +75,18 @@ La piste à tester est donc une autonomie capacitaire : une société suffisamme
 5. Comment mesurer la capacité d'intégration sans fabriquer une nouvelle catégorie administrative de « bon » ou « mauvais » résident ?
 
 Cette note est volontairement une hypothèse de recherche. Les indicateurs ne sont pas encore validés comme instrument de mesure.
+
+## Commentaires publics observés sous la publication Corse-Matin
+
+La publication Facebook de Corse-Matin (permalink : https://www.facebook.com/Page.CorseMatin/posts/pfbid0YLPRAumLmL1rcZVwoqEs25nBQcLw8mPxeGtbV1qoYBGDbN7zwE4gSRxHwMfkZWq7l) présente déjà un échantillon utile de réactions publiques. Ces commentaires constituent des **observations de réception et de cadrage du débat**, pas des sources factuelles des propositions qu'ils contiennent.
+
+- **Marie-Martine Quilichini**, commentaire du 27 décembre 2026 à 09:23 : relie les « mutations » à une lecture de dépossession culturelle, foncière, institutionnelle et démographique ; affirme notamment une volonté de « diluer un peuple ». Ce commentaire est intéressant pour documenter le cadrage identitaire maximal et la manière dont la mutation démographique est interprétée comme stratégie politique.
+- **Iviu Pasquali**, 10:45 : parle d'« invasion de populations diverses », accuse l'État et ses relais de favoriser celle-ci et appelle à une politique de « préservation ». Il constitue un signal clair de la représentation démographique en termes d'invasion.
+- **Ghjisè Bastiani**, 10:45 : propose au contraire la langue corse comme mécanisme de transmission capable d'inclure également des personnes étrangères ayant choisi de vivre en Corse. Ce commentaire est particulièrement pertinent pour l'hypothèse Corsica2038 d'une capacité d'intégration par transmission plutôt que par origine.
+- **Christophe Le Garignon**, 10:29 : répond « Comme le monde entier », cadrage minimaliste qui relativise la singularité corse du phénomène.
+
+Ces réactions dessinent au moins quatre cadrages concurrents : **dépossession/invasion**, **préservation identitaire**, **transmission inclusive par la langue**, et **banalisation par comparaison mondiale**. Ils constituent un matériau utile pour l'étude de la formation du « nous » et des « autres » évoquée par Liza Terrazzoni.
+
+### Conséquence méthodologique
+
+Pour Corsica2038, les commentaires de réseaux sociaux doivent être traités comme des **capteurs de représentations sociales** : conserver auteur, date, formulation, contexte et URL ; distinguer explicitement observation, interprétation et fait vérifiable ; éviter de convertir automatiquement la fréquence d'une opinion en prévalence dans la population. Leur valeur est notamment de révéler les catégories spontanément mobilisées lorsque les données démographiques arrivent dans l'espace public.
