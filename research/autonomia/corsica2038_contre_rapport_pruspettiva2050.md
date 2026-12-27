@@ -686,6 +686,13 @@ Elle trouve un prolongement concret dans le **foncier de résidence** déjà pr�
 
 Le droit positif ouvre d'ailleurs déjà des instruments pertinents : le code de l'urbanisme permet de délimiter dans les zones U et AU des secteurs où les logements nouveaux sont exclusivement destinés à la résidence principale ; en Corse, le PADDUC peut également délimiter de tels secteurs dans certaines communes selon les conditions prévues par le CGCT.
 
+**Sources actualisées — 27 décembre 2026 :**
+
+- Collectivité de Corse, comité de pilotage « Stratégie de sobriété foncière (ZAN) » : trajectoire annoncée de réduction de 65 % de la consommation d'espaces sur 2025-2035, priorité au logement des habitants et territorialisation de la sobriété.
+- Code général des collectivités territoriales, article L.4424-9 : compatibilité des PLU avec le PADDUC et rôle du PADDUC dans la délimitation et l'affectation des zones.
+- Code général des collectivités territoriales, article L.4424-11 : faculté pour le PADDUC de définir des périmètres, des vocations et des dispositions d'occupation du sol adaptées à certains espaces ; possibilité de secteurs de résidence principale dans les conditions prévues par le texte.
+- Code de l'urbanisme, article L.151-14-1 : secteurs U/AU pouvant être réservés à des logements exclusivement destinés à la résidence principale.
+
 ## 6.4. Capacité numérique et inférentielle
 
 La couverture numérique ne suffit pas. Avoir accès à Internet n’est pas contrôler les infrastructures numériques.
