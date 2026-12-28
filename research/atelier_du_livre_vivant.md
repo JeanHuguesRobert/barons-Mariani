@@ -270,6 +270,8 @@ Le Livre accompagne l'existence, conserve des traces et permet d'explorer les po
 
 Le projet avance en Design in the Open : rendre le cheminement intelligible, montrer les réalisations intermédiaires, recueillir les objections et coopérer. La transmission de la capacité de créer importe autant que la création elle-même.
 
+**Précision du Principal — 28 décembre 2026.** L’imperfection est normale dans les réalisations intermédiaires ; ne pas restreindre leur accès public au seul motif qu’elles sont inachevées ou non validées. Distinguer visibilité, maturité, provenance et validation. Rendre lisible le processus de revue : ce qui est connu ou demeure inconnu, ce que le Principal a expressément validé (et à quel niveau), la contribution humaine et celle des agents, les fabrications automatiques, les contrôles et les objections. La publicité ne vaut ni validation, ni gel, ni attribution d’une approbation humaine non attestée. La revue demeure accessible séparément du texte de lecture ; les incertitudes substantielles restent dans le texte quand elles changent sa compréhension. Première application : [Corti, dossier de revue](../projects/corti/press/review-a5.md).
+
 ## 12. Commencer
 
 Pour une personne : choisir un sujet, dire ce que l'on aimerait exprimer, réunir quelques traces, demander à son agent une première esquisse, la modeler et conserver ce qui mérite de l'être. Un document, une conversation et un lieu de conservation suffisent pour ce premier geste.
