@@ -218,6 +218,10 @@ Le Principal réaffirme le 24 décembre 2026 la nécessité de séparer le conte
 
 Utiliser la séparation existante dans la sélection de travail : chapters, magazine, annexes et editorial_notes. Les notes éditoriales sont des entrées de fabrication, non des chapitres. Vérifier la lisibilité par un lecteur vierge, puis la non-projection effective des notes dans les formats rendus ; la séparation des fichiers n'est pas à elle seule une preuve d'absence de fuite dans le texte rédigé. L'inachèvement d'une œuvre ne dispense pas de consolider chaque édition.
 
+### 8.3 Perspectives du Magazine
+
+Appliquer la [rubrique des travaux futurs et priorités agiles](livre_vivant.md#41-travaux-futurs-et-priorités-agiles) à chaque Livre Vivant. Lors de la préparation du Magazine, relire les sources et paquets pertinents, dégager les travaux envisagés utiles au lecteur, indiquer leurs priorités actuelles et expliquer les dépendances significatives. Distinguer une priorité éditoriale d'un engagement de livraison. Proposer des contributions concrètes quand elles sont utiles ; actualiser la rubrique au fil des découvertes et des réponses, sans attendre une nouvelle édition pour enrichir celle qui est en préparation. Le registre de travail reste dans le Corpus ; utiliser les articles de Magazine et leurs sélections existantes pour la projection publique.
+
 ## 9. L'interactivité et le coût
 
 L'ambition est de rapprocher progressivement la conception littéraire du rendu interactif graphique. Pouvoir apprécier un plan, une esquisse, une variante ou un développement partiel avant le rendu intégral ; pouvoir changer d'avis sans perdre les réalisations utiles.

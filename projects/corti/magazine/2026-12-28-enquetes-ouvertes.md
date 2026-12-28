@@ -71,6 +71,16 @@ Le nom antique de Talkinon et sa localisation demeurent des questions ouvertes. 
 
 D'autres enquêtes portent sur l'histoire des groupes politiques Partitellu et Partitone, les élections, les familles et la loge La Sincère Amitié. Les archives de ces sociabilités peuvent nous apprendre comment les Cortenais coopéraient, s'opposaient et faisaient vivre leurs institutions. Nous cherchons aussi à identifier les commerces, les enseignes et les anciens lieux de rencontre, en rapprochant les images, les annuaires et les souvenirs.
 
+## Les travaux que nous envisageons ensuite
+
+Voici nos priorités du moment, au 28 décembre 2026. Elles pourront évoluer selon les découvertes et les contributions.
+
+- **À privilégier maintenant :** lire d'autres récits de voyageurs et retrouver les points de vue de Lear. Comparer les cartes anciennes et les photographies pour identifier les lieux qu'il décrit. Ces recherches peuvent progresser dès maintenant à partir des ressources accessibles.
+- **En parallèle :** approfondir le Plan Terrier, la localisation de Talkinon, les édifices religieux, la toponymie, l'histoire de l'eau et les sociabilités cortenaises. Enrichir les chapitres et l'atlas au fur et à mesure des acquisitions.
+- **À faire avancer avec des concours extérieurs :** retrouver le compte rendu imprimé des fêtes de 1868, les programmes non numérisés et les souvenirs datés de la Saint-Pascal, notamment grâce aux fonds de mémoire locale. Ces recherches peuvent devenir prioritaires dès qu'une nouvelle pièce ou un témoignage se présente.
+
+Le choix de cet ordre est un jugement éditorial provisoire. Une réponse à l'une de ces questions peut modifier les autres priorités. Nous rendrons compte des changements utiles dans les prochaines chroniques.
+
 ## À vous de jouer, si une piste vous parle
 
 A Rinascita et CortiNUM ont déjà réuni des milliers de photographies et de nombreux entretiens avec les anciens Cortenais. Leurs travaux sont précieux pour cette recherche collective. Notre livre peut relier les documents, les lieux et les récits, sans se substituer à ces fonds.

@@ -441,6 +441,18 @@ Le delta contraint l'attention et la couverture, non la forme. Une nouvelle édi
 
 > **Continuité épistémique ; liberté esthétique.**
 
+### 4.1 Travaux futurs et priorités agiles
+
+**Orientation du Principal, 28 décembre 2026.** Généraliser à tous les Livres Vivants une rubrique du Magazine consacrée aux travaux futurs envisagés, assortis de priorités agiles. Elle complète le delta rétrospectif par une perspective sur la suite de l'Œuvre et rend visibles des possibilités de coopération avant même leur réalisation.
+
+Le Magazine répond donc aussi à la question : **que cherchons-nous à faire ensuite, et pourquoi ?** Il présente les questions ouvertes, les travaux envisagés, leur intérêt pour le lecteur et, lorsque c'est pertinent, les contributions susceptibles de les faire progresser. Il distingue les recherches que l'équipe peut poursuivre par elle-même de celles qui dépendent d'un document, d'un témoignage ou d'une réponse extérieure.
+
+Les priorités expriment un jugement éditorial situé et révisable, non un ordre d'exécution obligatoire, une échéance implicite ou une promesse de résultat. Une découverte, une contribution, une opportunité, un changement de faisabilité ou une meilleure appréciation de la valeur attendue peut les modifier. Ne pas suspendre les travaux autonomes du seul fait qu'une autre piste dépend d'une réponse extérieure. Une chronique ultérieure peut expliciter les changements significatifs de priorité et les résultats obtenus, tandis que les éditions gelées conservent leurs perspectives d'alors.
+
+Les paquets cognitifs et les sources de recherche restent le support opérationnel des travaux, dépendances, preuves et reprises. La rubrique publique en propose une sélection intelligible et située, sans reproduire une file de tâches interne. Réutiliser les missions contributives lorsqu'elles existent. Le titre, la forme et la granularité des priorités restent libres ; ne pas imposer un barème numérique ou une nouvelle infrastructure pour cette seule fonction.
+
+Première application : [Corti, les enquêtes ouvertes — décembre 2026](../projects/corti/magazine/2026-12-28-enquetes-ouvertes.md).
+
 ---
 
 ## 5. Face Site Web : présence et espace composable
