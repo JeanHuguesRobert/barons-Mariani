@@ -37,6 +37,15 @@ review:
 - [Paquet cognitif #28](https://github.com/JeanHuguesRobert/barons-Mariani/issues/28).
 - [Doctrine du Livre Vivant](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/livre_vivant.md).
 
+## Olé Olé — démonstrateur territorial
+
+- [Olé Olé](https://oleole.acorsica.org/) — service public de présence territoriale.
+- [Olé Olé — spécification MVP](https://github.com/JeanHuguesRobert/inseme/blob/main/docs/oleole-mvp-spec.md).
+- [Olé Olé — paquet de portabilité et migration Fracta2](https://github.com/JeanHuguesRobert/inseme/issues/47), clôturé le 28 décembre 2026 après validation du frontend, de l'API, de l'identité pseudonyme et de la persistance Supabase.
+- [Presencology](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/presencology.md) — cadre de recherche sur les cartes de présence.
+
+Olé Olé constitue un terrain d'expérimentation du courtage citoyen en information : il produit une connaissance territoriale à partir d'observations volontaires et de sources contextuelles, avec provenance, portée et règles de visibilité. Les résultats effectivement observés doivent rester distincts des projections et des hypothèses de Corsica2038.
+
 ## Questions à approfondir
 
 1. État des lieux et démographie.
