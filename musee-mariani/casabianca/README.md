@@ -109,3 +109,7 @@ Relecture pp.95–106 et 120–123 ; 224 personnes enrichies, 261 entrées. Méd
 ### Bilan de la première exploration en largeur
 
 431 personnes, 672 relations, 430 fiches sélectionnées, 378 personnes enrichies, 419 entrées. 52 fiches sans notice qualifiées dans l'audit paginé. La couverture des générations récentes, les ambiguïtés de filiation et les images restent ouvertes.
+
+### Deuxième exploration — manuscrits
+
+Quatre entrées indépendantes ajoutées à Lucien Biadelli, dont deux passages de Masson, un index d'état civil et une piste généalogique. 423 entrées biographiques, 378 personnes enrichies ; personnes et relations inchangées. Voir le dossier manuscrits et provenance.

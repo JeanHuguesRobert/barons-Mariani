@@ -227,3 +227,7 @@ La confrontation du récit pp.88–89 et du tableau 8 met en évidence des desce
 Pp.61–62 : Jean-Baptiste Cervoni (1765–1809), Marie-Elisabeth Securani, Irène Cervoni, le général Louis de Maupoint de Vandeuil et Marie Maggi individualisés ; six liens de parenté ou d'alliance ajoutés. Henriette et Sophie de Franceschi, Marie Reymond et Jean Ajaccio nommés intégralement. La mort de Louise Cervoni en 1859 impliquerait que son père Albert, né en 1850, soit devenu père avant ses dix ans : contradiction chronologique à résoudre, sans déplacement arbitraire de la date. Les trois fils Fontane sont donnés sans enfant p.88. Le récit p.89 et le tableau divergent sur le prénom de Dauskza.
 
 L'audit présente maintenant un bilan de la première exploration en largeur, avec les 52 fiches sans notice qualifiées individuellement et un ordre proposé pour les recherches complémentaires. Les générations plus récentes et les ambiguïtés nécessitant l'original visuel restent ouvertes. Les paquets de recherche ne sont pas encore activés.
+
+### Deuxième exploration : manuscrits et provenance
+
+[Première recherche extérieure du paquet #193](casabianca-manuscrits-provenance.md) : les Mémoires et Notices complets ne sont pas encore localisés. Deux passages de Masson (1907) documentent la possession par Lucien Biadelli d'une lettre et d'un livre annoté par Napoléon. Un index de décès parisien en 1929 et une publication de souvenirs militaires en 1913 orientent la recherche. Le dossier distingue les textes consultables et les localisations restant à établir.

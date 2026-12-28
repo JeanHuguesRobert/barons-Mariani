@@ -1302,6 +1302,9 @@ resources:
   - id: casabianca-dossier-sources
     route: /ressources/casabianca-dossier-sources.html
     source: projects/rise-and-fall/manuscript/annexes/casabianca-dossier-sources.md
+  - id: casabianca-manuscrits-provenance
+    route: /ressources/casabianca-manuscrits-provenance.html
+    source: projects/rise-and-fall/manuscript/annexes/casabianca-manuscrits-provenance.md
   - id: casabianca-actes-correspondances
     route: /ressources/casabianca-actes-correspondances.html
     source: projects/rise-and-fall/manuscript/annexes/casabianca-actes-correspondances.md
