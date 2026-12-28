@@ -59,6 +59,10 @@ Ce n'est ni un simple livre électronique mis à jour, ni un fil sans mémoire :
 - **Magazine (Deltas vivants)** : actualité de la recherche, veille, controverses, réponses du Réel et flux fédéré.
 - **Annexes & Sources (Preuves)** : pièces justificatives, actes, études de cas, protocoles et chronologie.
 
+## Une réalisation territoriale : Olé Olé
+
+[Olé Olé](https://oleole.acorsica.org/) est l'un des premiers démonstrateurs publics de Corsica2038 : une carte de présences volontaires et de contexte territorial conçue pour rendre perceptibles des possibilités d'action sans exposer par défaut les personnes individuellement. Sa réalisation sur Fracta2, documentée dans [Inseme #47](https://github.com/JeanHuguesRobert/inseme/issues/47), constitue une première preuve concrète de la démarche expérimentale du Livre Vivant.
+
 ## 3. Navigation et surfaces du projet
 
 - [Manuscrit du Livre](manuscript/README.md)
