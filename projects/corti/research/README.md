@@ -32,4 +32,6 @@ Le [paquet directeur #165](https://github.com/JeanHuguesRobert/barons-Mariani/is
 - [#64](https://github.com/JeanHuguesRobert/barons-Mariani/issues/64), [#97](https://github.com/JeanHuguesRobert/barons-Mariani/issues/97) — généalogie et Meurgey.
 - [#111](https://github.com/JeanHuguesRobert/barons-Mariani/issues/111) — manuscrit constitutionnel de 1755.
 
+L’enquête [réseau romain Tavignano–Golo](reseau-romain-tavignano-golo.md), enrichie en parallèle, constitue un contexte commun aux paquets relief et Terrier ; conserver ses propres traces et ne pas dupliquer les travaux en cours.
+
 Le premier chantier à reprendre dans cette conversation reste le bassin de visibilité de Talkinon. Les paquets Terrier, toponymie et eau peuvent avancer en parallèle avec des références croisées ; les nouvelles attestations alimentent récit, atlas, chronologie et ressources sans duplication. Les chantiers politiques et maçonniques sont indépendants du calcul du relief. Le parent reçoit les preuves et les changements éditoriaux effectivement intégrés.
