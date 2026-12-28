@@ -1,0 +1,34 @@
+{
+  "schema": "living-book.campaign-bindings/v1",
+  "book_id": "corti",
+  "catalog": "projects/diaspora/data/campaigns.json",
+  "surface": "site/campaigns.html",
+  "groups": [
+    {
+      "id": "memoire",
+      "title": "Écrivons ensemble l’histoire de Corte",
+      "campaigns": [
+        "8face031-a3e2-4249-9d99-ca9dcbdb9043"
+      ]
+    },
+    {
+      "id": "diaspora",
+      "title": "Les Cortenais du monde",
+      "campaigns": [
+        "600e74c6-5e1a-41ad-9646-d8045aa0e3f8"
+      ]
+    }
+  ],
+  "presentations": {
+    "600e74c6-5e1a-41ad-9646-d8045aa0e3f8": {
+      "title": "I Corsi — Les Cortenais du monde",
+      "intro": "Reliez les mémoires et les compétences des Cortenais établis ailleurs, de ceux qui reviennent et de ceux qui souhaitent contribuer à l’histoire de la ville. La campagne et les missions communes conservent leurs identités.",
+      "missions": {
+        "571662c2-dc4a-4847-beb1-4d66d7d966eb": {
+          "title": "Raconter un départ, un retour, une installation",
+          "intro": "Documentez votre propre parcours ou un témoignage que son auteur souhaite partager. Qu’est-ce qui a facilité ou empêché une installation durable à Corte ?"
+        }
+      }
+    }
+  }
+}

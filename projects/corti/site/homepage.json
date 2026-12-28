@@ -44,6 +44,10 @@
       "href": "assistants.html"
     },
     {
+      "label": "Campagnes",
+      "href": "campaigns.html"
+    },
+    {
       "label": "Contribuer",
       "href": "contribuer.html"
     },
@@ -104,6 +108,12 @@
       "description": "Commerces, fontaines, maisons, écoles, diaspora, université, photographies et lieux disparus. Choisissez une action concrète.",
       "label": "Choisir une mission",
       "href": "ressources/missions.html"
+    },
+    {
+      "title": "Transmettre une mission",
+      "description": "Créer un exemplaire singulier ou transmettre une Bouteille à la Mer, avec le service contributif commun.",
+      "label": "Campagnes et missions",
+      "href": "campaigns.html"
     }
   ],
   "principles_heading": {

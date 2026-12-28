@@ -1,6 +1,6 @@
 {
   "schema": "living-book.campaign-catalog/v1",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "service_base": "https://services.acorsica.org/3code",
   "campaigns": [
     {
@@ -136,6 +136,58 @@
           "service_id": "65377308-d6d7-4dd0-b72e-7f7117916f7d",
           "title": "Adapter",
           "description": "Avec un professionnel, documenter une adaptation locale et ses contrôles sanitaires, sans revendication d’appellation protégée ni présumer sa conformité."
+        }
+      ]
+    },
+    {
+      "id": "C01",
+      "slug": "corti-memoire",
+      "title": "Corti — Mémoire de la ville",
+      "goal": "Documenter et transmettre l’histoire de Corte et de ses habitants.",
+      "description": "Campagne documentaire du Livre Vivant Corti : recueillir des sources, des souvenirs et des corrections attribués, pour enrichir une histoire commune. Contributions volontaires ; préciser les droits de publication et les incertitudes. https://corti.acorsica.org/",
+      "service_id": "8face031-a3e2-4249-9d99-ca9dcbdb9043",
+      "missions": [
+        {
+          "id": "C01-M01",
+          "service_id": "338348d4-80a2-48ba-a87a-59d0d41df0f8",
+          "title": "Les commerces du cours Paoli",
+          "description": "Choisissez une ancienne enseigne ou un commerce actuel. Indiquez son adresse, ses dates d’activité, une photographie ou une source, et les changements dont vous avez connaissance."
+        },
+        {
+          "id": "C01-M02",
+          "service_id": "4081a3bc-6d6a-46e3-9dcf-79b6e56bcefd",
+          "title": "Les fontaines de Corte",
+          "description": "Repérez une fontaine, un lavoir ou une ancienne arrivée d’eau. Précisez le lieu, les usages, la période et, si possible, une photographie datée."
+        },
+        {
+          "id": "C01-M03",
+          "service_id": "d999b199-b4a2-4ea7-8e22-ca3032ff5f5b",
+          "title": "Les maisons de Corte",
+          "description": "Documentez l’histoire publique d’un bâtiment : nom, architecture, ancienne fonction, transformations et sources. Distinguez les souvenirs des faits vérifiés."
+        },
+        {
+          "id": "C01-M04",
+          "service_id": "1e6f6e6b-13b7-4825-b687-d9451c9a3c36",
+          "title": "Nos années d’école",
+          "description": "Partagez une photographie de classe, une date, un souvenir ou un document scolaire que vous êtes autorisé à transmettre. Précisez l’école et l’année."
+        },
+        {
+          "id": "C01-M05",
+          "service_id": "5b75c223-097d-4b3d-868d-428db4f70828",
+          "title": "L’Université retrouvée",
+          "description": "Apportez une trace de la mobilisation, de la réouverture de 1981 ou de la vie étudiante : cours, logement, commerces, départs et installations après les études."
+        },
+        {
+          "id": "C01-M06",
+          "service_id": "066541be-b8d2-469a-a7f7-067d105d6066",
+          "title": "Qui reconnaissez-vous ?",
+          "description": "Proposez une légende documentée pour une photographie ancienne, en citant sa référence et la source de votre identification. Pour des personnes vivantes, convenez avec elles des informations publiables."
+        },
+        {
+          "id": "C01-M07",
+          "service_id": "3c9591cc-9f67-458f-88da-7ddad3d3b3f3",
+          "title": "Les lieux disparus",
+          "description": "Retrouvez un édifice, un commerce, un chemin ou un lieu de sociabilité disparu. Comparez les plans, les photographies et les souvenirs, en précisant les incertitudes."
         }
       ]
     }

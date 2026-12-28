@@ -6,7 +6,7 @@ ai_assisted_by: ["ChatGPT GPT-6.2"]
 date: "2026-12-09"
 last_modified_at: "2026-12-28"
 status: working-paper
-version: "0.2"
+version: "0.3"
 document_role: source
 document_kind: contribution-guide
 visibility: public
@@ -88,6 +88,6 @@ Retrouvez un édifice, un commerce, un chemin ou un lieu de sociabilité disparu
 
 [Préparer une contribution](https://corti.acorsica.org/contribuer.html?case=lieux-disparus#contrib-form).
 
-Les contributions restent volontaires. Le formulaire prépare un brouillon ; vous choisissez de le transmettre et précisez ce qui peut être publié. Les missions ci-dessus sont des invitations documentaires locales, non des missions individualisées déjà enregistrées dans le service 3Code.
+Les contributions restent volontaires. Le formulaire prépare un brouillon ; vous choisissez de le transmettre et précisez ce qui peut être publié. Les sept missions locales sont désormais enregistrées dans la campagne Corti — Mémoire de la ville ; la mission relative aux Cortenais du monde réutilise la campagne I Corsi. Pour transmettre une mission avec un exemplaire singulier ou une Bouteille à la Mer, [consultez les campagnes et missions](https://corti.acorsica.org/campaigns.html). Le formulaire direct reste disponible, sans création d’exemplaire.
 
 Pour les Cortenais établis ailleurs, la [campagne commune I Corsi](https://diaspora.acorsica.org/web/campaigns.html#i-corsi) offre aussi une voie d’inscription volontaire et de mise en relation.

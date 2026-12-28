@@ -84,6 +84,7 @@ jobs:
           python3 -B factory/scripts/lib/living-book-factory/site/test-campaigns.py
           python3 -B factory/scripts/lib/living-book-factory/site/render-campaigns.py corpus/projects/diaspora --check
           python3 -B factory/scripts/lib/living-book-factory/site/render-campaigns.py corpus/projects/1755 --check
+          python3 -B factory/scripts/lib/living-book-factory/site/render-campaigns.py corpus/projects/corti --check
       - name: Compute exact declared resource dependency fingerprints
         id: plan
         shell: bash

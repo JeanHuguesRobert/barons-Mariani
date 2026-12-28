@@ -230,7 +230,8 @@
         "magazine/index.html",
         "parution/index.html",
         "sitemap.xml",
-        "robots.txt"
+        "robots.txt",
+        "campaigns.html"
       ]
     },
     "2038": {
