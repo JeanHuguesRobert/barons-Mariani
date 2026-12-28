@@ -1439,7 +1439,13 @@
         "role": "Repère actuel de la maison patrimoniale, fourni par Jean Hugues Noël Robert ; non déduit du géoréférencement du Terrier",
         "precision": "mapped-object"
       },
-      "note": "Menasteggio : graphie relevée par Jean Hugues Noël Robert lors de la consultation du Plan Terrier le 28 décembre 2026 ; transcription à confronter à la planche originale. Le nom ancien ne date pas la construction de la maison actuelle. Le domaine agricole et les façades et toitures des éléments bâtis désignés sont inscrits au titre des monuments historiques par arrêté du 21 septembre 2026."
+      "note": "Menasteggio : graphie relevée par Jean Hugues Noël Robert lors de la consultation du Plan Terrier le 28 décembre 2026 ; transcription à confronter à la planche originale. Le nom ancien ne date pas la construction de la maison actuelle. Le domaine agricole et les façades et toitures des éléments bâtis désignés sont inscrits au titre des monuments historiques par arrêté du 21 septembre 2026. Le domaine est le site du futur Musée Mariani des Possibles, écomusée d’enquête en construction.",
+      "related_links": [
+        {
+          "label": "Musée Mariani des Possibles — Livre Vivant",
+          "url": "https://museum.baronsmariani.org/"
+        }
+      ]
     }
   ],
   "rule": "References locate topics in source documents. Published geometry is a sourced point of reference, not a surveyed location, historical boundary, protection perimeter or assertion of public access. OpenStreetMap-derived coordinates and object references retain ODbL 1.0 attribution and license; they describe contemporary cartographic reference points, not historical attestations.",

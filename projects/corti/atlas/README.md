@@ -163,4 +163,6 @@ Les deux couches WMTS de la Géoplateforme, TERRIER_V1 et TERRIER_V2 (cette dern
 
 ## Minesteggio / Menasteggio — 28 décembre 2026
 
+Le futur [Musée Mariani des Possibles](https://museum.baronsmariani.org/) prend forme sur ce domaine ; son Livre Vivant présente le projet et ses activités.
+
 La [maison de Minesteggio](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-maison-minesteggio) rejoint le répertoire (repère actuel 42.321920, 9.150262, fourni par Jean Hugues Noël Robert et déjà consigné dans l’enquête géohistorique sur Talkinon). Le Principal relève la graphie « Menasteggio » en consultant le Plan Terrier ; cette observation est enregistrée comme variante à confronter à la planche originale, non comme datation de la maison actuelle. L’[arrêté du 21 septembre 2026](https://politique.pappers.fr/commune/document/3c1b99a6fc76eb7aedbe9f3597d44e92) inscrit le domaine agricole et les façades et toitures des éléments bâtis désignés.

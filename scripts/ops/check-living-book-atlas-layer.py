@@ -67,4 +67,11 @@ assert b'map.hidden=true' not in with_base
 assert b'data-parcel-opacity type="range"' in with_base and b'data-parcel-value>90 %' in with_base
 assert b'PM_0_19' in with_base and b'minZoom:16' in with_base
 assert b'data-parcel-opacity type="range"' not in render(cfg={**cfg,"basemap":{**base,"cadastre":False}})[0]
+assert t.index(b'<div data-leaflet role=') < t.index(b'<div data-history-controls hidden>')
+assert b'lastCamera=camera' in t and b'lm.setView(camera.center,camera.zoom,{animate:false,reset:true})' in t
+p=copy.deepcopy(places);p['places'][0]['related_links']=[{'label':'Musée & livre','url':'https://example.org/book'}]
+rel=render(places=p)[0]
+assert 'Musée &amp; livre'.encode() in rel and b'href="https://example.org/book"' in rel
+p['places'][0]['related_links'][0]['url']='javascript:alert(1)'
+reject(lambda:render(places=p),'Unsafe atlas source URL')
 print('LIVING_BOOK_ATLAS_LAYER_TEST_PASS')
