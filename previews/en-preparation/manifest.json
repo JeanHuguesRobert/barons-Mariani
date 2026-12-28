@@ -5,7 +5,7 @@
     {
       "id": "capable",
       "page": "capable.html",
-      "source_sha256": "f43d4d369ad2d7e366fe5749ce604f1494fb88e77e6c47d4ca9d22dc5280d7aa",
+      "source_sha256": "e895781ac8704eaee2d301b8d0820dc3639fd90a651c9d6e595b8375a3b5ce82",
       "inputs": [
         {
           "path": "projects/capable/manuscript/00-ouverture.md",
@@ -177,7 +177,7 @@
         },
         {
           "path": "projects/capable/doctrine/pacte-republicain-effectivite.md",
-          "sha256": "6bc0ed6ce18cdeeba9f36c697ce46052ae03b68a4656fe6e963866ca218b7d00"
+          "sha256": "ac8cf58aa22a7444cf5a7ef3025eb7b48d5a044892f92e9a6a1d1d789b35cfa6"
         },
         {
           "path": "research/devise_republicaine/etat_chantier_2026-11-20.md",
