@@ -58,4 +58,8 @@ for layer in historical["layers"]:assert ('value="'+layer+'"').encode() in h
 for matrix in (b'PM_6_15',b'PM_3_15',b'PM_0_18'):assert matrix in h
 assert b'data-history-opacity type="range" min="0" max="100"' in h
 assert b'data-history-opacity type="range"' not in with_base
+terrier={**historical,"layers":[*historical["layers"],"ign-terrier-v1","ign-terrier-v2"]}
+t=render(cfg={**cfg,"basemap":terrier})[0]
+for k in (b'value="ign-terrier-v1"',b'value="ign-terrier-v2"',b'GEOGRAPHICALGRIDSYSTEMS.TERRIER_V1',b'GEOGRAPHICALGRIDSYSTEMS.TERRIER_V2',b'PM_6_18',b'nolegend'):assert k in t
+assert '50 à 100 m'.encode() in t and '50 à 100 m'.encode() not in h
 print('LIVING_BOOK_ATLAS_LAYER_TEST_PASS')

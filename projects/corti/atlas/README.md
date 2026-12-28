@@ -4,7 +4,7 @@ author: unknown
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 date: "2026-12-09"
-version: "0.4"
+version: "0.5"
 last_modified_at: "2026-12-28"
 status: working-paper
 document_role: source
@@ -154,3 +154,9 @@ Les dix notices encore non localisées sont consultables par le filtre correspon
 La [place Gaffory](https://www.openstreetmap.org/way/804053768) est repérée par le centre de son emprise actuelle (OpenStreetMap, ODbL 1.0). Le [monument aux morts](https://www.corsicafan.com/cfan/mam/fotol7.php?aki=z-999-95) est situé approximativement par le lien de localisation de cette notice ; l’[Office de tourisme](https://tourisme-centrecorse.corsica/une-decouverte-patrimoniale-de-corte-2/) confirme sa situation au fond de la place Padoue. Il reste à vérifier précisément sur place.
 
 La projection cartographique permet de choisir trois fonds géoréférencés diffusés par la [Géoplateforme IGN](https://cartes.gouv.fr/) : carte d’état-major (1820–1866), SCAN 50 de 1950 et orthophotographies 1950–1965. Le curseur de transparence révèle le fond contemporain sous le fond historique, au même emplacement et au même zoom. Les dates sont celles des collections ; la date exacte du levé ou du cliché de Corte reste à rechercher. Les marqueurs représentent nos repères documentaires, non une assertion de présence de tous les bâtiments à la date du fond choisi. Les tuiles d’essai de Corte ont été consultées et contrôlées visuellement ; Cassini et la série aérienne 1965–1980 n’ont pas fourni de tuile utilisable lors de cet essai.
+
+## Le Plan Terrier (1770–1795) — deux versions géoréférencées
+
+Les relevés du Terrier général, engagés après la conquête française, constituent une source sur les propriétés, les usages du sol, les chemins, les bâtiments et les lieux-dits de la fin du XVIIIe siècle. Les [Archives de Corse — données ouvertes](https://data.corsica/datasets/le-plan-terrier-de-la-corse-archive-de-corse-et-de-vincennes) diffusent deux ensembles : 39 rouleaux des Archives de Corse-du-Sud (143 à 181), 38 du ministère de la Défense (1 à 38). La [DRAAF](https://draaf.corse.agriculture.gouv.fr/le-plan-terrier-geo-reference-disponible-a648.html) a publié en 2017 une méthode de géoréférencement et indique des décalages de 50 à 100 m selon les secteurs. Cette indication n’est pas une mesure du décalage propre à Corte, ni de chacune des couches IGN.
+
+Les deux couches WMTS de la Géoplateforme, TERRIER_V1 et TERRIER_V2 (cette dernière identifiée comme numérisation des archives militaires dans les capacités WMS), sont accessibles dans le sélecteur. Les tuiles de la ville haute et du secteur de Minesteggio ont été effectivement chargées et inspectées pour les deux versions le 28 décembre 2026. La transparence permet la comparaison avec le plan actuel. Aucun bâtiment ni parcelle ne reçoit une identification historique sur le seul critère d’une superposition graphique. L’[index par commune de la DRAAF](https://draaf.corse.agriculture.gouv.fr/IMG/ods/quel_plan_pour_ma_commune_cle086657.ods), effectivement relu, associe Corte (Haute-Corse) aux plans 14, 15, 16 et 17. La correspondance avec les cotes des deux ensembles de rouleaux, la planche précise pour chaque lieu, sa date locale, les registres correspondants et le recalage par points homologues restent à établir.

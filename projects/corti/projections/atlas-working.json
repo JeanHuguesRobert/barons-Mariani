@@ -11,6 +11,8 @@
       "ign-plan",
       "ign-ortho",
       "osm",
+      "ign-terrier-v1",
+      "ign-terrier-v2",
       "ign-etatmajor",
       "ign-scan50",
       "ign-ortho-historique"
