@@ -138,6 +138,16 @@ La refonte des listes de 1991 est une rupture de série. Les chiffres historique
 
 Conserver distincts la population municipale (résidence habituelle), les effectifs universitaires, le REU sur liste principale et les inscrits des résultats électoraux. L’hypothèse de difficulté de fixation des jeunes est proposée par Jean Hugues Noël Robert ; les séries disponibles ne mesurent pas encore les trajectoires des diplômés.
 
+## Croisement population et université (28 décembre 2026)
+
+- [Insee — Historique des populations de référence 1968–2025, fichier du 17 décembre 2026](https://www.insee.fr/fr/statistiques/2522602).
+- [MESRE — Atlas régional, effectifs agrégeables par commune et formation](https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-atlas_regional-effectifs-d-etudiants-inscrits_agregeables/).
+- [Ulrich Farrenkopf, thèse (2010), tableau 10, p. 105](https://d-nb.info/1122646852/34#page=105).
+- [OTLE Corse — rapport 2024, données Université 2025, p. 2–3](https://aue.corsica/wp-content/uploads/2026/08/rapport_otle_2024.pdf#page=7).
+- [Insee — Comparateur de territoires, Corte, état civil 2025](https://www.insee.fr/fr/statistiques/1405599?geo=COM-2B096).
+
+Atlas : com_id=2B096, regroupement=UNIV, group_by=annee_universitaire, sum(effectif_atlas), extraction API du 28 décembre 2026. La série historique universitaire et l’OTLE ne partagent pas nécessairement ce périmètre. Insee historique 1968–2025 : cellule PMUN du code 2B096 de chaque millésime ; pas de millésime 2024.
+
 ## Extrait consulté : tome I, édition FeniXX
 
 [Extrait PDF de 37 pages, ISBN numérique 9782307352044](https://excerpts.numilog.com/books/9782307352044.pdf), vérifié le 9 décembre 2026. Original de 1989, ISBN 2-86523-025-2 ; exemplaire numérisé issu des collections de la BnF selon la notice de fin d'extrait.

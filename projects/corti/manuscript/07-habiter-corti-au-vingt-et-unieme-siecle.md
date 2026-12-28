@@ -5,7 +5,7 @@ affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 date: "2026-12-28"
 last_modified_at: "2026-12-28"
-version: "0.3"
+version: "0.4"
 status: working-paper
 document_role: source
 document_kind: manuscript-chapter
@@ -39,6 +39,11 @@ provenance:
     - "https://www.lemonde.fr/archives/article/1995/06/13/haute-corse_3863739_1819218.html"
     - "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006385804"
     - "https://www.corsenetinfos.corsica/Municipales-a-Corte-Xavier-Poli-reelu-avec-6833-des-suffrages_a89696.html"
+    - "https://www.insee.fr/fr/statistiques/2522602"
+    - "https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-atlas_regional-effectifs-d-etudiants-inscrits_agregeables/"
+    - "https://d-nb.info/1122646852/34#page=105"
+    - "https://aue.corsica/wp-content/uploads/2026/08/rapport_otle_2024.pdf#page=7"
+    - "https://www.insee.fr/fr/statistiques/1405599?geo=COM-2B096"
 review:
   status: unreviewed
   reviewed_by: []
@@ -110,6 +115,46 @@ Après la refonte, les inscrits remontent de 3 409 en 1995 à 3 883 en 2008, pui
 
 La divergence récente est ainsi observable indépendamment de la refonte de 1991. Elle renforce l'intérêt d'une enquête sur la fixation résidentielle et professionnelle durable, mais n'établit pas à elle seule une perte absolue d'habitants permanents. La série gagnera à être complétée par les listes et procès-verbaux des scrutins antérieurs, notamment 1977, 1983 et 2001, et par des indicateurs de trajectoires résidentielles.
 
+### Le retournement universitaire depuis 2021
+
+À la demande de Jean Hugues Noël Robert, rapprochons les trois séries : population municipale, corps électoral et effectifs universitaires. Le tableau historique de l'administration universitaire reproduit dans la thèse d'Ulrich Farrenkopf (2010, p. 105) documente la croissance de 711 inscrits en 1981–1982 à 2 531 en 1990–1991 et 4 050 en 2000–2001. Cette série d'établissement inclut des catégories diverses ; elle ne doit pas être raccordée sans rupture à l'Atlas régional.
+
+L'Atlas régional du ministère permet de suivre une série géographique : commune 2B096, regroupement UNIV, somme d'effectif_atlas sur les sexes et secteurs, par année universitaire. L'extraction du 28 décembre 2026 donne les valeurs suivantes. Le millésime Insee désigne le 1er janvier ; la rentrée universitaire intervient plus tard dans la même année. Les deux populations ne sont ni disjointes ni exactement contemporaines.
+
+| Année de rentrée | Population municipale au 1er janvier | Effectifs universitaires localisés à Corte |
+|---|---:|---:|
+| 2001 | — | 3587 |
+| 2002 | — | 3507 |
+| 2003 | — | 3441 |
+| 2004 | — | 3572 |
+| 2005 | — | 3789 |
+| 2006 | 6735 | 3932 |
+| 2007 | 6747 | 4058 |
+| 2008 | 6779 | 3625 |
+| 2009 | 6744 | 3714 |
+| 2010 | 6915 | 3820 |
+| 2011 | 7098 | 3732 |
+| 2012 | 7280 | 3762 |
+| 2013 | 7332 | 3970 |
+| 2014 | 7355 | 3993 |
+| 2015 | 7331 | 3982 |
+| 2016 | 7389 | 3986 |
+| 2017 | 7446 | 4139 |
+| 2018 | 7468 | 4181 |
+| 2019 | 7485 | 4274 |
+| 2020 | 7549 | 4392 |
+| 2021 | 7654 | 4475 |
+| 2022 | 7737 | 4130 |
+| 2023 | 7819 | 3872 |
+| 2024 | — | 3955 |
+| 2025 | 7922 | 4169 |
+
+La population municipale 2025 (7 922) est issue du fichier historique Insee mis en ligne le 17 décembre 2026 ; pas de millésime 2024 dans ce fichier. De 2021 à 2023, les effectifs localisés baissent de 603 (−13,5 %), alors que les estimations de population publiées augmentent de 165. En 2025–2026, les effectifs remontent à 4 169, encore 306 sous le maximum de 2021–2022. Le rapport OTLE 2024, fondé sur les données plus larges de l'Université, confirme le retournement : 5 204 inscrits en 2021–2022 et 4 764 en 2024. Ces deux périmètres ne sont pas interchangeables et aucun ne dénombre les seuls étudiants résidant effectivement à Corte.
+
+Une autre divergence, relevée par l'OTLE, tient au parc de petits logements : 885 T1 recensés en 2019 et 1 066 en 2021, alors que le nombre d'étudiants recule après le pic. La méthode Insee pour les communes de moins de 10 000 habitants repose sur des enquêtes exhaustives quinquennales et des estimations intermédiaires ; en extrapolation, le nombre de logements issu des données fiscales intervient dans le calcul. Une augmentation du parc peut donc contribuer à un décalage entre estimations et occupation effective si les taux d'occupation changent. C'est une hypothèse à vérifier, non une démonstration d'une surestimation. L'Insee recommande de comparer les millésimes 2019–2029 à des millésimes distants d'au moins six ans. Le recul universitaire est annuel et directement observé ; la hausse de population à deux ans d'intervalle est un mouvement des estimations, non une mesure indépendante de migrations nettes.
+
+Il ne faut pas soustraire l'ensemble des inscrits universitaires de la population municipale pour fabriquer un effectif de résidents permanents. La vérification devra porter sur les dates des enquêtes exhaustives, les effectifs d'étudiants domiciliés à Corte, l'occupation réelle des logements, les trajectoires des jeunes et les inscrits électoraux. L'état civil fournit un autre signal indépendant : en 2025, l'Insee compte 35 naissances et 72 décès domiciliés à Corte (solde naturel −37). Ce constat ne suffit pas à identifier le solde migratoire des résidents durables.
+
 La structure par âge apporte une seconde indication indépendante :
 
 | Âge | 2012 | 2017 | 2023 |
@@ -163,3 +208,8 @@ L’histoire récente ne saurait être écrite depuis les seules statistiques. E
 - [Le Monde, 13 juin 1995 — Résultats municipaux en Haute-Corse](https://www.lemonde.fr/archives/article/1995/06/13/haute-corse_3863739_1819218.html).
 - [Loi du 13 mai 1991, article 85 — Refonte des listes électorales corses](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006385804).
 - [Corse Net Infos, municipales 2026 à Corte — Inscrits et résultats](https://www.corsenetinfos.corsica/Municipales-a-Corte-Xavier-Poli-reelu-avec-6833-des-suffrages_a89696.html).
+- [Insee — Historique des populations de référence 1968–2025, fichier du 17 décembre 2026](https://www.insee.fr/fr/statistiques/2522602).
+- [MESRE — Atlas régional, effectifs agrégeables par commune et formation](https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-atlas_regional-effectifs-d-etudiants-inscrits_agregeables/).
+- [Ulrich Farrenkopf, thèse (2010), tableau 10, p. 105](https://d-nb.info/1122646852/34#page=105).
+- [OTLE Corse — rapport 2024, données Université 2025, p. 2–3](https://aue.corsica/wp-content/uploads/2026/08/rapport_otle_2024.pdf#page=7).
+- [Insee — Comparateur de territoires, Corte, état civil 2025](https://www.insee.fr/fr/statistiques/1405599?geo=COM-2B096).
