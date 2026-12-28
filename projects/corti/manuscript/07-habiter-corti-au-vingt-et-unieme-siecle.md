@@ -5,7 +5,7 @@ affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 date: "2026-12-28"
 last_modified_at: "2026-12-28"
-version: "0.5"
+version: "0.6"
 status: working-paper
 document_role: source
 document_kind: manuscript-chapter
@@ -47,6 +47,10 @@ provenance:
     - "https://www.insee.fr/fr/information/2383265"
     - "https://www.insee.fr/fr/statistiques/fichier/2383265/Fichier_historique_2015_2027.xlsx"
     - "https://www.insee.fr/fr/information/9208717"
+    - "https://www.insee.fr/fr/statistiques/2044723"
+    - "https://www.annuaire-mairie.fr/statistique-corte.html"
+    - "https://www.map-france.com/Corte-20250/housing-Corte.html"
+    - "https://www.insee.fr/fr/metadonnees/definition/c1068"
 review:
   status: unreviewed
   reviewed_by: []
@@ -187,6 +191,59 @@ L'hypothèse à éprouver est que Corte ne fixe plus suffisamment ses jeunes apr
 
 En 2023, 4 667 résidences principales sont recensées. Près de la moitié n’ont qu’une ou deux pièces (49,9 %) ; la proportion de logements d’une seule pièce atteint 27 %. Ces caractéristiques rendent visible l’importance des petits logements, mais ne permettent pas d’en attribuer l’intégralité à la population étudiante. Les besoins des familles, des personnes seules, des travailleurs et des étudiants se rencontrent sur le même territoire.
 
+### La transformation du parc immobilier depuis 1968
+
+Le dossier communal de l'Insee permet de distinguer résidences principales, résidences secondaires et logements occasionnels, et logements vacants. Il convient de conserver le périmètre communal 2B096, et non le bassin de vie ou l'arrondissement.
+
+| Année | Principales | Secondaires et occasionnels | Vacants | Ensemble |
+|---|---:|---:|---:|---:|
+| 1968 | 1 355 | 0 | 5 | 1 360 |
+| 1975 | 1 570 | 166 | 124 | 1 860 |
+| 1982 | 1 629 | 380 | 131 | 2 140 |
+| 1990 | 1 927 | 569 | 238 | 2 734 |
+| 1999 | 2 651 | 196 | 194 | 3 041 |
+| 2007 | 3 079 | 397 | 205 | 3 681 |
+| 2012 | 3 493 | 487 | 502 | 4 482 |
+| 2017 | 3 702 | 802 | 185 | 4 689 |
+| 2023 | 4 667 | 1 012 | 169 | 5 848 |
+
+Source : Insee, LOG T1, géographie 2026 ; les données historiques sont celles de la publication actuelle. Le zéro de 1968 est la valeur publiée, non une preuve d'absence de résidences secondaires à l'époque. Les variations de catégories entre recensements ne permettent pas de retracer la transformation de logements individuels.
+
+Entre 1982 et 2023, la population municipale passe de 5 177 à 7 819 (+51 %), alors que le parc de logements passe de 2 140 à 5 848 (+173 %). La part des résidences secondaires et occasionnelles atteint 17,3 % en 2023 contre 10,9 % en 2012. Leur nombre a plus que doublé en onze ans (487 à 1 012). Depuis 2017, la croissance nette est toutefois surtout celle des résidences principales (+965 sur +1 159 logements), tandis que les secondaires progressent de 210 et les vacants diminuent de 16. Il ne faut donc pas expliquer tout l'accroissement immobilier par le seul développement des résidences secondaires.
+
+### De la propriété occupante au logement locatif
+
+| Année | Propriétaires occupants | Locataires | Logés gratuitement |
+|---|---:|---:|---:|
+| 1999 (reprise ancienne) | 38,4 % | 55,2 % | 6,4 % |
+| 2007 (reprise ancienne) | 34,2 % | 61,8 % | 4,0 % |
+| 2012 | 32,4 % | 64,0 % | 3,6 % |
+| 2017 | 31,1 % | 64,7 % | 4,2 % |
+| 2023 | 27,8 % | 69,3 % | 2,8 % |
+
+Les deux premiers millésimes proviennent de reprises publiques des anciens chiffres Insee (Annuaire-Mairie et, pour 2007, Map-France : 1 052 propriétaires, 1 904 locataires, 123 logés gratuitement). Le fichier XLS original Insee a été localisé mais son contenu n'a pas été extrait ; les chiffres 1999–2007 devront être contrôlés sur cette source primaire. Les trois derniers millésimes proviennent directement du tableau LOG T10 du dossier communal actuel. La part logée gratuitement de 1999 est déduite par complément ; des écarts d'arrondi existent. La définition du propriétaire occupant a évolué en 2004, notamment pour les usufruitiers.
+
+De 2012 à 2023, les résidences principales occupées par leurs propriétaires passent de 1 131 à 1 299 (+168), celles louées de 2 237 à 3 235 (+998), celles occupées gratuitement de 125 à 133 (+8). Les locataires représentent 85 % de la croissance nette des résidences principales (+1 174). Le nombre de logements HLM loués vides diminue de 219 à 179 ; ce sous-ensemble des locations ne doit pas être ajouté aux locataires. La baisse de la proportion de propriétaires occupants ne signifie donc pas une diminution absolue de leur nombre, ni ne renseigne sur la résidence ou l'identité des bailleurs.
+
+L'ancienneté moyenne d'emménagement atteint 21,4 ans pour les propriétaires occupants et 4,6 ans pour les locataires en 2023 ; les premiers logent 2 651 personnes et les seconds 4 376. Les locataires HLM ont une ancienneté moyenne de 15,3 ans. Le statut locatif n'est pas en lui-même une preuve de passage temporaire, mais la différence d'ancienneté confirme l'intérêt d'étudier les formes d'ancrage dans le temps.
+
+### De plus en plus de logements pour des ménages plus petits
+
+Le nombre moyen de personnes par résidence principale passe de 3,49 en 1968 à 2,83 en 1982, 1,88 en 2007, 1,74 en 2017 et 1,56 en 2023 (Insee, LOG G3 ou graphique d'occupation des résidences principales selon l'édition). La diminution de la taille des ménages explique une partie de la croissance du parc indépendamment de la population.
+
+| Type de ménage (FAM T1) | 2012 | 2017 | 2023 |
+|---|---:|---:|---:|
+| Une personne | 1 893 | 2 117 | 3 110 |
+| Autres ménages sans famille | 170 | 157 | 112 |
+| Ménages avec famille(s) | 1 430 | 1 428 | 1 443 |
+| dont couple avec enfant(s) | 594 | 584 | 554 |
+
+En 2023, deux tiers des ménages ne comptent qu'une personne (66,7 %). Entre 2017 et 2023, leur nombre augmente de 993, alors que celui des ménages avec famille(s) n'augmente que de 15. Le tableau FAM T1 relève de l'exploitation complémentaire du recensement et son total (4 665 ménages en 2023) diffère légèrement du tableau LOG (4 667). L'Insee décompose la hausse de 965 résidences principales de 2017 à 2023 en 425 liées à la diminution de la taille des ménages et 540 à l'effet démographique, soit 44 % pour le premier effet. Le nombre de logements T1 et T2 passe de 1 621 à 2 332 (+711), soit 74 % de l'augmentation nette des résidences principales.
+
+Un autre rapprochement mérite une enquête : la population des ménages (FAM T1) passe de 6 455 en 2017 à 7 297 en 2023 (+842), tandis que la population municipale totale ne progresse que de 373. La différence arithmétique entre population municipale et population des ménages se réduit d'environ 991 à 522. Il faut vérifier la composition de la population hors ménages (notamment les résidences collectives), la comparabilité des exploitations et les changements de mode d'hébergement avant d'attribuer cette variation aux étudiants. Ce rapprochement pourrait éclairer la croissance du logement ordinaire en dépit du recul des effectifs universitaires.
+
+L'enquête sur la fixation durable des jeunes doit donc tenir compte de la structure du logement : accès à la propriété, stabilité locative, disponibilité des logements familiaux et occupation effective. Des logements supplémentaires ne signifient pas nécessairement davantage de familles ou une augmentation proportionnelle des habitants. L'identification des propriétaires bailleurs résidant ou non dans la commune, le suivi des transactions et des locations de courte durée, et la distinction entre logements individuels et communautés sont des pistes à approfondir.
+
 La progression du nombre de logements, la conservation du bâti ancien et la transformation des quartiers doivent être étudiées ensemble. Le recensement communal ne donne pas à lui seul l’histoire d’une rue. Des plans successifs, les permis de construire et les souvenirs d’habitants permettront d’établir à quels moments les changements du centre ancien, de Porette et de Grossetti ont pris forme.
 
 ## Les nouveaux lieux du savoir
@@ -227,3 +284,7 @@ L’histoire récente ne saurait être écrite depuis les seules statistiques. E
 - [Insee — Présentation du recensement et calendrier des collectes](https://www.insee.fr/fr/information/2383265).
 - [Insee — Fichier historique des campagnes de collecte 2015–2027](https://www.insee.fr/fr/statistiques/fichier/2383265/Fichier_historique_2015_2027.xlsx).
 - [Insee — Avancement du calendrier de diffusion, 17 décembre 2026](https://www.insee.fr/fr/information/9208717).
+- [Insee — Logement en 2007, base des indicateurs 1999 et 2007 (fichier XLS ancien, repéré)](https://www.insee.fr/fr/statistiques/2044723).
+- [Annuaire-Mairie — Statistiques historiques de Corte, reprise des RP1999 et RP2007](https://www.annuaire-mairie.fr/statistique-corte.html).
+- [Map-France — Logement à Corte, reprise du RP2007](https://www.map-france.com/Corte-20250/housing-Corte.html).
+- [Insee — Définition du statut d’occupation du logement](https://www.insee.fr/fr/metadonnees/definition/c1068).

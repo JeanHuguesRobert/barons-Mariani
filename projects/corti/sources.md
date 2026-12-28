@@ -156,6 +156,16 @@ Atlas : com_id=2B096, regroupement=UNIV, group_by=annee_universitaire, sum(effec
 
 Extraction de la ligne dep_code=2B, com_code=096 : campagne 2017, puis 2023, prochaine prévue 2028 (groupe 5). Le millésime 2023 repose sur une collecte locale, tandis que 2025 est une extrapolation.
 
+## Logement, statut d’occupation et ménages (28 décembre 2026)
+
+- [Insee — Dossier communal de Corte](https://www.insee.fr/fr/statistiques/2011101?geo=COM-2B096), extraction directe des tableaux LOG T1, LOG T10, nombre moyen d’occupants, contributions à l’évolution des résidences principales et FAM T1.
+- [Insee — Logement en 2007, base des indicateurs 1999 et 2007 (fichier XLS ancien, repéré)](https://www.insee.fr/fr/statistiques/2044723).
+- [Annuaire-Mairie — Statistiques historiques de Corte, reprise des RP1999 et RP2007](https://www.annuaire-mairie.fr/statistique-corte.html).
+- [Map-France — Logement à Corte, reprise du RP2007](https://www.map-france.com/Corte-20250/housing-Corte.html).
+- [Insee — Définition du statut d’occupation du logement](https://www.insee.fr/fr/metadonnees/definition/c1068).
+
+Série primaire de statut d’occupation 2012–2023. Chiffres 1999 et 2007 repris de publications secondaires, archive XLS Insee identifiée et téléchargée en mémoire, non décodée faute de lecteur. Distinguer propriété occupante et identité des bailleurs, ménages et communautés.
+
 ## Extrait consulté : tome I, édition FeniXX
 
 [Extrait PDF de 37 pages, ISBN numérique 9782307352044](https://excerpts.numilog.com/books/9782307352044.pdf), vérifié le 9 décembre 2026. Original de 1989, ISBN 2-86523-025-2 ; exemplaire numérisé issu des collections de la BnF selon la notice de fin d'extrait.
