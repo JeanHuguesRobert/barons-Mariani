@@ -3,7 +3,7 @@ title: "Talkinon / Talcinum — enquête géohistorique et hypothèse Minesteggi
 author: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-28"
 last_modified_at: "2026-12-28"
-version: "0.3"
+version: "0.4"
 status: "working hypothesis"
 document_role: "research-note"
 document_kind: "geohistorical-investigation"
@@ -214,3 +214,7 @@ L'hypothèse Minesteggio doit être abandonnée ou fortement révisée si :
 6. Comparaison avec les toponymes corses anciens et les formes modernes de la crête supposée.
 
 **Conclusion provisoire :** Talkinon ne doit pas être ajouté à l'atlas de Corti comme lieu définitivement localisé. Il doit y figurer comme **nœud problématique** relié à Talcini, Santa Mariona, I Bagni et à l'hypothèse Minesteggio, jusqu'à résolution de l'enquête.
+
+## Premier test du relief (28 décembre 2026)
+
+L’[analyse mesurée](https://corti.acorsica.org/ressources/talkinon-relief.html) montre que le point 38 (613 m) est masqué vers Corte, contrairement au premier point (653 m) et au sommet effectif du Monte Cecu (754 m). Le point 38 conserve une ligne de vue vers Santa Mariona. La BD TOPO confirme par ailleurs le toponyme de crête Serra d’Avena. Ces résultats orientent les recherches de terrain, sans identifier une structure ancienne.

@@ -32,7 +32,7 @@ review:
 
 L'atlas relie le récit aux lieux, aux événements, aux personnes et aux documents, selon l'approche GIS de [Survey](https://github.com/JeanHuguesRobert/survey/blob/main/docs/GIS_IMPACT_ANALYSIS.md) et les travaux cartographiques de [L'Orta](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/orta/atlas/README.md). Il constitue une extension éditoriale dont la projection interactive utilise la brique cartographique générique des Livres Vivants.
 
-Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 53 entrées documentaires, reliées à des références de [Corti d'Eri](https://corti.acorsica.org/ressources/inventaire-cortideri.html) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Quarante et une entrées disposent d’un repère cartographique, dont 40 repères documentaires et un point hypothétique : neuf issus de Mérimée, vingt-huit d’OpenStreetMap, un d’une notice mémorielle et deux fournis par le Principal pour Minesteggio et U Casinu, et le point candidat de la tour de guet (hypothèse personnelle). Douze lieux restent sans géométrie qualifiée.
+Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 55 entrées documentaires, reliées à des références de [Corti d'Eri](https://corti.acorsica.org/ressources/inventaire-cortideri.html) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Quarante-trois entrées disposent d’un repère cartographique, dont 42 repères documentaires et un point hypothétique : neuf issus de Mérimée, vingt-sept d’OpenStreetMap, un d’une notice mémorielle, un de Hub’Eau, deux de la BD TOPO et deux fournis par le Principal pour Minesteggio et U Casinu, ainsi que le point candidat de la tour de guet (hypothèse personnelle). Douze lieux restent sans géométrie qualifiée.
 
 | Lieu | Nature proposée | Articles de repérage |
 |---|---|---|
@@ -188,3 +188,7 @@ Le [lieu-dit Minesteja (point 40)](https://corti.acorsica.org/ressources/atlas.h
 ## Minesteghju : de la source aux fontaines
 
 Le [point 41](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-source-minesteghju) est désormais positionné d’après Hub’Eau, à 3,6 m du point OSM. Le [dossier historique de l’eau](https://corti.acorsica.org/ressources/minesteghju-eau.html) relie la source aux fontaines de Panate et des Quatre Canons et à l’histoire des usages collectifs et agricoles. Quatre nouveaux événements complètent la chronologie. Aucun tracé de canal n’a été inventé.
+
+## Relief de Talkinon
+
+Les repères BD TOPO [Monte Cecu (42)](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-monte-cecu) et [Serra d’Avena (43)](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-serra-d-avena) sont ajoutés sans modifier le point 38. L’[analyse comparative](https://corti.acorsica.org/ressources/talkinon-relief.html) distingue le sommet, le repère GeoNames et les deux hypothèses personnelles.

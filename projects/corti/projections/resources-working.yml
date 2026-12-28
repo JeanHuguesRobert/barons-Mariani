@@ -36,3 +36,6 @@ resources:
 - id: minesteghju-eau
   route: /ressources/minesteghju-eau.html
   source: projects/corti/research/minesteghju-eau.md
+- id: talkinon-relief
+  route: /ressources/talkinon-relief.html
+  source: projects/corti/research/talkinon-relief.md

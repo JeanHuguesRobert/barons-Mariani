@@ -864,6 +864,19 @@
       "label": "Corti — Minesteghju, l’eau des fontaines",
       "kind": "corpus-cross-reference",
       "observed_at": "2026-12-28"
+    },
+    "talkinon-relief": {
+      "label": "Corti — analyse exploratoire des bassins de visibilité",
+      "url": "https://corti.acorsica.org/ressources/talkinon-relief.html",
+      "kind": "corpus-cross-reference",
+      "observed_at": "2026-12-28"
+    },
+    "ign-bdtopo-relief": {
+      "label": "IGN BD TOPO V3 — détail orographique (WFS)",
+      "url": "https://data.geopf.fr/wfs?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&typeNames=BDTOPO_V3%3Adetail_orographique&outputFormat=application%2Fjson&srsName=CRS%3A84&bbox=9.150%2C42.325%2C9.170%2C42.338%2CCRS%3A84&count=100",
+      "kind": "open-cartographic-data",
+      "observed_at": "2026-12-28",
+      "attribution": "IGN"
     }
   },
   "events": [

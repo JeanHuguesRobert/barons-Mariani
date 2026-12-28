@@ -254,3 +254,5 @@ Chaque notice de document doit conserver son auteur, son titre, sa date (ou inte
 - [Musée de la Corse — La fontaine des quatre canons à Corti (1769–1778)](https://www.museudiacorsica.corsica/fr/collections/la-fontaine-des-quatre-canons-a-corti-1769-1778/)
 - [Corse Net Infos — Les fontaines historiques de Corte, un héritage en péril (2024)](https://www.corsenetinfos.corsica/Les-fontaines-historiques-de-Corte-un-heritage-en-peril_a79939.html)
 - [Corti — Minesteghju, l’eau des fontaines](https://corti.acorsica.org/ressources/minesteghju-eau.html)
+
+- [Talkinon — comparaison du relief et de la visibilité](https://corti.acorsica.org/ressources/talkinon-relief.html), analyse du 28 décembre 2026, données IGN RGE ALTI et BD TOPO, échantillons et calcul reproductible.

@@ -1524,7 +1524,8 @@
         "coordinate_method": "Coordonnées choisies par le Principal à partir de sa connaissance du terrain et de la vue supposée sur Corte"
       },
       "sources": [
-        "talkinon-geohistory"
+        "talkinon-geohistory",
+        "talkinon-relief"
       ],
       "events": [],
       "relations": [
@@ -1537,7 +1538,13 @@
       "manuscript_chapters": [
         "manuscript/02a-corte-avant-corte.md"
       ],
-      "note": "Jean Hugues Noël Robert propose ce point, à environ 442 m de la maison de Minesteggio, 302 m de Santa Mariona et 2,09 km de la citadelle à vol d’oiseau. Selon sa connaissance du terrain, le site offrirait une bonne vue sur Corte ; le Monte Cecu est plus élevé mais plus éloigné au nord. L’ancien point de travail (42.324110, 9.153963) est conservé dans l’enquête, à environ 102 m. Aucune tour, garnison, structure antique ou datation n’est attestée ici. La visibilité réelle et les éventuels vestiges restent à vérifier."
+      "note": "Jean Hugues Noël Robert propose ce point, à environ 442 m de la maison de Minesteggio, 302 m de Santa Mariona et 2,09 km de la citadelle à vol d’oiseau. Selon sa connaissance du terrain, le site offrirait une bonne vue sur Corte ; le Monte Cecu est plus élevé mais plus éloigné au nord. L’ancien point de travail (42.324110, 9.153963) est conservé dans l’enquête, à environ 102 m. Aucune tour, garnison, structure antique ou datation n’est attestée ici. La visibilité réelle et les éventuels vestiges restent à vérifier. Le calcul RGE ALTI du 28/12/2026 situe ce point à 612,89 m : le relief masque la citadelle (écart maximal 36,87 m sur la ligne de vue, à 135 m du point). Le premier point proposé offre une visibilité théorique bien meilleure sur la ville. Le nouveau point conserve en revanche une ligne de vue sur Santa Mariona. Résultats au sol nu ; ne démontrent ni présence ni absence de vestiges. Le point 38 n’est pas déplacé.",
+      "related_links": [
+        {
+          "label": "Comparaison mesurée des bassins de visibilité",
+          "url": "https://corti.acorsica.org/ressources/talkinon-relief.html"
+        }
+      ]
     },
     {
       "id": "corti:place:couvent-capucins",
@@ -1719,6 +1726,78 @@
         }
       ],
       "note": "La source de Minesteghju, sur la rive droite de l’Orta, alimente historiquement les fontaines de Corte par gravité. Station officielle BSS002NAQG (11106X0027/SOURCE), altitude 450 m ; coordonnées Hub’Eau vérifiées le 28/12/2026, à 3,6 m du point OSM. Le registre indique 6 637 mesures entre le 01/02/2008 et le 16/12/2026. La presse rapporte des débits de 80–100 l/s et de 15–20 l/s distribués aux fontaines en étiage. Le rapport BRGM de 2012 documente l’alimentation gravitaire et les difficultés d’évaluation du débit. Voir le dossier historique ; distinguer la ressource publique de celle du domaine privé."
+    },
+    {
+      "id": "corti:place:monte-cecu",
+      "name": "Monte Cecu",
+      "type": "sommet",
+      "status": "documentary-seed",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.15815869,
+          42.32990274
+        ]
+      },
+      "geometry_provenance": {
+        "source": "ign-bdtopo-relief",
+        "reference": "PAIOROGR0000000109749101",
+        "observed_at": "2026-12-28",
+        "role": "Repère nommé BD TOPO, précision planimétrique 30 m",
+        "precision": "mapped-object",
+        "coordinate_method": "WFS BDTOPO_V3:detail_orographique, CRS84"
+      },
+      "sources": [
+        "ign-bdtopo-relief",
+        "talkinon-relief"
+      ],
+      "events": [],
+      "manuscript_chapters": [
+        "manuscript/02a-corte-avant-corte.md"
+      ],
+      "note": "Repère BD TOPO nommé et validé, précision planimétrique déclarée 30 m. Altitude RGE ALTI 750,99 m au repère ; maximum échantillonné dans le voisinage à 754,47 m (42.3298577739, 9.1584019867). Les deux positions voient théoriquement le centre de Corte. Le repère GeoNames, plus au nord, ne doit pas être assimilé au sommet.",
+      "related_links": [
+        {
+          "label": "Étude du relief de Talkinon",
+          "url": "https://corti.acorsica.org/ressources/talkinon-relief.html"
+        }
+      ]
+    },
+    {
+      "id": "corti:place:serra-d-avena",
+      "name": "Serra d’Avena",
+      "type": "crête",
+      "status": "documentary-seed",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.154307,
+          42.3261603
+        ]
+      },
+      "geometry_provenance": {
+        "source": "ign-bdtopo-relief",
+        "reference": "PAIOROGR0000000109749100",
+        "observed_at": "2026-12-28",
+        "role": "Repère nommé BD TOPO, précision planimétrique 30 m",
+        "precision": "representative-area",
+        "coordinate_method": "WFS BDTOPO_V3:detail_orographique, CRS84"
+      },
+      "sources": [
+        "ign-bdtopo-relief",
+        "talkinon-relief"
+      ],
+      "events": [],
+      "manuscript_chapters": [
+        "manuscript/02a-corte-avant-corte.md"
+      ],
+      "note": "Toponyme « Serra d’Avena » validé dans BD TOPO, nature Crête, précision planimétrique déclarée 30 m. Repère nommé, non géométrie de toute la crête ; ne prouve pas une implantation ancienne.",
+      "related_links": [
+        {
+          "label": "Étude du relief de Talkinon",
+          "url": "https://corti.acorsica.org/ressources/talkinon-relief.html"
+        }
+      ]
     }
   ],
   "rule": "References locate topics in source documents. Published geometry is a sourced point of reference, not a surveyed location, historical boundary, protection perimeter or assertion of public access. OpenStreetMap-derived coordinates and object references retain ODbL 1.0 attribution and license; they describe contemporary cartographic reference points, not historical attestations.",

@@ -123,3 +123,7 @@ L’enquête archéologique demeure vivante. Les recherches universitaires et le
 - Philippe Pergola et Cinzia Vismara (dir.), [*Castellu (Haute-Corse) : un établissement rural de l’Antiquité tardive*](https://www.editions-msh.fr/livre/castellu-haute-corse/), 1989 ; [compte rendu dans la Revue des études anciennes](https://www.persee.fr/doc/rea_0035-2004_1990_num_92_3_5573_t1_0452_0000_2), 1990.
 - [Mérimée PA00099194, Ensemble religieux de San Giovanni](https://pop.culture.gouv.fr/notice/merimee/PA00099194) ; [Les fouilles de Saint-Jean de Corte](https://www.persee.fr/doc/bulmo_0007-473x_1961_num_119_2_8808_t1_0151_0000_2), *Bulletin monumental*, 1961.
 - Philippe Pergola, [*Une pieve rurale corse : Santa Mariona di Talcini*](https://m3c.universita.corsica/s/fr/item/9522), 1979, Médiathèque Culturelle de la Corse, 9522.
+
+### Premier test topographique
+
+Le 28 décembre 2026, une [analyse du relief IGN](https://corti.acorsica.org/ressources/talkinon-relief.html) compare les deux points proposés au Monte Cecu. Le premier emplacement à 653 m bénéficie d’une visibilité théorique sur le centre urbain ; le point 38 à 613 m est masqué par une crête voisine mais voit Santa Mariona. Le sommet effectif du Monte Cecu, autour de 754 m, voit également la ville. La topographie permet ainsi de hiérarchiser des hypothèses spatiales ; elle ne date ni n’identifie une implantation ancienne. Les coordonnées proposées restent conservées.

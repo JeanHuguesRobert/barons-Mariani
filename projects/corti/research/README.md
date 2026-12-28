@@ -35,3 +35,5 @@ Le [paquet directeur #165](https://github.com/JeanHuguesRobert/barons-Mariani/is
 L’enquête [réseau romain Tavignano–Golo](reseau-romain-tavignano-golo.md), enrichie en parallèle, constitue un contexte commun aux paquets relief et Terrier ; conserver ses propres traces et ne pas dupliquer les travaux en cours.
 
 Le premier chantier à reprendre dans cette conversation reste le bassin de visibilité de Talkinon. Les paquets Terrier, toponymie et eau peuvent avancer en parallèle avec des références croisées ; les nouvelles attestations alimentent récit, atlas, chronologie et ressources sans duplication. Les chantiers politiques et maçonniques sont indépendants du calcul du relief. Le parent reçoit les preuves et les changements éditoriaux effectivement intégrés.
+
+Premier résultat du paquet #187 : [comparaison du relief et des bassins de visibilité](https://corti.acorsica.org/ressources/talkinon-relief.html). Les deux points hypothétiques et le sommet du Monte Cecu ont été comparés sur un terrain commun ; les données et le programme de reproduction sont conservés.
