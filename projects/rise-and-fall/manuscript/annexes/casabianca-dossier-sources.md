@@ -243,3 +243,7 @@ Les index consulaires de Buenos Aires (film P14637, actes 1893-57 et 1895-15) pr
 ### Manuscrits et travaux universitaires — quatrième recherche
 
 [Annexe de provenance](casabianca-manuscrits-provenance.md) : thèse Beaucour sur Jean Sari identifiée et localisée dans le Sudoc, cotes TH 132 à Lille et TH 249 (1)–(5) à l’Institut de France ; tome III p.132 cité indépendamment en 1999. Trois ensembles de pages du mémoire Fleur repérés dans Moussia, et photocopie du brouillon Germiny avec correspondance 1963–1964 attestée p.6. Bibliographie originale enrichie sans modifier les références de Moussia.
+
+### Deuxième exploration — Luce et le Conseil des Cinq-Cents
+
+L'intervention du 28 nivôse an IV a été retrouvée dans la réimpression du Moniteur, t. XXVII, p.256 et pp.258–259. Le [dossier des actes et correspondances](casabianca-actes-correspondances.md), LC01, documente la lecture des deux parties, les positions de Luce et les objections. Première source textuelle directement retrouvée pour le discours cité par Moussia p.107 et Fleur pp.158–166 ; fac-similés et résultat final du débat à collationner.

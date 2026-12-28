@@ -41,6 +41,10 @@ L'article de Michel Vergé-Franceschi, publié en 1998, mobilise notamment le m�
 
 *Source : [VERGÉ-FRANCESCHI-1998 — Cahiers de la Méditerranée, 57](https://www.persee.fr/doc/camed_0395-9317_1998_num_57_1_1236).*
 
+Texte de l’intervention retrouvé dans la réimpression de 1843 du Moniteur universel, première partie p.256 et suite pp.258–259 (numéro du 23 janvier 1796). Luce soutient le message du Directoire : direction des travaux et mouvements des ports, constructions et artillerie par les marins, administration des approvisionnements et des fonds, contrôle distinct et largement indépendant. Le marin doit rendre un compte exact de ce qu’il reçoit et accomplit. Il défend une autorité de coordination dans les ports confiée à un marin mais exécutant la volonté gouvernementale, et propose un conseil d’amirauté auprès du gouvernement. Il vote contre la question préalable sur le message. Texte lu par l’OCR public du volume ; collation visuelle à faire. Le résultat législatif final reste à établir.
+
+*Source : [MONITEUR-AN-IV-28-NIVOSE — Réimpression, t. XXVII, pp.256, 258–259, séance du 28 nivôse an IV](https://archive.org/details/reimpressiondela27unse/page/256/mode/1up).*
+
 ## Parents
 
 - [Jean-Quilico de Casabianca](casabianca-personne-cas-jean-quilico.md) — p.153.

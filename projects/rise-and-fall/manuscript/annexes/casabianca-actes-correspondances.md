@@ -12,7 +12,7 @@ generated_by: ChatGPT
 
 [Lire Moussia](https://riseandfall.baronsmariani.org/ressources/moussia-2010.html) · [Audit de couverture](casabianca-audit-couverture.md) · [Dossier des sources](casabianca-dossier-sources.md)
 
-Première individualisation des longues notices (pp.45–49, 62–76, 113–118) : **67 unités de repérage**, certaines regroupant plusieurs pièces. Il ne s'agit pas de 67 originaux retrouvés : les documents et épisodes sont repérés dans le récit de Moussia. Les investigations de #193 et #195 restent différées. Les dates sont celles rapportées par l'autrice, à contrôler sur les originaux.
+Première individualisation des longues notices (pp.45–49, 62–76, 113–118) : **67 unités de repérage**, certaines regroupant plusieurs pièces. Il ne s'agit pas de 67 originaux retrouvés : les documents et épisodes sont repérés dans le récit de Moussia. Ce premier inventaire précédait les investigations des paquets #193 et #195 ; les résultats ultérieurs sont distingués ci-dessous. Les dates sont celles rapportées par l'autrice, à contrôler sur les originaux.
 
 ## Joseph-Marie — inventaire de Moussia, p.45
 
@@ -104,3 +104,41 @@ Première individualisation des longues notices (pp.45–49, 62–76, 113–118)
 - Les instructions de 1805 et de 1809 sont distinctes : ne pas déduire que les rapports périodiques furent remis ni que les griefs contre Morand furent établis.
 
 La prochaine passe poursuit la couverture des autres notices et des tableaux avant l'approfondissement des dossiers.
+
+## LC01 — Luce de Casabianca, opinion sur l'organisation de la Marine, 28 nivôse an IV (18 janvier 1796)
+
+### Identification et état de consultation
+
+**Texte retrouvé.** La réimpression du *Moniteur universel*, t. XXVII, Paris, Bureau central, 1843, publie l'intervention de Luce au Conseil des Cinq-Cents en deux parties : [p.256](https://archive.org/details/reimpressiondela27unse/page/256/mode/1up) (de « Casabiancà » dans l'OCR à l'annonce de la suite), puis [pp.258–259](https://archive.org/details/reimpressiondela27unse/page/258/mode/2up), sous le titre de suite de l'opinion de Casabianca (n°123, 3 pluviôse an IV, 23 janvier 1796). Le discours s'achève avant l'intervention de Villers. La [notice de la BnF](https://catalogue.bnf.fr/ark%3A/12148/cb311819153) confirme que la réimpression reproduit intégralement le journal pour cette période.
+
+Le [texte OCR du volume](https://archive.org/download/reimpressiondela27unse/reimpressiondela27unse_djvu.txt) a été effectivement récupéré le 28 décembre 2026 ; SHA256 du fichier de texte complet : `115846e3637834f718ff534c4b0e2d44b4e84fcb24569735d89eb49b63de63b1`. Les deux passages, respectivement 5 826 et 13 686 caractères dans l'OCR, ont été lus et isolés. Le [fichier DJVU XML](https://archive.org/download/reimpressiondela27unse/reimpressiondela27unse_djvu.xml) et le [scandata](https://archive.org/download/reimpressiondela27unse/reimpressiondela27unse_scandata.xml) permettent de repérer les pages imprimées : objets XML 265, 267, 268 (index à partir de zéro). Le texte présente des erreurs de reconnaissance ; les pages fac-similés n'ont pas été collationnées visuellement, l'accès PDF par le moteur de consultation ayant échoué. Les numéros de page et les bornes du discours ont été retrouvés par le texte et les métadonnées. Aucun fichier volumineux n'est ajouté au Git.
+
+Moussia p.107 indique que Fleur de Casabianca a reproduit ce discours aux pp.158–166 de son mémoire de 1996. Notre localisation permet une lecture indépendante de ce mémoire, sans dispenser de le retrouver. Le [Dictionnaire des parlementaires français, Robert et Cougny, t. I, notice Casabianca](https://www.assemblee-nationale.fr/histoire/biographies/1789-1889/Tome_1/CARPENTIER_CASSAIGNOLES.PDF#page=7) cite également sa conclusion ; il contient toutefois une erreur manifeste en datant son entrée aux Cinq-Cents de vendémiaire an VII, postérieure à sa mort. Le Moniteur atteste bien sa présence à la séance de nivôse an IV.
+
+### Le problème institutionnel et la réponse de Luce
+
+Luce compare le projet de réorganisation du Directoire et l'organisation issue des lois de brumaire. Les deux reconnaissent déjà plusieurs fonctions distinctes ; le désaccord central porte sur la direction technique des travaux et des mouvements des ports, de la construction et de l'artillerie. Au lieu de prendre la rivalité entre corps pour une donnée intangible, Luce demande de fonder la répartition des fonctions sur leur finalité et leur interdépendance.
+
+| Fonction | Proposition défendue par Luce |
+|---|---|
+| Direction des opérations et travaux techniques | Aux marins, parce qu'ils acquièrent par l'usage des navires, l'expérience et la réflexion la connaissance de leurs besoins et de leurs contraintes. |
+| Administration des ressources | Approvisionnements, garde des matériaux, comptabilité centrale et autres fonctions administratives restent à l'administration. |
+| Contrôle | Autorité distincte et largement indépendante : conservation, exactitude de l'emploi des ressources et du temps de travail, observation des lois et règlements, contrôle des actes et dépenses. |
+| Coordination dans les ports | Une autorité supérieure doit arbitrer les difficultés et exécuter la volonté du gouvernement ; Luce estime qu'elle devrait être confiée à un marin. |
+| Conseil auprès du gouvernement | Il propose de s'inspirer d'un conseil d'amirauté composé de marins expérimentés, pour rapprocher les décisions de la connaissance des réalités navales. |
+
+Son argument le plus original ne tient pas à un simple partage bureaucratique des postes. Les marins doivent pouvoir entretenir et réparer leurs navires en conditions difficiles, sans toujours disposer des moyens d'un arsenal ; les priver de la direction des travaux à terre affaiblit, selon lui, l'apprentissage indispensable à leur autonomie en mer. L'expérience d'utilisation nourrit la conception et la réparation, qui nourrissent à leur tour l'expérience. Cette boucle est le fondement de sa proposition.
+
+Il n'en conclut pas à une indépendance politique des marins. L'autorité proposée demeure subordonnée aux ordres gouvernementaux, les officiers sont des agents de la République, et le marin reste tenu de rendre un compte exact de ses ressources et de ses actes. Il vote pour le rejet de la question préalable sur le message du Directoire, c'est-à-dire contre l'éviction préalable de sa discussion ; cela n'atteste pas l'adoption de toutes ses propositions.
+
+### Les objections dans le même débat
+
+Le compte rendu permet aussi d'identifier les arguments adverses. Villers (pp.259–260) considère que la préparation matérielle peut relever d'administrateurs civils, au nom notamment de leur responsabilité. Defermont (p.260) soutient la compétence technique des officiers sur certains travaux, tout en récusant la concentration de pouvoirs dans un ordonnateur général. Marec défend la séparation de la préparation des ressources et de leur consommation, notamment pour maîtriser la dépense et la responsabilité. Ces interventions ne doivent pas être attribuées à Luce. La discussion est ajournée dans le compte rendu consulté ; le résultat législatif définitif demande un relevé des séances suivantes.
+
+### Lecture contemporaine — rapprochement avec le Corpus
+
+Le discours met en relation quatre dimensions qu'il convient de ne pas confondre : finalité définie politiquement, capacité effective de l'agent, autonomie opérationnelle et contrôle indépendant. Il ne prouve pas une filiation historique avec la doctrine contemporaine des Mandats ; c'est une convergence conceptuelle. La question centrale est celle de la délégation des moyens à ceux qui les comprennent et doivent agir, sans transfert de la souveraineté ni disparition du contrôle.
+
+L'objection de Defermont est tout aussi utile : la compétence nécessaire à l'action ne justifie pas automatiquement la concentration de toutes les fonctions chez le même agent. Le débat oppose ainsi plusieurs conceptions de la responsabilité et du partage du pouvoir. Il fournit un cas historique concret pour réfléchir à la distinction entre **capacité, autorité, mandat, acte et contrôle**.
+
+**Suite :** collationner les fac-similés, retrouver le message du Directoire et les lois des 2 et 3 brumaire an IV, puis le vote définitif ; comparer les autres interventions de Luce et le mémoire de Fleur. La nouvelle unité LC01 s'ajoute aux 67 unités initiales sans modifier leur numérotation.

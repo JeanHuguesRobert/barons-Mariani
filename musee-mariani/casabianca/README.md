@@ -125,3 +125,7 @@ Quatre entrées indépendantes supplémentaires (427 au total), annuaires, somma
 ### Quatrième passe de localisation des manuscrits
 
 Beaucour : Sudoc 086496123 et 040861554, exemplaires localisés par XML et multiwhere. Fleur : pp.34–42,129–130,158–166 à retrouver. Germiny : brouillon photocopié et lettres 1963–1964 attestés par Moussia. Aucun changement de graphe.
+
+### Deuxième exploration — interventions parlementaires
+
+LC01 : opinion de Luce, 28 nivôse an IV, Moniteur t. XXVII p.256 et pp.258–259, texte OCR consulté. 436 entrées biographiques (+1), graphe inchangé. Analyse et références dans l'annexe actes et correspondances.
