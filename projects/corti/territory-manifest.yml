@@ -28,6 +28,19 @@ integration:
     place_ref: "place:corte"
     memory_url: "https://corti.acorsica.org/ressources/atlas.html"
     mapping_policy: "map only stable, explicitly verified place identities; never infer identity from proximity alone"
+    place_links:
+      - source_place_id: "corti:place:citadelle"
+        target_place_ref: "place:corte-citadelle"
+        basis: "explicit identity: same Citadelle de Corte"
+        status: verified
+
+propagation:
+  consumer: "JeanHuguesRobert/inseme"
+  sync_script: "scripts/sync-corte-territory.mjs"
+  check_command: "node scripts/sync-corte-territory.mjs --check"
+  generated_paths:
+    - "packages/brique-oleole/src/data/corte-memory-places.js"
+    - "packages/brique-oleole/src/data/corte-place-links.json"
 
 purpose:
   - "Expose territorial memory alongside current observations."
