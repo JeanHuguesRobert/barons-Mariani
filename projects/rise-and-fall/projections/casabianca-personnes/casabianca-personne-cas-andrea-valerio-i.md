@@ -18,6 +18,12 @@ Identifiant : `CAS-ANDREA-VALERIO-I`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.140.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Moussia nomme son épouse Antonia Salicetti et leurs quatre enfants, et indique ne pas disposer d'autres renseignements sur ceux-ci.
+
+*Source : Moussia (2010), p. 41.*
+
 ## Parents
 
 - [Valerio I de Casabianca](casabianca-personne-cas-valerio-i.md) — p.140.

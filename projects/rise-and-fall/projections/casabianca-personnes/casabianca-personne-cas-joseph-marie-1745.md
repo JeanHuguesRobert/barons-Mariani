@@ -44,4 +44,4 @@ La notice donne le 1er juin 1745 à Venzolasca, corroborant la date préférée 
 
 ## Conjoints
 
-- [Anne-Marie Barnavon](casabianca-personne-barnavon-anne-marie.md) — p.142.
+- [Anne-Marie (Bernavon dans le récit) Barnavon](casabianca-personne-barnavon-anne-marie.md) — p.142.

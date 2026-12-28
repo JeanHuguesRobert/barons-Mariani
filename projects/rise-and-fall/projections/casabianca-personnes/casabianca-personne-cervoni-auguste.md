@@ -18,6 +18,12 @@ Identifiant : `CERVONI-AUGUSTE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.146.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Mort à soixante-dix ans sans postérité selon Moussia.
+
+*Source : Moussia (2010), p. 61.*
+
 ## Parents
 
 - [Caroline de Casabianca](casabianca-personne-cas-caroline-1804.md) — p.146.

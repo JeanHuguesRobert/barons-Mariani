@@ -19,6 +19,12 @@ Identifiant : `CAS-FELICE-1790`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.143.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Moussia renvoie au tableau 3 pour sa descendance, qu'elle ne développe pas.
+
+*Source : Moussia (2010), p. 28.*
+
 ## Parents
 
 - [François-Marie I de Casabianca](casabianca-personne-cas-francois-marie-i.md) — p.143.

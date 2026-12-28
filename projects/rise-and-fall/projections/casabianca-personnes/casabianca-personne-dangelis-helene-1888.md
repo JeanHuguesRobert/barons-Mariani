@@ -16,14 +16,20 @@ license: CC BY-SA 4.0
 Identifiant : `DANGELIS-HELENE-1888`.
 
 - **Naissance / baptême :** 1888
-- **Décès :** 1961
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.143.
+- **Décès :** 1961-12-18
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.143; p.52.
 - **Statut :** rapporte.
+
+## Biographie d’après Moussia
+
+Épouse Émile Flach en octobre 1912 ; mère de trois enfants selon le récit. Décède le 18 décembre 1961 et repose dans la tombe d'Angelis à Bastia.
+
+*Source : Moussia (2010), p. 52.*
 
 ## Parents
 
 - [Marie-Louise de Casabianca](casabianca-personne-cas-marie-louise-1855.md) — p.143.
-- [G. d'Angelis](casabianca-personne-dangelis-g.md) — p.143.
+- [Gaston d'Angelis](casabianca-personne-dangelis-g.md) — p.143.
 
 ## Enfants
 

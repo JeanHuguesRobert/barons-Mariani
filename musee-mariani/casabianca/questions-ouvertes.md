@@ -107,3 +107,10 @@
 - P.127 note 1 : implantation de Nicolò de Rivarola à Oletta, fonctions de Domenico et engagement d'Antonio ; ascendance historique ajoutée. Retrouver les actes de Chiavari et de Corse dans l'approfondissement documentaire.
 - P.128 : décès de Rose-Marie Vittini le 18 février 1905, contre 1805 p.132. Baccalauréat de Charles Donati en 1809 : incompatible avec 1891, 1909 probable. Décès d'Étienne le 14 septembre 1913 p.128 contre le 13 p.132.
 - Pp.131–132 et tableau 14 : orthographes divergentes et liens de parenté d'origine différente ; ne pas assimiler adoption, changement de nom ou enfant d'une union antérieure à une filiation biologique. Les nouvelles générations n'ont pas été ajoutées.
+
+## Dernière passe des notices
+
+- Joséphine Cervoni : p.61 propose 1868–1880 avec doute ; père décédé en 1833. Dates non reprises comme établies.
+- Branche normande pp.88–89 : les nombres d'enfants de Bernard (1919), Alain, François (1920) et Marie-Thérèse excèdent les liens actuels. Collation des générations restantes à poursuivre.
+- Bernavon/Barnavon : variante narrative/tableau conservée ; les dates 1768–1822 proviennent de p.48.
+- Les 63 fiches sans notice sont listées dans l'audit ; 11 limites explicites de Moussia, 52 cas restant à qualifier.

@@ -29,7 +29,7 @@ Achille Jacques Napoléon, né en juin 1802, peut-être à Mantoue ; filleul de 
 ## Parents
 
 - [Joseph-Marie de Casabianca](casabianca-personne-cas-joseph-marie-1745.md) — p.142.
-- [Anne-Marie Barnavon](casabianca-personne-barnavon-anne-marie.md) — p.142.
+- [Anne-Marie (Bernavon dans le récit) Barnavon](casabianca-personne-barnavon-anne-marie.md) — p.142.
 
 ## Enfants
 

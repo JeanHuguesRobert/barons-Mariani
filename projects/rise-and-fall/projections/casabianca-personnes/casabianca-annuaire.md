@@ -15,7 +15,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 
 **425 personnes disposant d’une fiche.**
 
-**338 fiches enrichies de notices biographiques**, avec distinction entre le récit familial et les sources indépendantes.
+**362 fiches enrichies de notices biographiques**, avec distinction entre le récit familial et les sources indépendantes.
 
 [Lire le chapitre Les Casabianca](https://riseandfall.baronsmariani.org/ressources/casabianca.html) · [Dossier de sources](https://riseandfall.baronsmariani.org/ressources/casabianca-dossier-sources.html) · [Bibliographie et index](https://riseandfall.baronsmariani.org/ressources/casabianca-bibliographie-index.html)
 
@@ -65,9 +65,9 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Caroline Baille de Coselbonne](casabianca-personne-coselbonne-caroline.md) | 1858 | 1929 |
 | [Henri Baille de Coselbonne](casabianca-personne-coselbonne-henri.md) | 1813 | 1886 |
 | [Ilaria Baille de Coselbonne](casabianca-personne-coselbonne-ilaria.md) | 1860 | 1930 |
-| [Y. Balohé](casabianca-personne-balohe-y.md) | — | — |
+| [Yvonne Balohé](casabianca-personne-balohe-y.md) | — | 1965-04-05 |
 | [Anna-Porzia Barbaggi](casabianca-personne-barbaggi-anna-porzia.md) | — | 1822 |
-| [Anne-Marie Barnavon](casabianca-personne-barnavon-anne-marie.md) | — | — |
+| [Anne-Marie (Bernavon dans le récit) Barnavon](casabianca-personne-barnavon-anne-marie.md) | 1768 | 1822 |
 | [Colonel Bay](casabianca-personne-bay-colonel.md) | — | — |
 | [Marie Benedetti](casabianca-personne-benedetti-marie.md) | — | — |
 | [Jeanne Benigni](casabianca-personne-benigni-jeanne.md) | 1904-08-30 | 2001-05-05 |
@@ -101,9 +101,9 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Monique Commentry](casabianca-personne-commentry-monique.md) | 1926 | — |
 | [Corscia](casabianca-personne-corscia-epouse-francesco.md) | — | — |
 | [François d'Angelis](casabianca-personne-dangelis-francois-1882.md) | 1882 | 1950 |
-| [G. d'Angelis](casabianca-personne-dangelis-g.md) | — | 1909 |
+| [Gaston d'Angelis](casabianca-personne-dangelis-g.md) | — | 1909 |
 | [Gaston d'Angelis](casabianca-personne-dangelis-gaston-1924.md) | 1924 | 1996 |
-| [Hélène d'Angelis](casabianca-personne-dangelis-helene-1888.md) | 1888 | 1961 |
+| [Hélène d'Angelis](casabianca-personne-dangelis-helene-1888.md) | 1888 | 1961-12-18 |
 | [Joseph d'Angelis](casabianca-personne-dangelis-joseph-1884.md) | 1884 | 1971 |
 | [André Courtet d'Arquinvilliers](casabianca-personne-arquinvilliers-a.md) | 1859 | 1936 |
 | [Louis de Beaumont](casabianca-personne-beaumont-louis.md) | — | — |
@@ -113,7 +113,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [L. H. de Cas (nom d’usage)](casabianca-personne-cas-reverend-lh-de-cas.md) | — | — |
 | [Achille de Casabianca](casabianca-personne-cas-achille-1802.md) | 1802-06 | 1877-03-19 |
 | [Adrien de Casabianca](casabianca-personne-cas-adrien.md) | 1854 | 1920 |
-| [Alain de Casabianca](casabianca-personne-cas-alain-1946.md) | 1946 | 1996 |
+| [Alain de Casabianca](casabianca-personne-cas-alain-1946.md) | 1946-05-01 | 1996-03-07 |
 | [Alphonse de Casabianca](casabianca-personne-cas-alphonse-1884.md) | 1884 | 1953 |
 | [Alphonse II de Casabianca](casabianca-personne-cas-alphonse-ii.md) | 1822 | 1859-06-24 |
 | [Alphonso (Alphonse I) de Casabianca](casabianca-personne-cas-alphonse-i.md) | — | 1685-07-28 |
@@ -137,7 +137,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Bernard de Casabianca](casabianca-personne-cas-bernard-1919.md) | 1919 | — |
 | [Bernardino de Casabianca](casabianca-personne-cas-bernardino.md) | — | — |
 | [Bernardo de Casabianca](casabianca-personne-cas-bernardo-1586.md) | bapt. 1586-12-20 | — |
-| [Bertrand de Casabianca](casabianca-personne-cas-bertrand-1947.md) | 1947 | 1992 |
+| [Bertrand de Casabianca](casabianca-personne-cas-bertrand-1947.md) | 1947-06-18 | 1992-05-07 |
 | [Cambia (Candida) de Casabianca](casabianca-personne-cas-cambia.md) | — | — |
 | [Camillo I de Casabianca](casabianca-personne-cas-camillo-i.md) | — | — |
 | [Camillo II de Casabianca](casabianca-personne-cas-camillo-ii.md) | — | — |
@@ -337,7 +337,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Frediano de Mari](casabianca-personne-mari-frediano.md) | 1929-04-01 | 1989-06-03 |
 | [Jules-Étienne de Mari](casabianca-personne-mari-je.md) | — | — |
 | [Philippe de Mari](casabianca-personne-mari-philippe.md) | 1927-06-26 | 1993-08-30 |
-| [L. de Maupoint de Vandeuil](casabianca-personne-maupoint-l.md) | 1809 | 1870 |
+| [Louis de Maupoint de Vandeuil](casabianca-personne-maupoint-l.md) | 1809 | 1870 |
 | [Louis de Poli](casabianca-personne-poli-l.md) | 1786 | — |
 | [Nina de Poli](casabianca-personne-poli-nina.md) | 1800-03-11 | 1866-11-16 |
 | [Philippe-Marie de Poli](casabianca-personne-poli-philippe-marie.md) | — | — |

@@ -18,6 +18,12 @@ Identifiant : `QUATREBARBES-ELISABETH`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.146; p.77.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Armand de Landevoisin ; trois filles, Annick, Marie et Elisabeth, selon Moussia.
+
+*Source : Moussia (2010), p. 77.*
+
 ## Conjoints
 
 - [Armand](casabianca-personne-landevoisin-armand-fils.md) — p.146.

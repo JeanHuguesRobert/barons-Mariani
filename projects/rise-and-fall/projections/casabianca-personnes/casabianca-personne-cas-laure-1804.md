@@ -29,7 +29,7 @@ Née à Mantoue le 30 mars 1804, épouse son cousin François-Xavier III en 1822
 ## Parents
 
 - [Joseph-Marie de Casabianca](casabianca-personne-cas-joseph-marie-1745.md) — p.142.
-- [Anne-Marie Barnavon](casabianca-personne-barnavon-anne-marie.md) — p.142.
+- [Anne-Marie (Bernavon dans le récit) Barnavon](casabianca-personne-barnavon-anne-marie.md) — p.142.
 
 ## Enfants
 

@@ -19,6 +19,12 @@ Identifiant : `CAS-RAPHAEL-FXIV`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.147.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Moussia indique qu'il meurt avant 1894 et qu'elle ne dispose d'aucun autre renseignement.
+
+*Source : Moussia (2010), p. 84.*
+
 ## Parents
 
 - [François-Xavier IV de Casabianca](casabianca-personne-cas-francois-xavier-iv.md) — p.147.

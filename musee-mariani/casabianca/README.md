@@ -101,3 +101,7 @@ Relecture pp.95–106 et 120–123 ; 224 personnes enrichies, 261 entrées. Méd
 ### Rivarola et Donati : derniers tableaux
 
 426 personnes, 666 relations, 425 fiches sélectionnées, 338 personnes enrichies par 379 entrées. Quatre ascendants Rivarola-Barbaggi ajoutés, 30 fiches existantes enrichies ; contradictions préservées. Voir le dossier des sources.
+
+### Passe ciblée sur les notices restantes
+
+426 personnes, 666 relations, 425 fiches, 362 personnes enrichies, 403 entrées. 63 fiches sans notice ; limites explicites de Moussia distinguées des lacunes de collation.

@@ -39,4 +39,4 @@ Marie-Louise Catherine épouse Gaston d'Angelis, caissier de la Banque de France
 
 ## Conjoints
 
-- [G. d'Angelis](casabianca-personne-dangelis-g.md) — p.143.
+- [Gaston d'Angelis](casabianca-personne-dangelis-g.md) — p.143.

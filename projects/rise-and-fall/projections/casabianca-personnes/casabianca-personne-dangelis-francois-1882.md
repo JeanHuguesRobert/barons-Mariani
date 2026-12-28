@@ -29,7 +29,7 @@ Carrière diplomatique, consul en Égypte ; épouse Angéline Colonna de Lecca. 
 ## Parents
 
 - [Marie-Louise de Casabianca](casabianca-personne-cas-marie-louise-1855.md) — p.143.
-- [G. d'Angelis](casabianca-personne-dangelis-g.md) — p.143.
+- [Gaston d'Angelis](casabianca-personne-dangelis-g.md) — p.143.
 
 ## Enfants
 

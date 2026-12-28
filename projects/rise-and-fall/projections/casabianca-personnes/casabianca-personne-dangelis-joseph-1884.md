@@ -29,8 +29,8 @@ Employé à la Banque de France, puis au Crédit industriel et commercial ; épo
 ## Parents
 
 - [Marie-Louise de Casabianca](casabianca-personne-cas-marie-louise-1855.md) — p.143.
-- [G. d'Angelis](casabianca-personne-dangelis-g.md) — p.143.
+- [Gaston d'Angelis](casabianca-personne-dangelis-g.md) — p.143.
 
 ## Conjoints
 
-- [Y. Balohé](casabianca-personne-balohe-y.md) — p.143.
+- [Yvonne Balohé](casabianca-personne-balohe-y.md) — p.143.

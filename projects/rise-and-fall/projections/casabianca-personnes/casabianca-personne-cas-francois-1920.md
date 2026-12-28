@@ -20,6 +20,12 @@ Identifiant : `CAS-FRANCOIS-1920`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.149.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Deux enfants du premier mariage avec Andrée Legay, trois fils du second mariage avec Christiane Ruedolf selon Moussia ; les tableaux ne reproduisent qu'une partie de cette descendance.
+
+*Source : Moussia (2010), p. 89.*
+
 ## Parents
 
 - [Antoine-André III de Casabianca](casabianca-personne-cas-antoine-andre-iii.md) — p.149.

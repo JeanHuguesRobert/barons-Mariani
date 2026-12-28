@@ -19,6 +19,12 @@ Identifiant : `FLACH-GEORGES`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.143; patronyme non indiqué dans le tableau.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Participe à la Résistance pendant la Seconde Guerre mondiale selon Moussia ; meurt jeune à Marseille, sans postérité.
+
+*Source : Moussia (2010), p. 53.*
+
 ## Parents
 
 - [Hélène d'Angelis](casabianca-personne-dangelis-helene-1888.md) — p.143.

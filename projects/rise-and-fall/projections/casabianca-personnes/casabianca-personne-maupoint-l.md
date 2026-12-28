@@ -1,5 +1,5 @@
 ---
-title: "L. de Maupoint de Vandeuil"
+title: "Louis de Maupoint de Vandeuil"
 date: "2026-12-28"
 status: working-draft
 language: fr
@@ -9,7 +9,7 @@ visibility: public
 license: CC BY-SA 4.0
 ---
 
-# L. de Maupoint de Vandeuil
+# Louis de Maupoint de Vandeuil
 
 [Retour à l’annuaire](casabianca-annuaire.md)
 
@@ -19,6 +19,12 @@ Identifiant : `MAUPOINT-L`.
 - **Décès :** 1870
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.146; seconde union.
 - **Statut :** rapporte.
+
+## Biographie d’après Moussia
+
+Louis de Maupoint de Vandeuil, colonel, fils du général homonyme et d'Irène Cervoni. Épouse sa cousine Marie-Adélaïde Cervoni en secondes noces de celle-ci ; mort pendant la guerre de 1870.
+
+*Source : Moussia (2010), p. 61.*
 
 ## Conjoints
 

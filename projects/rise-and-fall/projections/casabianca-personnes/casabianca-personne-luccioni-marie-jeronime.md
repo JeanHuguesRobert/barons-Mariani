@@ -18,6 +18,12 @@ Identifiant : `LUCCIONI-MARIE-JERONIME`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.142.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse François-Xavier II, dont Moussia rapporte deux fils et deux filles ; l'une de ces dernières reste anonyme.
+
+*Source : Moussia (2010), p. 44–45.*
+
 ## Enfants
 
 - [François-Louis Camille Joyeux de Casabianca](casabianca-personne-cas-joyeux.md) — p.142.

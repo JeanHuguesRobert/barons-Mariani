@@ -35,7 +35,7 @@ Chaque page a été classée et rapprochée des localisateurs explicites des TSV
 | Index | 3 |
 | Sommaire | 2 |
 
-Sur 106 pages de récit, 102 portent au moins un renvoi biographique direct après la présente tranche. Avant celle-ci, 10 pages n’en avaient pas (9, 10, 11, 21, 23, 24, 25, 26, 108, 109). Il en reste 4 (9, 21, 23, 24). Les pages sans renvoi sont principalement du contexte historique, déjà partiellement exploité dans le récit ; elles ne sont pas assimilées à des pages ignorées. Le registre atteint 338 personnes enrichies et 379 entrées après la collation Rivarola et Donati.
+Sur 106 pages de récit, 102 portent au moins un renvoi biographique direct après la présente tranche. Avant celle-ci, 10 pages n’en avaient pas (9, 10, 11, 21, 23, 24, 25, 26, 108, 109). Il en reste 4 (9, 21, 23, 24). Les pages sans renvoi sont principalement du contexte historique, déjà partiellement exploité dans le récit ; elles ne sont pas assimilées à des pages ignorées. Le registre atteint 362 personnes enrichies et 403 entrées après la nouvelle passe ciblée.
 
 ## Priorités de collation en largeur
 
@@ -73,15 +73,15 @@ B = notices biographiques ; P = personnes ; R = relations ; Bib = bibliographie 
 | 17 | Récit | Neri anciens | 3 | 1 | 0 | 0 | 0 | Renvoi biographique | Filiations ; contexte socio-économique p.21 |
 | 18 | Récit | Neri anciens | 4 | 2 | 0 | 0 | 0 | Renvoi biographique | Filiations ; contexte socio-économique p.21 |
 | 19 | Récit | Neri anciens | 3 | 2 | 0 | 0 | 0 | Renvoi biographique | Filiations ; contexte socio-économique p.21 |
-| 20 | Récit | Neri anciens | 6 | 7 | 0 | 0 | 0 | Renvoi biographique | Filiations ; contexte socio-économique p.21 |
+| 20 | Récit | Neri anciens | 7 | 7 | 0 | 0 | 0 | Renvoi biographique | Filiations ; contexte socio-économique p.21 |
 | 21 | Récit | Neri anciens | 0 | 0 | 0 | 0 | 0 | Pas de renvoi bio direct | Filiations ; contexte socio-économique p.21 |
-| 22 | Récit | Pietro III et Révolution | 1 | 1 | 0 | 0 | 0 | Renvoi biographique | Contexte pp.23–26 ; actes et fratries #195 |
+| 22 | Récit | Pietro III et Révolution | 2 | 1 | 0 | 0 | 0 | Renvoi biographique | Contexte pp.23–26 ; actes et fratries #195 |
 | 23 | Récit | Pietro III et Révolution | 0 | 0 | 0 | 0 | 0 | Pas de renvoi bio direct | Contexte pp.23–26 ; actes et fratries #195 |
 | 24 | Récit | Pietro III et Révolution | 0 | 0 | 0 | 0 | 0 | Pas de renvoi bio direct | Contexte pp.23–26 ; actes et fratries #195 |
 | 25 | Récit | Pietro III et Révolution | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Contexte pp.23–26 ; actes et fratries #195 |
 | 26 | Récit | Pietro III et Révolution | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Contexte pp.23–26 ; actes et fratries #195 |
 | 27 | Récit | Pietro III et Révolution | 11 | 8 | 0 | 0 | 0 | Renvoi biographique | Contexte pp.23–26 ; actes et fratries #195 |
-| 28 | Récit | Pietro III et Révolution | 10 | 3 | 0 | 0 | 0 | Renvoi biographique | Contexte pp.23–26 ; actes et fratries #195 |
+| 28 | Récit | Pietro III et Révolution | 11 | 3 | 0 | 0 | 0 | Renvoi biographique | Contexte pp.23–26 ; actes et fratries #195 |
 | 29 | Récit | Lignée directe récente | 5 | 4 | 0 | 0 | 0 | Renvoi biographique | Carrières, migrations ; descendants récents à collationner |
 | 30 | Récit | Lignée directe récente | 3 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières, migrations ; descendants récents à collationner |
 | 31 | Récit | Lignée directe récente | 2 | 1 | 0 | 0 | 0 | Renvoi biographique | Carrières, migrations ; descendants récents à collationner |
@@ -94,19 +94,19 @@ B = notices biographiques ; P = personnes ; R = relations ; Bib = bibliographie 
 | 38 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
 | 39 | Récit | Collatéraux Neri | 9 | 2 | 0 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
 | 40 | Récit | Collatéraux Neri | 4 | 2 | 2 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
-| 41 | Récit | Collatéraux Neri | 6 | 3 | 2 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
+| 41 | Récit | Collatéraux Neri | 7 | 3 | 2 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
 | 42 | Récit | Collatéraux Neri | 6 | 1 | 1 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
 | 43 | Récit | Collatéraux Neri | 8 | 5 | 0 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
-| 44 | Récit | Collatéraux Neri | 8 | 3 | 2 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
-| 45 | Récit | Joseph-Marie | 4 | 2 | 3 | 0 | 0 | Renvoi biographique | Décomposer la longue notice et contrôler actes #195 |
+| 44 | Récit | Collatéraux Neri | 9 | 3 | 2 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
+| 45 | Récit | Joseph-Marie | 5 | 2 | 3 | 0 | 0 | Renvoi biographique | Décomposer la longue notice et contrôler actes #195 |
 | 46 | Récit | Joseph-Marie | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Décomposer la longue notice et contrôler actes #195 |
 | 47 | Récit | Joseph-Marie | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Décomposer la longue notice et contrôler actes #195 |
-| 48 | Récit | Joseph-Marie | 4 | 0 | 0 | 0 | 0 | Renvoi biographique | Décomposer la longue notice et contrôler actes #195 |
+| 48 | Récit | Joseph-Marie | 5 | 1 | 0 | 0 | 0 | Renvoi biographique | Décomposer la longue notice et contrôler actes #195 |
 | 49 | Récit | Joseph-Marie | 6 | 0 | 1 | 0 | 0 | Renvoi biographique | Décomposer la longue notice et contrôler actes #195 |
 | 50 | Récit | Neri et Mariani | 3 | 0 | 0 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
 | 51 | Récit | Neri et Mariani | 8 | 5 | 2 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
-| 52 | Récit | Neri et Mariani | 6 | 0 | 0 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
-| 53 | Récit | Neri et Mariani | 5 | 4 | 0 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
+| 52 | Récit | Neri et Mariani | 10 | 2 | 0 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
+| 53 | Récit | Neri et Mariani | 7 | 4 | 0 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
 | 54 | Récit | Neri et Mariani | 5 | 5 | 0 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
 | 55 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
 | 56 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
@@ -114,7 +114,7 @@ B = notices biographiques ; P = personnes ; R = relations ; Bib = bibliographie 
 | 58 | Récit | Joyeux | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrière et mémoires ; #193/#195 |
 | 59 | Récit | Joyeux | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrière et mémoires ; #193/#195 |
 | 60 | Récit | Joyeux | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrière et mémoires ; #193/#195 |
-| 61 | Récit | Joyeux | 6 | 1 | 0 | 0 | 0 | Renvoi biographique | Carrière et mémoires ; #193/#195 |
+| 61 | Récit | Joyeux | 9 | 2 | 0 | 0 | 0 | Renvoi biographique | Carrière et mémoires ; #193/#195 |
 | 62 | Récit | Joyeux | 4 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrière et mémoires ; #193/#195 |
 | 63 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
 | 64 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
@@ -130,20 +130,20 @@ B = notices biographiques ; P = personnes ; R = relations ; Bib = bibliographie 
 | 74 | Récit | François-Xavier III et Raphaël II | 4 | 3 | 2 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
 | 75 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
 | 76 | Récit | François-Xavier III et Raphaël II | 3 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
-| 77 | Récit | François-Xavier III et Raphaël II | 11 | 8 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
+| 77 | Récit | François-Xavier III et Raphaël II | 12 | 8 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
 | 78 | Récit | François-Xavier III et Raphaël II | 10 | 3 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
 | 79 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
 | 80 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
 | 81 | Récit | Branche sénatoriale | 1 | 1 | 0 | 0 | 0 | Renvoi biographique | Carrières, réforme et maison ; collation |
 | 82 | Récit | Branche sénatoriale | 7 | 6 | 0 | 0 | 0 | Renvoi biographique | Carrières, réforme et maison ; collation |
 | 83 | Récit | Branche sénatoriale | 6 | 3 | 1 | 0 | 0 | Renvoi biographique | Carrières, réforme et maison ; collation |
-| 84 | Récit | Branche sénatoriale | 12 | 7 | 8 | 0 | 0 | Renvoi biographique | Carrières, réforme et maison ; collation |
+| 84 | Récit | Branche sénatoriale | 14 | 7 | 8 | 0 | 0 | Renvoi biographique | Carrières, réforme et maison ; collation |
 | 85 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
 | 86 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
 | 87 | Récit | Ampugnani, Normandie, Bastia | 10 | 9 | 0 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
-| 88 | Récit | Ampugnani, Normandie, Bastia | 17 | 15 | 4 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
-| 89 | Récit | Ampugnani, Normandie, Bastia | 13 | 11 | 5 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
-| 90 | Récit | Ampugnani, Normandie, Bastia | 12 | 10 | 0 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
+| 88 | Récit | Ampugnani, Normandie, Bastia | 19 | 16 | 4 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
+| 89 | Récit | Ampugnani, Normandie, Bastia | 17 | 12 | 5 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
+| 90 | Récit | Ampugnani, Normandie, Bastia | 14 | 10 | 0 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
 | 91 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
 | 92 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
 | 93 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
@@ -287,3 +287,92 @@ Pages 154–158 et 127–135 rapprochées ; 34 entrées supplémentaires, quatre
 | 153 | 4 |
 
 Ce décompte est un indicateur de travail, non une mesure d'exhaustivité familiale. Priorité aux groupes les plus nombreux : p.146 et p.149. Distinguer une information narrative encore inexploitée d'une cellule ne donnant que le nom et les dates. Ne pas fabriquer une notice redondante à partir de ces seules données. Les rapprochements visuels et les générations contemporaines demeurent à traiter.
+
+## Passe ciblée sur les 87 fiches restantes
+
+La confrontation des pages 20, 22, 27–28, 41, 44–45, 48, 52–53, 61, 77, 84, 87–90, 95–96 avec les fiches a permis 24 nouvelles notices. Le registre conserve 425 fiches sélectionnées, dont 362 enrichies et 63 sans notice. Parmi celles-ci, 11 correspondent à une absence explicite de renseignements supplémentaires dans le récit. Pour les 52 autres, la collation ciblée ne démontre pas une absence définitive de données. Le graphe peut déjà contenir les filiations et les dates.
+
+| Premier tableau cité (page) | Fiches restantes |
+|---:|---:|
+| 140 | 6 |
+| 141 | 5 |
+| 142 | 2 |
+| 143 | 3 |
+| 144 | 1 |
+| 146 | 15 |
+| 147 | 4 |
+| 148 | 4 |
+| 149 | 14 |
+| 150 | 2 |
+| 152 | 3 |
+| 153 | 4 |
+
+### Inventaire nominatif des lacunes de notice
+
+Identifiants canoniques, non nouvelles personnes. Les catégories reflètent cette passe, pas une preuve d’exhaustivité.
+
+| Fiche | Localisateur | État |
+|---|---|---|
+| CAS-PIETRO-PAOLO-II | p.140 | Données tabulaires ou renseignements à approfondir |
+| CAS-FRANCESCO-VALERIO-I | p.140 | Limite explicitée par Moussia, p.41 : seul son fils est connu |
+| CAS-VALERIO-FRANCESCO | p.140 | Données tabulaires ou renseignements à approfondir |
+| CAS-MARTINO-ANDREA | p.140 | Limite explicitée par Moussia, p.41 |
+| CAS-CATARINA-ANDREA | p.140 | Limite explicitée par Moussia, p.41 |
+| CAS-MARIA-ANDREA | p.140 | Limite explicitée par Moussia, p.41 |
+| MORLAS-CATHERINE | p.141 | Données tabulaires ou renseignements à approfondir |
+| PETRIGNANI-MADELEINE | p.141 | Données tabulaires ou renseignements à approfondir |
+| CAS-CARLO-FRANCESCO | p.141 | Limite explicitée par Moussia, p.20 |
+| BUTTAFOCO-LAURA | p.141 | Données tabulaires ou renseignements à approfondir |
+| CAS-MARIE-MADELEINE-FS-I | p.141 | Limite explicitée par Moussia, p.44 |
+| CAS-QUILICO-1736 | p.142 | Limite explicitée par Moussia, p.27 |
+| CAS-ORIA-MARIA-1738 | p.142 | Limite explicitée par Moussia, p.27 |
+| TADDEI-JF | p.143 | Données tabulaires ou renseignements à approfondir |
+| MARCHETTI-EPOUX-FELICE | p.143 | Données tabulaires ou renseignements à approfondir |
+| CARREGA-EPOUX-MARIQUITA | p.143 | Données tabulaires ou renseignements à approfondir |
+| CAS-CECILIA | p.152 | Limite explicitée par Moussia, p.95 |
+| CAS-ANTON-PIETRO | p.152 | Limite explicitée par Moussia, p.95 |
+| CAS-SANTO | p.152 | Limite explicitée par Moussia, p.95 |
+| CAS-MARIE-JEANNE-ROSSI | p.153 | Données tabulaires ou renseignements à approfondir |
+| CAS-MARIE-TOUSSAINTE-ROSSI | p.153 | Données tabulaires ou renseignements à approfondir |
+| CAS-MARIE-FRANCOIS-II | p.153 | Données tabulaires ou renseignements à approfondir |
+| CAS-TERESA-FRANCOIS-II | p.153 | Données tabulaires ou renseignements à approfondir |
+| ARNAUD-M | p.146 | Données tabulaires ou renseignements à approfondir |
+| FRANCESCHI-H | p.146 | Données tabulaires ou renseignements à approfondir |
+| LANDEVOISIN-ARMAND | p.146 | Données tabulaires ou renseignements à approfondir |
+| FRANCESCHI-S | p.146 | Données tabulaires ou renseignements à approfondir |
+| CERVONI-ERNEST-1860 | p.146 | Données tabulaires ou renseignements à approfondir |
+| REYMOND-M | p.146 | Données tabulaires ou renseignements à approfondir |
+| CERVONI-LOUISE-1868 | p.146 | Données tabulaires ou renseignements à approfondir |
+| VALROGER-S | p.146 | Données tabulaires ou renseignements à approfondir |
+| ALEXIEFF-K | p.146 | Données tabulaires ou renseignements à approfondir |
+| CERVONI-LOUISE-1859 | p.146 | Données tabulaires ou renseignements à approfondir |
+| CERVONI-MADELEINE | p.146 | Données tabulaires ou renseignements à approfondir |
+| AJACCIO-J | p.146 | Données tabulaires ou renseignements à approfondir |
+| CERVONI-FELICIA | p.146 | Données tabulaires ou renseignements à approfondir |
+| CERVONI-HENRIETTE | p.146 | Données tabulaires ou renseignements à approfondir |
+| CERVONI-LOUIS-1892 | p.146 | Données tabulaires ou renseignements à approfondir |
+| AMPU-MARIA-ANTONIA | p.148 | Données tabulaires ou renseignements à approfondir |
+| CAS-FRANCOIS-MARIE-AMPU-A | p.148 | Données tabulaires ou renseignements à approfondir |
+| LURI-M | p.148 | Données tabulaires ou renseignements à approfondir |
+| COLOMBANI-A | p.148 | Données tabulaires ou renseignements à approfondir |
+| FONTANE-JACQUES | p.149 | Données tabulaires ou renseignements à approfondir |
+| FONTANE-FRANCOIS | p.149 | Données tabulaires ou renseignements à approfondir |
+| FONTANE-CLAUDE | p.149 | Données tabulaires ou renseignements à approfondir |
+| CAS-BERNARD-1915 | p.149 | Données tabulaires ou renseignements à approfondir |
+| CAS-RAPHAEL-1970 | p.149 | Données tabulaires ou renseignements à approfondir |
+| CAS-ELISABETH-1896 | p.150 | Données tabulaires ou renseignements à approfondir |
+| CAS-MARGUERITE-1987 | p.150 | Données tabulaires ou renseignements à approfondir |
+| HERILIER-COLETTE | p.149 | Données tabulaires ou renseignements à approfondir |
+| LEGAY-ANDREE | p.149 | Données tabulaires ou renseignements à approfondir |
+| RUEDOLF-CHRISTIANE | p.149 | Données tabulaires ou renseignements à approfondir |
+| MONDET-COLETTE | p.149 | Données tabulaires ou renseignements à approfondir |
+| FOUGY-MAXIME | p.149 | Données tabulaires ou renseignements à approfondir |
+| FOUGY-HUGUES | p.149 | Données tabulaires ou renseignements à approfondir |
+| FOUGY-BERTRAND | p.149 | Données tabulaires ou renseignements à approfondir |
+| PASQUIER-EMILE | p.149 | Données tabulaires ou renseignements à approfondir |
+| DAUSKZA-JACQUES | p.149 | Données tabulaires ou renseignements à approfondir |
+| COMMENTRY-MONIQUE | p.144 | Données tabulaires ou renseignements à approfondir |
+| CAS-FXIV-ENFANT-10 | p.147 | Données tabulaires ou renseignements à approfondir |
+| CAS-FXIV-URSULE-BEBE | p.147 | Données tabulaires ou renseignements à approfondir |
+| CAS-FXIV-ENFANT-12 | p.147 | Données tabulaires ou renseignements à approfondir |
+| CAS-FXIV-ENFANT-13 | p.147 | Données tabulaires ou renseignements à approfondir |

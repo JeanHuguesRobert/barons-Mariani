@@ -18,6 +18,12 @@ Identifiant : `WEITH-C`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.150; p.90.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Catherine Weith, d'origine suisse, épouse Jérôme de Casabianca ; trois enfants.
+
+*Source : Moussia (2010), p. 90.*
+
 ## Enfants
 
 - [André de Casabianca](casabianca-personne-cas-andre-1903.md) — p.150.

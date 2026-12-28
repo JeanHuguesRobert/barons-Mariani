@@ -18,6 +18,12 @@ Identifiant : `CASELLA-ANNA`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.140.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse de Francesco I, capitaine en 1632 et membre des Nobles Douze ; mère du capitaine Giuseppe.
+
+*Source : Moussia (2010), p. 20.*
+
 ## Enfants
 
 - [Giuseppe; capitaine Giuseppe de Casabianca](casabianca-personne-cas-giuseppe.md) — p.140.

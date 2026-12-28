@@ -32,4 +32,4 @@ Identifiant : `CERVONI-MARIE-ADELAIDE`.
 ## Conjoints
 
 - [M. Arnaud](casabianca-personne-arnaud-m.md) — p.146.
-- [L. de Maupoint de Vandeuil](casabianca-personne-maupoint-l.md) — p.146.
+- [Louis de Maupoint de Vandeuil](casabianca-personne-maupoint-l.md) — p.146.

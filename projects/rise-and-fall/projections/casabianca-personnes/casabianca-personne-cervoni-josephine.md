@@ -15,8 +15,14 @@ license: CC BY-SA 4.0
 
 Identifiant : `CERVONI-JOSEPHINE`.
 
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.146.
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.146; p.61 dates 1868–1880 ? incompatibles avec père mort en 1833, à vérifier.
 - **Statut :** rapporte.
+
+## Biographie d’après Moussia
+
+Célibataire ; dates 1868–1880 proposées avec un point d'interrogation par Moussia, à vérifier compte tenu du décès de son père en 1833.
+
+*Source : Moussia (2010), p. 61.*
 
 ## Parents
 

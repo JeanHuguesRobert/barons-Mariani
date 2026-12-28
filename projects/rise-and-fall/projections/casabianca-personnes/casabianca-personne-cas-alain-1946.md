@@ -15,10 +15,16 @@ license: CC BY-SA 4.0
 
 Identifiant : `CAS-ALAIN-1946`.
 
-- **Naissance / baptême :** 1946
-- **Décès :** 1996
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.149.
+- **Naissance / baptême :** 1946-05-01
+- **Décès :** 1996-03-07
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.149; p.88.
 - **Statut :** rapporte.
+
+## Biographie d’après Moussia
+
+Né le 1er mai 1946, mort le 7 mars 1996 ; épouse Françoise Piot. Quatre enfants, dont le graphe ne représente qu'un.
+
+*Source : Moussia (2010), p. 88–89.*
 
 ## Parents
 

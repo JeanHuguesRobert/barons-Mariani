@@ -20,6 +20,12 @@ Identifiant : `CAS-MARIE-THERESE-1923`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.149.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse le comte Maxime de Fougy ; trois fils selon Moussia, alors que le graphe n'en représente que deux.
+
+*Source : Moussia (2010), p. 89.*
+
 ## Parents
 
 - [Antoine-André III de Casabianca](casabianca-personne-cas-antoine-andre-iii.md) — p.149.

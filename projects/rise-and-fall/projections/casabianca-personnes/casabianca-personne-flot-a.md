@@ -18,6 +18,12 @@ Identifiant : `FLOT-A`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.150; p.90.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Antoinette Flot, issue d'une famille des Vosges ; épouse Louis de Casabianca, architecte ; deux filles.
+
+*Source : Moussia (2010), p. 90.*
+
 ## Conjoints
 
 - [Louis de Casabianca](casabianca-personne-cas-louis-1904.md) — p.150.

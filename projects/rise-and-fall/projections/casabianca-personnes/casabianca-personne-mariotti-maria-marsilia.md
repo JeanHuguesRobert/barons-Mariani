@@ -18,6 +18,12 @@ Identifiant : `MARIOTTI-MARIA-MARSILIA`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.142.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Originaire de Borgo ; épouse Pietro III à Venzolasca.
+
+*Source : Moussia (2010), p. 22.*
+
 ## Enfants
 
 - [Quilico de Casabianca](casabianca-personne-cas-quilico-1736.md) — p.142.
