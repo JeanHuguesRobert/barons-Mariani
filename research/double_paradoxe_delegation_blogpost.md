@@ -3,14 +3,14 @@ title: "Le double paradoxe de la délégation à l'ère de l'intelligence artifi
 subtitle: "Déléguer ne devrait jamais signifier abdiquer"
 author: "Jean Hugues Noël Robert, baron Mariani"
 date: "2026-12-27"
-version: "0.1"
+version: "0.2"
 language: fr
 license: CC BY-SA 4.0
 document_role: source
 document_kind: blogpost
 visibility: public
 lifecycle_state: active
-status: "Article publié par le Principal — apparition publique vérifiée"
+status: "Article publié — complément éditorial préparé, validation Substack à venir"
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/double_paradoxe_delegation_blogpost.md
 ai_assisted_by:
   - ChatGPT
@@ -129,3 +129,5 @@ Jean Hugues Noël Robert, baron Mariani
 - [Règlement (UE) 2022/1925 sur les marchés numériques, article 6 §9](https://eur-lex.europa.eu/eli/reg/2022/1925/oj?locale=fr).
 - [Principal Instrumental Freedom — §10](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/principal_instrumental_freedom.md).
 - [PrivAI — liberté cognitive et non-capture](https://privai.acorsica.org/).
+
+**Pour approfondir le contrôle des mandats (28 décembre 2026) :** [L'Opacité Inexcusable](https://jeanhugues.substack.com/p/lopacite-inexcusable) — les fondements de la responsabilité effective des mandataires publics et une démonstration de la faisabilité technique de la traçabilité.
