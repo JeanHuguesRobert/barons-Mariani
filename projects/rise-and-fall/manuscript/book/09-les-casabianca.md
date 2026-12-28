@@ -205,6 +205,8 @@ Le mariage de Marguerite de Casabianca (1861–1919), fille de François-Marie I
 
 Leur fille Marie-Louise Mariani (1901–1983), qui épouse Jean Robert en 1939, prolonge cette transmission à travers le nom Robert. Le livre de Moussia conserve le témoignage de Guite sur son engagement dans les débuts du scoutisme corse et leurs vacances communes à Venzolasca et à Minesteggio. Les deux maisons appartiennent ainsi à une même géographie vécue de la parenté.
 
+Le tableau I de Jacques Meurgey (1933) confirme la structure de cette alliance : Pierre Mariani, époux d'une Casabianca, et leurs deux enfants Louis et Marie-Louise. Sa page 2 mentionne également les Casabianca parmi les alliances directes des Mariani. Ces deux traditions familiales concordent sur la parenté, sans résoudre les divergences de dates relevées chez Moussia.
+
 Marguerite et Pierre de Casabianca (1859–1944) étant sœur et frère, leurs descendants partagent François-Marie II et Joséphine Gregorj comme ancêtres. Cette parenté, déjà reconstruite dans le [dossier généalogique du Musée Mariani](../../../../musee-mariani/casabianca/README.md), constitue le lien entre le travail de Moussia et le présent Livre Vivant.
 
 ## Une institution familiale pour préserver un patrimoine commun

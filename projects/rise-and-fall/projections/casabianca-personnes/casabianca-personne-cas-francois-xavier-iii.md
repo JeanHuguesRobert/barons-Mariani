@@ -36,6 +36,10 @@ Né à Nice le 27 juin 1796, mort à Paris le 25 mai 1881. La notice établit le
 
 *Source : [SENAT-SECOND-EMPIRE — Notice parlementaire](https://www.senat.fr/senateur-2nd-empire/casabianca_francois_xavier0176e2.html).*
 
+Le catalogue des livres rares du ministère brésilien de la Justice recense Des finances françaises (Guillaumin, 1880, 288 p.). Exemplaire catalogué, non lu.
+
+*Source : [BRESIL-JUSTICE-LIVRES-RARES — Obras Raras, p.66, entrée 219](https://bibliotecadigital.mj.gov.br/bitstream/1/9677/1/Obras%20Raras%20na%20Biblioteca%20do%20MJ.pdf#page=37).*
+
 ## Parents
 
 - [François-Louis Camille Joyeux de Casabianca](casabianca-personne-cas-joyeux.md) — p.146.

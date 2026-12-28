@@ -32,6 +32,10 @@ La notice donne le 1er juin 1745 à Venzolasca, corroborant la date préférée 
 
 *Source : [LÉONORE — Notice L0439035, cote LH//439/35](https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/68239).*
 
+Le catalogue signale une lettre signée à Mantoue, 5 prairial an X (25 mai 1802), au sujet d’une enquête sur une disparition. Original non consulté, localisation actuelle inconnue.
+
+*Source : [PBA-2009 — Vente des 16–17 juin 2009, lot 47](https://www.pba-auctions.com/lot/4326/1035400-casabianca-joseph-marie-1742-1803-general-originaire-de).*
+
 ## Parents
 
 - [Pietro III de Casabianca](casabianca-personne-cas-pietro-iii.md) — p.142.

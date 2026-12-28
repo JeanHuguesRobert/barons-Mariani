@@ -247,3 +247,12 @@ Les index consulaires de Buenos Aires (film P14637, actes 1893-57 et 1895-15) pr
 ### Deuxième exploration — Luce et le Conseil des Cinq-Cents
 
 L'intervention du 28 nivôse an IV a été retrouvée dans la réimpression du Moniteur, t. XXVII, p.256 et pp.258–259. Le [dossier des actes et correspondances](casabianca-actes-correspondances.md), LC01, documente la lecture des deux parties, les positions de Luce et les objections. Première source textuelle directement retrouvée pour le discours cité par Moussia p.107 et Fleur pp.158–166 ; fac-similés et résultat final du débat à collationner.
+
+### Balayage croisé — archives, Meurgey, patrimoine
+
+- **#195 :** deux cotes du Sénat 71S 268 et 271, lettre Joseph-Marie de 1802, exemplaires du traité de 1880, consignés dans les actes et correspondances. Pas de nouvelle investigation de LC01.
+- **#97 :** la [transcription de Meurgey p.2](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/musee-mariani/sources/meurgey-1933/transcription/p002.md) cite Casabianca parmi les alliances directes et Marie-Louise Mariani parmi les représentants de 1933. Le [tableau I, branche C](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/musee-mariani/sources/meurgey-1933/apparatus/tableau-01-les-mariani.md) donne Pierre époux d'une Casabianca et leurs enfants Louis (décédé) et Marie-Louise. Concordance structurelle avec Moussia p.53 et tableau 3 ; ni date ni prénom de l'épouse ajoutés sur la foi de Meurgey seul. Le tableau appelle aussi Louis-Hugues Ferdinand sous-préfet de Corte : piste déjà préservée pour FX04, pas d'identification définitive.
+- **#194 :** corroboration de la déclaration associative de 1988 ; convention et statuts non localisés.
+- **#196 :** portrait de Raphaël à Bayeux, architecture de Louis, chapelles de Merzana et Pastinu, date d'effet du retrait du SNA ; références dans l'annexe patrimoine.
+
+Cette passe est volontairement bornée. Aucun de ces ensembles n'est traité comme exhaustif ; aucune nouvelle fiche ou filiation n'a été ajoutée.

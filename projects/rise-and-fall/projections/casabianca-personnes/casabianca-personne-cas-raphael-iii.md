@@ -36,6 +36,14 @@ Donne le 27 novembre 1737 à Vescovato, contre 1738 chez Moussia, et le 28 novem
 
 *Source : [COUR-DES-COMPTES — Notice de son petit-fils François-Xavier](https://www.ccomptes.fr/fr/biographies/casabianca-francois-xavier-baron-puis-comte-de).*
 
+Deux ensembles de la sénatorerie d’Ajaccio sont localisés : correspondances, partage avec Chaptal, comptes et biens (1803–1808, 71S 268), puis administration et paiements (1808–1814, 71S 271). Inventaire consulté ; pièces non lues.
+
+*Source : [SENAT-FONDS-ANCIEN — 71S 268 et 71S 271, inventaire pp.35–36 et 42](https://archives.senat.fr/fileadmin/Histoire/Collections_precieuses_de_la_Bibliotheque_du_Senat/Mini_site_Archives/PDF/2020_IR_FONDS_ANCIEN_1799_1876.pdf).*
+
+Portrait peint en 1807 par Marie-Guilhelmine Benoist, 216 × 147 cm. Entré au musée de Bayeux en 1945 par don de Louis Marie Didier et Solange Antoinette Béranger, selon Joconde.
+
+*Source : [POP-JOCONDE-M0655000118 — Bayeux, MAHB, inventaire P0275](https://pop.culture.gouv.fr/notice/joconde/M0655000118).*
+
 ## Parents
 
 - [Pietro Francesco de Casabianca](casabianca-personne-cas-pietro-francesco.md) — p.153.

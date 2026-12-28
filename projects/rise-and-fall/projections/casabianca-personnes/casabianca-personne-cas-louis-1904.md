@@ -26,6 +26,12 @@ Architecte, président de l'Ordre des architectes de Provence-Côte d'Azur-Corse
 
 *Source : Moussia (2010), p. 90.*
 
+## Sources indépendantes et confrontation
+
+La notice attribue le centre paroissial de 1969 aux architectes Louis de Casabianca et Louis Cypriani. Inscription intégrale au titre des monuments historiques le 8 février 2008. Le rapprochement avec l’architecte de la p.90 de Moussia est cohérent ; dossier de protection non consulté.
+
+*Source : [POP-MERIMEE-PA2B000013 — Centre paroissial Notre-Dame des Victoires, Bastia](https://pop.culture.gouv.fr/notice/merimee/PA2B000013).*
+
 ## Parents
 
 - [Jérôme de Casabianca](casabianca-personne-cas-jerome-1867.md) — p.150.
