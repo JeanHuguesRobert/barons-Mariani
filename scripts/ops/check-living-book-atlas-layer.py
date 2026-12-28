@@ -62,4 +62,9 @@ terrier={**historical,"layers":[*historical["layers"],"ign-terrier-v1","ign-terr
 t=render(cfg={**cfg,"basemap":terrier})[0]
 for k in (b'value="ign-terrier-v1"',b'value="ign-terrier-v2"',b'GEOGRAPHICALGRIDSYSTEMS.TERRIER_V1',b'GEOGRAPHICALGRIDSYSTEMS.TERRIER_V2',b'PM_6_18',b'nolegend'):assert k in t
 assert '50 à 100 m'.encode() in t and '50 à 100 m'.encode() not in h
+assert b"map.setAttribute('hidden','')" in with_base and b"map.removeAttribute('hidden')" in with_base
+assert b'map.hidden=true' not in with_base
+assert b'data-parcel-opacity type="range"' in with_base and b'data-parcel-value>90 %' in with_base
+assert b'PM_0_19' in with_base and b'minZoom:16' in with_base
+assert b'data-parcel-opacity type="range"' not in render(cfg={**cfg,"basemap":{**base,"cadastre":False}})[0]
 print('LIVING_BOOK_ATLAS_LAYER_TEST_PASS')
