@@ -34,7 +34,7 @@ review:
 
 # Chronologie historique de Corte
 
-Sélection de 91 repères : événements historiques et jalons de la recherche archéologique. Les périodes antérieures à 1419 sont abordées dans le chapitre « Corte avant Corte » ; les dates de fouilles et publications ci-dessous ne sont pas celles de l’occupation des sites.
+Sélection de 94 repères : événements historiques et jalons de la recherche archéologique. Les périodes antérieures à 1419 sont abordées dans le chapitre « Corte avant Corte » ; les dates de fouilles et publications ci-dessous ne sont pas celles de l’occupation des sites.
 
 Les synthèses institutionnelles ou historiques permettent de situer les grands événements. Une notice documentaire de Corti d'Eri permet de repérer une photographie ou un texte, sans établir à elle seule chaque détail de sa légende. La date d'un document ne doit pas être confondue avec celle de l'événement qu'il représente. Les dates au jour près sont conservées seulement lorsqu'elles figurent dans la source citée.
 
@@ -175,3 +175,9 @@ La date d’une protection n’est pas celle de la construction. Ces jalons comp
 - 1771 : transfert de la paroisse à l’Annonciation après la ruine de Saint-Marcel.
 - 1930 : aménagement de l’ancienne chapelle des Capucins en cinéma.
 - 2025 : acquisition et projet culturel annoncé. Voir les [notices](https://corti.acorsica.org/ressources/patrimoine-religieux.html).
+
+### Nouveaux repères de la mémoire religieuse et civique
+
+- 1826 : construction rapportée de Saint-Antoine.
+- 1974 : arrivée du tableau de saint Théophile à Corte.
+- 10 décembre 2026 : vente de l’adresse imprimée pour un monument à Paoli ; la date de l’imprimé reste à établir.

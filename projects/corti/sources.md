@@ -258,3 +258,13 @@ Chaque notice de document doit conserver son auteur, son titre, sa date (ou inte
 - [Talkinon — comparaison du relief et de la visibilité](https://corti.acorsica.org/ressources/talkinon-relief.html), analyse du 28 décembre 2026, données IGN RGE ALTI et BD TOPO, échantillons et calcul reproductible.
 
 - [Inventaire du patrimoine religieux](https://corti.acorsica.org/ressources/patrimoine-religieux.html) — édifices conservés, reconvertis, ruinés ou disparus ; sources IGN, OSM, institutionnelles et historiques.
+
+## Nouveaux documents sur la mémoire religieuse et civique
+
+- [De Baecque — vente du 10 décembre 2026, lot 125 : adresse pour monument et translation des cendres de Paoli](https://www.debaecque.fr/lot/180403/36276883-pascal-paoli-adresse-pour-lerection-dun-monument-a-la)
+- [e-monumen — monument au général Paoli](https://e-monumen.net/patrimoine-monumental/monument-au-general-pasquale-paoli-corte/)
+- [Corsicathèque — Saint-Antoine, d’après Jean Suberbielle](https://www.corsicatheque.com/Histoire-patrimoine/Eglises-chapelles-et-couvents/Chapelle-Saint-Antoine-de-Corte)
+- [Corse Net Infos — Saint-Antoine, juin 2025](https://www.corsenetinfos.corsica/Corte-les-fideles-reunis-des-l-aube-pour-celebrer-la-Saint-Antoine_a85111.html)
+- [Corse Net Infos — San Teofalu, mai 2025](https://www.corsenetinfos.corsica/San-Teofalu-Corte-celebre-son-saint-patron-avec-ferveur_a84697.html)
+- [Palissy PM2B000584 — tableau de saint Théophile](https://pop.culture.gouv.fr/notice/palissy/PM2B000584)
+- [Palissy PM2B000846 — tribune d’orgue de Sainte-Croix](https://pop.culture.gouv.fr/notice/palissy/PM2B000846)

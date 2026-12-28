@@ -981,6 +981,41 @@
       "url": "https://www.corsicatheque.com/Histoire-patrimoine/Sites-historiques/Chapelle-San-Pancraziu-de-Corte",
       "label": "Corsicathèque — chapelle San Pancraziu de Corte",
       "kind": "historical-reference"
+    },
+    "paoli-adresse-fabiani-vente-2026": {
+      "url": "https://www.debaecque.fr/lot/180403/36276883-pascal-paoli-adresse-pour-lerection-dun-monument-a-la",
+      "label": "De Baecque — vente du 10 décembre 2026, lot 125 : adresse pour monument et translation des cendres de Paoli",
+      "kind": "historical-reference"
+    },
+    "paoli-e-monumen": {
+      "url": "https://e-monumen.net/patrimoine-monumental/monument-au-general-pasquale-paoli-corte/",
+      "label": "e-monumen — monument au général Paoli",
+      "kind": "historical-reference"
+    },
+    "saint-antoine-suberbielle": {
+      "url": "https://www.corsicatheque.com/Histoire-patrimoine/Eglises-chapelles-et-couvents/Chapelle-Saint-Antoine-de-Corte",
+      "label": "Corsicathèque — Saint-Antoine, d’après Jean Suberbielle",
+      "kind": "historical-reference"
+    },
+    "saint-antoine-fete-2025": {
+      "url": "https://www.corsenetinfos.corsica/Corte-les-fideles-reunis-des-l-aube-pour-celebrer-la-Saint-Antoine_a85111.html",
+      "label": "Corse Net Infos — Saint-Antoine, juin 2025",
+      "kind": "historical-reference"
+    },
+    "saint-theophile-fete-2025": {
+      "url": "https://www.corsenetinfos.corsica/San-Teofalu-Corte-celebre-son-saint-patron-avec-ferveur_a84697.html",
+      "label": "Corse Net Infos — San Teofalu, mai 2025",
+      "kind": "historical-reference"
+    },
+    "theophile-palissy": {
+      "url": "https://pop.culture.gouv.fr/notice/palissy/PM2B000584",
+      "label": "Palissy PM2B000584 — tableau de saint Théophile",
+      "kind": "historical-reference"
+    },
+    "sainte-croix-tribune": {
+      "url": "https://pop.culture.gouv.fr/notice/palissy/PM2B000846",
+      "label": "Palissy PM2B000846 — tribune d’orgue de Sainte-Croix",
+      "kind": "historical-reference"
     }
   },
   "events": [
@@ -2961,6 +2996,72 @@
       "note": "Reportage de février 2025 ; distinguer projet et réalisation.",
       "manuscript_chapters": [
         "manuscript/03e-les-capucins.md"
+      ]
+    },
+    {
+      "id": "corti:event:saint-antoine-oratoire-1826",
+      "start": "1826",
+      "end": null,
+      "precision": "year",
+      "label": "Construction de la chapelle Saint-Antoine (date rapportée)",
+      "evidence": "historical-reference",
+      "sources": [
+        "saint-antoine-suberbielle"
+      ],
+      "places": [
+        "corti:place:saint-antoine"
+      ],
+      "plan_chapters": [
+        7,
+        15
+      ],
+      "note": "Oratoire funéraire, récit repris de Jean Suberbielle.",
+      "manuscript_chapters": [
+        "manuscript/03e-les-capucins.md"
+      ]
+    },
+    {
+      "id": "corti:event:theophile-tableau-1974",
+      "start": "1974",
+      "end": null,
+      "precision": "year",
+      "label": "Le tableau de saint Théophile rejoint Corte",
+      "evidence": "historical-reference",
+      "sources": [
+        "theophile-palissy"
+      ],
+      "places": [
+        "corti:place:annonciation"
+      ],
+      "plan_chapters": [
+        7,
+        15
+      ],
+      "note": "Don de la ville d’Ajaccio à Corte.",
+      "manuscript_chapters": [
+        "manuscript/05-une-ville-au-quotidien.md"
+      ]
+    },
+    {
+      "id": "corti:event:adresse-paoli-vente-2026",
+      "start": "2026-12-10",
+      "end": null,
+      "precision": "day",
+      "label": "Vente d’un imprimé pour le monument à Paoli et le retour de ses cendres",
+      "evidence": "historical-reference",
+      "sources": [
+        "paoli-adresse-fabiani-vente-2026"
+      ],
+      "places": [
+        "corti:place:monument-paoli"
+      ],
+      "plan_chapters": [
+        7,
+        15
+      ],
+      "note": "Date de vente, non date de rédaction ; pièce non datée dans le catalogue.",
+      "manuscript_chapters": [
+        "manuscript/03c-une-ville-qui-se-transforme.md"
       ]
     }
   ],

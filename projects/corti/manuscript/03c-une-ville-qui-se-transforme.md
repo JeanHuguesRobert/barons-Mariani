@@ -5,7 +5,7 @@ affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 date: "2026-12-28"
 last_modified_at: "2026-12-28"
-version: "0.1"
+version: "0.2"
 status: working-paper
 document_role: source
 document_kind: manuscript-chapter
@@ -35,6 +35,9 @@ provenance:
     - "http://cortideri.fr/?p=7005"
     - "https://pop.culture.gouv.fr/notice/merimee/IA2B001774"
     - "https://www.museudiacorsica.corsica/fr/le-musee/"
+    - "https://e-monumen.net/patrimoine-monumental/monument-au-general-pasquale-paoli-corte/"
+    - "https://www.debaecque.fr/lot/180403/36276883-pascal-paoli-adresse-pour-lerection-dun-monument-a-la"
+    - "https://pop.culture.gouv.fr/notice/merimee/IA2B001773"
 review:
   status: unreviewed
   reviewed_by: []
@@ -57,6 +60,16 @@ En 1851, une commission cortenaise se constitue pour élever un monument à Pasc
 Quelques années plus tard, une autre initiative rend hommage à Jean-Thomas Arrighi de Casanova, duc de Padoue, né à Corte en 1778 et mort en 1853. La délibération municipale du 20 novembre 1862 lance le projet. Auguste Bartholdi réalise le bronze et dessine son piédestal ; le monument est inauguré le 17 mai 1868. Ces dates sont données par l’Inventaire, qui cite les délibérations et les comptes de la commune.
 
 Les deux figures occupent aujourd’hui des espaces publics de la même ville. Paoli représente le souvenir de l’indépendance ; le duc de Padoue, celui de l’Empire et de la carrière d’un Cortenais dans ses institutions. Leur coexistence montre que la mémoire d’une ville peut accueillir des héritages politiques différents. Les souscriptions, les travaux de terrassement et les cérémonies font aussi partie de l’histoire de ceux qui ont participé à la construction de ces monuments.
+
+### Une entreprise commune de mémoire
+
+La statue de Paoli porte un texte constitutionnel : le sculpteur ne représente pas uniquement un chef militaire, mais une figure politique. Le bronze est réalisé en 1852 ; l'inauguration a lieu le 11 juin 1854. Le monument du duc de Padoue, œuvre de Bartholdi antérieure à la Statue de la Liberté, utilise quant à lui les signes de la carrière impériale : uniforme, aigles et inscriptions. L'[Inventaire du patrimoine](https://pop.culture.gouv.fr/notice/merimee/IA2B001774) et la [notice e-monumen](https://e-monumen.net/patrimoine-monumental/monument-au-general-pasquale-paoli-corte/) éclairent la genèse du premier monument ; la [notice du duc](https://pop.culture.gouv.fr/notice/merimee/IA2B001768) décrit la composition du second.
+
+Une pièce récemment retrouvée invite à regarder au-delà des oppositions entre familles. Le catalogue de la [vente De Baecque du 10 décembre 2026, lot 125](https://www.debaecque.fr/lot/180403/36276883-pascal-paoli-adresse-pour-lerection-dun-monument-a-la) signale une adresse imprimée à Bastia chez Fabiani, en faveur d'un monument à Paoli et de la translation de ses cendres. Parmi les signataires figurent un président du tribunal nommé Nasica, un maire nommé Adriani, Arrighi, directeur de l'école Paoli, un avocat Gaffori et un propriétaire Mariani. Ce document non daté dans le catalogue a été adjugé 30 euros. Il donne une piste concrète sur les coopérations entre notables autour de la mémoire paolienne. Les prénoms, la date et les liens éventuels avec la commission de 1851 devront être établis sur l'imprimé original. Les trois familles ne doivent pas être assimilées à des blocs politiques immuables.
+
+Le 23 décembre 1900, le monument de Gaffori est inauguré devant la demeure familiale. Le bronze d'Émile Aldebert et les deux reliefs de son piédestal donnent une place à la mémoire de la résistance cortenaise, notamment au rôle de Faustina. Les scènes relèvent de la représentation commémorative, à confronter aux documents contemporains des événements. Voir [Mérimée IA2B001773](https://pop.culture.gouv.fr/notice/merimee/IA2B001773) et le chapitre consacré aux Gaffori.
+
+Le monument aux morts de 1924 complète cet ensemble : à la mémoire des grandes figures s'ajoute celle des familles éprouvées par la guerre. Les quatre monuments sont repérés séparément dans l'[inventaire religieux et mémoriel](https://corti.acorsica.org/ressources/patrimoine-religieux.html#les-quatre-principaux-monuments-sculptés).
 
 ## Du cours à la gare
 

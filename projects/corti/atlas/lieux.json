@@ -102,7 +102,8 @@
         "cortideri:3872",
         "cortideri:3767",
         "sainte-croix",
-        "merimee-open-data"
+        "merimee-open-data",
+        "sainte-croix-tribune"
       ],
       "events": [
         "corti:event:sainte-croix-1911",
@@ -111,7 +112,8 @@
       ],
       "manuscript_chapters": [
         "manuscript/05-une-ville-au-quotidien.md",
-        "manuscript/03a-la-formation-de-la-cite.md"
+        "manuscript/03a-la-formation-de-la-cite.md",
+        "manuscript/03-du-castellu-aux-castellacce.md"
       ],
       "geometry_provenance": {
         "source": "merimee-open-data",
@@ -131,7 +133,8 @@
           "label": "Inventaire du patrimoine religieux",
           "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html"
         }
-      ]
+      ],
+      "note": "Chapelle des pénitents datée de 1634 ; tribune d’orgue du début du XIXe siècle aux armes de Corte."
     },
     {
       "id": "corti:place:a-riccia",
@@ -853,16 +856,19 @@
       "status": "documentary-seed",
       "sources": [
         "annonciation",
-        "merimee-open-data"
+        "merimee-open-data",
+        "theophile-palissy"
       ],
       "events": [
         "corti:event:annonciation-1459",
         "corti:event:annonciation-1655",
         "corti:event:protection-annonciation-1973",
-        "corti:event:saint-marcel-1771"
+        "corti:event:saint-marcel-1771",
+        "corti:event:theophile-tableau-1974"
       ],
       "manuscript_chapters": [
-        "manuscript/03a-la-formation-de-la-cite.md"
+        "manuscript/03a-la-formation-de-la-cite.md",
+        "manuscript/05-une-ville-au-quotidien.md"
       ],
       "geometry_provenance": {
         "source": "merimee-open-data",
@@ -882,7 +888,8 @@
           "label": "Inventaire du patrimoine religieux",
           "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html"
         }
-      ]
+      ],
+      "note": "Tableau offert par Pie XI à la Corse pour la canonisation, arrivé à Corte en 1974 (Palissy). Mérimée place la fonction paroissiale sous Paoli, bulletin municipal date du transfert 1771 : divergence à résoudre."
     },
     {
       "id": "corti:place:maison-gaffori",
@@ -989,11 +996,14 @@
       "status": "documentary-seed",
       "sources": [
         "merimee-statue-paoli",
-        "osm:node:9008616608"
+        "osm:node:9008616608",
+        "paoli-adresse-fabiani-vente-2026",
+        "paoli-e-monumen"
       ],
       "events": [
         "corti:event:commission-paoli-1851",
-        "corti:event:paoli-statue-1854"
+        "corti:event:paoli-statue-1854",
+        "corti:event:adresse-paoli-vente-2026"
       ],
       "manuscript_chapters": [
         "manuscript/03c-une-ville-qui-se-transforme.md"
@@ -1007,7 +1017,7 @@
         "coordinate_method": "OSM node",
         "license": "ODbL-1.0"
       },
-      "note": "Jean-Pierre-Victor Huguenin ; monument inauguré en 1854. Ensemble des quatre principaux monuments sculptés de Corte.",
+      "note": "Jean-Pierre-Victor Huguenin ; monument inauguré en 1854. Ensemble des quatre principaux monuments sculptés de Corte. Adresse imprimée Fabiani non datée, vente 10 décembre 2026 lot125 : signataires Arrighi, Gaffori, Mariani notamment ; identité et date à établir.",
       "related_links": [
         {
           "label": "Les quatre monuments sculptés",
@@ -1975,13 +1985,18 @@
       "sources": [
         "osm:way:665975183",
         "ot-patrimoine-religieux",
-        "corti-patrimoine-religieux"
+        "corti-patrimoine-religieux",
+        "saint-antoine-suberbielle",
+        "saint-antoine-fete-2025"
       ],
-      "events": [],
+      "events": [
+        "corti:event:saint-antoine-oratoire-1826"
+      ],
       "manuscript_chapters": [
-        "manuscript/03e-les-capucins.md"
+        "manuscript/03e-les-capucins.md",
+        "manuscript/05-une-ville-au-quotidien.md"
       ],
-      "note": "Construite en 1826 sur commande du duc de Padoue pour la sépulture de son frère, vicaire général Arrighi de Casanova, selon l’Office de tourisme.",
+      "note": "Construite en 1826 sur commande du duc de Padoue pour la sépulture de son frère, vicaire général Arrighi de Casanova, selon l’Office de tourisme. Oratoire funéraire commandé vers 1826 ; fête du 13 juin, procession et pains bénits.",
       "related_links": [
         {
           "label": "Inventaire du patrimoine religieux",
@@ -2012,13 +2027,15 @@
       },
       "sources": [
         "osm:way:222221058",
-        "corti-patrimoine-religieux"
+        "corti-patrimoine-religieux",
+        "saint-theophile-fete-2025"
       ],
       "events": [],
       "manuscript_chapters": [
-        "manuscript/03e-les-capucins.md"
+        "manuscript/03e-les-capucins.md",
+        "manuscript/05-une-ville-au-quotidien.md"
       ],
-      "note": "Oratoire distinct de l’espace consacré à saint Théophile dans l’Annonciation. Bâtiment identifié par OSM ; date de construction à vérifier.",
+      "note": "Oratoire distinct de l’espace consacré à saint Théophile dans l’Annonciation. Bâtiment identifié par OSM ; date de construction à vérifier. Chapelle de la maison natale selon la presse ; fête du 19 mai.",
       "related_links": [
         {
           "label": "Inventaire du patrimoine religieux",

@@ -4,7 +4,7 @@ author: unknown
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 date: "2026-12-09"
-version: "0.1"
+version: "0.2"
 status: working-paper
 document_role: source
 document_kind: manuscript-chapter
@@ -27,6 +27,9 @@ provenance:
     - "http://cortideri.fr/?p=5233"
     - "http://cortideri.fr/?p=5690"
     - "http://cortideri.fr/?p=5713"
+    - "https://www.corsenetinfos.corsica/Corte-les-fideles-reunis-des-l-aube-pour-celebrer-la-Saint-Antoine_a85111.html"
+    - "https://www.corsenetinfos.corsica/San-Teofalu-Corte-celebre-son-saint-patron-avec-ferveur_a84697.html"
+    - "https://pop.culture.gouv.fr/notice/palissy/PM2B000584"
 review:
   status: unreviewed
   reviewed_by: []
@@ -51,6 +54,16 @@ Ces quatre repères sont issus des légendes du fonds Corti d'Eri. Ils ouvrent u
 Pour chaque image, rechercher l'auteur, la date, le lieu et la provenance permet de transformer un souvenir isolé en source consultable. Les habitants peuvent identifier une personne ou une façade, préciser un usage disparu ou signaler une autre photographie prise au même endroit.
 
 Une histoire du quotidien ne remplace pas l'histoire politique. Elle la complète en faisant apparaître ce que les décisions, les infrastructures et les événements changent dans la vie concrète.
+
+## Les fêtes religieuses, une mémoire en mouvement
+
+Les chapelles ne sont pas uniquement des objets d'histoire architecturale. Elles restent des lieux de rassemblement. Le 13 juin, la fête de saint Antoine relie l'église paroissiale à la chapelle du faubourg. L'Office de tourisme décrit la bénédiction et la distribution des petits pains traditionnels, les *paniotti di Sant'Antone*. Un [reportage du 13 juin 2025](https://www.corsenetinfos.corsica/Corte-les-fideles-reunis-des-l-aube-pour-celebrer-la-Saint-Antoine_a85111.html) documente la procession de la veille depuis l'Annonciation, avec la Cunfraterna di San Teofalu, et les rassemblements matinaux à la chapelle.
+
+Le 19 mai, la fête de saint Théophile conduit elle aussi les habitants à travers les rues de Corte. Le [reportage de mai 2025](https://www.corsenetinfos.corsica/San-Teofalu-Corte-celebre-son-saint-patron-avec-ferveur_a84697.html) décrit la participation des confréries et de la société musicale La Cortenaise. La chapelle située derrière l'Annonciation est liée à la maison natale de Blaise de Signori, devenu franciscain sous le nom de Théophile. Il est canonisé en 1930.
+
+Une œuvre conservée dans l'Annonciation relie ces traditions à l'histoire politique : le tableau de saint Théophile intervenant auprès du duc de Wurtemberg en faveur de ses compatriotes lors de la révolte corse du XVIIIe siècle. La [notice Palissy PM2B000584](https://pop.culture.gouv.fr/notice/palissy/PM2B000584) indique que cette œuvre, réalisée pour la canonisation et donnée à la Corse par Pie XI, a rejoint Corte en 1974 après un séjour à la cathédrale d'Ajaccio. Elle rappelle que l'histoire des objets, des cérémonies et des images circule au-delà des limites de la ville.
+
+Les fêtes, les itinéraires de procession, les objets et les musiques constituent ainsi un patrimoine vivant, à rapprocher des [lieux de l'atlas](https://corti.acorsica.org/ressources/patrimoine-religieux.html).
 
 ### Sources
 
