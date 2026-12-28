@@ -52,7 +52,11 @@ Tous les ensembles du sommaire de 2010 (p. 191–192) sont recensés. « Synthè
 | 134–135 | Frediano Donati, descendants | Indexé ; branche à documenter |
 | 135–136 | Louis Donati | Indexé ; branche à documenter |
 | 139–143 | Tableaux 1, 1 bis, 2 et partie historique du tableau 3 | Première collation : 136 personnes, 201 relations dans le graphe ; 134 fiches historiques reliées ; contemporains et descendants anonymes à compléter |
-| 144–158 | Tableaux suivants | Dépouillement systématique restant à effectuer |
+| 144–145 | Tableaux 4 et 4 bis | Relevé partiel du tableau 4 (Pierre, Étienne et François-Marie) ; 4 bis lu, à transcrire |
+| 146–150 | Tableaux 5 à 9 | Tronc historique et collatéraux de la branche d’en haut, sénatoriale, Ampugnani, Normandie et Bastia ; descendants récents à compléter |
+| 151 | Page blanche | Sans données |
+| 152–155 | Tableaux 10, 10 bis, 11 et 12 | Rossi et raccord Rivarola–Vidau–Donati : tronc et personnes nommées historiques transcrits |
+| 156–158 | Tableaux 13 à 15 | Premières générations Donati et de Mari transcrites ; descendants récents à compléter |
 | 161–163 | Actes, titres de noblesse, armoiries | Synthèse ; catalogue des actes et variantes de blasons |
 | 167–176 | Six bateaux Casabianca | Synthèse + actualisation Barracuda ; six notices historiques et une contemporaine |
 | 177–182 | Bibliographie | À dépouiller référence par référence et enrichir |
@@ -89,3 +93,5 @@ Une entrée du sommaire n'est achevée que lorsque les personnes, événements, 
 ## Annuaire documentaire
 
 [Consulter les fiches individuelles et leurs liens généalogiques](../../projections/casabianca-personnes/casabianca-annuaire.md). La projection est dérivée des deux TSV canoniques par le générateur `scripts/ops/render-casabianca-directory.py` ; elle ne constitue pas un arbre indépendant. La [liste des divergences](../../../../musee-mariani/casabianca/questions-ouvertes.md) conserve les contradictions ouvertes.
+
+**Deuxième collation (28 décembre 2026).** Le graphe totalise 405 personnes et 633 relations ; 403 fiches individuelles sont générées. Tous les tableaux ont été consultés, mais la transcription des générations contemporaines reste partielle, ainsi que l’extraction des données biographiques du récit. Les mariages Maria-Ilaria–Joyeux et Nina–Pierre-Paul Rinuccio ainsi que le raccord Paule Donati–François-Marie III relient les deux branches anciennes.

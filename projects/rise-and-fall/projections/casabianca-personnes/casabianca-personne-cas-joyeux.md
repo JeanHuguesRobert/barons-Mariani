@@ -17,7 +17,7 @@ Identifiant : `CAS-JOYEUX`.
 
 - **Naissance / baptême :** 1776
 - **Décès :** 1837
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.142; branche d'en haut.
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.142; branche d'en haut; tableau p.146.
 - **Statut :** rapporte.
 
 ## Parents
@@ -28,3 +28,8 @@ Identifiant : `CAS-JOYEUX`.
 ## Enfants
 
 - [François-Xavier III de Casabianca](casabianca-personne-cas-francois-xavier-iii.md) — p.146.
+- [Caroline de Casabianca](casabianca-personne-cas-caroline-1804.md) — p.146.
+
+## Conjoints
+
+- [Maria-Ilaria de Casabianca](casabianca-personne-cas-maria-ilaria.md) — p.154.

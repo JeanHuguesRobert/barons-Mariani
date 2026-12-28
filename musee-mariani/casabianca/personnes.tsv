@@ -23,7 +23,7 @@ ROB-MARGUERITE-1940	Robert	Marguerite	1940-12-12	1993-09-09	Nîmes; Bastia	rappo
 CAS-FRANCOIS-MARIE-III	de Casabianca	François-Marie III Luce	1894-12-18	1964	Marseille	rapporte	CASABIANCA-2010-MOUSSIA	p.31; tableaux 3-4; tableau p.143
 CAS-MOUSSIA	de Casabianca	Rose-Marie; Moussia	1925			auteur	CASABIANCA-2010-MOUSSIA	Tableau 4 p.144
 CAS-ANGELIOTTO	de Casabianca	Angeliotto				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.139; descendance non connue selon p.12
-CAS-NICOROSO	de Casabianca	Nicoroso				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.139; branche des Rossi
+CAS-NICOROSO	de Casabianca	Nicoroso				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.139; branche des Rossi; tableau p.152, mention 1451
 CAS-GIUDICE	de Casabianca	Giudice				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.140; mention 1501
 CAS-GIOCANTE-I	de Casabianca	Giocante I	1479	1560		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.140
 CAS-FELICE-GIOCANTE-I	de Casabianca	Felice				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.140
@@ -44,7 +44,7 @@ FILIPPI-BASTIANO		Bastiano				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.140; pa
 FILIPPI-THEODORE		Théodore				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.140; patronyme non indiqué dans le tableau
 FILIPPI-ALESSANDRO		Alessandro		1535		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.140; patronyme non indiqué dans le tableau
 CAS-PIETRO-PAOLO-II	de Casabianca	Pietro-Paolo II				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.140
-CAS-SCIPIONE-I	de Casabianca	Scipione I				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.140; branche Ampugnani
+CAS-SCIPIONE-I	de Casabianca	Scipione I				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.140; branche Ampugnani; tableau p.148 ; p.87
 CAS-GIORGIO	de Casabianca	Giorgio		1538		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.140
 CAS-VALERIO-I	de Casabianca	Valerio I		1567		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.140
 CAS-FRANCESCO-VALERIO-I	de Casabianca	Francesco				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.140
@@ -86,8 +86,8 @@ CAS-JEAN-FRANCOIS-1746	de Casabianca	Jean-François	1746			rapporte	CASABIANCA-2
 CAS-MARIE-COMTESSE	de Casabianca	Marie-Comtesse	1748			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.142; époux Étienne Casabianca, identification à vérifier dans récit
 CAS-MARIE-MADELEINE-1752	de Casabianca	Marie-Madeleine	1752			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.142
 MARCHETTI-VM	Marchetti	V. M.				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.142
-CAS-JOYEUX	de Casabianca	François-Louis Camille Joyeux	1776	1837		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.142; branche d'en haut
-CAS-PIERRE-PAUL-RINUCCIO	de Casabianca	Pierre-Paul Rinuccio	1786	1826		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.142; branche sénatoriale
+CAS-JOYEUX	de Casabianca	François-Louis Camille Joyeux	1776	1837		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.142; branche d'en haut; tableau p.146
+CAS-PIERRE-PAUL-RINUCCIO	de Casabianca	Pierre-Paul Rinuccio	1786	1826		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.142; branche sénatoriale; tableau p.147
 CAS-ACHILLE-1802	de Casabianca	Achille	1802	1877		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.142
 CAS-LAURE-1804	de Casabianca	Laure	1804	1880		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.142
 CAS-FELICE-1772	de Casabianca	Felice	1772			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.142; père Étienne Casabianca selon tableau
@@ -126,12 +126,281 @@ NADAL-M	Nadal	Marie	1868	1951		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.143; p
 DANGELIS-FRANCOIS-1882	d'Angelis	François	1882	1950		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.143
 DANGELIS-JOSEPH-1884	d'Angelis	Joseph	1884	1971		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.143
 DANGELIS-HELENE-1888	d'Angelis	Hélène	1888	1961		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.143
-COLONNA-DE-LECCA-A	Colonna de Lecca	A.				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.143; voir tableau 6 pour rapprochement
+COLONNA-DE-LECCA-A	Colonna de Lecca	Angéline	1895	1945		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.143; voir tableau 6 pour rapprochement; tableau p.147, renvoi explicite au tableau 3
 BALOHE-Y	Balohé	Y.				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.143
 FLACH-E	Flach	E.				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.143
 DANGELIS-GASTON-1924	d'Angelis	Gaston	1924	1996		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.143
 CAS-GUITE-1903	de Casabianca	Marguerite (Guite, sœur Maria-Ancilla)	1903	1996		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.143; avant-propos p.5
 MAR-LOUIS-1893	Mariani	Louis	1893	1895		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.143; p.53 évoque une attente de cinq ans après le mariage de 1893 ; chronologie à vérifier
-DONATI-PAULE	Donati	Paule	1896	1973		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.143 (union); p.144 (prénom, dates)
+DONATI-PAULE	Donati	Paule	1896	1973		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.143 (union); p.144 (prénom, dates); tableau p.155
 FLACH-PAULETTE		Paulette		2003		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.143; patronyme non indiqué dans le tableau
 FLACH-GEORGES		Georges		1962		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.143; patronyme non indiqué dans le tableau
+CAS-MARIOTTO	de Casabianca	Mariotto				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152
+CAS-TERAMO	de Casabianca	Teramo				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152; mention 1468
+CAS-NICOLAO	de Casabianca	Nicolao				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152
+CAS-GUGLIEMO	de Casabianca	Gugliemo				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152; mention 1468
+CAS-RINUCCIO-II	de Casabianca	Rinuccio II				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152
+CAS-PIERRE-PAUL-IV	de Casabianca	Pierre-Paul IV				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152
+CAS-TROJANO	de Casabianca	Trojano				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152
+CAS-FABRIZIO	de Casabianca	Fabrizio				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152
+CAS-GIACOMO	de Casabianca	Giacomo		1568		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152
+CAS-GRIMALDO	de Casabianca	Grimaldo				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152
+CAS-QUILICO-I	de Casabianca	Quilico I				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152; mention 1564
+CAS-LUCE-II	de Casabianca	Luce II		1570		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152
+CAS-VALERIO-II	de Casabianca	Valerio II				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152; mention 1564
+CAS-RUTILIO	de Casabianca	Rutilio				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152; mention 1575
+CAS-RAFFAELLO-I	de Casabianca	Raffaello I	1580	1640		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152
+ROSSI-DAVITTINA		Davittina				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152; patronyme non indiqué
+CAS-VINCENZO-III	de Casabianca	Vincenzo III	1600			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152; capitaine
+CAS-ANGELO-VINCENZO-A	de Casabianca	Angela (récit) / Angelo (tableau)				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152; première occurrence dans le tableau; p.95
+CAS-CECILIA	de Casabianca	Cecilia				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152
+CAS-ANTON-PIETRO	de Casabianca	Anton-Pietro				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152
+CAS-SANTO	de Casabianca	Santo				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152
+CAS-ANGELO-VINCENZO-B	de Casabianca	Angelo				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152; seconde occurrence, époux Doria ; identité à vérifier
+DORIA-EPOUSE-ANGELO	Doria					rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152
+CAS-GIOCANTE-II	de Casabianca	Giocante II				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152 ; p.96 ; mariage 1627, testament 14 février 1639
+CECCALDI-M-GIOCANTE	Ceccaldi	Marcantonia				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152; p.96
+CAS-GIOVANO-QUILICO	de Casabianca	Giovano-Quilico		1718-10-03		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152; p.96
+CAS-QUILICO-II	de Casabianca	Quilico II	bapt. 1634-11-11			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152; p.96
+ROSSI-ANNA-CATALINA		Anna Catalina				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152; patronyme non indiqué
+CAS-FRANCESCO-IV	de Casabianca	Francesco IV	bapt. 1661-03-22	avant 1726		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.152; naissance tableau p.153; tableau p.153; p.96 : mort avant 1726 ; p.112 : 1661–1725; p.96
+CORSCIA-EPOUSE-FRANCESCO	Corscia					rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153; premier mariage
+AGOSTINI-FRANCOISE	Agostini	Françoise				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153; second mariage
+CAS-QUILICO-III	de Casabianca	Quilico III	bapt. 1686-11-01	avant 1771		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153; p.96
+CAS-PIETRO-FRANCESCO	de Casabianca	Pietro Francesco	bapt. 1689-08-05			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153; p.97
+GIUDICELLI-TERESA	Giudicelli	Teresa				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153
+SAVINI-R	Savini	Rose				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153; p.97
+CAS-GIOCANTE-IV	de Casabianca	Giocante IV	bapt. 1711-01-06			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153; p.96
+CAS-FRANCOIS-MARIE-IV	de Casabianca	François-Marie IV	bapt. 1713-08-15	1761 ou 1781		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153; p.96 : décès 1761 ou 1781; p.96
+CASALTA-A	de Casalta	Antoinette				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153; p.96
+CAS-JEAN-QUILICO	de Casabianca	Jean-Quilico	1718-08-01 / 04	1793		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153; p.97 : né et baptisé 4 août ; p.104 : né 1 août, baptisé 4 août
+COLONNA-CECCALDI-MF	Colonna-Ceccaldi	Marie-Françoise				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153; p.105
+CAS-ANTOINE-QUILICO	de Casabianca	Antoine-Quilico	bapt. 1723-08-01	1793		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153; p.97
+CAS-DOM-GIO-FRANCESCO	de Casabianca	Dom Gio Francesco		1809-10-29		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153; p.97
+CAS-DOM-GIUSEPPE	de Casabianca	Dom Giuseppe	bapt. 1730-05-16			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153; p.97
+CAS-RAPHAEL-III	de Casabianca	Raphaël III	1738	1825		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153; tableau p.154
+CAS-FRANCOIS-II-ROSSI	de Casabianca	François II				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153
+CARDI-V	Cardi (tableau) / Tardi (récit)	Véronique				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153; p.96
+CAS-MARIE-JEANNE-ROSSI	de Casabianca	Marie-Jeanne				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153; mention 1804
+CAS-MARIE-TOUSSAINTE-ROSSI	de Casabianca	Marie-Toussaine (tableau)				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153; mention 1805 ; lecture du tableau; prénom à collationner
+CAS-MARIE-FRANCOIS-II	de Casabianca	Marie				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153; mention 1809
+CAS-TERESA-FRANCOIS-II	de Casabianca	Teresa				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153
+CAS-LUCE-III	de Casabianca	Luce III	1762-02-07	1798	Vescovato	rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153; p.105
+RAFFALI-ORSOLA	Raffali	Orsola-Felice				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153; p.106
+CAS-MARIE-CATHERINE-DEVOTE	de Casabianca	Marie-Catherine Dévote	1763-01-07			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153; p.106
+MARI-JE	de Mari	Jules-Étienne				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153; p.106
+CAS-FAUSTINE-1785	de Casabianca	Faustine	1785			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153
+CAS-GIOCANTE-1787	de Casabianca	Giocante	1787	1798		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153
+MARI-LUCE		Luce		1798		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.153; patronyme non indiqué au tableau
+BIGUGLIA-MARIA-URSULA	Biguglia	Maria-Ursula	1749	1826		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.154
+CAS-FRANCOISE-1765	de Casabianca	Françoise	1765	1844		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.154
+BUTTAFOCO-P	de Buttafoco	Pierre	1753	1803		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.154; p.120
+CAS-MARIA-ILARIA	de Casabianca	Maria-Ilaria	1773	1840		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.154; tableau p.146
+CAS-MARIANNE-1777	de Casabianca	Marianne	1777	1830		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.154
+SUZZONI-P	de Suzzoni	Philippe-Jean	1769	1843		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.154; p.120
+CAS-MARIE-1783	de Casabianca	Marie	1783	1870		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.154; tableau p.155 sans dates; p.120 et 127 dates inconnues, années au tableau seulement; p.127 : trois enfants ; p.120 : deux filles
+RIVAROLA-DOMINIQUE-CHARLES	de Rivarola	Dominique-Charles	1772-10-04	1844-12-21		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.154; 1772 tableau p.155 ; à vérifier; p.127 ; 1771 p.120 et tableau 11 ; mariage 1792 et 1799 dans la même page
+CAS-PIERRE-FRANCOIS-II	de Casabianca	Pierre-François II	1784	1812		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.154
+CAS-ROSE-1789	de Casabianca	Rose	1789			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.154; p.120 dates inconnues, année au tableau seulement
+POLI-L	de Poli	Louis	1786			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.154; p.120
+CAS-FELICITE-RAPHAEL-III	de Casabianca	Félicité				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.154
+RIGO-H	Rigo	Henri				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.154; p.120
+CAS-THERESE-1789	de Casabianca	Thérèse	1789	1843		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.154
+BIADELLI-P	Biadelli	Philippe-Louis-Mathieu	1783	1847		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.154; p.120
+RIVAROLA-DESIREE	de Rivarola	Désirée	1800	1875		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.155; patronyme non écrit dans le tableau
+BAY-COLONEL	Bay	Colonel				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.155; première union
+VOGIN-R	Vogin	Pierre (récit) / R. (tableau)				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.155; seconde union; p.127
+RIVAROLA-ANTOINE	de Rivarola	Antoine		1821		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.155
+RIVAROLA-FANNY	de Rivarola	Fanny	1809-10-17	1852-05-26		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.155; p.127
+VIDAU-F	de Vidau	Frédien	1810	1848-03-15		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.155; p.127; p.127
+BAY-JULES		Jules				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.155
+BAY-DELIA		Delia				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.155
+VIDAU-LOUIS	de Vidau	Louis	1834	1902		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.155; une fille non nommée au tableau
+VIDAU-CHARLES-FRANCOIS	de Vidau	Charles-François	1840	1878		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.155
+BERNEAU-I	Berneau	Isabelle				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.155; p.127
+VIDAU-CONSTANTIN	de Vidau	Constantin				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.155
+VIDAU-ADELAIDE	de Vidau	Adélaïde	1842-08-23	1913-05-26		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.155; p.127
+DONATI-FL	Donati	François-Louis	1818-07-19	1867-11-09		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.155; p.127; p.127
+VIDAU-LOUIS-FILS		Louis				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.155
+DONATI-ETIENNE	Donati	Étienne	1862-11-23	1913-09-14	Corte ; Angoulême	rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.155; p.128 ; Corte, Angoulême
+DONATI-FREDIEN	Donati	Frediano (Frédien)	1864-07-26	1952-07-03		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.155; p.134; p.134
+DONATI-LOUIS-1868	Donati	Louis	1868-02-23	1936-10-17		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.155; p.135
+VITTINI-RM	Vittini	Rose-Marie	1861-06-27	1905-02-18		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.155; p.128; p.128
+THIEBAULT-J	Thiébault	Jeanne	1869	1971		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.155; p.135
+DONATI-CHARLES	Donati	Charles	1891	1945		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.155
+DONATI-LOUIS-1894	Donati	Louis	1894	1971		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.155
+DONATI-GEORGES	Donati	Georges	1899-04-12	1899-08-11		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.155; p.134
+CAS-CAROLINE-1804	de Casabianca	Caroline	1804	1866		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+CERVONI-L	Cervoni	L.				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+CAS-MARIE-HENRIETTE	de Casabianca	Marie-Henriette	1826	1911		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+BIADELLI-ANTOINE	Biadelli	Antoine	1821	1873		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146; p.120 ; rapprochement par dates et prénom
+CAS-RAPHAEL-II	de Casabianca	Raphaël II Joseph Marie	1830-03-22	1919-05-11	Bastia ; Paris	rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146; p.77 ; Bastia, Paris
+MINANGOY-L	Minangoy	L.	1836	1917		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+CAS-EUGENIE-1835	de Casabianca	Eugénie Marianne Gélormine	1835-04-17	1919-03-18		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146; p.77
+FERY-CHARLES	Féry d'Esclands	Camille Joseph Alphonse Charles				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146; p.77 ; dates 1867-1909 au récit, incompatibles avec naissance du fils en 1867
+CAS-JOSEPHINE-1856	de Casabianca	Joséphine	1856			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146; p.77
+COSELBONNE-HENRI	Baille de Coselbonne	Henri	1813	1886		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146; p.77 ; variante Caselbonne en note
+CAS-URSULE-FXIII	de Casabianca	Ursule		1915		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146; chanoinesse p.77
+CERVONI-AUGUSTE		Auguste				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+CERVONI-ERNEST		Ernest				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+CERVONI-JOSEPHINE		Joséphine				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+CERVONI-MARIE-ADELAIDE		Marie-Adélaïde				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+ARNAUD-M	Arnaud	M.				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146; première union
+MAUPOINT-L	de Maupoint de Vandeuil	L.	1809	1870		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146; seconde union
+CERVONI-ANTOINE		Antoine				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+FRANCESCHI-H	de Franceschi	H.				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+CAS-MARIE-1860	de Casabianca	Marie	1860	1937		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+ARQUINVILLIERS-A	d'Arquinvilliers	A.	1859	1936		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+CAS-ANNE-1861	de Casabianca	Anne	1861	1917		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+CAS-MARGUERITE-RAPHAEL-II	de Casabianca	Marguerite		1947		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+FERY-XAVIER	Féry d'Esclands	Xavier	1867	1912		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+FERY-LOUISE	Féry d'Esclands	Louise	1872	1955		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+LANDEVOISIN-ARMAND	de Landevoisin	Armand	1866	1926		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146; p.77
+FERY-PAUL-MICHEL	Féry d'Esclands	Paul-Michel	1875	1969		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+COSELBONNE-CAROLINE	Baille de Coselbonne	Caroline	1858	1929		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+COSELBONNE-ILARIA	Baille de Coselbonne	Ilaria	1860	1930		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+CERVONI-ALBERT		Albert	1850			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+FRANCESCHI-S	de Franceschi	S.				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+CERVONI-ERNEST-1860		Ernest	1860			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+REYMOND-M	Reymond	M.				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+CERVONI-LOUISE-1868		Louise	1868	1880		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+ARQUINVILLIERS-SOLANGE		Solange	1891	1968		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+BERANGER-L	de Béranger	L.	1888	1964		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+BERANGER-ANTOINETTE		Antoinette	1923	1987		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+BERANGER-GHISLAINE		Ghislaine	1925	1972		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+LANDEVOISIN-RENE		René		1981		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+VALROGER-S	de Valroger	S.				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146; première union
+ALEXIEFF-K	Alexieff	K.				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146; seconde union
+LANDEVOISIN-ARMAND-FILS		Armand				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+QUATREBARBES-ELISABETH	de Quatrebarbes	Elisabeth				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146; p.77
+CERVONI-LOUISE-1859		Louise		1859		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+CERVONI-MADELEINE		Madeleine				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+AJACCIO-J	Ajaccio	J.				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+CERVONI-FELICIA		Felicia	1889			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+CERVONI-HENRIETTE		Henriette	1890			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+CERVONI-LOUIS-1892		Louis	1892 ?			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.146
+POLI-NINA	de Poli	Nina	1800-03-11	1866-11-16		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.147; p.82 ; mariage 29 juillet 1815
+CAS-MARIE-JERONIME-RINUCCIO	de Casabianca	Marie-Jéronime				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.147
+TOMASI-ANTOINE-JOSEPH	Tomasi	Antoine-Joseph				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.147; p.82 ; trois enfants morts jeunes
+CAS-FRANCOIS-XAVIER-IV	de Casabianca	François-Xavier IV	1818	1906-02-27		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.147; p.82
+BOISSONNIN-ML	Boissonnin	Marie-Louise Caroline	1819	1906-01-22		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.147; p.82 ; mariage 1838 ; quatorze enfants
+CAS-PAUL-SENATEUR	de Casabianca	Pierre-Paul Philippe	1839-09-13	1916	Bastia	rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.147; p.82 ; sénateur
+CAS-LOUIS-1840	de Casabianca	Louis	1840	1915		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.147; un fils et une fille ; postérité en Angleterre
+CAS-LUCE-IV	de Casabianca	Luce IV	1848	1920		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.147
+CAS-ROSE-EPOUSE-LUCE-IV	de Casabianca	Rose		1890		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.147
+CAS-PIERRE-FRANCOIS-1849	de Casabianca	Pierre-François	1849	1945		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.147
+CAS-RAPHAEL-FXIV	de Casabianca	Raphaël		avant 1894		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.147
+CAS-JOSEPH-FXIV	de Casabianca	Joseph		avant 1894		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.147
+CAS-CATHERINE-FXIV	de Casabianca	Catherine				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.147
+VIRGITTI-H	Virgitti	H.				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.147
+VIRGITTI-PIERRE		Pierre				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.147
+CAS-LOUISE-FXIV	de Casabianca	Louise				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.147
+COLONNA-DE-LECCA-MA	Colonna de Lecca	M. A.				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.147
+CAS-MARIE-FXIV	de Casabianca	Marie				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.147
+CAS-URSULE-FXIV	de Casabianca	Ursule		1934		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.147
+COLONNA-DE-LECCA-CAROLINE	Colonna de Lecca	Caroline	1896	1970		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.147
+STEFANINI-F	Stefanini	F.		1972		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.147
+CASCIA-DONA	Cascia	Dona				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.148; mariage 1543 p.87
+CAS-BERNARDO-1586	de Casabianca	Bernardo	bapt. 1586-12-20			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.148; p.87
+CAS-LAURE-BERNARDO	de Casabianca	Laure				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.148; mariage 1618 p.87
+CAS-SIMONE	de Casabianca	Simone	bapt. 1630-11-01			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.148; capitaine p.87
+CAS-ALPHONSE-I	de Casabianca	Alphonso (Alphonse I)		1685-07-28		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.148; enseigne p.87
+AMPU-MARIA-ANTONIA		Maria Antonia				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.148
+CAS-ANTOINE-SIMONE	de Casabianca	Antoine-Simone				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.148; 1699 mariage p.87
+CARLOPIO-SILVIA	di Carlopio	Silvia				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.148; mariage 27 avril 1699 p.87
+CAS-FRANCOIS-MARIE-AMPU-A	de Casabianca	François-Marie				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.148
+CAS-ANTOINE-ANDRE-I	de Casabianca	Antoine-André I	bapt. 1724-07-10			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.148; p.87
+CAS-FRANCOIS-MARIE-1779	de Casabianca	François-Marie	bapt. 1779-12-10			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.148; p.88 ; mort à Bocognano
+CAS-PIERRE-PAUL-AMPU	de Casabianca	Pierre-Paul		1865		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.148; juge de paix p.88
+THOMASI-MJ	Thomasi	Marie-Joséphine				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.148; p.88
+CAS-FRANCOIS-MARIE-1879	de Casabianca	François-Marie		1879		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.148; sans postérité p.88
+CAS-ALPHONSE-II	de Casabianca	Alphonse II	1822	1859-06-24		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.148; p.88 ; Solférino; tableau p.149
+CAS-ANTOINE-ANDRE-BASTIA	de Casabianca	Antoine-André (Dr)				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.148; le récit p.89 le numérote I ; distinct de son aïeul; tableau p.150
+CAS-MARIE-LUDOVICA	de Casabianca	Marie-Ludovica				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.148
+LURI-M	de Luri	M.				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.148
+LURI-PAULINE		Pauline				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.148
+COLOMBANI-A	Colombani	A.				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.148; M. Colombani dans le récit p.88
+COLOMBANI-MARIE	Colombani	Marie	vers 1902	2005-09		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.148; p.88 ; épouse André de Casabianca; p.90
+LEMOINE-ALPHONSINE	Lemoine	Alphonsine				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149; mariage 1853 Louviers p.88
+CAS-JULIE-ALPHONSE-II	de Casabianca	Julie				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149
+CAS-ADRIEN	de Casabianca	Adrien	1854	1920		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149; maire d'Offranville p.88
+LAINAY-ADRIENNE	Lainay	Adrienne	1861	1948		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149; p.88 et 90; p.88
+CAS-THERESE-ADRIEN	de Casabianca	Thérèse				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149
+FONTANE-L	Fontane	Louis				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149; p.88
+FONTANE-JACQUES		Jacques				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149
+FONTANE-FRANCOIS		François				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149
+FONTANE-CLAUDE		Claude				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149
+CAS-ANTOINE-ANDRE-III	de Casabianca	Antoine-André III	1884	1953		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149; p.88
+DECOULARE-MM	Decoularé-Delafontaine	Marie-Marguerite	1894	1945		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149; p.88; p.88
+CAS-BERNARD-1915	de Casabianca	Bernard	1915	1915		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149
+CAS-PIERRE-1916	de Casabianca	Pierre	1916	1986		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149
+CAS-FRANCOIS-1920	de Casabianca	François	1920	1991		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149
+CAS-PHILIPPE-ANDRE	de Casabianca	Philippe-André	1922	2003		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149
+CAS-MARIE-THERESE-1923	de Casabianca	Marie-Thérèse	1923	1996		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149
+CAS-SIMONE-1931	de Casabianca	Simone	1931	1991		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149
+CAS-ALAIN-1946	de Casabianca	Alain	1946	1996		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149
+CAS-BERTRAND-1947	de Casabianca	Bertrand	1947	1992		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149
+CAS-RAPHAEL-1970	de Casabianca	Raphaël	1970	1970		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149
+CAMAGNA-H	Camagna	Hippolyte				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.150; p.89
+CAS-DENIS-1852	de Casabianca	Denis	1852	1933		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.150
+FARINOLE-A	Farinole	Angélique				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.150; p.89
+CAS-JULIE-BASTIA	de Casabianca	Julie				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.150
+CAS-PIERRE-BASTIA	de Casabianca	Pierre				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.150
+CAS-JEROME-1867	de Casabianca	Jérôme	1867-03-21			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.150; p.90
+WEITH-C	Weith	Catherine				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.150; p.90
+CAS-JOSEPHINE-BASTIA	de Casabianca	Joséphine				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.150
+FERRANDI-J	Ferrandi	Joseph				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.150; p.90
+CAS-ALPHONSE-1884	de Casabianca	Alphonse	1884	1953		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.150; p.90 ; cousin d'Adrien
+CAS-LOUIS-BASTIA	de Casabianca	Louis				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.150
+BENEDETTI-MARIE	Benedetti	Marie				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.150; p.90
+CAS-ELISABETH-1896	de Casabianca	Elisabeth	1896			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.150
+CAS-MARGUERITE-1987	de Casabianca	Marguerite		1987		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.150
+CAS-MARIE-LOUISE-1984	de Casabianca	Marie-Louise		1984		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.150
+BAILLE-C	Baille	Claude				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.150; huit enfants; p.89
+CAS-ANDRE-1903	de Casabianca	André	1903	1999-02-03		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.150; p.88; p.90
+CAS-LOUIS-1904	de Casabianca	Louis	1904-04-15	1976		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.150; p.90
+FLOT-A	Flot	Antoinette				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.150; p.90
+CAS-MADELEINE-BASTIA	de Casabianca	Madeleine				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.150
+AYDALOT-M	Aydalot	Maurice				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.150; p.90
+CAS-BERNARD-1919	de Casabianca	Bernard	1919			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149
+HERILIER-COLETTE	Hérilier	Colette				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149; p.88
+LEGAY-ANDREE	Legay	Andrée				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149; première union p.89
+RUEDOLF-CHRISTIANE	Ruedolf	Christiane				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149; seconde union p.89
+MONDET-COLETTE	Mondet	Colette				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149; p.89
+FOUGY-MAXIME	de Fougy	Maxime				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149; p.89
+FOUGY-HUGUES	de Fougy	Hugues	1948	1971		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149
+FOUGY-BERTRAND	de Fougy	Bertrand	1955	1974		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149
+PASQUIER-EMILE	Pasquier	Emile				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149; première union p.89
+DAUSKZA-JACQUES	de Dauskza	Jacques				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.149; seconde union p.89 ; L. au tableau
+CAS-ETIENNE-1926	de Casabianca	Étienne	1926	1930		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.144
+CAS-PIERRE-1924	de Casabianca	Pierre	1924			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.144; père de Claire (1949), distinct de Clairette ; décès non renseigné en 2010
+COMMENTRY-MONIQUE	Commentry	Monique	1926			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.144
+CAS-FRANCOIS-MARIE-1950	de Casabianca	François-Marie	1950	1992		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.144
+COLONNA-DISTRIA-YVONNE	Colonna d'Istria	Yvonne	1890	1957		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.156
+DONATI-FRANCOIS-1921	Donati	François	1921	1985		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.156
+BLONNEX-JEANNINE	Blonnex	Jeannine	1930	2009		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.156
+DONATI-PAULE-1925	Donati	Paule	1925	2007		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.156
+BLOIS-CHARLES-LOUIS	de Blois	Charles-Louis	1930	1968		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.156; première union
+BEAUMONT-LOUIS	de Beaumont	Louis				rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.156; seconde union ; dates non indiquées
+KRIEG-LAVANANT-JULIETTE	Krieg-Lavanant	Juliette	1906	1985		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.157
+DONATI-JEAN-LOUIS	Donati	Jean-Louis	1929	1999		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.157
+VELLY-ANNE-MARIE	Velly	Anne-Marie	1931	2007		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.157
+DONATI-ALAIN-1932	Donati	Alain	1932	1993		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.157
+DONATI-BERNARD-1935	Donati	Bernard	1935	2003		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.157
+MELLOT-LILIANE	Mellot	Liliane		1967		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.157; première union
+BONACCORSI-LAURE	Bonaccorsi	Laure	1867	1934		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.158; p.134 ; Bonacorsi au tableau
+DONATI-ANGELE	Donati	Angèle	1892-12-04	1955-08-25		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.158; p.134
+MARI-DON-PIERRE	de Mari	Don Pierre	1879-09-17	1969-12-24		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.158; p.134
+DONATI-FANNY-1894	Donati	Fanny	1894-12-09	1919-07-20		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.158; p.134
+DONATI-ANGE-PHILIPPE	Donati	Ange-Philippe	1900-05-18	1956-11-25		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.158; p.135
+BENIGNI-JEANNE	Benigni	Jeanne	1904-08-30	2001-05-05		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.158; p.135
+MARI-SANDRO	de Mari	Alexandre (Sandro)	1924-01-01	2003-03-13		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.158; p.134
+MARI-PHILIPPE	de Mari	Philippe	1927-06-26	1993-08-30		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.158; p.134
+MARI-FREDIANO	de Mari	Frediano	1929-04-01	1989-06-03		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.158; p.134
+MARI-FANNY-1925	de Mari	Fanny	1925-10-02			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.158; p.134
+LORENZI-PIERRE	Lorenzi	Pierre	1922-10-20	1995-10-11		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.158; p.134
+LORENZI-MAURICE	Lorenzi	Maurice	1950-09-23	2003-01-09		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.158; p.134
+DONATI-FANNY-1927	Donati	Fanny	1927-05-24			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.158; p.135
+SEDE-GUY	de Sède	Guy	1927	1984		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.158
+DONATI-MARIE-LAURE	Donati	Marie-Laure	1929-12-21			rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.158; p.135
+LANOIR-CLAUDE	Lanoir	Claude	1932	1992		rapporte	CASABIANCA-2010-MOUSSIA	Tableau p.158

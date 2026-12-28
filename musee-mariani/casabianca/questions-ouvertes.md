@@ -18,3 +18,13 @@
 - p. 43 : Étienne-Sébastien est explicitement dit sans postérité, tandis que le tableau 2 attribue une fille à Étienne, époux de Marie-Comtesse. Ne pas fusionner.
 - p. 44 : Pierre III est daté 1707, p. 12 1705, et p. 22 / tableau 2 1709 ; la dernière date est appuyée par la mention du baptême.
 - p. 53 : naissance de Louis Mariani en 1893 selon le tableau 3, mais le récit évoque cinq années après le mariage de 1893 ; contrôler les actes.
+
+## Deuxième collation des tableaux (p. 144–158)
+
+- p. 95 et 152 : le premier Angelo du tableau est Angela dans le récit ; le second Angelo (époux Doria) est distinct.
+- p. 96 et 153 : Cardi au tableau, Tardi dans le récit, pour Véronique épouse de François II ; décès de François-Marie IV en 1761 ou 1781.
+- p. 97 et 104 : Jean-Quilico, naissance le 4 août ou le 1er août 1718 ; baptême le 4 août.
+- p. 120, 127, 154 et 155 : Marie, fille de Raphaël III, 1783–1870 au tableau 11, dates inconnues dans le récit ; Dominique-Charles de Rivarola, né en 1771 ou 1772, et mariage placé en 1792 puis 1799 à la même p. 127. La date précise donnée par le récit est conservée avec les variantes.
+- p. 77 : dates de Camille Féry d’Esclands incompatibles avec la naissance de ses enfants ; ne pas corriger sans acte.
+- p. 87–89 : distinguer les Antoine-André d’Ampugnani ; le médecin est nommé I dans le récit mais distinct de son aïeul baptisé en 1724. Deux Bernard, dont le premier mort en bas âge, dans le tableau de Normandie.
+- p. 144–145 et 156–158 : génération contemporaine partielle, à poursuivre avec les cousins. Tableau 4 bis (p. 145) lu mais non transcrit dans cette tranche ; le tableau 4 et les tableaux 13–15 sont partiels.

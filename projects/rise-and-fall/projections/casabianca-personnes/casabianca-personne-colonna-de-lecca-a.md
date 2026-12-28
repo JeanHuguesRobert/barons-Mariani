@@ -1,5 +1,5 @@
 ---
-title: "A. Colonna de Lecca"
+title: "Angéline Colonna de Lecca"
 date: "2026-12-28"
 status: working-draft
 language: fr
@@ -9,14 +9,21 @@ visibility: public
 license: CC BY-SA 4.0
 ---
 
-# A. Colonna de Lecca
+# Angéline Colonna de Lecca
 
 [Retour à l’annuaire](casabianca-annuaire.md)
 
 Identifiant : `COLONNA-DE-LECCA-A`.
 
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.143; voir tableau 6 pour rapprochement.
+- **Naissance / baptême :** 1895
+- **Décès :** 1945
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.143; voir tableau 6 pour rapprochement; tableau p.147, renvoi explicite au tableau 3.
 - **Statut :** rapporte.
+
+## Parents
+
+- [Louise de Casabianca](casabianca-personne-cas-louise-fxiv.md) — p.147.
+- [M. A. Colonna de Lecca](casabianca-personne-colonna-de-lecca-ma.md) — p.147.
 
 ## Enfants
 

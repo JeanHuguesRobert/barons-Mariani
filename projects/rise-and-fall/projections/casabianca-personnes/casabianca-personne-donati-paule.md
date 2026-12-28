@@ -17,8 +17,18 @@ Identifiant : `DONATI-PAULE`.
 
 - **Naissance / baptême :** 1896
 - **Décès :** 1973
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.143 (union); p.144 (prénom, dates).
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.143 (union); p.144 (prénom, dates); tableau p.155.
 - **Statut :** rapporte.
+
+## Parents
+
+- [Étienne Donati](casabianca-personne-donati-etienne.md) — p.155.
+- [Rose-Marie Vittini](casabianca-personne-vittini-rm.md) — p.155.
+
+## Enfants
+
+- [Étienne de Casabianca](casabianca-personne-cas-etienne-1926.md) — p.144.
+- [Pierre de Casabianca](casabianca-personne-cas-pierre-1924.md) — p.144.
 
 ## Conjoints
 

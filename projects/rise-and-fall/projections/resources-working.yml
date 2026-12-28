@@ -5,27 +5,153 @@ resources:
   - id: casabianca-annuaire
     route: /ressources/casabianca-annuaire.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-annuaire.md
+  - id: casabianca-personne-agostini-francoise
+    route: /ressources/casabianca-personne-agostini-francoise.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-agostini-francoise.md
+  - id: casabianca-personne-ajaccio-j
+    route: /ressources/casabianca-personne-ajaccio-j.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-ajaccio-j.md
+  - id: casabianca-personne-alexieff-k
+    route: /ressources/casabianca-personne-alexieff-k.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-alexieff-k.md
+  - id: casabianca-personne-ampu-maria-antonia
+    route: /ressources/casabianca-personne-ampu-maria-antonia.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-ampu-maria-antonia.md
+  - id: casabianca-personne-arnaud-m
+    route: /ressources/casabianca-personne-arnaud-m.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-arnaud-m.md
+  - id: casabianca-personne-arquinvilliers-a
+    route: /ressources/casabianca-personne-arquinvilliers-a.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-arquinvilliers-a.md
+  - id: casabianca-personne-arquinvilliers-solange
+    route: /ressources/casabianca-personne-arquinvilliers-solange.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-arquinvilliers-solange.md
+  - id: casabianca-personne-aydalot-m
+    route: /ressources/casabianca-personne-aydalot-m.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-aydalot-m.md
+  - id: casabianca-personne-baille-c
+    route: /ressources/casabianca-personne-baille-c.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-baille-c.md
   - id: casabianca-personne-balohe-y
     route: /ressources/casabianca-personne-balohe-y.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-balohe-y.md
   - id: casabianca-personne-barnavon-anne-marie
     route: /ressources/casabianca-personne-barnavon-anne-marie.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-barnavon-anne-marie.md
+  - id: casabianca-personne-bay-colonel
+    route: /ressources/casabianca-personne-bay-colonel.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-bay-colonel.md
+  - id: casabianca-personne-bay-delia
+    route: /ressources/casabianca-personne-bay-delia.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-bay-delia.md
+  - id: casabianca-personne-bay-jules
+    route: /ressources/casabianca-personne-bay-jules.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-bay-jules.md
+  - id: casabianca-personne-beaumont-louis
+    route: /ressources/casabianca-personne-beaumont-louis.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-beaumont-louis.md
+  - id: casabianca-personne-benedetti-marie
+    route: /ressources/casabianca-personne-benedetti-marie.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-benedetti-marie.md
+  - id: casabianca-personne-benigni-jeanne
+    route: /ressources/casabianca-personne-benigni-jeanne.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-benigni-jeanne.md
+  - id: casabianca-personne-beranger-antoinette
+    route: /ressources/casabianca-personne-beranger-antoinette.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-beranger-antoinette.md
+  - id: casabianca-personne-beranger-ghislaine
+    route: /ressources/casabianca-personne-beranger-ghislaine.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-beranger-ghislaine.md
+  - id: casabianca-personne-beranger-l
+    route: /ressources/casabianca-personne-beranger-l.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-beranger-l.md
+  - id: casabianca-personne-berneau-i
+    route: /ressources/casabianca-personne-berneau-i.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-berneau-i.md
+  - id: casabianca-personne-biadelli-antoine
+    route: /ressources/casabianca-personne-biadelli-antoine.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-biadelli-antoine.md
+  - id: casabianca-personne-biadelli-p
+    route: /ressources/casabianca-personne-biadelli-p.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-biadelli-p.md
+  - id: casabianca-personne-biguglia-maria-ursula
+    route: /ressources/casabianca-personne-biguglia-maria-ursula.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-biguglia-maria-ursula.md
+  - id: casabianca-personne-blois-charles-louis
+    route: /ressources/casabianca-personne-blois-charles-louis.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-blois-charles-louis.md
+  - id: casabianca-personne-blonnex-jeannine
+    route: /ressources/casabianca-personne-blonnex-jeannine.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-blonnex-jeannine.md
+  - id: casabianca-personne-boissonnin-ml
+    route: /ressources/casabianca-personne-boissonnin-ml.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-boissonnin-ml.md
+  - id: casabianca-personne-bonaccorsi-laure
+    route: /ressources/casabianca-personne-bonaccorsi-laure.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-bonaccorsi-laure.md
   - id: casabianca-personne-buttafoco-laura
     route: /ressources/casabianca-personne-buttafoco-laura.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-buttafoco-laura.md
+  - id: casabianca-personne-buttafoco-p
+    route: /ressources/casabianca-personne-buttafoco-p.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-buttafoco-p.md
+  - id: casabianca-personne-camagna-h
+    route: /ressources/casabianca-personne-camagna-h.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-camagna-h.md
+  - id: casabianca-personne-cardi-v
+    route: /ressources/casabianca-personne-cardi-v.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cardi-v.md
+  - id: casabianca-personne-carlopio-silvia
+    route: /ressources/casabianca-personne-carlopio-silvia.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-carlopio-silvia.md
   - id: casabianca-personne-carrega-epoux-mariquita
     route: /ressources/casabianca-personne-carrega-epoux-mariquita.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-carrega-epoux-mariquita.md
   - id: casabianca-personne-cas-achille-1802
     route: /ressources/casabianca-personne-cas-achille-1802.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-achille-1802.md
+  - id: casabianca-personne-cas-adrien
+    route: /ressources/casabianca-personne-cas-adrien.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-adrien.md
+  - id: casabianca-personne-cas-alain-1946
+    route: /ressources/casabianca-personne-cas-alain-1946.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-alain-1946.md
+  - id: casabianca-personne-cas-alphonse-1884
+    route: /ressources/casabianca-personne-cas-alphonse-1884.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-alphonse-1884.md
+  - id: casabianca-personne-cas-alphonse-i
+    route: /ressources/casabianca-personne-cas-alphonse-i.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-alphonse-i.md
+  - id: casabianca-personne-cas-alphonse-ii
+    route: /ressources/casabianca-personne-cas-alphonse-ii.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-alphonse-ii.md
+  - id: casabianca-personne-cas-andre-1903
+    route: /ressources/casabianca-personne-cas-andre-1903.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-andre-1903.md
   - id: casabianca-personne-cas-andrea-valerio-i
     route: /ressources/casabianca-personne-cas-andrea-valerio-i.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-andrea-valerio-i.md
   - id: casabianca-personne-cas-angeliotto
     route: /ressources/casabianca-personne-cas-angeliotto.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-angeliotto.md
+  - id: casabianca-personne-cas-angelo-vincenzo-a
+    route: /ressources/casabianca-personne-cas-angelo-vincenzo-a.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-angelo-vincenzo-a.md
+  - id: casabianca-personne-cas-angelo-vincenzo-b
+    route: /ressources/casabianca-personne-cas-angelo-vincenzo-b.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-angelo-vincenzo-b.md
+  - id: casabianca-personne-cas-anne-1861
+    route: /ressources/casabianca-personne-cas-anne-1861.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-anne-1861.md
+  - id: casabianca-personne-cas-antoine-andre-bastia
+    route: /ressources/casabianca-personne-cas-antoine-andre-bastia.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-antoine-andre-bastia.md
+  - id: casabianca-personne-cas-antoine-andre-i
+    route: /ressources/casabianca-personne-cas-antoine-andre-i.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-antoine-andre-i.md
+  - id: casabianca-personne-cas-antoine-andre-iii
+    route: /ressources/casabianca-personne-cas-antoine-andre-iii.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-antoine-andre-iii.md
   - id: casabianca-personne-cas-antoine-francois-1677
     route: /ressources/casabianca-personne-cas-antoine-francois-1677.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-antoine-francois-1677.md
@@ -35,12 +161,33 @@ resources:
   - id: casabianca-personne-cas-antoine-paul-1824
     route: /ressources/casabianca-personne-cas-antoine-paul-1824.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-antoine-paul-1824.md
+  - id: casabianca-personne-cas-antoine-quilico
+    route: /ressources/casabianca-personne-cas-antoine-quilico.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-antoine-quilico.md
+  - id: casabianca-personne-cas-antoine-simone
+    route: /ressources/casabianca-personne-cas-antoine-simone.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-antoine-simone.md
+  - id: casabianca-personne-cas-anton-pietro
+    route: /ressources/casabianca-personne-cas-anton-pietro.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-anton-pietro.md
   - id: casabianca-personne-cas-antonio-paolo-ii
     route: /ressources/casabianca-personne-cas-antonio-paolo-ii.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-antonio-paolo-ii.md
+  - id: casabianca-personne-cas-bernard-1915
+    route: /ressources/casabianca-personne-cas-bernard-1915.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-bernard-1915.md
+  - id: casabianca-personne-cas-bernard-1919
+    route: /ressources/casabianca-personne-cas-bernard-1919.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-bernard-1919.md
   - id: casabianca-personne-cas-bernardino
     route: /ressources/casabianca-personne-cas-bernardino.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-bernardino.md
+  - id: casabianca-personne-cas-bernardo-1586
+    route: /ressources/casabianca-personne-cas-bernardo-1586.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-bernardo-1586.md
+  - id: casabianca-personne-cas-bertrand-1947
+    route: /ressources/casabianca-personne-cas-bertrand-1947.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-bertrand-1947.md
   - id: casabianca-personne-cas-cambia
     route: /ressources/casabianca-personne-cas-cambia.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-cambia.md
@@ -53,18 +200,51 @@ resources:
   - id: casabianca-personne-cas-carlo-francesco
     route: /ressources/casabianca-personne-cas-carlo-francesco.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-carlo-francesco.md
+  - id: casabianca-personne-cas-caroline-1804
+    route: /ressources/casabianca-personne-cas-caroline-1804.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-caroline-1804.md
   - id: casabianca-personne-cas-catarina-andrea
     route: /ressources/casabianca-personne-cas-catarina-andrea.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-catarina-andrea.md
+  - id: casabianca-personne-cas-catherine-fxiv
+    route: /ressources/casabianca-personne-cas-catherine-fxiv.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-catherine-fxiv.md
+  - id: casabianca-personne-cas-cecilia
+    route: /ressources/casabianca-personne-cas-cecilia.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-cecilia.md
+  - id: casabianca-personne-cas-denis-1852
+    route: /ressources/casabianca-personne-cas-denis-1852.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-denis-1852.md
+  - id: casabianca-personne-cas-dom-gio-francesco
+    route: /ressources/casabianca-personne-cas-dom-gio-francesco.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-dom-gio-francesco.md
+  - id: casabianca-personne-cas-dom-giuseppe
+    route: /ressources/casabianca-personne-cas-dom-giuseppe.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-dom-giuseppe.md
+  - id: casabianca-personne-cas-elisabeth-1896
+    route: /ressources/casabianca-personne-cas-elisabeth-1896.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-elisabeth-1896.md
   - id: casabianca-personne-cas-elodie-achille
     route: /ressources/casabianca-personne-cas-elodie-achille.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-elodie-achille.md
   - id: casabianca-personne-cas-etienne-1823
     route: /ressources/casabianca-personne-cas-etienne-1823.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-etienne-1823.md
+  - id: casabianca-personne-cas-etienne-1926
+    route: /ressources/casabianca-personne-cas-etienne-1926.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-etienne-1926.md
   - id: casabianca-personne-cas-etienne-sebastien
     route: /ressources/casabianca-personne-cas-etienne-sebastien.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-etienne-sebastien.md
+  - id: casabianca-personne-cas-eugenie-1835
+    route: /ressources/casabianca-personne-cas-eugenie-1835.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-eugenie-1835.md
+  - id: casabianca-personne-cas-fabrizio
+    route: /ressources/casabianca-personne-cas-fabrizio.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-fabrizio.md
+  - id: casabianca-personne-cas-faustine-1785
+    route: /ressources/casabianca-personne-cas-faustine-1785.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-faustine-1785.md
   - id: casabianca-personne-cas-felice-1772
     route: /ressources/casabianca-personne-cas-felice-1772.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-felice-1772.md
@@ -74,6 +254,9 @@ resources:
   - id: casabianca-personne-cas-felice-giocante-i
     route: /ressources/casabianca-personne-cas-felice-giocante-i.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-felice-giocante-i.md
+  - id: casabianca-personne-cas-felicite-raphael-iii
+    route: /ressources/casabianca-personne-cas-felicite-raphael-iii.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-felicite-raphael-iii.md
   - id: casabianca-personne-cas-francesco-i
     route: /ressources/casabianca-personne-cas-francesco-i.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-francesco-i.md
@@ -83,15 +266,36 @@ resources:
   - id: casabianca-personne-cas-francesco-iii
     route: /ressources/casabianca-personne-cas-francesco-iii.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-francesco-iii.md
+  - id: casabianca-personne-cas-francesco-iv
+    route: /ressources/casabianca-personne-cas-francesco-iv.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-francesco-iv.md
   - id: casabianca-personne-cas-francesco-saverio-i
     route: /ressources/casabianca-personne-cas-francesco-saverio-i.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-francesco-saverio-i.md
   - id: casabianca-personne-cas-francesco-valerio-i
     route: /ressources/casabianca-personne-cas-francesco-valerio-i.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-francesco-valerio-i.md
+  - id: casabianca-personne-cas-francois-1920
+    route: /ressources/casabianca-personne-cas-francois-1920.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-francois-1920.md
+  - id: casabianca-personne-cas-francois-ii-rossi
+    route: /ressources/casabianca-personne-cas-francois-ii-rossi.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-francois-ii-rossi.md
   - id: casabianca-personne-cas-francois-louis-fs-i
     route: /ressources/casabianca-personne-cas-francois-louis-fs-i.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-francois-louis-fs-i.md
+  - id: casabianca-personne-cas-francois-marie-1779
+    route: /ressources/casabianca-personne-cas-francois-marie-1779.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-francois-marie-1779.md
+  - id: casabianca-personne-cas-francois-marie-1879
+    route: /ressources/casabianca-personne-cas-francois-marie-1879.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-francois-marie-1879.md
+  - id: casabianca-personne-cas-francois-marie-1950
+    route: /ressources/casabianca-personne-cas-francois-marie-1950.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-francois-marie-1950.md
+  - id: casabianca-personne-cas-francois-marie-ampu-a
+    route: /ressources/casabianca-personne-cas-francois-marie-ampu-a.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-francois-marie-ampu-a.md
   - id: casabianca-personne-cas-francois-marie-i
     route: /ressources/casabianca-personne-cas-francois-marie-i.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-francois-marie-i.md
@@ -101,6 +305,9 @@ resources:
   - id: casabianca-personne-cas-francois-marie-iii
     route: /ressources/casabianca-personne-cas-francois-marie-iii.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-francois-marie-iii.md
+  - id: casabianca-personne-cas-francois-marie-iv
+    route: /ressources/casabianca-personne-cas-francois-marie-iv.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-francois-marie-iv.md
   - id: casabianca-personne-cas-francois-xavier-1742
     route: /ressources/casabianca-personne-cas-francois-xavier-1742.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-francois-xavier-1742.md
@@ -110,21 +317,42 @@ resources:
   - id: casabianca-personne-cas-francois-xavier-iii
     route: /ressources/casabianca-personne-cas-francois-xavier-iii.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-francois-xavier-iii.md
+  - id: casabianca-personne-cas-francois-xavier-iv
+    route: /ressources/casabianca-personne-cas-francois-xavier-iv.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-francois-xavier-iv.md
+  - id: casabianca-personne-cas-francoise-1765
+    route: /ressources/casabianca-personne-cas-francoise-1765.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-francoise-1765.md
+  - id: casabianca-personne-cas-giacomo
+    route: /ressources/casabianca-personne-cas-giacomo.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-giacomo.md
   - id: casabianca-personne-cas-gio-vicenzo
     route: /ressources/casabianca-personne-cas-gio-vicenzo.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-gio-vicenzo.md
+  - id: casabianca-personne-cas-giocante-1787
+    route: /ressources/casabianca-personne-cas-giocante-1787.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-giocante-1787.md
   - id: casabianca-personne-cas-giocante-i
     route: /ressources/casabianca-personne-cas-giocante-i.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-giocante-i.md
+  - id: casabianca-personne-cas-giocante-ii
+    route: /ressources/casabianca-personne-cas-giocante-ii.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-giocante-ii.md
   - id: casabianca-personne-cas-giocante-iii
     route: /ressources/casabianca-personne-cas-giocante-iii.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-giocante-iii.md
+  - id: casabianca-personne-cas-giocante-iv
+    route: /ressources/casabianca-personne-cas-giocante-iv.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-giocante-iv.md
   - id: casabianca-personne-cas-giorgio
     route: /ressources/casabianca-personne-cas-giorgio.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-giorgio.md
   - id: casabianca-personne-cas-giovaninello
     route: /ressources/casabianca-personne-cas-giovaninello.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-giovaninello.md
+  - id: casabianca-personne-cas-giovano-quilico
+    route: /ressources/casabianca-personne-cas-giovano-quilico.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-giovano-quilico.md
   - id: casabianca-personne-cas-giudice
     route: /ressources/casabianca-personne-cas-giudice.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-giudice.md
@@ -134,6 +362,12 @@ resources:
   - id: casabianca-personne-cas-giuseppe-1732
     route: /ressources/casabianca-personne-cas-giuseppe-1732.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-giuseppe-1732.md
+  - id: casabianca-personne-cas-grimaldo
+    route: /ressources/casabianca-personne-cas-grimaldo.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-grimaldo.md
+  - id: casabianca-personne-cas-gugliemo
+    route: /ressources/casabianca-personne-cas-gugliemo.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-gugliemo.md
   - id: casabianca-personne-cas-guite-1903
     route: /ressources/casabianca-personne-cas-guite-1903.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-guite-1903.md
@@ -146,51 +380,150 @@ resources:
   - id: casabianca-personne-cas-jean-francois-1746
     route: /ressources/casabianca-personne-cas-jean-francois-1746.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-jean-francois-1746.md
+  - id: casabianca-personne-cas-jean-quilico
+    route: /ressources/casabianca-personne-cas-jean-quilico.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-jean-quilico.md
+  - id: casabianca-personne-cas-jerome-1867
+    route: /ressources/casabianca-personne-cas-jerome-1867.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-jerome-1867.md
   - id: casabianca-personne-cas-joseph-achille-1828
     route: /ressources/casabianca-personne-cas-joseph-achille-1828.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-joseph-achille-1828.md
+  - id: casabianca-personne-cas-joseph-fxiv
+    route: /ressources/casabianca-personne-cas-joseph-fxiv.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-joseph-fxiv.md
   - id: casabianca-personne-cas-joseph-marie-1745
     route: /ressources/casabianca-personne-cas-joseph-marie-1745.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-joseph-marie-1745.md
+  - id: casabianca-personne-cas-josephine-1856
+    route: /ressources/casabianca-personne-cas-josephine-1856.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-josephine-1856.md
+  - id: casabianca-personne-cas-josephine-bastia
+    route: /ressources/casabianca-personne-cas-josephine-bastia.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-josephine-bastia.md
   - id: casabianca-personne-cas-josephine-gregorj
     route: /ressources/casabianca-personne-cas-josephine-gregorj.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-josephine-gregorj.md
   - id: casabianca-personne-cas-joyeux
     route: /ressources/casabianca-personne-cas-joyeux.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-joyeux.md
+  - id: casabianca-personne-cas-julie-alphonse-ii
+    route: /ressources/casabianca-personne-cas-julie-alphonse-ii.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-julie-alphonse-ii.md
+  - id: casabianca-personne-cas-julie-bastia
+    route: /ressources/casabianca-personne-cas-julie-bastia.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-julie-bastia.md
   - id: casabianca-personne-cas-laure-1804
     route: /ressources/casabianca-personne-cas-laure-1804.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-laure-1804.md
+  - id: casabianca-personne-cas-laure-bernardo
+    route: /ressources/casabianca-personne-cas-laure-bernardo.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-laure-bernardo.md
+  - id: casabianca-personne-cas-louis-1840
+    route: /ressources/casabianca-personne-cas-louis-1840.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-louis-1840.md
+  - id: casabianca-personne-cas-louis-1904
+    route: /ressources/casabianca-personne-cas-louis-1904.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-louis-1904.md
+  - id: casabianca-personne-cas-louis-bastia
+    route: /ressources/casabianca-personne-cas-louis-bastia.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-louis-bastia.md
+  - id: casabianca-personne-cas-louise-fxiv
+    route: /ressources/casabianca-personne-cas-louise-fxiv.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-louise-fxiv.md
   - id: casabianca-personne-cas-luce-1827
     route: /ressources/casabianca-personne-cas-luce-1827.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-luce-1827.md
+  - id: casabianca-personne-cas-luce-ii
+    route: /ressources/casabianca-personne-cas-luce-ii.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-luce-ii.md
+  - id: casabianca-personne-cas-luce-iii
+    route: /ressources/casabianca-personne-cas-luce-iii.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-luce-iii.md
+  - id: casabianca-personne-cas-luce-iv
+    route: /ressources/casabianca-personne-cas-luce-iv.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-luce-iv.md
+  - id: casabianca-personne-cas-madeleine-bastia
+    route: /ressources/casabianca-personne-cas-madeleine-bastia.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-madeleine-bastia.md
   - id: casabianca-personne-cas-marguerite-1861
     route: /ressources/casabianca-personne-cas-marguerite-1861.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-marguerite-1861.md
+  - id: casabianca-personne-cas-marguerite-1987
+    route: /ressources/casabianca-personne-cas-marguerite-1987.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-marguerite-1987.md
+  - id: casabianca-personne-cas-marguerite-raphael-ii
+    route: /ressources/casabianca-personne-cas-marguerite-raphael-ii.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-marguerite-raphael-ii.md
   - id: casabianca-personne-cas-maria-andrea
     route: /ressources/casabianca-personne-cas-maria-andrea.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-maria-andrea.md
   - id: casabianca-personne-cas-maria-graziosa-1777
     route: /ressources/casabianca-personne-cas-maria-graziosa-1777.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-maria-graziosa-1777.md
+  - id: casabianca-personne-cas-maria-ilaria
+    route: /ressources/casabianca-personne-cas-maria-ilaria.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-maria-ilaria.md
   - id: casabianca-personne-cas-maria-marsilia-1780
     route: /ressources/casabianca-personne-cas-maria-marsilia-1780.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-maria-marsilia-1780.md
+  - id: casabianca-personne-cas-marianne-1777
+    route: /ressources/casabianca-personne-cas-marianne-1777.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-marianne-1777.md
+  - id: casabianca-personne-cas-marie-1783
+    route: /ressources/casabianca-personne-cas-marie-1783.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-marie-1783.md
   - id: casabianca-personne-cas-marie-1857
     route: /ressources/casabianca-personne-cas-marie-1857.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-marie-1857.md
+  - id: casabianca-personne-cas-marie-1860
+    route: /ressources/casabianca-personne-cas-marie-1860.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-marie-1860.md
+  - id: casabianca-personne-cas-marie-catherine-devote
+    route: /ressources/casabianca-personne-cas-marie-catherine-devote.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-marie-catherine-devote.md
   - id: casabianca-personne-cas-marie-comtesse
     route: /ressources/casabianca-personne-cas-marie-comtesse.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-marie-comtesse.md
+  - id: casabianca-personne-cas-marie-francois-ii
+    route: /ressources/casabianca-personne-cas-marie-francois-ii.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-marie-francois-ii.md
+  - id: casabianca-personne-cas-marie-fxiv
+    route: /ressources/casabianca-personne-cas-marie-fxiv.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-marie-fxiv.md
+  - id: casabianca-personne-cas-marie-henriette
+    route: /ressources/casabianca-personne-cas-marie-henriette.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-marie-henriette.md
+  - id: casabianca-personne-cas-marie-jeanne-rossi
+    route: /ressources/casabianca-personne-cas-marie-jeanne-rossi.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-marie-jeanne-rossi.md
+  - id: casabianca-personne-cas-marie-jeronime-rinuccio
+    route: /ressources/casabianca-personne-cas-marie-jeronime-rinuccio.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-marie-jeronime-rinuccio.md
   - id: casabianca-personne-cas-marie-louise-1855
     route: /ressources/casabianca-personne-cas-marie-louise-1855.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-marie-louise-1855.md
+  - id: casabianca-personne-cas-marie-louise-1984
+    route: /ressources/casabianca-personne-cas-marie-louise-1984.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-marie-louise-1984.md
+  - id: casabianca-personne-cas-marie-ludovica
+    route: /ressources/casabianca-personne-cas-marie-ludovica.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-marie-ludovica.md
   - id: casabianca-personne-cas-marie-madeleine-1752
     route: /ressources/casabianca-personne-cas-marie-madeleine-1752.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-marie-madeleine-1752.md
   - id: casabianca-personne-cas-marie-madeleine-fs-i
     route: /ressources/casabianca-personne-cas-marie-madeleine-fs-i.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-marie-madeleine-fs-i.md
+  - id: casabianca-personne-cas-marie-therese-1923
+    route: /ressources/casabianca-personne-cas-marie-therese-1923.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-marie-therese-1923.md
+  - id: casabianca-personne-cas-marie-toussainte-rossi
+    route: /ressources/casabianca-personne-cas-marie-toussainte-rossi.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-marie-toussainte-rossi.md
+  - id: casabianca-personne-cas-mariotto
+    route: /ressources/casabianca-personne-cas-mariotto.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-mariotto.md
   - id: casabianca-personne-cas-mariquita
     route: /ressources/casabianca-personne-cas-mariquita.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-mariquita.md
@@ -200,6 +533,9 @@ resources:
   - id: casabianca-personne-cas-martino-bernardino
     route: /ressources/casabianca-personne-cas-martino-bernardino.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-martino-bernardino.md
+  - id: casabianca-personne-cas-nicolao
+    route: /ressources/casabianca-personne-cas-nicolao.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-nicolao.md
   - id: casabianca-personne-cas-nicoroso
     route: /ressources/casabianca-personne-cas-nicoroso.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-nicoroso.md
@@ -221,15 +557,45 @@ resources:
   - id: casabianca-personne-cas-oria-maria-1776
     route: /ressources/casabianca-personne-cas-oria-maria-1776.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-oria-maria-1776.md
+  - id: casabianca-personne-cas-paul-senateur
+    route: /ressources/casabianca-personne-cas-paul-senateur.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-paul-senateur.md
+  - id: casabianca-personne-cas-philippe-andre
+    route: /ressources/casabianca-personne-cas-philippe-andre.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-philippe-andre.md
   - id: casabianca-personne-cas-pierre-1859
     route: /ressources/casabianca-personne-cas-pierre-1859.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-pierre-1859.md
+  - id: casabianca-personne-cas-pierre-1916
+    route: /ressources/casabianca-personne-cas-pierre-1916.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-pierre-1916.md
+  - id: casabianca-personne-cas-pierre-1924
+    route: /ressources/casabianca-personne-cas-pierre-1924.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-pierre-1924.md
+  - id: casabianca-personne-cas-pierre-bastia
+    route: /ressources/casabianca-personne-cas-pierre-bastia.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-pierre-bastia.md
+  - id: casabianca-personne-cas-pierre-francois-1849
+    route: /ressources/casabianca-personne-cas-pierre-francois-1849.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-pierre-francois-1849.md
+  - id: casabianca-personne-cas-pierre-francois-ii
+    route: /ressources/casabianca-personne-cas-pierre-francois-ii.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-pierre-francois-ii.md
   - id: casabianca-personne-cas-pierre-joseph-vincent
     route: /ressources/casabianca-personne-cas-pierre-joseph-vincent.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-pierre-joseph-vincent.md
+  - id: casabianca-personne-cas-pierre-paul-ampu
+    route: /ressources/casabianca-personne-cas-pierre-paul-ampu.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-pierre-paul-ampu.md
+  - id: casabianca-personne-cas-pierre-paul-iv
+    route: /ressources/casabianca-personne-cas-pierre-paul-iv.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-pierre-paul-iv.md
   - id: casabianca-personne-cas-pierre-paul-rinuccio
     route: /ressources/casabianca-personne-cas-pierre-paul-rinuccio.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-pierre-paul-rinuccio.md
+  - id: casabianca-personne-cas-pietro-francesco
+    route: /ressources/casabianca-personne-cas-pietro-francesco.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-pietro-francesco.md
   - id: casabianca-personne-cas-pietro-i
     route: /ressources/casabianca-personne-cas-pietro-i.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-pietro-i.md
@@ -251,9 +617,48 @@ resources:
   - id: casabianca-personne-cas-quilico-1736
     route: /ressources/casabianca-personne-cas-quilico-1736.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-quilico-1736.md
+  - id: casabianca-personne-cas-quilico-i
+    route: /ressources/casabianca-personne-cas-quilico-i.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-quilico-i.md
+  - id: casabianca-personne-cas-quilico-ii
+    route: /ressources/casabianca-personne-cas-quilico-ii.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-quilico-ii.md
+  - id: casabianca-personne-cas-quilico-iii
+    route: /ressources/casabianca-personne-cas-quilico-iii.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-quilico-iii.md
+  - id: casabianca-personne-cas-raffaello-i
+    route: /ressources/casabianca-personne-cas-raffaello-i.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-raffaello-i.md
+  - id: casabianca-personne-cas-raphael-1970
+    route: /ressources/casabianca-personne-cas-raphael-1970.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-raphael-1970.md
+  - id: casabianca-personne-cas-raphael-fxiv
+    route: /ressources/casabianca-personne-cas-raphael-fxiv.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-raphael-fxiv.md
+  - id: casabianca-personne-cas-raphael-ii
+    route: /ressources/casabianca-personne-cas-raphael-ii.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-raphael-ii.md
+  - id: casabianca-personne-cas-raphael-iii
+    route: /ressources/casabianca-personne-cas-raphael-iii.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-raphael-iii.md
   - id: casabianca-personne-cas-rinuccio
     route: /ressources/casabianca-personne-cas-rinuccio.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-rinuccio.md
+  - id: casabianca-personne-cas-rinuccio-ii
+    route: /ressources/casabianca-personne-cas-rinuccio-ii.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-rinuccio-ii.md
+  - id: casabianca-personne-cas-rose-1789
+    route: /ressources/casabianca-personne-cas-rose-1789.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-rose-1789.md
+  - id: casabianca-personne-cas-rose-epouse-luce-iv
+    route: /ressources/casabianca-personne-cas-rose-epouse-luce-iv.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-rose-epouse-luce-iv.md
+  - id: casabianca-personne-cas-rutilio
+    route: /ressources/casabianca-personne-cas-rutilio.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-rutilio.md
+  - id: casabianca-personne-cas-santo
+    route: /ressources/casabianca-personne-cas-santo.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-santo.md
   - id: casabianca-personne-cas-saveria-1792
     route: /ressources/casabianca-personne-cas-saveria-1792.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-saveria-1792.md
@@ -269,9 +674,36 @@ resources:
   - id: casabianca-personne-cas-sebastien-1710
     route: /ressources/casabianca-personne-cas-sebastien-1710.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-sebastien-1710.md
+  - id: casabianca-personne-cas-simone
+    route: /ressources/casabianca-personne-cas-simone.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-simone.md
+  - id: casabianca-personne-cas-simone-1931
+    route: /ressources/casabianca-personne-cas-simone-1931.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-simone-1931.md
   - id: casabianca-personne-cas-sophie
     route: /ressources/casabianca-personne-cas-sophie.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-sophie.md
+  - id: casabianca-personne-cas-teramo
+    route: /ressources/casabianca-personne-cas-teramo.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-teramo.md
+  - id: casabianca-personne-cas-teresa-francois-ii
+    route: /ressources/casabianca-personne-cas-teresa-francois-ii.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-teresa-francois-ii.md
+  - id: casabianca-personne-cas-therese-1789
+    route: /ressources/casabianca-personne-cas-therese-1789.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-therese-1789.md
+  - id: casabianca-personne-cas-therese-adrien
+    route: /ressources/casabianca-personne-cas-therese-adrien.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-therese-adrien.md
+  - id: casabianca-personne-cas-trojano
+    route: /ressources/casabianca-personne-cas-trojano.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-trojano.md
+  - id: casabianca-personne-cas-ursule-fxiii
+    route: /ressources/casabianca-personne-cas-ursule-fxiii.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-ursule-fxiii.md
+  - id: casabianca-personne-cas-ursule-fxiv
+    route: /ressources/casabianca-personne-cas-ursule-fxiv.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-ursule-fxiv.md
   - id: casabianca-personne-cas-valerio-andrea
     route: /ressources/casabianca-personne-cas-valerio-andrea.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-valerio-andrea.md
@@ -281,21 +713,111 @@ resources:
   - id: casabianca-personne-cas-valerio-i
     route: /ressources/casabianca-personne-cas-valerio-i.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-valerio-i.md
+  - id: casabianca-personne-cas-valerio-ii
+    route: /ressources/casabianca-personne-cas-valerio-ii.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-valerio-ii.md
   - id: casabianca-personne-cas-vincenzo-i
     route: /ressources/casabianca-personne-cas-vincenzo-i.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-vincenzo-i.md
   - id: casabianca-personne-cas-vincenzo-ii
     route: /ressources/casabianca-personne-cas-vincenzo-ii.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-vincenzo-ii.md
+  - id: casabianca-personne-cas-vincenzo-iii
+    route: /ressources/casabianca-personne-cas-vincenzo-iii.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-vincenzo-iii.md
+  - id: casabianca-personne-casalta-a
+    route: /ressources/casabianca-personne-casalta-a.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-casalta-a.md
+  - id: casabianca-personne-cascia-dona
+    route: /ressources/casabianca-personne-cascia-dona.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cascia-dona.md
   - id: casabianca-personne-casella-anna
     route: /ressources/casabianca-personne-casella-anna.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-casella-anna.md
+  - id: casabianca-personne-ceccaldi-m-giocante
+    route: /ressources/casabianca-personne-ceccaldi-m-giocante.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-ceccaldi-m-giocante.md
+  - id: casabianca-personne-cervoni-albert
+    route: /ressources/casabianca-personne-cervoni-albert.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cervoni-albert.md
+  - id: casabianca-personne-cervoni-antoine
+    route: /ressources/casabianca-personne-cervoni-antoine.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cervoni-antoine.md
+  - id: casabianca-personne-cervoni-auguste
+    route: /ressources/casabianca-personne-cervoni-auguste.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cervoni-auguste.md
+  - id: casabianca-personne-cervoni-ernest
+    route: /ressources/casabianca-personne-cervoni-ernest.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cervoni-ernest.md
+  - id: casabianca-personne-cervoni-ernest-1860
+    route: /ressources/casabianca-personne-cervoni-ernest-1860.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cervoni-ernest-1860.md
+  - id: casabianca-personne-cervoni-felicia
+    route: /ressources/casabianca-personne-cervoni-felicia.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cervoni-felicia.md
+  - id: casabianca-personne-cervoni-henriette
+    route: /ressources/casabianca-personne-cervoni-henriette.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cervoni-henriette.md
+  - id: casabianca-personne-cervoni-josephine
+    route: /ressources/casabianca-personne-cervoni-josephine.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cervoni-josephine.md
+  - id: casabianca-personne-cervoni-l
+    route: /ressources/casabianca-personne-cervoni-l.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cervoni-l.md
+  - id: casabianca-personne-cervoni-louis-1892
+    route: /ressources/casabianca-personne-cervoni-louis-1892.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cervoni-louis-1892.md
+  - id: casabianca-personne-cervoni-louise-1859
+    route: /ressources/casabianca-personne-cervoni-louise-1859.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cervoni-louise-1859.md
+  - id: casabianca-personne-cervoni-louise-1868
+    route: /ressources/casabianca-personne-cervoni-louise-1868.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cervoni-louise-1868.md
+  - id: casabianca-personne-cervoni-madeleine
+    route: /ressources/casabianca-personne-cervoni-madeleine.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cervoni-madeleine.md
+  - id: casabianca-personne-cervoni-marie-adelaide
+    route: /ressources/casabianca-personne-cervoni-marie-adelaide.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cervoni-marie-adelaide.md
   - id: casabianca-personne-cipriani-adelaide
     route: /ressources/casabianca-personne-cipriani-adelaide.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cipriani-adelaide.md
+  - id: casabianca-personne-colombani-a
+    route: /ressources/casabianca-personne-colombani-a.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-colombani-a.md
+  - id: casabianca-personne-colombani-marie
+    route: /ressources/casabianca-personne-colombani-marie.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-colombani-marie.md
+  - id: casabianca-personne-colonna-ceccaldi-mf
+    route: /ressources/casabianca-personne-colonna-ceccaldi-mf.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-colonna-ceccaldi-mf.md
   - id: casabianca-personne-colonna-de-lecca-a
     route: /ressources/casabianca-personne-colonna-de-lecca-a.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-colonna-de-lecca-a.md
+  - id: casabianca-personne-colonna-de-lecca-caroline
+    route: /ressources/casabianca-personne-colonna-de-lecca-caroline.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-colonna-de-lecca-caroline.md
+  - id: casabianca-personne-colonna-de-lecca-ma
+    route: /ressources/casabianca-personne-colonna-de-lecca-ma.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-colonna-de-lecca-ma.md
+  - id: casabianca-personne-colonna-distria-yvonne
+    route: /ressources/casabianca-personne-colonna-distria-yvonne.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-colonna-distria-yvonne.md
+  - id: casabianca-personne-commentry-monique
+    route: /ressources/casabianca-personne-commentry-monique.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-commentry-monique.md
+  - id: casabianca-personne-corscia-epouse-francesco
+    route: /ressources/casabianca-personne-corscia-epouse-francesco.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-corscia-epouse-francesco.md
+  - id: casabianca-personne-coselbonne-caroline
+    route: /ressources/casabianca-personne-coselbonne-caroline.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-coselbonne-caroline.md
+  - id: casabianca-personne-coselbonne-henri
+    route: /ressources/casabianca-personne-coselbonne-henri.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-coselbonne-henri.md
+  - id: casabianca-personne-coselbonne-ilaria
+    route: /ressources/casabianca-personne-coselbonne-ilaria.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-coselbonne-ilaria.md
   - id: casabianca-personne-dangelis-francois-1882
     route: /ressources/casabianca-personne-dangelis-francois-1882.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-dangelis-francois-1882.md
@@ -311,12 +833,90 @@ resources:
   - id: casabianca-personne-dangelis-joseph-1884
     route: /ressources/casabianca-personne-dangelis-joseph-1884.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-dangelis-joseph-1884.md
+  - id: casabianca-personne-dauskza-jacques
+    route: /ressources/casabianca-personne-dauskza-jacques.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-dauskza-jacques.md
+  - id: casabianca-personne-decoulare-mm
+    route: /ressources/casabianca-personne-decoulare-mm.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-decoulare-mm.md
+  - id: casabianca-personne-donati-alain-1932
+    route: /ressources/casabianca-personne-donati-alain-1932.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-donati-alain-1932.md
+  - id: casabianca-personne-donati-ange-philippe
+    route: /ressources/casabianca-personne-donati-ange-philippe.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-donati-ange-philippe.md
+  - id: casabianca-personne-donati-angele
+    route: /ressources/casabianca-personne-donati-angele.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-donati-angele.md
+  - id: casabianca-personne-donati-bernard-1935
+    route: /ressources/casabianca-personne-donati-bernard-1935.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-donati-bernard-1935.md
+  - id: casabianca-personne-donati-charles
+    route: /ressources/casabianca-personne-donati-charles.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-donati-charles.md
+  - id: casabianca-personne-donati-etienne
+    route: /ressources/casabianca-personne-donati-etienne.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-donati-etienne.md
+  - id: casabianca-personne-donati-fanny-1894
+    route: /ressources/casabianca-personne-donati-fanny-1894.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-donati-fanny-1894.md
+  - id: casabianca-personne-donati-fanny-1927
+    route: /ressources/casabianca-personne-donati-fanny-1927.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-donati-fanny-1927.md
+  - id: casabianca-personne-donati-fl
+    route: /ressources/casabianca-personne-donati-fl.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-donati-fl.md
+  - id: casabianca-personne-donati-francois-1921
+    route: /ressources/casabianca-personne-donati-francois-1921.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-donati-francois-1921.md
+  - id: casabianca-personne-donati-fredien
+    route: /ressources/casabianca-personne-donati-fredien.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-donati-fredien.md
+  - id: casabianca-personne-donati-georges
+    route: /ressources/casabianca-personne-donati-georges.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-donati-georges.md
+  - id: casabianca-personne-donati-jean-louis
+    route: /ressources/casabianca-personne-donati-jean-louis.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-donati-jean-louis.md
+  - id: casabianca-personne-donati-louis-1868
+    route: /ressources/casabianca-personne-donati-louis-1868.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-donati-louis-1868.md
+  - id: casabianca-personne-donati-louis-1894
+    route: /ressources/casabianca-personne-donati-louis-1894.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-donati-louis-1894.md
+  - id: casabianca-personne-donati-marie-laure
+    route: /ressources/casabianca-personne-donati-marie-laure.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-donati-marie-laure.md
   - id: casabianca-personne-donati-paule
     route: /ressources/casabianca-personne-donati-paule.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-donati-paule.md
+  - id: casabianca-personne-donati-paule-1925
+    route: /ressources/casabianca-personne-donati-paule-1925.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-donati-paule-1925.md
+  - id: casabianca-personne-doria-epouse-angelo
+    route: /ressources/casabianca-personne-doria-epouse-angelo.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-doria-epouse-angelo.md
   - id: casabianca-personne-doria-jacques
     route: /ressources/casabianca-personne-doria-jacques.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-doria-jacques.md
+  - id: casabianca-personne-farinole-a
+    route: /ressources/casabianca-personne-farinole-a.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-farinole-a.md
+  - id: casabianca-personne-ferrandi-j
+    route: /ressources/casabianca-personne-ferrandi-j.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-ferrandi-j.md
+  - id: casabianca-personne-fery-charles
+    route: /ressources/casabianca-personne-fery-charles.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-fery-charles.md
+  - id: casabianca-personne-fery-louise
+    route: /ressources/casabianca-personne-fery-louise.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-fery-louise.md
+  - id: casabianca-personne-fery-paul-michel
+    route: /ressources/casabianca-personne-fery-paul-michel.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-fery-paul-michel.md
+  - id: casabianca-personne-fery-xavier
+    route: /ressources/casabianca-personne-fery-xavier.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-fery-xavier.md
   - id: casabianca-personne-filippi-a-cambia
     route: /ressources/casabianca-personne-filippi-a-cambia.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-filippi-a-cambia.md
@@ -341,6 +941,66 @@ resources:
   - id: casabianca-personne-flach-paulette
     route: /ressources/casabianca-personne-flach-paulette.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-flach-paulette.md
+  - id: casabianca-personne-flot-a
+    route: /ressources/casabianca-personne-flot-a.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-flot-a.md
+  - id: casabianca-personne-fontane-claude
+    route: /ressources/casabianca-personne-fontane-claude.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-fontane-claude.md
+  - id: casabianca-personne-fontane-francois
+    route: /ressources/casabianca-personne-fontane-francois.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-fontane-francois.md
+  - id: casabianca-personne-fontane-jacques
+    route: /ressources/casabianca-personne-fontane-jacques.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-fontane-jacques.md
+  - id: casabianca-personne-fontane-l
+    route: /ressources/casabianca-personne-fontane-l.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-fontane-l.md
+  - id: casabianca-personne-fougy-bertrand
+    route: /ressources/casabianca-personne-fougy-bertrand.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-fougy-bertrand.md
+  - id: casabianca-personne-fougy-hugues
+    route: /ressources/casabianca-personne-fougy-hugues.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-fougy-hugues.md
+  - id: casabianca-personne-fougy-maxime
+    route: /ressources/casabianca-personne-fougy-maxime.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-fougy-maxime.md
+  - id: casabianca-personne-franceschi-h
+    route: /ressources/casabianca-personne-franceschi-h.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-franceschi-h.md
+  - id: casabianca-personne-franceschi-s
+    route: /ressources/casabianca-personne-franceschi-s.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-franceschi-s.md
+  - id: casabianca-personne-giudicelli-teresa
+    route: /ressources/casabianca-personne-giudicelli-teresa.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-giudicelli-teresa.md
+  - id: casabianca-personne-herilier-colette
+    route: /ressources/casabianca-personne-herilier-colette.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-herilier-colette.md
+  - id: casabianca-personne-krieg-lavanant-juliette
+    route: /ressources/casabianca-personne-krieg-lavanant-juliette.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-krieg-lavanant-juliette.md
+  - id: casabianca-personne-lainay-adrienne
+    route: /ressources/casabianca-personne-lainay-adrienne.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-lainay-adrienne.md
+  - id: casabianca-personne-landevoisin-armand
+    route: /ressources/casabianca-personne-landevoisin-armand.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-landevoisin-armand.md
+  - id: casabianca-personne-landevoisin-armand-fils
+    route: /ressources/casabianca-personne-landevoisin-armand-fils.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-landevoisin-armand-fils.md
+  - id: casabianca-personne-landevoisin-rene
+    route: /ressources/casabianca-personne-landevoisin-rene.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-landevoisin-rene.md
+  - id: casabianca-personne-lanoir-claude
+    route: /ressources/casabianca-personne-lanoir-claude.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-lanoir-claude.md
+  - id: casabianca-personne-legay-andree
+    route: /ressources/casabianca-personne-legay-andree.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-legay-andree.md
+  - id: casabianca-personne-lemoine-alphonsine
+    route: /ressources/casabianca-personne-lemoine-alphonsine.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-lemoine-alphonsine.md
   - id: casabianca-personne-lepidi-charles
     route: /ressources/casabianca-personne-lepidi-charles.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-lepidi-charles.md
@@ -356,9 +1016,21 @@ resources:
   - id: casabianca-personne-lepidi-pierre
     route: /ressources/casabianca-personne-lepidi-pierre.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-lepidi-pierre.md
+  - id: casabianca-personne-lorenzi-maurice
+    route: /ressources/casabianca-personne-lorenzi-maurice.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-lorenzi-maurice.md
+  - id: casabianca-personne-lorenzi-pierre
+    route: /ressources/casabianca-personne-lorenzi-pierre.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-lorenzi-pierre.md
   - id: casabianca-personne-luccioni-marie-jeronime
     route: /ressources/casabianca-personne-luccioni-marie-jeronime.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-luccioni-marie-jeronime.md
+  - id: casabianca-personne-luri-m
+    route: /ressources/casabianca-personne-luri-m.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-luri-m.md
+  - id: casabianca-personne-luri-pauline
+    route: /ressources/casabianca-personne-luri-pauline.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-luri-pauline.md
   - id: casabianca-personne-mar-louis-1893
     route: /ressources/casabianca-personne-mar-louis-1893.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-mar-louis-1893.md
@@ -374,39 +1046,174 @@ resources:
   - id: casabianca-personne-marchetti-vm
     route: /ressources/casabianca-personne-marchetti-vm.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-marchetti-vm.md
+  - id: casabianca-personne-mari-don-pierre
+    route: /ressources/casabianca-personne-mari-don-pierre.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-mari-don-pierre.md
+  - id: casabianca-personne-mari-fanny-1925
+    route: /ressources/casabianca-personne-mari-fanny-1925.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-mari-fanny-1925.md
+  - id: casabianca-personne-mari-frediano
+    route: /ressources/casabianca-personne-mari-frediano.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-mari-frediano.md
+  - id: casabianca-personne-mari-je
+    route: /ressources/casabianca-personne-mari-je.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-mari-je.md
+  - id: casabianca-personne-mari-luce
+    route: /ressources/casabianca-personne-mari-luce.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-mari-luce.md
+  - id: casabianca-personne-mari-philippe
+    route: /ressources/casabianca-personne-mari-philippe.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-mari-philippe.md
+  - id: casabianca-personne-mari-sandro
+    route: /ressources/casabianca-personne-mari-sandro.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-mari-sandro.md
   - id: casabianca-personne-mariotti-maria-marsilia
     route: /ressources/casabianca-personne-mariotti-maria-marsilia.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-mariotti-maria-marsilia.md
+  - id: casabianca-personne-maupoint-l
+    route: /ressources/casabianca-personne-maupoint-l.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-maupoint-l.md
+  - id: casabianca-personne-mellot-liliane
+    route: /ressources/casabianca-personne-mellot-liliane.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-mellot-liliane.md
+  - id: casabianca-personne-minangoy-l
+    route: /ressources/casabianca-personne-minangoy-l.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-minangoy-l.md
+  - id: casabianca-personne-mondet-colette
+    route: /ressources/casabianca-personne-mondet-colette.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-mondet-colette.md
   - id: casabianca-personne-morlas-catherine
     route: /ressources/casabianca-personne-morlas-catherine.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-morlas-catherine.md
   - id: casabianca-personne-nadal-m
     route: /ressources/casabianca-personne-nadal-m.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-nadal-m.md
+  - id: casabianca-personne-pasquier-emile
+    route: /ressources/casabianca-personne-pasquier-emile.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-pasquier-emile.md
   - id: casabianca-personne-petrignani-madeleine
     route: /ressources/casabianca-personne-petrignani-madeleine.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-petrignani-madeleine.md
   - id: casabianca-personne-piazza-h
     route: /ressources/casabianca-personne-piazza-h.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-piazza-h.md
+  - id: casabianca-personne-poli-l
+    route: /ressources/casabianca-personne-poli-l.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-poli-l.md
+  - id: casabianca-personne-poli-nina
+    route: /ressources/casabianca-personne-poli-nina.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-poli-nina.md
+  - id: casabianca-personne-quatrebarbes-elisabeth
+    route: /ressources/casabianca-personne-quatrebarbes-elisabeth.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-quatrebarbes-elisabeth.md
+  - id: casabianca-personne-raffali-orsola
+    route: /ressources/casabianca-personne-raffali-orsola.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-raffali-orsola.md
+  - id: casabianca-personne-reymond-m
+    route: /ressources/casabianca-personne-reymond-m.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-reymond-m.md
+  - id: casabianca-personne-rigo-h
+    route: /ressources/casabianca-personne-rigo-h.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-rigo-h.md
+  - id: casabianca-personne-rivarola-antoine
+    route: /ressources/casabianca-personne-rivarola-antoine.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-rivarola-antoine.md
+  - id: casabianca-personne-rivarola-desiree
+    route: /ressources/casabianca-personne-rivarola-desiree.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-rivarola-desiree.md
+  - id: casabianca-personne-rivarola-dominique-charles
+    route: /ressources/casabianca-personne-rivarola-dominique-charles.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-rivarola-dominique-charles.md
+  - id: casabianca-personne-rivarola-fanny
+    route: /ressources/casabianca-personne-rivarola-fanny.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-rivarola-fanny.md
   - id: casabianca-personne-rob-jean-1903
     route: /ressources/casabianca-personne-rob-jean-1903.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-rob-jean-1903.md
   - id: casabianca-personne-rob-marguerite-1940
     route: /ressources/casabianca-personne-rob-marguerite-1940.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-rob-marguerite-1940.md
+  - id: casabianca-personne-rossi-anna-catalina
+    route: /ressources/casabianca-personne-rossi-anna-catalina.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-rossi-anna-catalina.md
+  - id: casabianca-personne-rossi-davittina
+    route: /ressources/casabianca-personne-rossi-davittina.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-rossi-davittina.md
+  - id: casabianca-personne-ruedolf-christiane
+    route: /ressources/casabianca-personne-ruedolf-christiane.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-ruedolf-christiane.md
   - id: casabianca-personne-salicetti-a-andrea
     route: /ressources/casabianca-personne-salicetti-a-andrea.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-salicetti-a-andrea.md
   - id: casabianca-personne-santelli-marie-louise
     route: /ressources/casabianca-personne-santelli-marie-louise.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-santelli-marie-louise.md
+  - id: casabianca-personne-savini-r
+    route: /ressources/casabianca-personne-savini-r.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-savini-r.md
+  - id: casabianca-personne-sede-guy
+    route: /ressources/casabianca-personne-sede-guy.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-sede-guy.md
+  - id: casabianca-personne-stefanini-f
+    route: /ressources/casabianca-personne-stefanini-f.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-stefanini-f.md
+  - id: casabianca-personne-suzzoni-p
+    route: /ressources/casabianca-personne-suzzoni-p.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-suzzoni-p.md
   - id: casabianca-personne-taddei-jf
     route: /ressources/casabianca-personne-taddei-jf.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-taddei-jf.md
   - id: casabianca-personne-testoni-catherine
     route: /ressources/casabianca-personne-testoni-catherine.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-testoni-catherine.md
+  - id: casabianca-personne-thiebault-j
+    route: /ressources/casabianca-personne-thiebault-j.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-thiebault-j.md
+  - id: casabianca-personne-thomasi-mj
+    route: /ressources/casabianca-personne-thomasi-mj.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-thomasi-mj.md
+  - id: casabianca-personne-tomasi-antoine-joseph
+    route: /ressources/casabianca-personne-tomasi-antoine-joseph.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-tomasi-antoine-joseph.md
+  - id: casabianca-personne-valroger-s
+    route: /ressources/casabianca-personne-valroger-s.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-valroger-s.md
+  - id: casabianca-personne-velly-anne-marie
+    route: /ressources/casabianca-personne-velly-anne-marie.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-velly-anne-marie.md
+  - id: casabianca-personne-vidau-adelaide
+    route: /ressources/casabianca-personne-vidau-adelaide.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-vidau-adelaide.md
+  - id: casabianca-personne-vidau-charles-francois
+    route: /ressources/casabianca-personne-vidau-charles-francois.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-vidau-charles-francois.md
+  - id: casabianca-personne-vidau-constantin
+    route: /ressources/casabianca-personne-vidau-constantin.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-vidau-constantin.md
+  - id: casabianca-personne-vidau-f
+    route: /ressources/casabianca-personne-vidau-f.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-vidau-f.md
+  - id: casabianca-personne-vidau-louis
+    route: /ressources/casabianca-personne-vidau-louis.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-vidau-louis.md
+  - id: casabianca-personne-vidau-louis-fils
+    route: /ressources/casabianca-personne-vidau-louis-fils.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-vidau-louis-fils.md
+  - id: casabianca-personne-virgitti-h
+    route: /ressources/casabianca-personne-virgitti-h.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-virgitti-h.md
+  - id: casabianca-personne-virgitti-pierre
+    route: /ressources/casabianca-personne-virgitti-pierre.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-virgitti-pierre.md
+  - id: casabianca-personne-vittini-rm
+    route: /ressources/casabianca-personne-vittini-rm.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-vittini-rm.md
+  - id: casabianca-personne-vogin-r
+    route: /ressources/casabianca-personne-vogin-r.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-vogin-r.md
+  - id: casabianca-personne-weith-c
+    route: /ressources/casabianca-personne-weith-c.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-weith-c.md
   # END generated Casabianca directory
   - id: casabianca-chapitre
     route: /ressources/casabianca.html

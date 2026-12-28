@@ -33,9 +33,8 @@ def generate():
         assert a not in active,'cycle '+a
         for b in graph[a]:visit(b,active|{a})
     for a in by:visit(a,set())
-    # All selected records have been collated against the historical tables 139–143.
-    # No automatic extension of this public selection to later contemporary batches.
-    ids={p['id'] for p in people if re.search(r'tableau p\.(139|140|141|142|143)\b',p['pages_notes'],re.I)}-EXCLUDED
+    # Selection of historical records from the collated tables; modern branches remain partial.
+    ids={p['id'] for p in people if re.search(r'tableau p\.(139|140|141|142|143|144|145|146|147|148|149|150|152|153|154|155|156|157|158)\b',p['pages_notes'],re.I)}-EXCLUDED
     def name(i):
         p=by[i]
         return ' '.join(v for v in [p['prenoms_alias'],p['nom']] if v) or i
@@ -45,9 +44,9 @@ def generate():
     def fm(title):
         return '\n'.join(['---','title: '+json.dumps(title,ensure_ascii=False),'date: "2026-12-28"','status: working-draft','language: fr','document_role: derived','document_kind: documentary-directory','visibility: public','license: CC BY-SA 4.0','---',''])
     index='casabianca-annuaire'
-    title='Annuaire Casabianca — premiers tableaux de Moussia'
+    title='Annuaire généalogique des Casabianca'
     content=fm(title)+'\n# '+title+'\n\n'
-    content+='Première tranche : tableaux 1, 1 bis, 2 et partie historique du tableau 3, p. 139–143 de Rose-Marie de Casabianca (2010), complétés par des renvois au récit et au tableau 5. Les parenthèses de la source indiquent une mention datée, et non une naissance. Les relations sont rapportées par Moussia ; elles ne constituent pas une vérification indépendante des actes.\n\n'
+    content+='Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de Casabianca (2010), complétée par des renvois au récit. Couverture historique des Neri, Rossi, branche d’en haut, branche sénatoriale, Ampugnani, Normandie, Bastia et Donati. Les tableaux de descendance contemporaine sont encore partiels. Les parenthèses de la source indiquent une mention datée, et non une naissance. Les relations sont rapportées par Moussia ; elles ne constituent pas une vérification indépendante des actes.\n\n'
     content+=f'**{len(ids)} personnes disposant d’une fiche.**\n\n'
     content+='[Lire le chapitre Les Casabianca](https://riseandfall.baronsmariani.org/ressources/casabianca.html) · [Dossier de sources](https://riseandfall.baronsmariani.org/ressources/casabianca-dossier-sources.html)\n\n'
     content+='| Personne | Naissance / baptême | Décès |\n|---|---|---|\n'

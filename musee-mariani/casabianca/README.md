@@ -51,3 +51,7 @@ Le chapitre [Les Casabianca — six siècles d’histoire corse](../../projects/
 ### Collation des tableaux du 28 décembre 2026
 
 Les pages 139–143 (tableaux 1, 1 bis, 2 et partie historique du tableau 3) ont porté le graphe à 136 personnes et 201 relations. L’[annuaire documentaire](../../projects/rise-and-fall/projections/casabianca-personnes/casabianca-annuaire.md) en projette 134 fiches historiques, générées par `scripts/ops/render-casabianca-directory.py`. Les divergences figurent dans [questions-ouvertes.md](questions-ouvertes.md). Les tableaux ultérieurs, les actes et les descendants non encore représentés restent à dépouiller.
+
+### Deuxième collation des tableaux
+
+405 personnes et 633 relations, 403 fiches projetées. Les tableaux 5 à 12 apportent les branches d’en haut, sénatoriale, Ampugnani, Normandie, Bastia, Rossi, Rivarola, Vidau et Donati. Les tableaux 4 et 13–15 sont partiellement transcrits, 4 bis a été consulté mais reste à transcrire. Les relations nouvelles sont toutes rattachées à la source familiale ; les contradictions sont conservées dans questions-ouvertes.md.

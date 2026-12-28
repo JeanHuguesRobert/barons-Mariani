@@ -26,6 +26,11 @@ Identifiant : `CAS-FRANCOIS-MARIE-III`.
 - [Pierre Joseph Jacques Antoine de Casabianca](casabianca-personne-cas-pierre-1859.md) — Moussia, relevé antérieur.
 - [Marie Nadal](casabianca-personne-nadal-m.md) — p.143.
 
+## Enfants
+
+- [Étienne de Casabianca](casabianca-personne-cas-etienne-1926.md) — p.144.
+- [Pierre de Casabianca](casabianca-personne-cas-pierre-1924.md) — p.144.
+
 ## Conjoints
 
 - [Paule Donati](casabianca-personne-donati-paule.md) — p.143.

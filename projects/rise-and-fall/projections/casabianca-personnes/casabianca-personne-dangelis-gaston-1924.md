@@ -23,4 +23,4 @@ Identifiant : `DANGELIS-GASTON-1924`.
 ## Parents
 
 - [François d'Angelis](casabianca-personne-dangelis-francois-1882.md) — p.143.
-- [A. Colonna de Lecca](casabianca-personne-colonna-de-lecca-a.md) — p.143.
+- [Angéline Colonna de Lecca](casabianca-personne-colonna-de-lecca-a.md) — p.143.

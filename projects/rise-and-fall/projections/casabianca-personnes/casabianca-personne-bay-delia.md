@@ -1,0 +1,24 @@
+---
+title: "Delia"
+date: "2026-12-28"
+status: working-draft
+language: fr
+document_role: derived
+document_kind: documentary-directory
+visibility: public
+license: CC BY-SA 4.0
+---
+
+# Delia
+
+[Retour à l’annuaire](casabianca-annuaire.md)
+
+Identifiant : `BAY-DELIA`.
+
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.155.
+- **Statut :** rapporte.
+
+## Parents
+
+- [Désirée de Rivarola](casabianca-personne-rivarola-desiree.md) — p.155.
+- [Colonel Bay](casabianca-personne-bay-colonel.md) — p.155.

@@ -25,6 +25,14 @@ Identifiant : `CAS-LAURE-1804`.
 - [Joseph-Marie de Casabianca](casabianca-personne-cas-joseph-marie-1745.md) — p.142.
 - [Anne-Marie Barnavon](casabianca-personne-barnavon-anne-marie.md) — p.142.
 
+## Enfants
+
+- [Marie-Henriette de Casabianca](casabianca-personne-cas-marie-henriette.md) — p.146.
+- [Raphaël II Joseph Marie de Casabianca](casabianca-personne-cas-raphael-ii.md) — p.146.
+- [Eugénie Marianne Gélormine de Casabianca](casabianca-personne-cas-eugenie-1835.md) — p.146.
+- [Joséphine de Casabianca](casabianca-personne-cas-josephine-1856.md) — p.146.
+- [Ursule de Casabianca](casabianca-personne-cas-ursule-fxiii.md) — p.146.
+
 ## Conjoints
 
 - [François-Xavier III de Casabianca](casabianca-personne-cas-francois-xavier-iii.md) — p.142.

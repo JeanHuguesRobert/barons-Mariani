@@ -31,4 +31,4 @@ Identifiant : `DANGELIS-FRANCOIS-1882`.
 
 ## Conjoints
 
-- [A. Colonna de Lecca](casabianca-personne-colonna-de-lecca-a.md) — p.143.
+- [Angéline Colonna de Lecca](casabianca-personne-colonna-de-lecca-a.md) — p.143.

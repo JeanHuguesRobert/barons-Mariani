@@ -15,9 +15,15 @@ license: CC BY-SA 4.0
 
 Identifiant : `CAS-NICOROSO`.
 
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.139; branche des Rossi.
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.139; branche des Rossi; tableau p.152, mention 1451.
 - **Statut :** rapporte.
 
 ## Parents
 
 - [Rinuccio de Casabianca](casabianca-personne-cas-rinuccio.md) — p.139.
+
+## Enfants
+
+- [Mariotto de Casabianca](casabianca-personne-cas-mariotto.md) — p.152.
+- [Teramo de Casabianca](casabianca-personne-cas-teramo.md) — p.152.
+- [Nicolao de Casabianca](casabianca-personne-cas-nicolao.md) — p.152.
