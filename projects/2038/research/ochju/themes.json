@@ -1084,6 +1084,30 @@
         "T12"
       ],
       "status": "reference_checked_not_conclusion"
+    },
+    {
+      "id": "src-4b216f1738764dff47a9efa3",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/27/on-ne-remplacera-jamais-les-mains-d-une-stenotypiste-a-l-assemblee-de-corse-la-derniere-transcriptrice-des-debats-bientot-remplacee-par-une-ia_6825625_823448.html",
+      "title": "À l’Assemblée de Corse, la dernière transcriptrice des débats laissera bientôt sa place à une IA",
+      "publisher": "Le Monde — Paul Ortoli",
+      "published": "2026-12-27",
+      "period": "Fin des années 1980–décembre 2026 ; transition envisagée à horizon de trois ans",
+      "scope": "Assemblée de Corse : mémoire des débats et projet de transcription assistée par IA",
+      "kind": "reported_event",
+      "locator": "Titre, chapeau et récit sur la sténotypie et la transition envisagée ; URL datée du 27 décembre 2026",
+      "relevance": "Source journalistique sur la transmission des savoir-faire, la mémoire institutionnelle et l’accessibilité des débats. Piste de recherche sur un corpus interrogeable, la traçabilité et la comparaison des engagements, décisions et résultats ; ne prouve pas l’effectivité du remplacement ni l’existence d’un tel service.",
+      "question": "Quels comptes rendus historiques et enregistrements sont disponibles, dans quels formats et conditions de réutilisation ? Comment évaluer la fidélité des transcriptions (français et corse), la provenance, la correction humaine et l’utilité citoyenne ?",
+      "checked_on": "2026-12-28",
+      "chapters": [
+        8,
+        10,
+        12,
+        13
+      ],
+      "topics": [
+        "T12"
+      ],
+      "status": "reference_checked_not_conclusion"
     }
   ]
 }
