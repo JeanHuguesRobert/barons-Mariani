@@ -154,3 +154,5 @@ La comparaison avec le réseau génois sert donc désormais de **modèle heurist
 - Philippe Pergola et travaux associés sur Talcini, Santa Mariona et la topographie de l'intérieur corse.
 - Raimondo Zucca, travaux sur la Corse romaine et le *praesidium* de la moyenne vallée du Tavignano.
 - Atlas des paysages de la Région Corse, « Vallée du Golu », pour la géographie des vallées et du carrefour de Ponte Leccia.
+
+**Actualisation du repérage :** à la demande du Principal, le repère 2D historique B (ancien numéro 38) est retiré de la carte active ; le point 44 reste le candidat actuel. Le numéro 38 désigne désormais Saint-François de Grossetti. Les calculs et les coordonnées de B demeurent inchangés dans l’historique de la recherche.

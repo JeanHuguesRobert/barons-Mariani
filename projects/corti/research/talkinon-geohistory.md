@@ -222,3 +222,5 @@ L’[analyse mesurée](https://corti.acorsica.org/ressources/talkinon-relief.htm
 Précision du Principal : l’emplacement recherché est le promontoire méridional avant la forte descente vers Corte, non le point 38 exact relevé en 2D. Le [test du promontoire sud](https://corti.acorsica.org/ressources/talkinon-relief.html) propose F à 644,74 m (point 44), à confirmer.
 
 Le repérage ultérieur du Principal dans Google Earth 3D (42°19′21,51″ N, 9°9′15,78″ E) converge à 13,86 m avec le promontoire F calculé par l’agent. Le point 44 a été ajusté à ces coordonnées ; les huit profils IGN directs sont documentés dans [l’étude du relief](https://corti.acorsica.org/ressources/talkinon-relief.html).
+
+**Actualisation du repérage :** à la demande du Principal, le repère 2D historique B (ancien numéro 38) est retiré de la carte active ; le point 44 reste le candidat actuel. Le numéro 38 désigne désormais Saint-François de Grossetti. Les calculs et les coordonnées de B demeurent inchangés dans l’historique de la recherche.

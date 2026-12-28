@@ -256,3 +256,5 @@ Chaque notice de document doit conserver son auteur, son titre, sa date (ou inte
 - [Corti — Minesteghju, l’eau des fontaines](https://corti.acorsica.org/ressources/minesteghju-eau.html)
 
 - [Talkinon — comparaison du relief et de la visibilité](https://corti.acorsica.org/ressources/talkinon-relief.html), analyse du 28 décembre 2026, données IGN RGE ALTI et BD TOPO, échantillons et calcul reproductible.
+
+- [Inventaire du patrimoine religieux](https://corti.acorsica.org/ressources/patrimoine-religieux.html) — édifices conservés, reconvertis, ruinés ou disparus ; sources IGN, OSM, institutionnelles et historiques.

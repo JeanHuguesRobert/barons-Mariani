@@ -125,7 +125,13 @@
         "status": "inscrit MH",
         "date": "1985-09-06",
         "source": "sainte-croix"
-      }
+      },
+      "related_links": [
+        {
+          "label": "Inventaire du patrimoine religieux",
+          "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html"
+        }
+      ]
     },
     {
       "id": "corti:place:a-riccia",
@@ -787,7 +793,13 @@
         "status": "classé MH",
         "date": "1968-03-27",
         "source": "merimee-san-giovanni"
-      }
+      },
+      "related_links": [
+        {
+          "label": "Inventaire du patrimoine religieux",
+          "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html"
+        }
+      ]
     },
     {
       "id": "corti:place:santa-mariona",
@@ -819,7 +831,13 @@
         "precision": "mapped-object",
         "coordinate_method": "OSM node",
         "license": "ODbL-1.0"
-      }
+      },
+      "related_links": [
+        {
+          "label": "Inventaire du patrimoine religieux",
+          "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html"
+        }
+      ]
     },
     {
       "id": "corti:place:annonciation",
@@ -857,7 +875,13 @@
         "status": "inscrit MH partiellement",
         "date": "1973-05-02",
         "source": "annonciation"
-      }
+      },
+      "related_links": [
+        {
+          "label": "Inventaire du patrimoine religieux",
+          "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html"
+        }
+      ]
     },
     {
       "id": "corti:place:maison-gaffori",
@@ -1291,7 +1315,7 @@
         },
         {
           "type": "candidate_area",
-          "target": "corti:place:talkinon-tour-guet-candidate",
+          "target": "corti:place:talkinon-promontoire-sud",
           "status": "principal-hypothesis-located-for-investigation"
         },
         {
@@ -1303,7 +1327,7 @@
       "manuscript_chapters": [
         "manuscript/02a-corte-avant-corte.md"
       ],
-      "notes": "Localisation antique non établie. Le point 38 représente une hypothèse distincte de poste de guet ; il ne situe pas le centre antique."
+      "notes": "Localisation antique non établie. Le point 44 représente une hypothèse distincte de poste de guet ; il ne situe pas le centre antique."
     },
     {
       "id": "corti:place:maison-arrighi-casanova",
@@ -1504,25 +1528,53 @@
       ]
     },
     {
-      "id": "corti:place:talkinon-tour-guet-candidate",
-      "name": "Talkinon — emplacement hypothétique d’une tour de guet",
-      "type": "hypothèse topographique",
-      "status": "principal-hypothesis",
+      "id": "corti:place:couvent-saint-francois",
+      "name": "Couvent Saint-François — clocher de Grossetti",
+      "type": "ancien couvent / vestiges",
+      "status": "documentary-seed",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.155066,
-          42.323699
+          9.1516658,
+          42.29995746
         ]
       },
+      "sources": [
+        "ign-clocher-grossetti",
+        "clocher-grossetti-2023",
+        "ot-patrimoine-religieux",
+        "livre-1755",
+        "corti-patrimoine-religieux"
+      ],
+      "events": [],
+      "manuscript_chapters": [
+        "manuscript/03b-de-theodore-a-paoli.md"
+      ],
+      "note": "Fondation en 1474 selon l’Office de tourisme ; lieu associé aux assemblées politiques corses, notamment la consulte de 1755. Clocher triangulaire restauré, inauguré en octobre 2023. Le repère IGN situe le clocher subsistant, non l’intégralité de l’emprise conventuelle.",
+      "related_links": [
+        {
+          "label": "Livre Vivant 1755",
+          "url": "https://1755.acorsica.org/"
+        },
+        {
+          "label": "Inventaire du patrimoine religieux",
+          "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html"
+        }
+      ],
       "geometry_provenance": {
-        "source": "talkinon-geohistory",
-        "reference": "Proposition révisée de Jean Hugues Noël Robert, 28 décembre 2026",
+        "source": "ign-clocher-grossetti",
+        "reference": "CONSPONC0000000109809743",
         "observed_at": "2026-12-28",
-        "role": "Point candidat pour tester une hypothèse personnelle de tour de guet ; ne localise pas un vestige attesté ni le centre antique de Talkinon",
-        "precision": "hypothesis",
-        "coordinate_method": "Coordonnées choisies par le Principal à partir de sa connaissance du terrain et de la vue supposée sur Corte"
-      },
+        "role": "Clocher nommé et validé, précision planimétrique IGN 2,5 m",
+        "precision": "mapped-object",
+        "coordinate_method": "BD TOPO V3 WFS construction_ponctuelle, CRS84"
+      }
+    },
+    {
+      "id": "corti:place:talkinon-tour-guet-candidate",
+      "name": "Talkinon — ancien repérage 2D (archivé)",
+      "type": "hypothèse topographique",
+      "status": "superseded",
       "sources": [
         "talkinon-geohistory",
         "talkinon-relief"
@@ -1538,17 +1590,33 @@
       "manuscript_chapters": [
         "manuscript/02a-corte-avant-corte.md"
       ],
-      "note": "Jean Hugues Noël Robert propose ce point, à environ 442 m de la maison de Minesteggio, 302 m de Santa Mariona et 2,09 km de la citadelle à vol d’oiseau. Selon sa connaissance du terrain, le site offrirait une bonne vue sur Corte ; le Monte Cecu est plus élevé mais plus éloigné au nord. L’ancien point de travail (42.324110, 9.153963) est conservé dans l’enquête, à environ 102 m. Aucune tour, garnison, structure antique ou datation n’est attestée ici. La visibilité réelle et les éventuels vestiges restent à vérifier. Le calcul RGE ALTI du 28/12/2026 situe ce point à 612,89 m : le relief masque la citadelle (écart maximal 36,87 m sur la ligne de vue, à 135 m du point). Le premier point proposé offre une visibilité théorique bien meilleure sur la ville. Le nouveau point conserve en revanche une ligne de vue sur Santa Mariona. Résultats au sol nu ; ne démontrent ni présence ni absence de vestiges. Le point 38 n’est pas déplacé. Le 28 décembre 2026, le Principal précise que son placement en 2D était approximatif : il vise le dernier promontoire de la crête avant la forte descente vers Corte. Le point 44 est une proposition topographique calculée pour tester cette description, sans remplacer le point 38.",
+      "note": "Ancien point 38 (42.323699, 9.155066), rendu obsolète par le repérage 3D du Principal. Le numéro 38 est réaffecté au couvent Saint-François ; cette notice et ses coordonnées restent accessibles pour la continuité documentaire. Le point 44 est le candidat actuel.",
       "related_links": [
         {
-          "label": "Comparaison mesurée des bassins de visibilité",
-          "url": "https://corti.acorsica.org/ressources/talkinon-relief.html"
+          "label": "Point 44 — hypothèse actuelle",
+          "url": "https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-talkinon-promontoire-sud"
         },
         {
-          "label": "Promontoire sud — point candidat 44",
-          "url": "https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-talkinon-promontoire-sud"
+          "label": "Étude du relief et historique des propositions",
+          "url": "https://corti.acorsica.org/ressources/talkinon-relief.html"
         }
-      ]
+      ],
+      "historical_geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.155066,
+          42.323699
+        ]
+      },
+      "historical_geometry_provenance": {
+        "source": "talkinon-geohistory",
+        "reference": "Proposition révisée de Jean Hugues Noël Robert, 28 décembre 2026",
+        "observed_at": "2026-12-28",
+        "role": "Point candidat pour tester une hypothèse personnelle de tour de guet ; ne localise pas un vestige attesté ni le centre antique de Talkinon",
+        "precision": "hypothesis",
+        "coordinate_method": "Coordonnées choisies par le Principal à partir de sa connaissance du terrain et de la vue supposée sur Corte"
+      },
+      "geometry": null
     },
     {
       "id": "corti:place:couvent-capucins",
@@ -1574,6 +1642,10 @@
         {
           "label": "Looking for Gaffory",
           "url": "https://riseandfall.baronsmariani.org/revolutions-lumineuses.html"
+        },
+        {
+          "label": "Inventaire du patrimoine religieux",
+          "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html"
         }
       ]
     },
@@ -1842,6 +1914,163 @@
         {
           "label": "Étude du relief et méthode",
           "url": "https://corti.acorsica.org/ressources/talkinon-relief.html"
+        }
+      ]
+    },
+    {
+      "id": "corti:place:saint-pancrace",
+      "name": "Chapelle Saint-Pancrace / San Pancraziu",
+      "type": "chapelle",
+      "status": "documentary-seed",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1480728,
+          42.3191449
+        ]
+      },
+      "sources": [
+        "osm:way:412857460",
+        "ot-patrimoine-religieux",
+        "corti-patrimoine-religieux"
+      ],
+      "events": [],
+      "manuscript_chapters": [
+        "manuscript/03e-les-capucins.md"
+      ],
+      "note": "Chapelle à nef unique et abside semi-circulaire. Origine possiblement médiévale ; restauration de 2014 selon l’Office de tourisme.",
+      "related_links": [
+        {
+          "label": "Inventaire du patrimoine religieux",
+          "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html"
+        }
+      ],
+      "geometry_provenance": {
+        "source": "osm:way:412857460",
+        "reference": "way/412857460",
+        "observed_at": "2026-12-28",
+        "role": "Repère du bâtiment cartographié",
+        "precision": "mapped-object",
+        "coordinate_method": "Centre de boîte englobante Overpass",
+        "license": "ODbL-1.0"
+      }
+    },
+    {
+      "id": "corti:place:saint-antoine",
+      "name": "Chapelle Saint-Antoine-de-Padoue",
+      "type": "chapelle",
+      "status": "documentary-seed",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1512338,
+          42.3008545
+        ]
+      },
+      "sources": [
+        "osm:way:665975183",
+        "ot-patrimoine-religieux",
+        "corti-patrimoine-religieux"
+      ],
+      "events": [],
+      "manuscript_chapters": [
+        "manuscript/03e-les-capucins.md"
+      ],
+      "note": "Construite en 1826 sur commande du duc de Padoue pour la sépulture de son frère, vicaire général Arrighi de Casanova, selon l’Office de tourisme.",
+      "related_links": [
+        {
+          "label": "Inventaire du patrimoine religieux",
+          "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html"
+        }
+      ],
+      "geometry_provenance": {
+        "source": "osm:way:665975183",
+        "reference": "way/665975183",
+        "observed_at": "2026-12-28",
+        "role": "Repère du bâtiment cartographié",
+        "precision": "mapped-object",
+        "coordinate_method": "Centre de boîte englobante Overpass",
+        "license": "ODbL-1.0"
+      }
+    },
+    {
+      "id": "corti:place:saint-theophile",
+      "name": "Chapelle Saint-Théophile",
+      "type": "chapelle",
+      "status": "documentary-seed",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.149513,
+          42.304524
+        ]
+      },
+      "sources": [
+        "osm:way:222221058",
+        "corti-patrimoine-religieux"
+      ],
+      "events": [],
+      "manuscript_chapters": [
+        "manuscript/03e-les-capucins.md"
+      ],
+      "note": "Oratoire distinct de l’espace consacré à saint Théophile dans l’Annonciation. Bâtiment identifié par OSM ; date de construction à vérifier.",
+      "related_links": [
+        {
+          "label": "Inventaire du patrimoine religieux",
+          "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html"
+        }
+      ],
+      "geometry_provenance": {
+        "source": "osm:way:222221058",
+        "reference": "way/222221058",
+        "observed_at": "2026-12-28",
+        "role": "Repère du bâtiment cartographié",
+        "precision": "mapped-object",
+        "coordinate_method": "Centre de boîte englobante Overpass",
+        "license": "ODbL-1.0"
+      }
+    },
+    {
+      "id": "corti:place:saint-marcel",
+      "name": "Ancienne église Saint-Marcel",
+      "type": "église disparue",
+      "status": "documentary-seed",
+      "geometry": null,
+      "sources": [
+        "saint-marcel-mairie",
+        "corti-patrimoine-religieux"
+      ],
+      "events": [],
+      "manuscript_chapters": [
+        "manuscript/03e-les-capucins.md"
+      ],
+      "note": "Ancienne église de confrérie selon la mairie ; localisation et chronologie de disparition à établir.",
+      "related_links": [
+        {
+          "label": "Inventaire du patrimoine religieux",
+          "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html"
+        }
+      ]
+    },
+    {
+      "id": "corti:place:san-brancaccio",
+      "name": "San Brancaccio — chapelle ruinée signalée sur le Terrier",
+      "type": "chapelle disparue / à vérifier",
+      "status": "documentary-seed",
+      "geometry": null,
+      "sources": [
+        "terrier-geoplateforme",
+        "corti-patrimoine-religieux"
+      ],
+      "events": [],
+      "manuscript_chapters": [
+        "manuscript/02a-corte-avant-corte.md"
+      ],
+      "note": "Lecture de travail de la mention « Chapel San Brancaccio ruinée » dans le secteur Minesteggio sur le Terrier, à collationner avec la planche originale. Aucun point proposé à ce stade.",
+      "related_links": [
+        {
+          "label": "Inventaire du patrimoine religieux",
+          "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html"
         }
       ]
     }

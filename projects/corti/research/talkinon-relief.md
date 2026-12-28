@@ -150,3 +150,5 @@ Les profils directs IGN déjà conservés dans `relief/promontoire-3d.json` et `
 | U Casinu | 1292 | 178 | 2159 | 288 |
 
 Depuis la place Paoli, le promontoire est environ 30 % plus proche et 110 m moins élevé que le sommet. Distances à vol d'oiseau et dénivelés nets, non distances pédestres, dénivelés cumulés ou temps de marche. Il reste à rechercher les chemins effectivement praticables, leurs pentes, leurs obstacles et, pour l'enquête historique, leurs attestations anciennes. Un poste de guet régulièrement occupé pourrait bénéficier d'un accès plus facile pour les relèves, le ravitaillement et les communications : c'est un critère fonctionnel de l'hypothèse, non une preuve d'occupation ancienne. Le point 44 reste également un candidat à étudier comme belvédère naturel contemporain.
+
+**Actualisation du repérage :** à la demande du Principal, le repère 2D historique B (ancien numéro 38) est retiré de la carte active ; le point 44 reste le candidat actuel. Le numéro 38 désigne désormais Saint-François de Grossetti. Les calculs et les coordonnées de B demeurent inchangés dans l’historique de la recherche.

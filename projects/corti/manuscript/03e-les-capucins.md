@@ -53,3 +53,7 @@ Le terrain donné à la ville pour le monument aux morts inauguré en 1924 appar
 En septembre 2020, la Collectivité de Corse approuve un projet d'acquisition de lots pour 530 000 euros ; cette autorisation ne démontre pas une vente accomplie. La presse rapporte l'abandon du projet et, en février 2025, l'acquisition de l'ancien cinéma par Marc-Antoine Campana en vue de sa réhabilitation. Les divisions du bâti et les interventions archéologiques doivent être suivies par leurs documents propres.
 
 Le [dossier source des Capucins](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/musee-mariani/lieux/couvent-des-capucins/README.md) réunit chronologie, foncier, archéologie, preuves et questions ouvertes. Il constitue la référence de l'enquête ; ce chapitre en propose la lecture cortenaise.
+
+## Un patrimoine religieux à restituer
+
+Le couvent des Capucins appartient à un ensemble plus large de lieux religieux. L’[inventaire des églises, chapelles et couvents](https://corti.acorsica.org/ressources/patrimoine-religieux.html) distingue bâtiments conservés, édifices reconvertis, vestiges et sites disparus, dont Saint-Marcel. Il relie ces lieux aux plans historiques et aux histoires de la ville.

@@ -877,6 +877,57 @@
       "kind": "open-cartographic-data",
       "observed_at": "2026-12-28",
       "attribution": "IGN"
+    },
+    "corti-patrimoine-religieux": {
+      "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html",
+      "label": "Corti — inventaire des édifices religieux",
+      "kind": "corpus-cross-reference"
+    },
+    "ot-patrimoine-religieux": {
+      "url": "https://tourisme-centrecorse.corsica/patrimoine-religieux-de-corte/",
+      "label": "Office de tourisme — patrimoine religieux de Corte",
+      "kind": "historical-reference"
+    },
+    "clocher-grossetti-2023": {
+      "url": "https://www.haute-corse.gouv.fr/layout/set/print/Actualites/Ceremonie-officielle/2023/Inauguration-du-clocher-triangulaire-de-Corte",
+      "label": "Préfecture — inauguration du clocher triangulaire, 2023",
+      "kind": "historical-reference"
+    },
+    "ign-clocher-grossetti": {
+      "url": "https://data.geopf.fr/wfs?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&typeNames=BDTOPO_V3%3Aconstruction_ponctuelle&outputFormat=application%2Fjson&srsName=CRS%3A84&bbox=9.151%2C42.298%2C9.156%2C42.303%2CCRS%3A84&count=200",
+      "label": "IGN BD TOPO — Clocher triangulaire de Grossetti",
+      "kind": "open-cartographic-data",
+      "attribution": "IGN",
+      "observed_at": "2026-12-28"
+    },
+    "saint-marcel-mairie": {
+      "url": "https://www.mairie-corte.fr/Monuments_classes_page_177_1%2C563.htm",
+      "label": "Mairie de Corte — monuments classés, ancienne église Saint-Marcel",
+      "kind": "historical-reference"
+    },
+    "osm:way:412857460": {
+      "url": "https://www.openstreetmap.org/way/412857460",
+      "label": "OpenStreetMap — chapelle saint-pancrace",
+      "kind": "open-cartographic-data",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:way:665975183": {
+      "url": "https://www.openstreetmap.org/way/665975183",
+      "label": "OpenStreetMap — chapelle saint-antoine",
+      "kind": "open-cartographic-data",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:way:222221058": {
+      "url": "https://www.openstreetmap.org/way/222221058",
+      "label": "OpenStreetMap — chapelle saint-theophile",
+      "kind": "open-cartographic-data",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
     }
   },
   "events": [

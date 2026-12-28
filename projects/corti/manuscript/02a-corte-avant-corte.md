@@ -127,3 +127,5 @@ L’enquête archéologique demeure vivante. Les recherches universitaires et le
 ### Premier test topographique
 
 Le 28 décembre 2026, une [analyse du relief IGN](https://corti.acorsica.org/ressources/talkinon-relief.html) compare les deux points proposés au Monte Cecu. Le premier emplacement à 653 m bénéficie d’une visibilité théorique sur le centre urbain ; le point 38 à 613 m est masqué par une crête voisine mais voit Santa Mariona. Le sommet effectif du Monte Cecu, autour de 754 m, voit également la ville. La topographie permet ainsi de hiérarchiser des hypothèses spatiales ; elle ne date ni n’identifie une implantation ancienne. Les coordonnées proposées restent conservées.
+
+**Actualisation du repérage :** à la demande du Principal, le repère 2D historique B (ancien numéro 38) est retiré de la carte active ; le point 44 reste le candidat actuel. Le numéro 38 désigne désormais Saint-François de Grossetti. Les calculs et les coordonnées de B demeurent inchangés dans l’historique de la recherche.

@@ -32,7 +32,7 @@ review:
 
 L'atlas relie le récit aux lieux, aux événements, aux personnes et aux documents, selon l'approche GIS de [Survey](https://github.com/JeanHuguesRobert/survey/blob/main/docs/GIS_IMPACT_ANALYSIS.md) et les travaux cartographiques de [L'Orta](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/orta/atlas/README.md). Il constitue une extension éditoriale dont la projection interactive utilise la brique cartographique générique des Livres Vivants.
 
-Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 56 entrées documentaires, reliées à des références de [Corti d'Eri](https://corti.acorsica.org/ressources/inventaire-cortideri.html) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Quarante-quatre entrées disposent d’un repère cartographique, dont 42 repères documentaires et deux points hypothétiques : neuf issus de Mérimée, vingt-sept d’OpenStreetMap, un d’une notice mémorielle, un de Hub’Eau, deux de la BD TOPO et deux fournis par le Principal pour Minesteggio et U Casinu, ainsi que les deux points candidats de la tour de guet (hypothèse personnelle et proposition calculée). Douze lieux restent sans géométrie qualifiée.
+Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 62 entrées documentaires, reliées à des références de [Corti d'Eri](https://corti.acorsica.org/ressources/inventaire-cortideri.html) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Quarante-sept entrées disposent d’un repère cartographique, dont 46 repères documentaires et un point hypothétique : neuf issus de Mérimée, trente d’OpenStreetMap, un d’une notice mémorielle, un de Hub’Eau, trois de la BD TOPO et deux fournis par le Principal pour Minesteggio et U Casinu, ainsi que le point 44 de l’hypothèse de tour de guet. Quinze notices sont sans marqueur, dont une proposition archivée.
 
 | Lieu | Nature proposée | Articles de repérage |
 |---|---|---|
@@ -167,19 +167,19 @@ Le futur [Musée Mariani des Possibles](https://museum.baronsmariani.org/) prend
 
 La [maison de Minesteggio](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-maison-minesteggio) rejoint le répertoire (repère actuel 42.321920, 9.150262, fourni par Jean Hugues Noël Robert et déjà consigné dans l’enquête géohistorique sur Talkinon). Le Principal relève la graphie « Menasteggio » en consultant le Plan Terrier ; cette lecture est confirmée sur les deux versions géoréférencées ; voir l’[enquête toponymique](https://corti.acorsica.org/ressources/minesteggio-toponymie.html), non comme datation de la maison actuelle. L’[arrêté du 21 septembre 2026](https://politique.pappers.fr/commune/document/3c1b99a6fc76eb7aedbe9f3597d44e92) inscrit le domaine agricole et les façades et toitures des éléments bâtis désignés.
 
-## Talkinon — point candidat 38
+## Talkinon — ancien point candidat 38 (archivé)
 
-Le [point 38](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-talkinon-tour-guet-candidate) est une hypothèse personnelle de Jean Hugues Noël Robert, révisée le 28 décembre 2026 : 42.323699, 9.155066. La vue supposée sur Corte motive ce choix plutôt que le Monte Cecu, plus éloigné. Il ne représente ni un vestige attesté ni le centre antique de Talkinon, qui reste non localisé. Voir l’[enquête géohistorique](https://corti.acorsica.org/ressources/talkinon.html).
+L’ancien [point 38](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-talkinon-tour-guet-candidate) est une hypothèse personnelle de Jean Hugues Noël Robert, révisée le 28 décembre 2026 : 42.323699, 9.155066. La vue supposée sur Corte motive ce choix plutôt que le Monte Cecu, plus éloigné. Il ne représente ni un vestige attesté ni le centre antique de Talkinon, qui reste non localisé. Voir l’[enquête géohistorique](https://corti.acorsica.org/ressources/talkinon.html).
 
 ## Réseau d'observation antique à tester — 28 décembre 2026
 
-L'enquête [Talkinon / Minesteggio](../research/talkinon-geohistory.md) est désormais reliée à une hypothèse plus large : un possible système de surveillance des corridors reliant le bassin du Tavignano, Corte, le seuil vers Ponte Leccia et le bassin du Golo. Le [dossier dédié](../research/reseau-romain-tavignano-golo.md) distingue les faits géographiques, le contexte romain documenté et l'hypothèse d'éventuels points d'observation intervisibles. Le point 38 reste le seul point actuellement candidat à une structure de guet ; le réseau lui-même n'est pas cartographié comme un fait établi.
+L'enquête [Talkinon / Minesteggio](../research/talkinon-geohistory.md) est désormais reliée à une hypothèse plus large : un possible système de surveillance des corridors reliant le bassin du Tavignano, Corte, le seuil vers Ponte Leccia et le bassin du Golo. Le [dossier dédié](../research/reseau-romain-tavignano-golo.md) distingue les faits géographiques, le contexte romain documenté et l'hypothèse d'éventuels points d'observation intervisibles. Le point 44 reste le seul point actuellement candidat à une structure de guet ; le réseau lui-même n'est pas cartographié comme un fait établi.
 
 La boucle conceptuelle **Aléria → Tavignano → Corte / Minesteggio → Ponte Leccia → Golo → mer** est donc enregistrée comme **hypothèse de circulation et de visibilité à tester**, non comme tracé antique.
 
 ## Trois lieux documentaires supplémentaires
 
-Le couvent des Capucins, U Casinu et le siège historique de La Sincère Amitié sont désormais reliés aux nouveaux chapitres et à la chronologie. Les Capucins et le siège de la loge restent sans coordonnées. U Casinu est désormais le [point 39](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-u-casinu-gaffory), à 42.312069, 9.147867, coordonnées fournies par Jean Hugues Noël Robert le 28 décembre 2026. Minesteggio conserve son point 37 et Talkinon son point candidat 38.
+Le couvent des Capucins, U Casinu et le siège historique de La Sincère Amitié sont désormais reliés aux nouveaux chapitres et à la chronologie. Les Capucins et le siège de la loge restent sans coordonnées. U Casinu est désormais le [point 39](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-u-casinu-gaffory), à 42.312069, 9.147867, coordonnées fournies par Jean Hugues Noël Robert le 28 décembre 2026. Minesteggio conserve son point 37 et Talkinon son point candidat 44.
 
 ## Minesteja et Minesteghju — deux repères distincts
 
@@ -191,8 +191,12 @@ Le [point 41](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place
 
 ## Relief de Talkinon
 
-Les repères BD TOPO [Monte Cecu (42)](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-monte-cecu) et [Serra d’Avena (43)](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-serra-d-avena) sont ajoutés sans modifier le point 38. L’[analyse comparative](https://corti.acorsica.org/ressources/talkinon-relief.html) distingue le sommet, le repère GeoNames et les deux hypothèses personnelles.
+Les repères BD TOPO [Monte Cecu (42)](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-monte-cecu) et [Serra d’Avena (43)](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-serra-d-avena) sont ajoutés avant le retrait du repère 38. L’[analyse comparative](https://corti.acorsica.org/ressources/talkinon-relief.html) distingue le sommet, le repère GeoNames et les deux hypothèses personnelles.
 
-Le [point 44](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-talkinon-promontoire-sud) précise la recherche sur le promontoire méridional (644,74 m), suivant la description du Principal. Le point 38 est conservé.
+Le [point 44](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-talkinon-promontoire-sud) précise la recherche sur le promontoire méridional (644,74 m), suivant la description du Principal. L’ancien point 38 est conservé dans l’historique de l’enquête.
 
 Le point 44 reprend les coordonnées affinées par le Principal en 3D : 42.3226416667, 9.1543833333. Le maximum calculé F (13,86 m de distance) reste conservé dans les données de l’étude.
+
+## Patrimoine religieux
+
+Le numéro 38 libéré est réaffecté au [couvent Saint-François](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-couvent-saint-francois). Les points 45–47 correspondent à Saint-Pancrace, Saint-Antoine et Saint-Théophile. Saint-Marcel et San Brancaccio entrent dans le catalogue sans localisation qualifiée. Voir l’[inventaire religieux](https://corti.acorsica.org/ressources/patrimoine-religieux.html). Les autres numéros sont inchangés.
