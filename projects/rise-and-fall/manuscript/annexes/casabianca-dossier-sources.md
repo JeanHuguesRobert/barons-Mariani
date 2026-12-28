@@ -260,3 +260,9 @@ Cette passe est volontairement bornée. Aucun de ces ensembles n'est traité com
 ### Deuxième balayage transversal
 
 Graziani (2013) : parentés anciennes et cote génoise de 1530 ; nécrologie de Pierre (1946) : activités judiciaires et protection de l'enfance ; Bulletin de la Société des sciences (1913) : affiliation savante. Notices territoriales de Venzolasca et Vescovato rapprochées au dossier patrimoine ; repère toponymique Ampugnani vers 1520. Aucun acte ancien lu ni nouveau lien généalogique admis.
+
+### Moussia : notice approfondie, demandée par le Principal
+
+La [fiche de Rose-Marie Marguerite de Casabianca](https://riseandfall.baronsmariani.org/ressources/casabianca-personne-cas-moussia.html) est désormais sélectionnée dans l'annuaire. Son autobiographie p.33, les pp.5–6 sur la provenance de l'enquête familiale, le relevé de décès (Sceaux 2023, acte 181), les catalogues universitaires, l'article de 1968 et sa réception scientifique sont rapprochés. Les quatre références bibliographiques de ses livres sont enrichies, sans changer le nombre de 59 références originales. L'article est lu aux pp.1072–1073, les comptes rendus de 1969 sont consultés ; les ouvrages et thèses complets restent à examiner. Aucune photographie attribuée sans preuve.
+
+Le bilan de la première exploration de Moussia reste un instantané antérieur : cette sélection supplémentaire est due à une décision explicite et ne modifie pas les autres générations contemporaines. Le balayage interrompu des autres branches demeure à reprendre.

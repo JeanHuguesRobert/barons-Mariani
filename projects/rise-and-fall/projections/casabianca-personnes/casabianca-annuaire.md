@@ -13,9 +13,9 @@ license: CC BY-SA 4.0
 
 Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de Casabianca (2010), complétée par des renvois au récit. Couverture historique des Neri, Rossi, branche d’en haut, branche sénatoriale, Ampugnani, Normandie, Bastia et Donati. Les tableaux de descendance contemporaine sont encore partiels. Les parenthèses de la source indiquent une mention datée, et non une naissance. Les relations distinguent le récit de Moussia, les sources extérieures et les liens hypothétiques ; elles ne constituent pas toutes une vérification des actes.
 
-**433 personnes disposant d’une fiche.**
+**434 personnes disposant d’une fiche.**
 
-**381 fiches enrichies de notices biographiques**, avec distinction entre le récit familial et les sources indépendantes.
+**382 fiches enrichies de notices biographiques**, avec distinction entre le récit familial et les sources indépendantes.
 
 [Lire le chapitre Les Casabianca](https://riseandfall.baronsmariani.org/ressources/casabianca.html) · [Dossier de sources](https://riseandfall.baronsmariani.org/ressources/casabianca-dossier-sources.html) · [Bibliographie et index](https://riseandfall.baronsmariani.org/ressources/casabianca-bibliographie-index.html)
 
@@ -296,6 +296,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Rinuccio II de Casabianca](casabianca-personne-cas-rinuccio-ii.md) | — | — |
 | [Rose de Casabianca](casabianca-personne-cas-rose-1789.md) | 1789 | — |
 | [Rose-Adélaïde de Casabianca](casabianca-personne-cas-rose-epouse-luce-iv.md) | — | 1890 |
+| [Rose-Marie Marguerite (Moussia) de Casabianca](casabianca-personne-cas-moussia.md) | 1925-05-07 | 2023-12-23 |
 | [Rutilio de Casabianca](casabianca-personne-cas-rutilio.md) | — | — |
 | [Santo de Casabianca](casabianca-personne-cas-santo.md) | — | — |
 | [Saveria de Casabianca](casabianca-personne-cas-saveria-1792.md) | — | 1792-11-26 |

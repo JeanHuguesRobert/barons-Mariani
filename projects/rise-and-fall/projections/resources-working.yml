@@ -566,6 +566,9 @@ resources:
   - id: casabianca-personne-cas-martino-bernardino
     route: /ressources/casabianca-personne-cas-martino-bernardino.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-martino-bernardino.md
+  - id: casabianca-personne-cas-moussia
+    route: /ressources/casabianca-personne-cas-moussia.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-moussia.md
   - id: casabianca-personne-cas-nicolao
     route: /ressources/casabianca-personne-cas-nicolao.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-nicolao.md

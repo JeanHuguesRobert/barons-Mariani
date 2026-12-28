@@ -41,6 +41,7 @@ Obtient le brevet supérieur en juin 1914 ; les lettres échangées avec ses fr�
 
 ## Enfants
 
+- [Rose-Marie Marguerite (Moussia) de Casabianca](casabianca-personne-cas-moussia.md) — p.144.
 - [Étienne de Casabianca](casabianca-personne-cas-etienne-1926.md) — p.144.
 - [Pierre de Casabianca](casabianca-personne-cas-pierre-1924.md) — p.144.
 

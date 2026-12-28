@@ -11,9 +11,10 @@ OUT=ROOT/'projects/rise-and-fall/projections/casabianca-personnes'
 SEL=ROOT/'projects/rise-and-fall/projections/resources-working.yml'
 BEGIN='  # BEGIN generated Casabianca directory'
 END='  # END generated Casabianca directory'
-# The first graph tranche excludes new contemporary names; Moussia is already
-# the identified author of the work, but her personal notice is not selected here.
-EXCLUDED={'CAS-MOUSSIA'}
+# No blanket extension to contemporary descendants. The Principal explicitly
+# requested the deceased author's own historical notice on 2026-12-28.
+EXCLUDED=set()
+EXPLICITLY_SELECTED={'CAS-MOUSSIA'}
 def rows(name):
     with (BASE/name).open() as f:return list(csv.DictReader(f,delimiter='\t'))
 def generate():
@@ -34,7 +35,9 @@ def generate():
         for b in graph[a]:visit(b,active|{a})
     for a in by:visit(a,set())
     # Selection of historical records from tables or explicitly selected historical narrative; modern branches remain partial.
-    ids={p['id'] for p in people if re.search(r'tableau p\.(139|140|141|142|143|144|145|146|147|148|149|150|152|153|154|155|156|157|158)\b',p['pages_notes'],re.I) or 'sélection historique hors tableaux' in p['pages_notes']}-EXCLUDED
+    ids={p['id'] for p in people if re.search(r'tableau p\.(139|140|141|142|143|144|145|146|147|148|149|150|152|153|154|155|156|157|158)\b',p['pages_notes'],re.I) or 'sélection historique hors tableaux' in p['pages_notes']}|EXPLICITLY_SELECTED
+    ids-=EXCLUDED
+    assert ids<=set(by)
     bios=collections.defaultdict(list)
     seen=set()
     for b in rows('biographies.tsv'):

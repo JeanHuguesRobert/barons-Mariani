@@ -38,6 +38,7 @@ Moussia décrit le conflit social de 1936 dans l'usine de Vitry et les relations
 
 ## Enfants
 
+- [Rose-Marie Marguerite (Moussia) de Casabianca](casabianca-personne-cas-moussia.md) — Moussia, relevé antérieur.
 - [Étienne de Casabianca](casabianca-personne-cas-etienne-1926.md) — p.144.
 - [Pierre de Casabianca](casabianca-personne-cas-pierre-1924.md) — p.144.
 
