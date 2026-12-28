@@ -1,0 +1,35 @@
+schema: living-territory/v1
+
+territory:
+  id: corte
+  name: Corte
+  name_co: Corti
+  kind: municipality
+  insee: "2B096"
+  centroid:
+    lat: 42.3094
+    lng: 9.149
+  canonical_url: https://corti.acorsica.org/
+  living_book:
+    id: corti
+    manifest: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/living-book.yml
+    atlas: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/README.md
+    places: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json
+  license: CC BY-SA 4.0
+
+atlas:
+  schema: corti.atlas-place-seeds/v1
+  source: projects/corti/atlas/lieux.json
+  authoritative_place_ids: "corti:place:*"
+  geometry_semantics: "sourced point of reference, not a surveyed location or historical boundary"
+
+integration:
+  oleole:
+    place_ref: "place:corte"
+    memory_url: "https://corti.acorsica.org/ressources/atlas.html"
+    mapping_policy: "map only stable, explicitly verified place identities; never infer identity from proximity alone"
+
+purpose:
+  - "Expose territorial memory alongside current observations."
+  - "Allow future municipal Living Books to plug into the same Olé Olé contract."
+  - "Keep historical/editorial data authoritative in the Living Book rather than duplicating it in Olé Olé."
