@@ -18,6 +18,14 @@ Le 28 décembre 2026, Jean Hugues Noël Robert rapproche le devenir de la branch
 
 Rose-Marie de Casabianca (Moussia), en 2010 (p.31), observe que les séjours de son grand-père Pierre à Bastia et Venzolasca duraient trois mois, contre trois semaines pour son père et son frère. Le témoignage contemporain prolonge cette évolution sur une génération supplémentaire. L'histoire d'une famille devient un terrain d'observation des transformations des relations entre parenté, résidence, patrimoine et territoire.
 
+## Une trajectoire familiale vécue : les Mariani–Robert
+
+Le parcours du fondateur de Diaspora constitue lui aussi un cas de réenracinement intergénérationnel. Sa grand-mère Marie-Louise Mariani quitte la Corse lors de son mariage avec Jean Robert en 1939 et ne revient ensuite dans l'île que l'été. À la mort de Marie-Louise en 1983, sa fille Marguerite s'y installe. Jean Hugues Noël Robert revient à son tour s'établir en Corse en 2002–2003.
+
+Il exprime aussi la rupture provoquée par la mort de sa fille Malou en 2024 : « Hélas la mort de ma fille interrompt cette lignée dont l'histoire remonte pourtant assez loin... » (témoignage du 28 décembre 2026, publié à sa demande).
+
+Ces événements appartiennent à la genèse humaine de nos travaux. Ils rendent concret le caractère non linéaire de la transmission familiale : un départ n'est pas nécessairement définitif ; un retour n'assure pas la continuité espérée. Le réenracinement, la transmission patrimoniale et la transmission de la mémoire sont des dimensions liées mais distinctes. Le [chapitre de Rise & Fall](https://riseandfall.baronsmariani.org/ressources/casabianca.html) conserve le récit familial dans son contexte historique.
+
 Ce n'est pas une loi générale déduite d'un seul cas, ni une succession d'étapes obligatoires. La dispersion géographique peut renforcer certaines capacités, sans que celles-ci bénéficient automatiquement au territoire d'origine. Le réenracinement peut intervenir à une génération différente, par d'autres voies, avec un autre patronyme.
 
 ## Repères anthropologiques et comparatifs

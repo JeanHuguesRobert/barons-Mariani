@@ -275,3 +275,8 @@ La [fiche de Marguerite Marie Joséphine Lucy de Casabianca, sœur Maria-Ancilla
 ### Venzolasca : continuité et continentalisation — témoignage du 28 décembre 2026
 
 Jean Hugues Noël Robert indique être, à sa connaissance, le dernier représentant établi en Corse de ces Casabianca de Venzolasca. Il rapporte la vente de la maison et des terrains familiaux par les fils de Pierre, frère de Moussia, et pense que le tombeau demeure à cette famille. Il décrit une continentalisation et envisage un retour possible des générations suivantes. Il a approuvé l'intégration de ce témoignage dans le chapitre. Ce dernier prolonge le constat de Moussia p.31 sur la réduction des séjours insulaires, en distinguant implantation territoriale, descendance et possibilité de réenracinement. Pas de modification du graphe, pas d'identification cadastrale des biens vendus ni d'attribution de propriété actuelle du tombeau ; ces vérifications demeurent différées. Ne pas assimiler sans collation la maison évoquée à une notice patrimoniale particulière.
+
+
+### Mariani–Robert : départ, retour et rupture de la transmission familiale
+
+Témoignage de Jean Hugues Noël Robert du 28 décembre 2026 : sa grand-mère Marie-Louise quitte la Corse lors de son mariage avec Jean Robert, ne revenant ensuite que l'été ; à la mort de Marie-Louise, sa mère Marguerite vient s'y établir ; lui-même fait de même en 2002–2003. Il relie la mort de sa fille Malou à l'interruption de cette longue lignée. Publication explicitement demandée par lui le même jour. Le chapitre Casabianca et l'annexe anthropologique de Diaspora conservent cette trajectoire et ses propres mots.
