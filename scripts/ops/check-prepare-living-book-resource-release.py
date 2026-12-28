@@ -269,4 +269,41 @@ with tempfile.TemporaryDirectory(prefix="resource-release-test-") as tmp:
     receipt["resources"][0]["sha256"] = "bad"
     (build / "receipt.json").write_bytes(release.canonical(receipt))
     must_fail(prepare, "Stale or uncommitted")
+    # Reader-only overlay: an exact prior release with no resource namespace
+    # can receive a new working reader without synthetic resources or navigation.
+    reader_base = root / "reader-base"
+    reader_base.mkdir()
+    (reader_base / "index.html").write_text('<nav><a href="/">Accueil</a></nav>')
+    (reader_base / "sitemap.xml").write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n<url><loc>https://test.example/</loc></url>\n</urlset>\n')
+    (reader_base / "editions").mkdir()
+    (reader_base / "editions/frozen.pdf").write_bytes(b"frozen")
+    reader_files = release.inventory(reader_base)
+    reader_tree = release.digest(release.canonical(reader_files))
+    reader_prior = root / "reader-prior.json"
+    reader_prior.write_bytes(release.canonical({
+        "schema": "living-book.initial-site-release/v1", "book_id": "test",
+        "canonical_host": "test.example", "status": "working-non-frozen",
+        "files": reader_files, "resource_files": {}, "tree_sha256": reader_tree,
+        "release": "test-site-" + reader_tree}))
+    updated_home = b'<nav><a href="/">Accueil actualise</a></nav>'
+    inherited, old, expected, changes, routes = release.resource_overlay_plan(
+        reader_base, "test", "test.example", None, {}, reader_prior,
+        site_changes={"index.html": updated_home})
+    assert not old and not routes and release.NAV.encode() not in changes["index.html"]
+    reader_build = root / "reader-build"
+    reader_build.mkdir()
+    reader_stage = root / "reader-stage"
+    release.copy_public_inventory(reader_base, reader_stage, inherited)
+    release.apply_resource_overlay(reader_stage, reader_build, old, expected, changes)
+    assert not (reader_stage / "ressources").exists()
+    assert (reader_stage / "index.html").read_bytes() == updated_home
+    assert (reader_stage / "editions/frozen.pdf").read_bytes() == b"frozen"
+    must_fail(lambda: release.resource_overlay_plan(reader_base, "test", "test.example", None, {},
+        None, site_changes={"index.html": updated_home}), "exact prior release receipt")
+    must_fail(lambda: release.resource_overlay_plan(reader_base, "test", "test.example", None,
+        {"ressources/fake.html": {}}, reader_prior), "cannot remove or invent resource routes")
+    must_fail(lambda: release.resource_overlay_plan(new / "site", "test", "test.example", None, {},
+        new / "receipt.json"), "cannot remove or invent resource routes")
+    must_fail(lambda: release.prepare(repo, rev, "absent", "test.example", reader_base,
+        reader_build, out, reader_prior), "requires a verified working layer")
 print("LIVING_BOOK_RESOURCE_RELEASE_REALITY_TEST_PASS")

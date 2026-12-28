@@ -18,7 +18,7 @@ WORKFLOW=ROOT/".github/workflows/living-books-resources.yml"
 PREFIX="scripts/lib/living-book-factory/site/"
 NAMES=("render-living-book-homepage.py","render-living-book-participation.py","render-campaigns.py",
        "living-book-homepage.css","render-site.py","render-editorial-index.py","editorial-edit.js")
-_bundle=None
+_bundles={}
 
 def pin():
     matches=re.findall(r"repository: JeanHuguesRobert/cogentia\s+ref: ([a-f0-9]{40})\b",WORKFLOW.read_text())
@@ -39,11 +39,13 @@ def checkout():
             return candidate.resolve()
     raise ValueError("Factory checkout unavailable; set LIVING_BOOK_FACTORY_REPO")
 
-def bundle():
-    global _bundle
-    if _bundle is None:
-        repo=checkout()
-        rev=pin()
+def bundle(revision=None):
+    repo=checkout()
+    rev=revision if revision is not None else pin()
+    if not re.fullmatch(r"[a-f0-9]{40}",rev):
+        raise ValueError("Expected immutable Factory revision")
+    key=(repo,rev)
+    if key not in _bundles:
         found=subprocess.check_output(["git","-C",str(repo),"rev-parse","--verify",rev+"^{commit}"],text=True).strip()
         if found!=rev:
             raise ValueError("Factory pin differs from commit")
@@ -53,16 +55,16 @@ def bundle():
             for name in NAMES:
                 raw=subprocess.check_output(["git","-C",str(repo),"show",rev+":"+PREFIX+name])
                 (root/name).write_bytes(raw)
-            _bundle=staging
+            _bundles[key]=staging
         except BaseException:
             staging.cleanup()
             raise
-    return Path(_bundle.name)
+    return Path(_bundles[key].name)
 
-def load(name):
+def load(name, revision=None):
     if name not in NAMES or not name.endswith(".py"):
         raise ValueError("Unknown Factory site component")
-    path=bundle()/name
+    path=bundle(revision)/name
     spec=importlib.util.spec_from_file_location(name.removesuffix(".py"),path)
     m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);return m
 

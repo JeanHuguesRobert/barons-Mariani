@@ -305,22 +305,24 @@ def resource_overlay_plan(base, book, host, receipt, resource_files, previous=No
         raise ValueError("Existing site lacks homepage")
     old = {}
     old_resources = {k: v for k, v in inherited.items() if k.startswith("ressources/")}
-    if (base / "ressources").exists():
-        if not old_resources:
-            raise ValueError("Unowned empty resource namespace")
-        if previous is None:
-            raise ValueError("Existing resource namespace requires its previous release receipt")
+    if (base / "ressources").exists() and not old_resources:
+        raise ValueError("Unowned empty resource namespace")
+    if previous is not None:
         old = json.loads(previous.read_bytes())
         if (old.get("schema") not in ("living-book.resource-release/v1", "living-book.initial-site-release/v1")
                 or old.get("book_id") != book or old.get("canonical_host") != host
                 or old.get("resource_files") != old_resources):
             raise ValueError("Existing resource namespace differs from prior receipt")
-    elif previous is not None:
-        raise ValueError("Previous resource receipt without existing resources")
+    elif old_resources:
+        raise ValueError("Existing resource namespace requires its previous release receipt")
+    if receipt is None and (old_resources or resource_files or working_link_pages):
+        raise ValueError("Reader-only delivery cannot remove or invent resource routes")
     changes = dict(site_changes or {})
     if changes and (previous is None or old.get("files") != inherited):
         raise ValueError("Managed site overlay requires exact prior release receipt")
-    homepage = add_navigation(changes.get(home_page, (base / home_page).read_bytes()), navigation_container)
+    homepage = changes.get(home_page, (base / home_page).read_bytes())
+    if receipt is not None:
+        homepage = add_navigation(homepage, navigation_container)
     sitemap_base = ((base / "sitemap.xml").read_bytes() if "sitemap.xml" in inherited
                     else initial_sitemap(base, host, home_page, entry_route))
     previous_routes = ["/" + name for name in old_resources]
@@ -342,7 +344,7 @@ def resource_overlay_plan(base, book, host, receipt, resource_files, previous=No
     expected = {name: info for name, info in inherited.items() if name not in old_resources}
     expected.update(resource_files)
     changes.update({home_page: homepage, "sitemap.xml": sitemap})
-    route_map = {item["source"]: item["route"] for item in receipt["resources"]}
+    route_map = {item["source"]: item["route"] for item in receipt["resources"]} if receipt is not None else {}
     previous_map = old.get("working_link_routes", {})
     for name in working_link_pages:
         if not re.fullmatch(r"(?:[a-z0-9-]+/)*[a-z0-9-]+\.html", name) or name not in inherited:
@@ -370,7 +372,8 @@ def apply_resource_overlay(site, build, old_resources, expected, changes):
     if old_resources:
         shutil.rmtree(site / "ressources")
     source=build/"site"/"ressources"
-    copy_public_inventory(source,site/"ressources",inventory(source))
+    if source.is_dir():
+        copy_public_inventory(source,site/"ressources",inventory(source))
     for name, content in changes.items():
         (site / name).parent.mkdir(parents=True, exist_ok=True)
         (site / name).write_bytes(content)
@@ -446,8 +449,24 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
     if initial and previous is not None:
         raise ValueError("Initial release must not have a prior receipt")
     site_changes = committed_site_changes(repo, revision, book, managed_site_files)
-    receipt, receipt_sha, resource_files = verify_resource_build(repo, revision, book, build)
+    selection = f"projects/{book}/projections/resources-working.yml"
+    if git(repo, "ls-tree", revision, "--", selection):
+        receipt, receipt_sha, resource_files = verify_resource_build(repo, revision, book, build)
+    else:
+        # A reader need not publish separately addressable resources. Never
+        # fabricate an empty resource receipt or silently drop a declared layer.
+        if working_date is None or (build / "receipt.json").exists() or (build / "site").exists():
+            raise ValueError("Reader-only release requires a verified working layer and no resource artifact")
+        receipt, receipt_sha, resource_files = None, None, {}
+        if not initial:
+            prior = json.loads(previous.read_bytes()) if previous else {}
+            if (prior.get("status") != "working-non-frozen" or
+                    prior.get("files") != inventory(base) or
+                    prior.get("tree_sha256") != digest(canonical(prior["files"]))):
+                raise ValueError("Reader-only release requires exact prior working release receipt")
     external, documentary_meta = documentary_objects(repo, revision, book, resource_files)
+    if receipt is None and documentary_meta is not None:
+        raise ValueError("Documentary resources require a declared resource layer")
     if documentary_meta:
         resource_files.update(documentary_meta["files"])
     inherited, old_resources, expected, changes, route_map = resource_overlay_plan(
@@ -488,7 +507,7 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
             expected[name] = meta
     index_spec = importlib.util.spec_from_file_location("editorial_indexes", Path(__file__).with_name("editorial-indexes.py"))
     indexes = importlib.util.module_from_spec(index_spec); index_spec.loader.exec_module(indexes)
-    for name, content in indexes.release_indexes(repo,revision,book,base,build,expected,changes,receipt).items():
+    for name, content in indexes.release_indexes(repo,revision,book,base,build,expected,changes,receipt or {"resources": []}).items():
         if name not in expected or name in working_meta or name.startswith(("ressources/","editions/","tract/")):
             raise ValueError("Editorial index would overwrite an unowned surface")
         changes[name]=content
@@ -501,7 +520,7 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
         cfg_raw=git_bytes(repo,revision,atlas_cfg); cfg=json.loads(cfg_raw)
         if set(cfg)-{"basemap"}!={"schema","visibility","atlas_page","chronology_page","places","chronology"}:
             raise ValueError("Invalid atlas projection declaration")
-        selected={x["source"]:x["route"] for x in receipt["resources"]}
+        selected={x["source"]:x["route"] for x in (receipt or {}).get("resources",[])}
         if not working_meta or any(cfg[k] not in selected for k in ("atlas_page","chronology_page")):
             raise ValueError("Atlas requires selected public pages and verified working reader")
         inputs={atlas_cfg:digest(cfg_raw)}
@@ -556,13 +575,13 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
         "book_id": book, "canonical_host": host,
         "status": "working-non-frozen", "outcome": "RELEASE_PREPARED",
         "corpus_revision": revision,
-        "resource_input_sha256": receipt["input_sha256"],
-        "resource_receipt_sha256": receipt_sha,
         "base_tree_sha256": digest(canonical({} if initial else inherited)),
         "tree_sha256": tree_sha, "release": dest.name,
         "resource_files": resource_files, "files": expected,
         "working_link_routes": route_map if working_link_pages else {},
     }
+    if receipt is not None:
+        result.update(resource_input_sha256=receipt["input_sha256"], resource_receipt_sha256=receipt_sha)
     if initial:
         result["bootstrap_base_tree_sha256"] = digest(canonical(inherited))
     if site_changes:

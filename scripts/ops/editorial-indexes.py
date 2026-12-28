@@ -56,11 +56,16 @@ def project(repo, revision, book, pages, resources):
     else:
         raise ValueError("Unknown editorial source selection")
     factory = sibling("factory-site")
-    workflow = read(".github/workflows/living-books-resources.yml")
-    pins = re.findall(r"repository: JeanHuguesRobert/cogentia\s+ref: ([a-f0-9]{40})\b", workflow)
-    if pins != [factory.pin()]:
-        raise ValueError("Editorial Factory differs from composition pin")
-    index = factory.load("render-editorial-index.py")
+    if Path(repo).resolve() == factory.checkout():
+        # Self-hosted book: its immutable source revision is also the Factory.
+        factory_revision = revision
+    else:
+        workflow = read(".github/workflows/living-books-resources.yml")
+        pins = re.findall(r"repository: JeanHuguesRobert/cogentia\s+ref: ([a-f0-9]{40})\b", workflow)
+        if pins != [factory.pin()]:
+            raise ValueError("Editorial Factory differs from composition pin")
+        factory_revision = pins[0]
+    index = factory.load("render-editorial-index.py", factory_revision)
     def normalize(path):
         if not isinstance(path,str):
             raise ValueError("Expected editorial source path")
