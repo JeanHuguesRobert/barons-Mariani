@@ -26,6 +26,12 @@ Identifiant : `CAS-EUGENIE-1835`.
 
 *Source : Moussia (2010), p. 77.*
 
+## Sources indépendantes et confrontation
+
+Le dictionnaire donne Marianne Eugénie Jéromine, née à Bastia le 17 avril 1835, décédée à Paillet le 18 mars 1919 ; mariage avec Charles Féry d’Esclands le 23 juillet 1866 à Paris.
+
+*Source : [COUR-DES-COMPTES — Notice François-Xavier : cinq enfants et alliances](https://www.ccomptes.fr/fr/biographies/casabianca-francois-xavier-baron-puis-comte-de).*
+
 ## Parents
 
 - [François-Xavier III de Casabianca](casabianca-personne-cas-francois-xavier-iii.md) — p.146.

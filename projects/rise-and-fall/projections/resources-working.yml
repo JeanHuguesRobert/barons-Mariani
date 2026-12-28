@@ -1236,6 +1236,9 @@ resources:
   - id: casabianca-patrimoine-marine
     route: /ressources/casabianca-patrimoine-marine.html
     source: projects/rise-and-fall/manuscript/annexes/casabianca-patrimoine-marine.md
+  - id: casabianca-bibliographie-index
+    route: /ressources/casabianca-bibliographie-index.html
+    source: projects/rise-and-fall/manuscript/annexes/casabianca-bibliographie-index.md
   # BEGIN generated documentary directory
   - id: gaffory-annuaire
     route: /ressources/gaffory-annuaire.html

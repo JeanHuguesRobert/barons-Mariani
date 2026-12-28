@@ -67,3 +67,9 @@ Le registre [biographies.tsv](biographies.tsv) contient 82 entrées pour 75 pers
 ### Troisième tranche biographique et patrimoniale
 
 138 personnes enrichies par 153 entrées biographiques (dont 18 externes). Collation des Rossi, des sept filles de Raphaël III et des Donati ; dossier patrimoine, titres et mémoire maritime : convention de 1839, association de 1988, inventaire des actes de noblesse, trois variantes d’armoiries et sept unités navales (la dernière annoncée). Le texte du chapitre est enrichi sur le Prieuré.
+
+### Bibliographie et index de Moussia
+
+- [Bibliographie structurée](bibliographie-moussia.tsv) : 59 références des pp.179–181, état documentaire et liens retrouvés.
+- [Index structuré](index-moussia.tsv) : 100 entrées des pp.185–187 ; 47 identités du graphe rapprochées sans ambiguïté dans ce relevé, 3 entrées ambiguës, autres entrées contextuelles ou personnes externes. Le lien vers une identité ne constitue pas une preuve d’état civil.
+- [Projection lisible](../../projects/rise-and-fall/manuscript/annexes/casabianca-bibliographie-index.md).

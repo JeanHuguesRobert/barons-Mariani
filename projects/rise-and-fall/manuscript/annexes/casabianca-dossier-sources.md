@@ -59,8 +59,8 @@ Tous les ensembles du sommaire de 2010 (p. 191–192) sont recensés. « Synthè
 | 156–158 | Tableaux 13 à 15 | Premières générations Donati et de Mari transcrites ; descendants récents à compléter |
 | 161–163 | Actes, titres de noblesse, armoiries | Synthèse ; catalogue des actes et variantes de blasons |
 | 167–176 | Six bateaux Casabianca | Synthèse + actualisation Barracuda ; six notices historiques et une contemporaine |
-| 177–182 | Bibliographie | À dépouiller référence par référence et enrichir |
-| 183–187 | Index des noms | À réconcilier avec annuaire et identifiants stables |
+| 177–182 | Bibliographie | 59 références structurées ; localisation progressive |
+| 183–187 | Index des noms | 100 entrées ; 47 raccords simples et 3 entrées ambiguës, contexte et personnes externes distingués |
 
 ## Sources indépendantes consultées
 
@@ -107,3 +107,7 @@ Une entrée du sommaire n'est achevée que lorsque les personnes, événements, 
 ### Troisième tranche biographique et patrimoniale
 
 138 personnes enrichies par 153 entrées biographiques (dont 18 externes). Collation des Rossi, des sept filles de Raphaël III et des Donati ; dossier patrimoine, titres et mémoire maritime : convention de 1839, association de 1988, inventaire des actes de noblesse, trois variantes d’armoiries et sept unités navales (la dernière annoncée). Le texte du chapitre est enrichi sur le Prieuré.
+
+### Bibliographie et index
+
+[Relevé navigable de la bibliographie et de l’index](casabianca-bibliographie-index.md), dérivé des TSV canoniques. Neuf nouvelles confrontations à la notice François-Xavier de la Cour des comptes, notamment sur ses enfants et leurs alliances. Les divergences sont conservées sans arbitrage fictif.

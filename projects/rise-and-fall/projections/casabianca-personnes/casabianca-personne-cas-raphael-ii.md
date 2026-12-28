@@ -33,6 +33,10 @@ Confirme la succession politique père-fils dans le groupe bonapartiste de l'App
 
 *Source : [COUR-DES-COMPTES-HISTOIRE — Histoire et patrimoine, chambre régionale Corse](https://ccomptes.fr/fr/chambres-regionales-et-territoriales/crc-corse/histoire-et-patrimoine).*
 
+Le dictionnaire de la Cour des comptes donne le décès le 1er janvier 1919 à Paris, la Légion d’honneur en 1861 et la députation de 1877 à 1881. Moussia donne respectivement le 11 mai 1919, 1867 et 1876 : actes et dossier de décoration à confronter.
+
+*Source : [COUR-DES-COMPTES — Notice François-Xavier : cinq enfants et alliances](https://www.ccomptes.fr/fr/biographies/casabianca-francois-xavier-baron-puis-comte-de).*
+
 ## Parents
 
 - [François-Xavier III de Casabianca](casabianca-personne-cas-francois-xavier-iii.md) — p.146.

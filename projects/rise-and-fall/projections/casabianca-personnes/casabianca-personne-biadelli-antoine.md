@@ -26,6 +26,12 @@ Né le 22 mars 1821, mort le 7 janvier 1873. Époux de Marie-Henriette ; grand-p
 
 *Source : Moussia (2010), p. 76.*
 
+## Sources indépendantes et confrontation
+
+Le dictionnaire précise Antoine Philippe Pierre François Xavier Biadelli, colonel d’infanterie, officier de la Légion d’honneur en 1870, et confirme les dates 22 mars 1821 et 7 janvier 1873.
+
+*Source : [COUR-DES-COMPTES — Notice François-Xavier : cinq enfants et alliances](https://www.ccomptes.fr/fr/biographies/casabianca-francois-xavier-baron-puis-comte-de).*
+
 ## Parents
 
 - [Philippe-Louis-Mathieu Biadelli](casabianca-personne-biadelli-p.md) — p.146.

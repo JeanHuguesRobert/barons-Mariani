@@ -15,9 +15,9 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 
 **407 personnes disposant d’une fiche.**
 
-**138 fiches enrichies de notices biographiques**, avec distinction entre le récit familial et les sources indépendantes.
+**140 fiches enrichies de notices biographiques**, avec distinction entre le récit familial et les sources indépendantes.
 
-[Lire le chapitre Les Casabianca](https://riseandfall.baronsmariani.org/ressources/casabianca.html) · [Dossier de sources](https://riseandfall.baronsmariani.org/ressources/casabianca-dossier-sources.html)
+[Lire le chapitre Les Casabianca](https://riseandfall.baronsmariani.org/ressources/casabianca.html) · [Dossier de sources](https://riseandfall.baronsmariani.org/ressources/casabianca-dossier-sources.html) · [Bibliographie et index](https://riseandfall.baronsmariani.org/ressources/casabianca-bibliographie-index.html)
 
 | Personne | Naissance / baptême | Décès |
 |---|---|---|

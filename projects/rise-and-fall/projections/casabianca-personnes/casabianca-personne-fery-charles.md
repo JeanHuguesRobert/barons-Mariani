@@ -30,6 +30,10 @@ Conseiller maître en 1882 et inspecteur général de l'enseignement de la gymna
 
 *Source : [PERSEE-EDUCATION-1986 — Les inspecteurs généraux de l'Instruction publique](https://education.persee.fr/doc/inrp_0298-5632_1986_ant_11_1_6354).*
 
+La date de mariage donnée par la Cour des comptes, 23 juillet 1866 à Paris, précède la naissance du premier enfant en 1867 indiquée par Moussia. Elle diffère de 1869 dans le répertoire des inspecteurs généraux : rechercher l’acte de mariage.
+
+*Source : [COUR-DES-COMPTES — Notice François-Xavier : cinq enfants et alliances](https://www.ccomptes.fr/fr/biographies/casabianca-francois-xavier-baron-puis-comte-de).*
+
 ## Enfants
 
 - [Xavier Féry d'Esclands](casabianca-personne-fery-xavier.md) — p.146.

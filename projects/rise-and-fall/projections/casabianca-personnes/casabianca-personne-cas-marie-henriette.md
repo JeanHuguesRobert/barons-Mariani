@@ -26,6 +26,12 @@ Identifiant : `CAS-MARIE-HENRIETTE`.
 
 *Source : Moussia (2010), p. 76–77.*
 
+## Sources indépendantes et confrontation
+
+La Cour des comptes donne une naissance le 14 mai 1825 à Bastia et un décès le 10 juillet 1901 à Paris, contre 1826–1911 au tableau de Moussia. Le mariage à Bastia le 4 juillet 1848 concorde.
+
+*Source : [COUR-DES-COMPTES — Notice François-Xavier : cinq enfants et alliances](https://www.ccomptes.fr/fr/biographies/casabianca-francois-xavier-baron-puis-comte-de).*
+
 ## Parents
 
 - [François-Xavier III de Casabianca](casabianca-personne-cas-francois-xavier-iii.md) — p.146.

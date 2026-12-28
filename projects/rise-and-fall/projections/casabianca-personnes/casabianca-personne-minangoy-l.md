@@ -26,6 +26,12 @@ Laure Minangoy (1836–1917), épouse Raphaël II, mère de Marie, Anne et Margu
 
 *Source : Moussia (2010), p. 78.*
 
+## Sources indépendantes et confrontation
+
+Le même dictionnaire nomme l’épouse de Raphaël Éléonore Betsy Dorothée Minangoy, née à Cambrai en 1836, décédée le 3 janvier 1918 à Paris ; mariage le 4 août 1858 à Cambrai. Le prénom Laure et le décès en 1917 figurent chez Moussia. Le mariage est un localisateur d’acte utile à la résolution de cette divergence.
+
+*Source : [COUR-DES-COMPTES — Notice François-Xavier : cinq enfants et alliances](https://www.ccomptes.fr/fr/biographies/casabianca-francois-xavier-baron-puis-comte-de).*
+
 ## Enfants
 
 - [Marie de Casabianca](casabianca-personne-cas-marie-1860.md) — p.146.

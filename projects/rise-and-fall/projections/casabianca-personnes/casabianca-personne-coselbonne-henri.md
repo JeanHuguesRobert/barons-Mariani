@@ -20,6 +20,12 @@ Identifiant : `COSELBONNE-HENRI`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.146; p.77 ; variante Caselbonne en note.
 - **Statut :** rapporte.
 
+## Sources indépendantes et confrontation
+
+Frédéric Henri Baille de Coselbonne, né le 24 mars 1812 à Montpellier, mort le 1er mars 1886 à Paris, receveur des finances. Le tableau familial donne 1813. Mariage à Paris le 20 mars 1856.
+
+*Source : [COUR-DES-COMPTES — Notice François-Xavier : cinq enfants et alliances](https://www.ccomptes.fr/fr/biographies/casabianca-francois-xavier-baron-puis-comte-de).*
+
 ## Enfants
 
 - [Caroline Baille de Coselbonne](casabianca-personne-coselbonne-caroline.md) — p.146.

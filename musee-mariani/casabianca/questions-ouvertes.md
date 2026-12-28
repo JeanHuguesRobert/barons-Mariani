@@ -56,3 +56,9 @@
 - p.161 : attribution anachronique de la confirmation du 2 juin 1815 à Napoléon III ; acte à retrouver.
 - p.167 : titre de Premier consul en 1798 anachronique ; transformation de l’aviso-torpilleur datée 1919 puis 1912.
 - p.173 : cérémonie du kiosque en 2003, inauguration de la restitution donnée en 2004 par Cols bleus ; chronologie à vérifier.
+
+## Réconciliation de l’index et de la bibliographie de Moussia
+
+- Index pp.185–187 : Antoine-André I renvoie à deux personnes distinctes (aïeul et médecin de Bastia) ; Giocante II mêle le personnage du XVIIe siècle et le fils de Luce ; Giocante IV est marqué N alors que les pages citées le rattachent aux Rossi. Ces entrées sont classées ambiguës.
+- Bibliographie pp.179–181 : 59 références individualisées, dont quatre manuscrits ou thèses à retrouver, 9 notices retrouvées, 2 mentions indépendantes et 1 texte partiellement consulté. Le reste est cité par Moussia sans localisation nouvelle ; ne pas confondre citation et consultation.
+- Cour des comptes, notice François-Xavier : divergences concernant les dates de Raphaël II, Minangoy, Joséphine, son époux, Marie-Henriette et le mariage Féry. Les neuf nouvelles confrontations figurent dans biographies.tsv, sans écrasement des données de Moussia. L’année 1856 de Joséphine est vraisemblablement une date de mariage plutôt que de naissance (acte parisien à rechercher).

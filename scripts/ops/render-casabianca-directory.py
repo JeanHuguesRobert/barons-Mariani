@@ -58,7 +58,7 @@ def generate():
     content+='Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de Casabianca (2010), complétée par des renvois au récit. Couverture historique des Neri, Rossi, branche d’en haut, branche sénatoriale, Ampugnani, Normandie, Bastia et Donati. Les tableaux de descendance contemporaine sont encore partiels. Les parenthèses de la source indiquent une mention datée, et non une naissance. Les relations sont rapportées par Moussia ; elles ne constituent pas une vérification indépendante des actes.\n\n'
     content+=f'**{len(ids)} personnes disposant d’une fiche.**\n\n'
     content+=f'**{len(ids & set(bios))} fiches enrichies de notices biographiques**, avec distinction entre le récit familial et les sources indépendantes.\n\n'
-    content+='[Lire le chapitre Les Casabianca](https://riseandfall.baronsmariani.org/ressources/casabianca.html) · [Dossier de sources](https://riseandfall.baronsmariani.org/ressources/casabianca-dossier-sources.html)\n\n'
+    content+='[Lire le chapitre Les Casabianca](https://riseandfall.baronsmariani.org/ressources/casabianca.html) · [Dossier de sources](https://riseandfall.baronsmariani.org/ressources/casabianca-dossier-sources.html) · [Bibliographie et index](https://riseandfall.baronsmariani.org/ressources/casabianca-bibliographie-index.html)\n\n'
     content+='| Personne | Naissance / baptême | Décès |\n|---|---|---|\n'
     for i in sorted(ids,key=lambda i:(by[i]['nom'].casefold(),by[i]['prenoms_alias'].casefold(),i)):
         p=by[i];content+=f'| {link(i)} | {p["naissance"] or "—"} | {p["deces"] or "—"} |\n'
@@ -96,6 +96,37 @@ def generate():
         selection=re.sub(re.escape(BEGIN)+r'[\s\S]*?'+re.escape(END),lambda _:block,selection,count=1)
     else:selection=selection.replace('resources:\n','resources:\n'+block+'\n',1)
     return result,selection,len(people),len(rels)
+def bibliographic_annex():
+    bib=rows('bibliographie-moussia.tsv')
+    idx=rows('index-moussia.tsv')
+    people={p['id']:p for p in rows('personnes.tsv')}
+    assert len({b['id'] for b in bib})==len(bib)
+    assert len({(i['page_index'],i['entree']) for i in idx})==len(idx)
+    for i in idx:
+        assert all(p in people for p in i['personnes_candidates'].split(';') if p)
+    statuses={'cite':'Cité par Moussia','a_retrouver':'À retrouver','notice_retrouvee':'Notice retrouvée','mention_independante':'Mention indépendante','texte_partiellement_consulte':'Texte partiellement consulté'}
+    title='Casabianca — bibliographie et index de Moussia'
+    s='---\ntitle: "'+title+'"\ndate: "2026-12-28"\nstatus: working-draft\nlanguage: fr\ndocument_role: derived\nvisibility: public\nlicense: CC BY-SA 4.0\ngenerated_by: ChatGPT\n---\n\n# '+title+'\n\n'
+    s+='Relevé de Rose-Marie de Casabianca (2010), bibliographie pp.179–181 et index pp.185–187. Une référence citée ne signifie pas que son texte a été consulté. Les éditions sont d’abord celles indiquées par Moussia ; les notes distinguent les données nouvelles. Les entrées N/R distinguent les deux branches dans l’index original.\n\n'
+    s+=f'**{len(bib)} références et {len(idx)} entrées d’index.**\n\n'
+    s+='[Dossier de sources](casabianca-dossier-sources.md) · [Annuaire](../../projections/casabianca-personnes/casabianca-annuaire.md)\n\n'
+    s+='## Bibliographie\n\n| Page | Auteur et titre | Édition indiquée | État et rapprochements |\n|---|---|---|---|\n'
+    for b in bib:
+        title=b['titre']; author=b['auteur']
+        state=statuses[b['etat']]
+        if b['url']:state=f'[{state}]({b["url"]})'
+        s+=f'| {b["page"]} | {author+" — " if author else ""}{title} | {b["edition_selon_moussia"]} | {state}. {b["note"]} |\n'
+    s+='\n## Index des principaux noms cités\n\n| Entrée de Moussia | Pages citées | Raccord au graphe |\n|---|---|---|\n'
+    for i in idx:
+        links=[]
+        for id in filter(None,i['personnes_candidates'].split(';')):
+            p=people[id]; label=p['prenoms_alias']+' '+p['nom']
+            target=OUT/('casabianca-personne-'+id.lower()+'.md')
+            links.append(f'[{label}](../../projections/casabianca-personnes/{target.name})' if target.exists() else label)
+        state=' ; '.join(links) or i['type'].replace('_',' ')
+        if i['type']=='ambigu':state='Ambiguïté : '+state
+        s+=f'| {i["entree"]} | {i["pages_citees"]} | {state} |\n'
+    return s.rstrip()+'\n'
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('--check',action='store_true');args=parser.parse_args()
     result,selection,n,m=generate()
@@ -107,5 +138,9 @@ def main():
     assert set(p.stem for p in OUT.glob('*.md'))==set(result)
     if args.check:assert SEL.read_text()==selection
     else:SEL.write_text(selection)
+    appendix=ROOT/'projects/rise-and-fall/manuscript/annexes/casabianca-bibliographie-index.md'
+    bibliography=bibliographic_annex()
+    if args.check:assert appendix.read_text()==bibliography,appendix
+    else:appendix.write_text(bibliography)
     print(f'CASABIANCA_DIRECTORY_PASS persons={n} relations={m} public_notices={len(result)-1}')
 if __name__=='__main__':main()

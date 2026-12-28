@@ -1,0 +1,101 @@
+page_index	entree	pages_citees	personnes_candidates	type
+185	ALPHONSE II (N)	88, 149	CAS-ALPHONSE-II	personne
+185	AMPUGNANI (branche d’)	11, 12, 39, 87		branche
+185	Anglo-corse (royaume)	26, 27		contexte
+185	ANTOINE-ANDRE I (N)	12, 88, 89, 148, 150, 161	CAS-ANTOINE-ANDRE-I;CAS-ANTOINE-ANDRE-BASTIA	ambigu
+185	ANTOINE-PAUL (N)	44, 141, 161	CAS-ANTOINE-PAUL-1711	personne
+185	ANTOINE-QUILICO (R)	97, 153, 161	CAS-ANTOINE-QUILICO	personne
+185	Armoiries	40, 162, 167		theme
+185	Au-delà des monts	11		lieu
+185	BASTIA (branche de)	85, 89, 90		branche
+185	BERNARDINO (N)	18, 39, 95, 140	CAS-BERNARDINO	personne
+185	BONAPARTE Jérôme	53, 58, 64, 109, 115, 120		personne_externe
+185	BONAPARTE Louis	64		personne_externe
+185	BONAPARTE Napoléon Ier	26, 58, 60–62, 68, 74, 76, 81, 82, 106, 107, 110, 113–118, 121, 122, 161, 167		personne_externe
+185	BONAPARTE Napoléon III	48, 49, 61, 65–75, 108, 111, 119, 161		personne_externe
+185	BONAPARTE Prince impérial	69, 70, 71, 75, 76		personne_externe
+185	CAMILLO I (N)	42, 140	CAS-CAMILLO-I	personne
+185	Caporali	9–11, 46, 87, 95		theme
+185	Casabianca (village de)	10–12, 18–20, 22, 39, 41, 87, 88, 90, 95–97, 102–104		lieu
+185	Casinca	11, 17, 18, 21, 22, 25, 26, 42, 95, 96, 104		lieu
+185	Castagniccia	11, 22, 26, 85		lieu
+185	Cateau-Cambrésis (traité de)	41, 42, 102		contexte
+185	COLONNA Ugo	9, 22		personne_externe
+185	COLONNA d’ISTRIA Paul (« M. CESARI »)	170		personne_externe
+185	DOM GIUSEPPE (R)	97, 105, 109, 153, 161	CAS-DOM-GIUSEPPE	personne
+185	DONATI Charles	129, 130, 155, 156	DONATI-CHARLES	personne
+185	DONATI Etienne	128, 155	DONATI-ETIENNE	personne
+185	DONATI Frediano	134, 135, 158	DONATI-FREDIEN	personne
+185	DONATI Louis	130, 131, 155, 157	DONATI-LOUIS-1894	personne
+185	Drapeau corse	22, 23		theme
+185	En-deçà des monts	11, 17		lieu
+185	En-haut (branche d’)	27, 29, 44, 49, 55–78, 84		branche
+185	ETIENNE (N)	49, 50, 73, 143	CAS-ETIENNE-1823	personne
+185	ETIENNE-SEBASTIEN (N)	43, 141, 161	CAS-ETIENNE-SEBASTIEN	personne
+185	EUGENIE (impératrice)	70–73		personne_externe
+185	FRANCESCO III (N)	44, 141, 161	CAS-FRANCESCO-III	personne
+185	FRANCESCO IV (R)	96, 97, 153	CAS-FRANCESCO-IV	personne
+185	FRANCOIS-LOUIS II, CAMILLE (N)	27, 44, 57–62, 120, 146	CAS-JOYEUX	personne
+185	FRANCOIS-MARIE II (N)	27, 29, 52, 84, 143	CAS-FRANCOIS-MARIE-II	personne
+185	FRANCOIS-MARIE III (N)	31–33, 143, 144, 145	CAS-FRANCOIS-MARIE-III	personne
+185	FRANCOIS-MARIE IV (R)	96, 153, 161	CAS-FRANCOIS-MARIE-IV	personne
+185	FRANCOIS-XAVIER I (N)	22, 44, 141	CAS-FRANCESCO-SAVERIO-I	personne
+185	FRANCOIS-XAVIER II (N)	27, 44, 142	CAS-FRANCOIS-XAVIER-II	personne
+186	FRANCOIS-XAVIER III (N)	49, 61, 62–81, 83, 118, 119, 142, 146, 161, 162	CAS-FRANCOIS-XAVIER-III	personne
+186	FRANCOIS-XAVIER IV (N)	74, 82–84, 147	CAS-FRANCOIS-XAVIER-IV	personne
+186	GAMBIEZ (général)	5, 45, 165, 167, 170, 171		personne_externe
+186	GIACOMO (R)	101–103, 152	CAS-GIACOMO	personne
+186	GIOCANTE I (N)	40, 140	CAS-GIOCANTE-I	personne
+186	GIOCANTE II (R)	96, 109–111, 152	CAS-GIOCANTE-II;CAS-GIOCANTE-1787	ambigu
+186	GIOCANTE IV (N)	96, 153, 161	CAS-GIOCANTE-IV	ambigu
+186	GIOVONI Arthur	171		personne_externe
+186	GUITE (N)	5, 28–31, 51, 54, 78, 83, 84	CAS-GUITE-1903	personne
+186	HENRI II (roi)	101, 102		personne_externe
+186	L’HERMINIER Jean	168–172		personne_externe
+186	HUGO Victor	77		personne_externe
+186	Hymne national corse	23		theme
+186	JEAN-QUILICO (R)	25, 26, 46, 97, 104, 105, 112, 153, 161	CAS-JEAN-QUILICO	personne
+186	JOSEPH-MARIE (N)	25, 45–49, 142, 161, 162	CAS-JOSEPH-MARIE-1745	personne
+186	Lettres de noblesse	25		theme
+186	LOUIS XV	10, 22–24, 104, 112, 119, 162		personne_externe
+186	LOUIS XVI	10, 25–27, 46, 62, 105, 107, 119, 127, 161		personne_externe
+186	LOUIS XVIII	60–62, 72, 82, 118, 120, 161		personne_externe
+186	LUCE II (R)	102, 103, 152	CAS-LUCE-II	personne
+186	LUCE III (R)	58, 81, 105–112, 115, 123, 153, 167	CAS-LUCE-III	personne
+186	Magistrats de la famille	27, 29, 90		theme
+186	MARBEUF (comte de)	24, 25, 46, 105, 112, 113		personne_externe
+186	NEUHOFF (Théodore de)	23, 104, 127		personne_externe
+186	NICOROSO (R)	10, 12, 95, 101, 139, 152	CAS-NICOROSO	personne
+186	Nobles Douze	18, 23, 25, 41, 42, 87, 96		theme
+186	Noblesse prouvée	22, 25, 87, 106, 161		theme
+186	Normandie (branche de)	88, 89		branche
+186	PAOLI Pascal	22–26, 46, 104, 105, 112–115, 127		personne_externe
+186	PAULE	32, 33, 132–134	DONATI-PAULE	personne
+186	PIERRE, CHARLES, JOSEPH (N)	34, 144	CAS-PIERRE-1924	personne
+186	PIERRE-FRANCOIS II (R)	120–123, 154	CAS-PIERRE-FRANCOIS-II	personne
+186	PIERRE, JOSEPH, JACQUES (N)	29–31, 143	CAS-PIERRE-1859	personne
+186	PIERRE, JOSEPH, VINCENT (N)	28, 49, 143	CAS-PIERRE-JOSEPH-VINCENT	personne
+186	PIERRE, PAUL, RINUCCIO (N)	27, 45, 81, 82, 142, 147	CAS-PIERRE-PAUL-RINUCCIO	personne
+186	PIETRO I (N)	12, 17, 18, 39, 87, 139, 140	CAS-PIETRO-I	personne
+186	PIETRO III (N)	12, 22–27, 141, 142, 161	CAS-PIETRO-III	personne
+186	Pieve	11, 96, 104		theme
+186	Pinzuti	23, 81		theme
+186	Ponte-Novo	25, 46, 105		contexte
+186	Prêtres de la famille	19, 41, 96, 97		theme
+187	QUILICO III (R)	96, 112, 153	CAS-QUILICO-III	personne
+187	RAPHAËL II (N)	73, 77, 78, 146, 161	CAS-RAPHAEL-II	personne
+187	RAPHAËL III (R)	26, 44, 45, 57, 58, 62–64, 66, 82, 83, 97, 112–120, 127, 153, 154, 161, 162	CAS-RAPHAEL-III	personne
+187	RINUCCIO I (N et R)	10–12, 139	CAS-RINUCCIO	personne
+187	RIVAROLA (Dominique-Charles de)	32, 120, 123, 127, 155	RIVAROLA-DOMINIQUE-CHARLES	personne
+187	Saint-Georges (« Banque » ou « Office » de)	11, 12, 18, 22		theme
+187	SAMPIERO CORSO	10, 20, 21, 41, 101–103		personne_externe
+187	SCIPIONE I (N)	39, 87, 140, 148	CAS-SCIPIONE-I	personne
+187	Sénatoriale (branche)	12, 27, 45, 74, 79–84		branche
+187	Terre du commun	11		theme
+187	THERMES (Mgr de)	41, 42, 101		personne_externe
+187	VALERIO I (N)	41, 140	CAS-VALERIO-I	personne
+187	VENZOLASCA	5, 10, 12, 18–22, 26–28, 30–33, 41, 44, 45, 50–52, 54, 55, 57, 81–84, 87, 95, 103, 113, 127, 134		lieu
+187	VERSAILLES (traité de)	25, 105		contexte
+187	VESCOVATO	6, 11, 12, 22, 28, 29, 50, 57, 60, 63, 74, 78, 87, 95, 97, 101–103, 105, 107, 109, 112–114, 120		lieu
+187	VINCENZO I (N)	10, 39, 140	CAS-VINCENZO-I	personne
+187	VINCENZO II (N)	19, 140	CAS-VINCENZO-II	personne
