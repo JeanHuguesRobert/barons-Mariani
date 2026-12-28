@@ -21,7 +21,7 @@ Identifiant : `CAS-REVEREND-LH-DE-CAS`.
 
 ## Biographie d’après Moussia
 
-Pasteur anglican, fils de Louis de Casabianca. Guite rapporte sa visite à son père à Paris et la carte de visite portant L. H. de Cas ; la correspondance familiale cessa ensuite. État de la descendance ultérieure inconnu.
+Pasteur anglican, fils de Louis de Casabianca. Guite rapporte sa visite au père de Guite, Pierre de Casabianca, à Paris et la carte de visite portant L. H. de Cas ; la correspondance familiale cessa ensuite. État de la descendance ultérieure inconnu.
 
 *Source : Moussia (2010), p. 83, note 1.*
 
