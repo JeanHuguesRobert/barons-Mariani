@@ -3,14 +3,14 @@ title: "Comportements passif agressif qui entravent la traçabilité des actes"
 subtitle: "Pour que l’autonomie n’efface jamais la responsabilité"
 author: "Jean Hugues Noël Robert, baron Mariani"
 date: "2026-12-27"
-version: "1.1"
+version: "1.2"
 language: fr
 license: CC BY-SA 4.0
 document_role: source
 document_kind: blogpost
 visibility: public
 lifecycle_state: active
-status: "Article publié — complément éditorial validé par le Principal et révision publique vérifiée"
+status: "Article publié — nouveau complément éditorial préparé, validation Substack à venir"
 source_document: research/traceabilite_des_actes.md v0.15.3-research
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/comportements_passifs_agressifs_traceabilite_blogpost.md
 ai_assisted_by:
@@ -247,3 +247,4 @@ Baron Mariani
 ### Pour aller plus loin
 
 - [Le double paradoxe de la délégation à l'ère de l'intelligence artificielle](https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation) — la traçabilité comme condition commune de l'autonomie des agents et de la souveraineté de leurs mandants.
+- [L'Opacité Inexcusable](https://jeanhugues.substack.com/p/lopacite-inexcusable) — le fondement de l’obligation de rendre compte et la présomption d’opacité fautive.
