@@ -60,8 +60,12 @@ décision programmatique.
 La même logique s'applique au jumeau numérique territorial Olé Olé : les
 observations pertinentes peuvent alimenter les représentations territoriales
 par les voies d'ingestion déjà qualifiées, avec provenance, portée spatiale et
-temporelle, visibilité et incertitude. Ne pas dupliquer les stocks de référence
-ni affirmer un raccordement qui n'est pas encore réalisé.
+temporelle, visibilité et incertitude. Olé Olé est désormais un démonstrateur
+public effectivement raccordé au runtime Fracta2 : son frontend est servi par
+Caddy, son API passe par Magistral/Fracta et ses PresenceClaims sont persistés
+dans le projet Supabase existant. Ne pas confondre cette réalisation avec une
+couverture exhaustive du territoire : les autres sources, projections et
+raccordements restent à qualifier séparément.
 
 Le principe général est documenté dans
 [COP Memory — Map and Territory](https://github.com/JeanHuguesRobert/inseme/blob/main/research/cop_memory_map_territory.md#organic-cartography--principal-clarification-2026-12-24).
