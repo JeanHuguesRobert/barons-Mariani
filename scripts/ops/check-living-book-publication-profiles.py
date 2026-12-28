@@ -64,6 +64,17 @@ with tempfile.TemporaryDirectory() as td:
     r=receipts/release;r.mkdir(parents=True)
     (r/'receipt.json').write_text(json.dumps({'book_id':'new-book','canonical_host':'new.example','release':release,'status':'working-non-frozen','schema':'living-book.resource-release/v1','outcome':'RELEASE_PREPARED'}))
     assert enrollment.classify('new-book',profile,web,receipts,os.getuid())=='ELIGIBLE'
+    initial_release='new-book-site-'+'c'*64
+    initial=site/'releases'/initial_release;initial.mkdir()
+    (site/'current').unlink();(site/'current').symlink_to(initial)
+    initial_receipt=receipts/initial_release/'receipt.json';initial_receipt.parent.mkdir()
+    initial_data={'book_id':'new-book','canonical_host':'new.example','release':initial_release,'status':'working-non-frozen','schema':'living-book.initial-site-release/v1','outcome':'RELEASE_PREPARED'}
+    initial_receipt.write_text(json.dumps(initial_data))
+    assert enrollment.classify('new-book',profile,web,receipts,os.getuid())=='ELIGIBLE'
+    initial_receipt.write_text(json.dumps({**initial_data,'schema':'living-book.resource-release/v1'}))
+    assert enrollment.classify('new-book',profile,web,receipts,os.getuid())=='RECEIPT_MISMATCH'
+    (site/'current').unlink();(site/'current').symlink_to(active)
+
     assert enrollment.classify('new-book',profile,web,receipts,os.getuid()+1)==('OWNER_MIGRATION_REQUIRED' if os.getuid()==0 else 'UNEXPECTED_DIRECTORY')
     assert enrollment.classify('new-book',{**profile,'composition_adapter':'custom'},web,receipts,os.getuid())=='COMPOSITION_ADAPTER'
     assert enrollment.plan({'new-book':profile},['new-book'],{'new-book':'ELIGIBLE'})['books']=={'new-book':profile}
