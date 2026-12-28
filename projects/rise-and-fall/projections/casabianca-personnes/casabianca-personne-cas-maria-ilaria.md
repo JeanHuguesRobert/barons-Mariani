@@ -20,6 +20,12 @@ Identifiant : `CAS-MARIA-ILARIA`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.154; tableau p.146.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fille de Raphaël, née le 6 juillet 1773. Le mariage avec Joyeux en 1795 est présenté par François-Xavier comme un rapprochement entre Neri et Rossi et une solution à la demande en mariage de Kellermann. Moussia donne le décès à Bastia le 24 novembre 1840, un an après la date indiquée par la Cour des comptes.
+
+*Source : Moussia (2010), p. 57–58, 61.*
+
 ## Sources indépendantes et confrontation
 
 Née le 6 juillet 1773 à Vescovato, décédée le 24 novembre 1839 à Bastia, contre 1840 au tableau familial. Mariage à Nice le 9 septembre 1795 avec dispense de consanguinité.

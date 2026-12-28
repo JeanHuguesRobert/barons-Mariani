@@ -23,4 +23,4 @@ Identifiant : `BERANGER-GHISLAINE`.
 ## Parents
 
 - [Solange](casabianca-personne-arquinvilliers-solange.md) — p.146.
-- [L. de Béranger](casabianca-personne-beranger-l.md) — p.146.
+- [Louis de Béranger](casabianca-personne-beranger-l.md) — p.146.

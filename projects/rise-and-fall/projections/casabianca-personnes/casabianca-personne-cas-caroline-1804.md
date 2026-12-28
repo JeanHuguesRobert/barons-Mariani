@@ -20,6 +20,12 @@ Identifiant : `CAS-CAROLINE-1804`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.146.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Louis-César Cervoni (1800–1833), fils du général Jean-Baptiste Cervoni et de Marie-Elisabeth Securani. Veuve à 29 ans avec cinq enfants : Auguste, Ernest, Joséphine, Marie-Adélaïde et Antoine. La descendance passe notamment par ce dernier, officier de marine puis historien de la Corse.
+
+*Source : Moussia (2010), p. 61–62.*
+
 ## Parents
 
 - [François-Louis Camille Joyeux de Casabianca](casabianca-personne-cas-joyeux.md) — p.146.
@@ -35,4 +41,4 @@ Identifiant : `CAS-CAROLINE-1804`.
 
 ## Conjoints
 
-- [L. Cervoni](casabianca-personne-cervoni-l.md) — p.146.
+- [Louis-César Cervoni](casabianca-personne-cervoni-l.md) — p.146.

@@ -20,6 +20,12 @@ Identifiant : `CAS-FRANCOIS-XAVIER-IV`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.147; p.82.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Dit le jeune ; substitut du procureur général de Bastia en 1848, avocat général en 1852, premier président de la cour d'appel en 1868 puis conseiller général. Épouse Marie-Louise Caroline Boissonnin en 1838 ; quatorze enfants.
+
+*Source : Moussia (2010), p. 82.*
+
 ## Parents
 
 - [Pierre-Paul Rinuccio de Casabianca](casabianca-personne-cas-pierre-paul-rinuccio.md) — p.147.
@@ -37,6 +43,10 @@ Identifiant : `CAS-FRANCOIS-XAVIER-IV`.
 - [Louise de Casabianca](casabianca-personne-cas-louise-fxiv.md) — p.147.
 - [Marie de Casabianca](casabianca-personne-cas-marie-fxiv.md) — p.147.
 - [Ursule de Casabianca](casabianca-personne-cas-ursule-fxiv.md) — p.147.
+- [Garçon (prénom inconnu) de Casabianca](casabianca-personne-cas-fxiv-enfant-10.md) — p.84.
+- [Ursule (première du prénom) de Casabianca](casabianca-personne-cas-fxiv-ursule-bebe.md) — p.84.
+- [Enfant (rang 12) de Casabianca](casabianca-personne-cas-fxiv-enfant-12.md) — p.84.
+- [Enfant (rang 13) de Casabianca](casabianca-personne-cas-fxiv-enfant-13.md) — p.84.
 
 ## Conjoints
 

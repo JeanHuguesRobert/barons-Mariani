@@ -20,11 +20,21 @@ Identifiant : `CAS-FRANCOIS-XAVIER-III`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.142 (union avec Laure); p.146 (filiation, naissance, décès).
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Auteur de Notices consacrées à quinze membres de la famille et de Mémoires diffusés sous forme manuscrite. Avocat à Bastia à partir de 1819 selon Moussia ; parlementaire, ministre, sénateur et magistrat de la Cour des comptes. Ses Mémoires témoignent notamment des Cent-Jours, des changements de régime et de son attachement aux Bonaparte. Rédige un traité de finances pour le Prince impérial, publié en 1880. Moussia donne le décès le 25 mai 1881.
+
+*Source : Moussia (2010), p. 62–76.*
+
 ## Sources indépendantes et confrontation
 
 Né à Nice le 27 juin 1796, mort à Paris le 25 mai 1881. La notice établit les filiations paternelle et maternelle jusqu'aux grands-parents, et cite le mariage des parents le 9 septembre 1795 à Sainte-Réparate, Nice, avec dispense de consanguinité.
 
 *Source : [COUR-DES-COMPTES — Dictionnaire historique, généalogique et biographique](https://www.ccomptes.fr/fr/biographies/casabianca-francois-xavier-baron-puis-comte-de).*
+
+Élu à la Constituante en avril 1848, puis à l'Assemblée législative ; partisan de Louis-Napoléon Bonaparte et sénateur du Second Empire. Donne le 24 mai 1881 comme date de décès et le qualifie de petit-neveu de Raphaël, alors que la Cour des comptes documente le lien de petit-fils maternel. Maintenir les divergences.
+
+*Source : [SENAT-SECOND-EMPIRE — Notice parlementaire](https://www.senat.fr/senateur-2nd-empire/casabianca_francois_xavier0176e2.html).*
 
 ## Parents
 

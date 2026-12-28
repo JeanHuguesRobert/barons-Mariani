@@ -20,7 +20,13 @@ Identifiant : `BERANGER-ANTOINETTE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.146.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Conservatrice du musée du débarquement d'Arromanches après son père ; décorée de la Légion d'honneur et d'une décoration britannique non précisée par Moussia. Amie de Guite et de Moussia ; meurt le 10 août 1987.
+
+*Source : Moussia (2010), p. 78.*
+
 ## Parents
 
 - [Solange](casabianca-personne-arquinvilliers-solange.md) — p.146.
-- [L. de Béranger](casabianca-personne-beranger-l.md) — p.146.
+- [Louis de Béranger](casabianca-personne-beranger-l.md) — p.146.

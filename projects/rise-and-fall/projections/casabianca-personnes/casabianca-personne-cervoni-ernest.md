@@ -18,7 +18,13 @@ Identifiant : `CERVONI-ERNEST`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.146.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Sous-préfet ; épouse Marie Maggi. Mort sans postérité selon le récit.
+
+*Source : Moussia (2010), p. 61.*
+
 ## Parents
 
 - [Caroline de Casabianca](casabianca-personne-cas-caroline-1804.md) — p.146.
-- [L. Cervoni](casabianca-personne-cervoni-l.md) — p.146.
+- [Louis-César Cervoni](casabianca-personne-cervoni-l.md) — p.146.

@@ -1,5 +1,5 @@
 ---
-title: "L. Cervoni"
+title: "Louis-César Cervoni"
 date: "2026-12-28"
 status: working-draft
 language: fr
@@ -9,14 +9,22 @@ visibility: public
 license: CC BY-SA 4.0
 ---
 
-# L. Cervoni
+# Louis-César Cervoni
 
 [Retour à l’annuaire](casabianca-annuaire.md)
 
 Identifiant : `CERVONI-L`.
 
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.146.
+- **Naissance / baptême :** 1800
+- **Décès :** 1833
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.146; p.61.
 - **Statut :** rapporte.
+
+## Biographie d’après Moussia
+
+Louis-César Cervoni, baron, fils du général d'Empire Jean-Baptiste Cervoni ; époux de Caroline. Meurt en 1833.
+
+*Source : Moussia (2010), p. 61.*
 
 ## Enfants
 

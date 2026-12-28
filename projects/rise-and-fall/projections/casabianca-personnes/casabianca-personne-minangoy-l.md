@@ -1,5 +1,5 @@
 ---
-title: "L. Minangoy"
+title: "Laure Minangoy"
 date: "2026-12-28"
 status: working-draft
 language: fr
@@ -9,7 +9,7 @@ visibility: public
 license: CC BY-SA 4.0
 ---
 
-# L. Minangoy
+# Laure Minangoy
 
 [Retour à l’annuaire](casabianca-annuaire.md)
 
@@ -17,8 +17,14 @@ Identifiant : `MINANGOY-L`.
 
 - **Naissance / baptême :** 1836
 - **Décès :** 1917
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.146.
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.146; p.78.
 - **Statut :** rapporte.
+
+## Biographie d’après Moussia
+
+Laure Minangoy (1836–1917), épouse Raphaël II, mère de Marie, Anne et Marguerite.
+
+*Source : Moussia (2010), p. 78.*
 
 ## Enfants
 

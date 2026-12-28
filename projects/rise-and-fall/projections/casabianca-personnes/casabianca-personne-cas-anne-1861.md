@@ -23,4 +23,4 @@ Identifiant : `CAS-ANNE-1861`.
 ## Parents
 
 - [Raphaël II Joseph Marie de Casabianca](casabianca-personne-cas-raphael-ii.md) — p.146.
-- [L. Minangoy](casabianca-personne-minangoy-l.md) — p.146.
+- [Laure Minangoy](casabianca-personne-minangoy-l.md) — p.146.

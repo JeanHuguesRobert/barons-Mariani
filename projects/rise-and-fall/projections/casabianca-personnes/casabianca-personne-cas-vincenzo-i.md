@@ -18,6 +18,12 @@ Identifiant : `CAS-VINCENZO-I`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.140; mention 1497.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Caporale, nommé notaire et chancelier du Syndicat en Corse par acte des Protecteurs de Saint-Georges du 4 août 1497. Ancêtre du rameau d'Ampugnani.
+
+*Source : Moussia (2010), p. 87.*
+
 ## Parents
 
 - [Pietro I de Casabianca](casabianca-personne-cas-pietro-i.md) — p.140.

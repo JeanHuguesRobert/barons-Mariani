@@ -16,8 +16,15 @@ license: CC BY-SA 4.0
 Identifiant : `CAS-PIERRE-1924`.
 
 - **Naissance / baptême :** 1924
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.144; père de Claire (1949), distinct de Clairette ; décès non renseigné en 2010.
+- **Décès :** 2014-04-23
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.144; père de Claire (1949), distinct de Clairette ; décès non renseigné en 2010; décès attesté par faire-part 2014 déjà indexé au Musée.
 - **Statut :** rapporte.
+
+## Sources indépendantes et confrontation
+
+Décès à Neuilly-sur-Seine le 23 avril 2014, inhumation prévue dans le caveau familial de Venzolasca. Confirme les liens de premier niveau déjà mentionnés dans l'index du Musée.
+
+*Source : [FAIRE-PART-2014 — Carnet du jour, reproduction du faire-part](https://fr.doczz.net/doc/3357230/le-carnet-du-jour-le-carnet-du-jour).*
 
 ## Parents
 

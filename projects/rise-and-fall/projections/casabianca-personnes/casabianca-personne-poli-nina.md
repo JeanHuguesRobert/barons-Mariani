@@ -20,6 +20,12 @@ Identifiant : `POLI-NINA`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.147; p.82 ; mariage 29 juillet 1815.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Petite-fille de Raphaël III par Rose ; épouse Pierre-Paul Rinuccio le 29 juillet 1815. Mère de Marie-Jéronime et François-Xavier IV. Née à Bastia selon Moussia ; lieu du décès non précisé.
+
+*Source : Moussia (2010), p. 82.*
+
 ## Parents
 
 - [Rose de Casabianca](casabianca-personne-cas-rose-1789.md) — p.147.

@@ -59,3 +59,7 @@ Les pages 139–143 (tableaux 1, 1 bis, 2 et partie historique du tableau 3) ont
 ### Premier enrichissement biographique
 
 Le registre [biographies.tsv](biographies.tsv) contient 82 entrées pour 75 personnes : 70 notices d’après Moussia, 12 rapprochements documentaires externes, dont la Cour des comptes, Léonore et le catalogue japonais NII. Le générateur projette les deux familles de sources séparément. La collation biographique reste progressive : 328 des 403 fiches publiques ne comportent pas encore de notice biographique propre.
+
+### Deuxième enrichissement biographique
+
+409 personnes, 641 relations, 407 fiches publiques ; 120 entrées biographiques pour 106 personnes, dont 18 confrontations indépendantes. Les 14 enfants de François-Xavier IV sont représentés. Les tableaux 4, 4 bis et 13–15 ont été relus intégralement ; leur descendance contemporaine n'est pas intégralement transcrite publiquement. Reprendre par les pages originales et la provenance, non par la mémoire de conversation.

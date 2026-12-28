@@ -323,6 +323,18 @@ resources:
   - id: casabianca-personne-cas-francoise-1765
     route: /ressources/casabianca-personne-cas-francoise-1765.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-francoise-1765.md
+  - id: casabianca-personne-cas-fxiv-enfant-10
+    route: /ressources/casabianca-personne-cas-fxiv-enfant-10.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-fxiv-enfant-10.md
+  - id: casabianca-personne-cas-fxiv-enfant-12
+    route: /ressources/casabianca-personne-cas-fxiv-enfant-12.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-fxiv-enfant-12.md
+  - id: casabianca-personne-cas-fxiv-enfant-13
+    route: /ressources/casabianca-personne-cas-fxiv-enfant-13.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-fxiv-enfant-13.md
+  - id: casabianca-personne-cas-fxiv-ursule-bebe
+    route: /ressources/casabianca-personne-cas-fxiv-ursule-bebe.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-fxiv-ursule-bebe.md
   - id: casabianca-personne-cas-giacomo
     route: /ressources/casabianca-personne-cas-giacomo.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-giacomo.md

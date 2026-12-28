@@ -20,6 +20,12 @@ Identifiant : `CAS-JOYEUX`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.142; branche d'en haut; tableau p.146.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Élève avec le futur maréchal Sebastiani, lieutenant en 1793, aide de camp de son oncle Joseph-Marie puis de Raphaël. Épouse Maria-Ilaria à Nice en 1795. En 1802, se sépare du général Morand après avoir contesté certaines mesures répressives. Colonel de gendarmerie en Catalogne, chevalier de Saint-Louis en 1814 ; commandant supérieur de l'arrondissement de Corte pendant les Cent-Jours. Privé puis rétabli dans son grade et son traitement sous la Restauration ; retraité en 1823, maréchal de camp honoraire. Moussia cite les Notices de son fils et des copies d'états de service.
+
+*Source : Moussia (2010), p. 57–61.*
+
 ## Sources indépendantes et confrontation
 
 Né le 17 avril 1776 à Venzolasca, mort le 20 mai 1837 à Bastia. Officier dès 1793, colonel de gendarmerie en 1813 en Catalogne, maréchal de camp honoraire en 1823. Prénom Giocante dans la notice ; Joyeux dans le récit familial.

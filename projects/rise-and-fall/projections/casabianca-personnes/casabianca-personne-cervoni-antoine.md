@@ -18,10 +18,16 @@ Identifiant : `CERVONI-ANTOINE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.146.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Officier de marine puis historien de la Corse. Épouse Henriette de Franceschi ; trois enfants.
+
+*Source : Moussia (2010), p. 62.*
+
 ## Parents
 
 - [Caroline de Casabianca](casabianca-personne-cas-caroline-1804.md) — p.146.
-- [L. Cervoni](casabianca-personne-cervoni-l.md) — p.146.
+- [Louis-César Cervoni](casabianca-personne-cervoni-l.md) — p.146.
 
 ## Enfants
 

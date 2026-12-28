@@ -99,3 +99,7 @@ Une entrée du sommaire n'est achevée que lorsque les personnes, événements, 
 ### Première tranche biographique
 
 75 personnes disposent désormais de notices enrichies, soit 82 entrées (70 issues du récit familial, 12 confrontations indépendantes). Les références sont rattachées à chaque fiche et au registre `musee-mariani/casabianca/biographies.tsv`. Les divergences concernant Joseph-Marie, Raphaël III et Maria-Ilaria, notamment, sont explicites ; aucun arbitrage d’état civil n’a été simulé. Le catalogue NII identifie un exemplaire de la traduction du code pénal italien par Pierre de Casabianca à Kyoto.
+
+### Deuxième tranche biographique
+
+106 fiches enrichies sur 407 ; 120 entrées (102 issues de Moussia, 18 indépendantes). Les pages 57–84, 87–88 et 120–123 ont fourni de nouvelles notices et corrections, notamment sur Joyeux, le ministre François-Xavier III, Raphaël II, la branche sénatoriale et Ampugnani. Les tableaux 4, 4 bis et 13–15 ont été relus, mais la transcription nominative contemporaine demeure partielle ; les sources originales et la couverture sont préservées. 301 fiches publiques restent sans biographie individuelle.

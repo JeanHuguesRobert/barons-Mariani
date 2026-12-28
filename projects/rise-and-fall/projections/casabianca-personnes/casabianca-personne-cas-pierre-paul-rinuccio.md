@@ -15,10 +15,16 @@ license: CC BY-SA 4.0
 
 Identifiant : `CAS-PIERRE-PAUL-RINUCCIO`.
 
-- **Naissance / baptême :** 1786
-- **Décès :** 1826
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.142; branche sénatoriale; tableau p.147.
+- **Naissance / baptême :** 1786-05-05
+- **Décès :** 1826-12-21
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.142; branche sénatoriale; tableau p.147; pp.81–82.
 - **Statut :** rapporte.
+
+## Biographie d’après Moussia
+
+Né le 5 mai 1786 à Venzolasca, baptisé le 8 mai ; parrain Luce III, marraine Orsola-Felice Raffali. Lieutenant des chasseurs corses en 1803, capitaine au service du royaume de Naples en 1806, chef de bataillon en 1811, admis dans l'armée française en 1814. Épouse Nina de Poli en 1815. Mort à Venzolasca le 21 décembre 1826.
+
+*Source : Moussia (2010), p. 81–82.*
 
 ## Parents
 

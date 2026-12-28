@@ -32,6 +32,10 @@ Identifiant : `BOISSONNIN-ML`.
 - [Louise de Casabianca](casabianca-personne-cas-louise-fxiv.md) — p.147.
 - [Marie de Casabianca](casabianca-personne-cas-marie-fxiv.md) — p.147.
 - [Ursule de Casabianca](casabianca-personne-cas-ursule-fxiv.md) — p.147.
+- [Garçon (prénom inconnu) de Casabianca](casabianca-personne-cas-fxiv-enfant-10.md) — p.84.
+- [Ursule (première du prénom) de Casabianca](casabianca-personne-cas-fxiv-ursule-bebe.md) — p.84.
+- [Enfant (rang 12) de Casabianca](casabianca-personne-cas-fxiv-enfant-12.md) — p.84.
+- [Enfant (rang 13) de Casabianca](casabianca-personne-cas-fxiv-enfant-13.md) — p.84.
 
 ## Conjoints
 

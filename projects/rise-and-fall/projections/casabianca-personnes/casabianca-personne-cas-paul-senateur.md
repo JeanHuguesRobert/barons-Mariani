@@ -16,9 +16,9 @@ license: CC BY-SA 4.0
 Identifiant : `CAS-PAUL-SENATEUR`.
 
 - **Naissance / baptême :** 1839-09-13
-- **Décès :** 1916
+- **Décès :** 1916-03-12
 - **Lieux :** Bastia
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.147; p.82 ; sénateur.
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.147; p.82 ; sénateur; p.83, date du récit.
 - **Statut :** rapporte.
 
 ## Biographie d’après Moussia

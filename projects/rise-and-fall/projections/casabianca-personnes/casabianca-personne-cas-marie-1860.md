@@ -20,10 +20,16 @@ Identifiant : `CAS-MARIE-1860`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.146.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse André Courtet, baron d'Arquinvilliers ; leur fille unique Solange épouse Louis de Béranger.
+
+*Source : Moussia (2010), p. 78.*
+
 ## Parents
 
 - [Raphaël II Joseph Marie de Casabianca](casabianca-personne-cas-raphael-ii.md) — p.146.
-- [L. Minangoy](casabianca-personne-minangoy-l.md) — p.146.
+- [Laure Minangoy](casabianca-personne-minangoy-l.md) — p.146.
 
 ## Enfants
 
@@ -31,4 +37,4 @@ Identifiant : `CAS-MARIE-1860`.
 
 ## Conjoints
 
-- [A. d'Arquinvilliers](casabianca-personne-arquinvilliers-a.md) — p.146.
+- [André Courtet d'Arquinvilliers](casabianca-personne-arquinvilliers-a.md) — p.146.

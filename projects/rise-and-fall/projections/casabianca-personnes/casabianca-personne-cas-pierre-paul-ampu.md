@@ -19,6 +19,12 @@ Identifiant : `CAS-PIERRE-PAUL-AMPU`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.148; juge de paix p.88.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Juge de paix, épouse Marie-Joséphine Thomasi. Quatre enfants, dont Alphonse II et Antoine-André, à l'origine des branches normande et bastiaise.
+
+*Source : Moussia (2010), p. 88.*
+
 ## Parents
 
 - [François-Marie de Casabianca](casabianca-personne-cas-francois-marie-1779.md) — p.148.

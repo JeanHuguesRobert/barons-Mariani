@@ -19,6 +19,12 @@ Identifiant : `CAS-SIMONE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.148; capitaine p.87.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Baptisé le 1er novembre 1630, nommé capitaine le 11 septembre 1672.
+
+*Source : Moussia (2010), p. 87.*
+
 ## Parents
 
 - [Bernardo de Casabianca](casabianca-personne-cas-bernardo-1586.md) — p.148.

@@ -27,4 +27,4 @@ Identifiant : `COLONNA-DE-LECCA-CAROLINE`.
 
 ## Conjoints
 
-- [F. Stefanini](casabianca-personne-stefanini-f.md) — p.147.
+- [François Stefanini](casabianca-personne-stefanini-f.md) — p.147.

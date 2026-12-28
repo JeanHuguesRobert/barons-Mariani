@@ -38,3 +38,14 @@
 - Francesco II et Giuseppe : testament du 5 juin 1656 attribué aux deux p.20 et 43.
 - François-Louis, fils de Francesco-Saverio : p.44 lui attribue une fille Marie-Jéronime mariée à un François-Xavier III ; relation et numéro à clarifier avant ajout.
 - François-Marie I et Saveria : p.28, quatre filles mortes en bas âge, dont trois ne sont pas encore individualisées dans le graphe.
+
+
+## Deuxième tranche biographique et contrôle des tableaux récents
+
+- Féry d'Esclands : le répertoire biographique publié sur Persée donne 1835, et 1867 comme année de nomination de conseiller référendaire ; la date 1867 du récit p.77 est corrigée dans le registre. Son mariage est daté 1869 par une autre notice (1986), à contrôler.
+- Luce IV : Sycomore (fiche 4846) donne 1847–1920, avec des jours différents du récit p.83 ; conserver les dates concurrentes et rechercher les actes.
+- François-Xavier III : Sénat et Assemblée donnent le 24 mai 1881, récit et Cour des comptes le 25 mai ; le terme « petit-neveu » dans la notice parlementaire ne rend pas compte de la filiation maternelle documentée.
+- Raphaël II : le récit p.78 et la Cour des comptes ne datent pas de la même façon sa succession parlementaire (1876/1877).
+- Louise, fille d'Albert Cervoni : décès donné en 1859 alors que son père naît en 1850 ; ne pas corriger la date par conjecture.
+- Tableaux 4, 4 bis et 13–15 : relecture intégrale des pages 144–145 et 156–158. Les descendants de François-Marie III et de Charles, Louis et Frédien Donati sont détaillés jusqu'en 2010. La transcription nominative des personnes contemporaines non déjà publiques reste à traiter dans un périmètre familial autorisé ; le PDF intégral demeure accessible via la provenance existante. Le tableau 4 distingue Claire, fille de Pierre (1924–2014), du tableau 4 bis, Claire, fille de François-Marie III. Ne pas fusionner.
+- François-Xavier IV : les quatorze enfants énumérés p.82–84 sont maintenant représentés, y compris quatre enfants morts jeunes absents du relevé initial.

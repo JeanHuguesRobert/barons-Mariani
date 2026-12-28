@@ -1,5 +1,5 @@
 ---
-title: "Rose de Casabianca"
+title: "Rose-Adélaïde de Casabianca"
 date: "2026-12-28"
 status: working-draft
 language: fr
@@ -9,14 +9,14 @@ visibility: public
 license: CC BY-SA 4.0
 ---
 
-# Rose de Casabianca
+# Rose-Adélaïde de Casabianca
 
 [Retour à l’annuaire](casabianca-annuaire.md)
 
 Identifiant : `CAS-ROSE-EPOUSE-LUCE-IV`.
 
 - **Décès :** 1890
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.147.
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.147; p.83.
 - **Statut :** rapporte.
 
 ## Conjoints

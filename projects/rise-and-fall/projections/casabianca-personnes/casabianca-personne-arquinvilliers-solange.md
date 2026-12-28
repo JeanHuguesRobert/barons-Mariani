@@ -20,10 +20,16 @@ Identifiant : `ARQUINVILLIERS-SOLANGE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.146.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Louis de Béranger ; vit à Saint-Côme-de-Fresné, en Normandie. Deux filles, Antoinette et Ghislaine.
+
+*Source : Moussia (2010), p. 78.*
+
 ## Parents
 
 - [Marie de Casabianca](casabianca-personne-cas-marie-1860.md) — p.146.
-- [A. d'Arquinvilliers](casabianca-personne-arquinvilliers-a.md) — p.146.
+- [André Courtet d'Arquinvilliers](casabianca-personne-arquinvilliers-a.md) — p.146.
 
 ## Enfants
 
@@ -32,4 +38,4 @@ Identifiant : `ARQUINVILLIERS-SOLANGE`.
 
 ## Conjoints
 
-- [L. de Béranger](casabianca-personne-beranger-l.md) — p.146.
+- [Louis de Béranger](casabianca-personne-beranger-l.md) — p.146.

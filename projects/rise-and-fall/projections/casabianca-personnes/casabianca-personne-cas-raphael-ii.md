@@ -21,6 +21,18 @@ Identifiant : `CAS-RAPHAEL-II`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.146; p.77 ; Bastia, Paris.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Bachelier ès lettres en 1848, avocat en 1851, chef de cabinet de son père. Entre au Conseil d'État en 1852, maître des requêtes en 1855, suspendu en 1870. Député de Bastia selon Moussia à partir de 1876, jusqu'en 1881. Vend la maison de famille à Vescovato et s'établit à Paris. Légion d'honneur en 1867. Trois filles.
+
+*Source : Moussia (2010), p. 77–78.*
+
+## Sources indépendantes et confrontation
+
+Confirme la succession politique père-fils dans le groupe bonapartiste de l'Appel au peuple, mais la situe en 1877, contre 1876 dans le récit. Vérifier les dates d'élection partielle et le mandat.
+
+*Source : [COUR-DES-COMPTES-HISTOIRE — Histoire et patrimoine, chambre régionale Corse](https://ccomptes.fr/fr/chambres-regionales-et-territoriales/crc-corse/histoire-et-patrimoine).*
+
 ## Parents
 
 - [François-Xavier III de Casabianca](casabianca-personne-cas-francois-xavier-iii.md) — p.146.
@@ -34,4 +46,4 @@ Identifiant : `CAS-RAPHAEL-II`.
 
 ## Conjoints
 
-- [L. Minangoy](casabianca-personne-minangoy-l.md) — p.146.
+- [Laure Minangoy](casabianca-personne-minangoy-l.md) — p.146.

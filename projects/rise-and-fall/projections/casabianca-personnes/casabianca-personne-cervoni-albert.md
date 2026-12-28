@@ -19,6 +19,12 @@ Identifiant : `CERVONI-ALBERT`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.146.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Né à Centuri en 1850, officier puis ingénieur ; épouse sa cousine Sophie de Franceschi. Moussia donne la mort de leur fille Louise en 1859 : chronologie à vérifier.
+
+*Source : Moussia (2010), p. 62.*
+
 ## Parents
 
 - [Antoine](casabianca-personne-cervoni-antoine.md) — p.146.

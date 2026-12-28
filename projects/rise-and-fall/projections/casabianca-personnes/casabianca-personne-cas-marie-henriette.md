@@ -20,6 +20,12 @@ Identifiant : `CAS-MARIE-HENRIETTE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.146.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse le 4 juillet 1848 Antoine Biadelli, cousin germain de son père : nouvelle alliance entre Neri et Rossi. Inhumée à Passy avec plusieurs membres de sa famille.
+
+*Source : Moussia (2010), p. 76–77.*
+
 ## Parents
 
 - [François-Xavier III de Casabianca](casabianca-personne-cas-francois-xavier-iii.md) — p.146.

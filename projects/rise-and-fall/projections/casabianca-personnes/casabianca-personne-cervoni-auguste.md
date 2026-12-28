@@ -21,4 +21,4 @@ Identifiant : `CERVONI-AUGUSTE`.
 ## Parents
 
 - [Caroline de Casabianca](casabianca-personne-cas-caroline-1804.md) — p.146.
-- [L. Cervoni](casabianca-personne-cervoni-l.md) — p.146.
+- [Louis-César Cervoni](casabianca-personne-cervoni-l.md) — p.146.

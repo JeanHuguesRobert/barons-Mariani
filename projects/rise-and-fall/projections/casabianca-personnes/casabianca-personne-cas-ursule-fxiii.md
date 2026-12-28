@@ -19,6 +19,12 @@ Identifiant : `CAS-URSULE-FXIII`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.146; chanoinesse p.77.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Chanoinesse du chapitre noble de Sainte-Anne de Bavière, demeure auprès de ses parents, morte en 1915.
+
+*Source : Moussia (2010), p. 77.*
+
 ## Parents
 
 - [François-Xavier III de Casabianca](casabianca-personne-cas-francois-xavier-iii.md) — p.146.

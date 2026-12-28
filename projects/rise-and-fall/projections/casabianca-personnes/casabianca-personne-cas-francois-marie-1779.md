@@ -19,6 +19,12 @@ Identifiant : `CAS-FRANCOIS-MARIE-1779`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.148; p.88 ; mort à Bocognano.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Capitaine au régiment provincial corse ; mort à Bocognano.
+
+*Source : Moussia (2010), p. 88.*
+
 ## Parents
 
 - [Antoine-André I de Casabianca](casabianca-personne-cas-antoine-andre-i.md) — p.148.

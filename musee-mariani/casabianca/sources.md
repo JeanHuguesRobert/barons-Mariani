@@ -27,3 +27,12 @@ Source secondaire familiale majeure, particulièrement utile pour orienter les r
 - LE-DROIT-CRIMINEL : [Introduction au Code pénal italien de 1930](https://www.ledroitcriminel.fr/la_science_criminelle/penalistes/introduction/code_rocco.htm), Pierre de Casabianca, Paris 1932, transcription en ligne.
 
 Les notices individualisées, leurs localisateurs et leurs liens se trouvent dans `biographies.tsv`. Elles distinguent le récit familial des sources indépendantes ; elles ne modifient pas silencieusement les dates ou les filiations du graphe.
+
+## Sources indépendantes — deuxième collation biographique
+
+- [Féry d'Esclands, répertoire biographique des auteurs du dictionnaire Buisson (2002)](https://www.persee.fr/doc/inrp_0000-0000_2002_ant_17_1_7699).
+- [Féry d'Esclands, Les inspecteurs généraux de l'Instruction publique (1986)](https://education.persee.fr/doc/inrp_0298-5632_1986_ant_11_1_6354).
+- [Joseph Luce de Casabianca, Sycomore, fiche 4846](https://www2.assemblee-nationale.fr/sycomore/fiche/4846?legislature=32).
+- [François-Xavier de Casabianca, Sénat](https://www.senat.fr/senateur-2nd-empire/casabianca_francois_xavier0176e2.html).
+- [Histoire et patrimoine, chambre régionale Corse, Cour des comptes](https://ccomptes.fr/fr/chambres-regionales-et-territoriales/crc-corse/histoire-et-patrimoine).
+- [Faire-part Pierre de Casabianca, reproduction du Carnet du jour](https://fr.doczz.net/doc/3357230/le-carnet-du-jour-le-carnet-du-jour) : décès le 23 avril 2014, déjà référencé dans l'index Musée.

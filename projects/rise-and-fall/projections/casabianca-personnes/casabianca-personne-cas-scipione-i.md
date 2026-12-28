@@ -18,6 +18,12 @@ Identifiant : `CAS-SCIPIONE-I`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.140; branche Ampugnani; tableau p.148 ; p.87.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Commissaire du Cap Corse nommé par le gouverneur génois le 11 mars 1562 ; membre des Nobles Douze attesté le 14 janvier 1563 selon Moussia. Épouse Dona Cascia en 1543.
+
+*Source : Moussia (2010), p. 87.*
+
 ## Parents
 
 - [Pietro-Paolo II de Casabianca](casabianca-personne-cas-pietro-paolo-ii.md) — p.140.

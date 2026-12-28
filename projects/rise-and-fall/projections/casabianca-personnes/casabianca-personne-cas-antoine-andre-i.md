@@ -19,6 +19,12 @@ Identifiant : `CAS-ANTOINE-ANDRE-I`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.148; p.87.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Officier du régiment provincial corse ; propriétaire à La Porta d'Ampugnani. Reconnaissance de noblesse par le Conseil supérieur de la Corse, le 7 mai 1788, selon la déclaration notariale du 16 juin 1879 citée par Moussia.
+
+*Source : Moussia (2010), p. 87.*
+
 ## Parents
 
 - [François-Marie de Casabianca](casabianca-personne-cas-francois-marie-ampu-a.md) — p.148.

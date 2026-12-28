@@ -20,6 +20,12 @@ Identifiant : `BIADELLI-ANTOINE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.146; p.120 ; rapprochement par dates et prénom.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Né le 22 mars 1821, mort le 7 janvier 1873. Époux de Marie-Henriette ; grand-père maternel commun avec François-Xavier III, Raphaël III.
+
+*Source : Moussia (2010), p. 76.*
+
 ## Parents
 
 - [Philippe-Louis-Mathieu Biadelli](casabianca-personne-biadelli-p.md) — p.146.
