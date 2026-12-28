@@ -3,7 +3,7 @@ title: "Talkinon / Talcinum — enquête géohistorique et hypothèse Minesteggi
 author: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-28"
 last_modified_at: "2026-12-28"
-version: "0.1"
+version: "0.2"
 status: "working hypothesis"
 document_role: "research-note"
 document_kind: "geohistorical-investigation"
@@ -55,7 +55,7 @@ Une source de gazetteer archéologique, Vici, enregistre **Talkinon** à `42.321
 
 Cette donnée est importante pour deux raisons. D'une part, elle montre que la localisation moderne actuellement réutilisée par un atlas archéologique place Talkinon pratiquement sur le secteur de Santa Mariona. D'autre part, elle ne constitue pas une preuve archéologique indépendante d'un établissement antique à cet endroit : il s'agit d'une localisation de base de données, elle-même reliée à Pleiades et DARE, sans description de vestige visible ni datation dans l'entrée consultée.
 
-Le **point candidat 42.324110, 9.153963** fourni par le Principal se situe à environ **375 m** de cette localisation gazetteer. Il est donc suffisamment proche pour tester une hypothèse différente : non pas nécessairement « Talkinon ailleurs », mais **un élément périphérique ou défensif associé au même dispositif territorial**. Cette possibilité reste entièrement hypothétique : aucune tour, garnison ou structure militaire n'est encore documentée sur ce point.
+Le **premier point candidat 42.324110, 9.153963** fourni par le Principal se situe à environ **375 m** de cette localisation gazetteer. Il est donc suffisamment proche pour tester une hypothèse différente : non pas nécessairement « Talkinon ailleurs », mais **un élément périphérique ou défensif associé au même dispositif territorial**. Cette possibilité reste entièrement hypothétique : aucune tour, garnison ou structure militaire n'est encore documentée sur ce point.
 
 Une vérification directe du JSON publié par Pleiades lève désormais l'ambiguïté. La fiche `472133` contient une seule `Location` publiée : **DARMC location 19884**, coordonnées `42.23177, 9.20048`, description « 1M scale point location », avec `location_precision = precise` mais **accuracy_value = 10000 m** et une provenance explicite `DARMC OBJECTID: 19884`. Son historique indique que cette géométrie a été importée depuis le projet DARMC en 2011 puis reprise lors d'une mise à jour des références en 2026. ([Pleiades JSON 472133](https://pleiades.stoa.org/places/472133/json))
 
@@ -78,7 +78,7 @@ Pour notre hypothèse Minesteggio, la conséquence est importante : le point Ple
 
 ### Conséquence pour Corti
 
-La géométrie DARE n'exclut pas le point candidat du Principal. À `42.3218, 9.15729` avec une précision annoncée de **2 km**, le point `42.324110, 9.153963` reste dans l'enveloppe spatiale revendiquée par le gazetteer. Il serait donc méthodologiquement incorrect de conclure « Talkinon est à Santa Mariona, donc le point Minesteggio est hors sujet » sur la seule base de DARE.
+La géométrie DARE n'exclut pas le point candidat du Principal. À `42.3218, 9.15729` avec une précision annoncée de **2 km**, le premier point `42.324110, 9.153963` reste dans l'enveloppe spatiale revendiquée par le gazetteer. Il serait donc méthodologiquement incorrect de conclure « Talkinon est à Santa Mariona, donc le point Minesteggio est hors sujet » sur la seule base de DARE.
 
 La question utile devient : **quelle structure ou quelle organisation territoriale se trouve réellement dans cette enveloppe ?** Le point candidat peut être un élément du même dispositif que Santa Mariona/I Bagni, ou ne rien avoir à voir avec Talkinon. La recherche doit maintenant chercher des traces positives : archéologie, voies, fortifications, microtoponymes, visibilité, eau, limites de pieve et documents cadastraux anciens.
 
@@ -98,12 +98,13 @@ Cette coexistence des formulations est précisément ce qui autorise notre enqu�
 
 Le 28 décembre 2026, le Principal a fourni quatre repères géographiques précis qui permettent pour la première fois de tester la géométrie locale de l'hypothèse :
 
-- **Maison de Minesteggio** : 42.321920, 9.150262 ; lieu patrimonial public et futur centre du Musée Mariani des Possibles ; le Principal relève également la graphie « Menasteggio » sur le Plan Terrier le 28 décembre 2026 (lecture à confronter à la planche originale) ;
+- **Maison de Minesteggio** : 42.321920, 9.150262 ; lieu patrimonial public et futur centre du Musée Mariani des Possibles ; le Principal relève également la graphie « Menasteggio » sur le Plan Terrier le 28 décembre 2026 (lecture confirmée dans les deux versions géoréférencées ; voir l’[enquête toponymique](https://corti.acorsica.org/ressources/minesteggio-toponymie.html)) ;
 - **ruisseau de l'Orta au droit de la maison** : 42.321963, 9.150743 ; repère hydrologique de l'enquête ;
-- **point candidat pour une petite garnison / tour de guet** : 42.324110, 9.153963 ; hypothèse personnelle, sans preuve archéologique à ce stade ;
+- **premier point candidat pour une petite garnison / tour de guet** : 42.324110, 9.153963 ; conservé comme état antérieur ;
+- **point candidat révisé — point 38 de l’atlas** : 42.323699, 9.155066 ; proposé par Jean Hugues Noël Robert le 28 décembre 2026, qui estime la vue sur Corte meilleure depuis ce secteur que depuis le Monte Cecu, plus éloigné au nord ; aucune preuve archéologique ;
 - **Santa Mariona**, coordonnées publiques proches : 42.321765, 9.157643.
 
-Calcul géométrique approximatif sur les coordonnées de travail fournies au cours de l’enquête : le point candidat est à environ **390 m au nord-est de la maison** et **399 m au sud-ouest de Santa Mariona**. La maison et le point candidat sont donc dans le même versant local, avec Santa Mariona au-delà vers le nord-est.
+Calcul de distances à vol d’oiseau (WGS84, approximation sphérique) : le nouveau point est à environ **442 m au nord-est de la maison**, **302 m au nord-ouest de Santa Mariona**, **279 m du repère DARE/Vici**, **102 m de l’ancien point** et **2,09 km de la citadelle**. Ces distances ne démontrent pas l’intervisibilité. Le point reste dans l’enveloppe de précision de 2 km déclarée par DARE, sans que cela prouve un lien antique. La localisation révisée est une hypothèse topographique à tester par modèle numérique de terrain, vues de terrain et documentation archéologique.
 
 Une source publique décrit précisément Santa Mariona comme isolée sur le **flanc méridional de la Serra Avena**. ([source secondaire reprenant la bibliographie Pergola](https://fr.wikipedia.org/wiki/Pieve_Santa_Mariona_di_Talcini)) Cette mention est importante : elle confirme désormais le toponyme de travail sous la forme **Serra Avena**, et rend la demande de vérification cartographique de la crête beaucoup plus concrète.
 

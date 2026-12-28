@@ -486,7 +486,7 @@
       "label": "Office de tourisme du Centre Corse — découverte patrimoniale"
     },
     "talkinon-geohistory": {
-      "url": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/research/talkinon-geohistory.md",
+      "url": "https://corti.acorsica.org/ressources/talkinon.html",
       "kind": "corpus-cross-reference",
       "label": "Enquête géohistorique Talkinon / Minesteggio"
     },
@@ -748,6 +748,11 @@
       "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetCapabilities&VERSION=1.0.0",
       "kind": "cartographic-source",
       "label": "Géoplateforme IGN — Plan Terrier V1 et V2"
+    },
+    "minesteggio-toponymie": {
+      "url": "https://corti.acorsica.org/ressources/minesteggio-toponymie.html",
+      "kind": "corpus-cross-reference",
+      "label": "Minesteggio — enquête sur les graphies du toponyme"
     }
   },
   "events": [

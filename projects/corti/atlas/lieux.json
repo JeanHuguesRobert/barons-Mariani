@@ -1251,8 +1251,8 @@
         },
         {
           "type": "candidate_area",
-          "target": "minesteggio-north-ridge",
-          "status": "principal-hypothesis-unlocated"
+          "target": "corti:place:talkinon-tour-guet-candidate",
+          "status": "principal-hypothesis-located-for-investigation"
         },
         {
           "type": "related_to",
@@ -1263,7 +1263,7 @@
       "manuscript_chapters": [
         "manuscript/02a-corte-avant-corte.md"
       ],
-      "notes": "Ne pas cartographier sans preuve. Voir projects/corti/research/talkinon-geohistory.md."
+      "notes": "Localisation antique non établie. Le point 38 représente une hypothèse distincte de poste de guet ; il ne situe pas le centre antique."
     },
     {
       "id": "corti:place:maison-arrighi-casanova",
@@ -1426,7 +1426,8 @@
       "sources": [
         "talkinon-geohistory",
         "minesteggio-arrete-2026",
-        "terrier-geoplateforme"
+        "terrier-geoplateforme",
+        "minesteggio-toponymie"
       ],
       "events": [],
       "manuscript_chapters": [
@@ -1439,13 +1440,53 @@
         "role": "Repère actuel de la maison patrimoniale, fourni par Jean Hugues Noël Robert ; non déduit du géoréférencement du Terrier",
         "precision": "mapped-object"
       },
-      "note": "Menasteggio : graphie relevée par Jean Hugues Noël Robert lors de la consultation du Plan Terrier le 28 décembre 2026 ; transcription à confronter à la planche originale. Le nom ancien ne date pas la construction de la maison actuelle. Le domaine agricole et les façades et toitures des éléments bâtis désignés sont inscrits au titre des monuments historiques par arrêté du 21 septembre 2026. Le domaine est le site du futur Musée Mariani des Possibles, écomusée d’enquête en construction.",
+      "note": "Menasteggio : graphie relevée par Jean Hugues Noël Robert lors de la consultation du Plan Terrier le 28 décembre 2026 ; lecture confirmée visuellement dans les deux versions géoréférencées V1 et V2 du Terrier ; cote et date de la planche à établir. Le nom ancien ne date pas la construction de la maison actuelle. Le domaine agricole et les façades et toitures des éléments bâtis désignés sont inscrits au titre des monuments historiques par arrêté du 21 septembre 2026. Le domaine est le site du futur Musée Mariani des Possibles, écomusée d’enquête en construction.",
       "related_links": [
         {
           "label": "Musée Mariani des Possibles — Livre Vivant",
           "url": "https://museum.baronsmariani.org/"
+        },
+        {
+          "label": "Enquête sur les graphies de Minesteggio",
+          "url": "https://corti.acorsica.org/ressources/minesteggio-toponymie.html"
         }
       ]
+    },
+    {
+      "id": "corti:place:talkinon-tour-guet-candidate",
+      "name": "Talkinon — emplacement hypothétique d’une tour de guet",
+      "type": "hypothèse topographique",
+      "status": "principal-hypothesis",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.155066,
+          42.323699
+        ]
+      },
+      "geometry_provenance": {
+        "source": "talkinon-geohistory",
+        "reference": "Proposition révisée de Jean Hugues Noël Robert, 28 décembre 2026",
+        "observed_at": "2026-12-28",
+        "role": "Point candidat pour tester une hypothèse personnelle de tour de guet ; ne localise pas un vestige attesté ni le centre antique de Talkinon",
+        "precision": "hypothesis",
+        "coordinate_method": "Coordonnées choisies par le Principal à partir de sa connaissance du terrain et de la vue supposée sur Corte"
+      },
+      "sources": [
+        "talkinon-geohistory"
+      ],
+      "events": [],
+      "relations": [
+        {
+          "type": "related_to",
+          "target": "corti:place:talkinon-problematic",
+          "status": "hypothesis-only"
+        }
+      ],
+      "manuscript_chapters": [
+        "manuscript/02a-corte-avant-corte.md"
+      ],
+      "note": "Jean Hugues Noël Robert propose ce point, à environ 442 m de la maison de Minesteggio, 302 m de Santa Mariona et 2,09 km de la citadelle à vol d’oiseau. Selon sa connaissance du terrain, le site offrirait une bonne vue sur Corte ; le Monte Cecu est plus élevé mais plus éloigné au nord. L’ancien point de travail (42.324110, 9.153963) est conservé dans l’enquête, à environ 102 m. Aucune tour, garnison, structure antique ou datation n’est attestée ici. La visibilité réelle et les éventuels vestiges restent à vérifier."
     }
   ],
   "rule": "References locate topics in source documents. Published geometry is a sourced point of reference, not a surveyed location, historical boundary, protection perimeter or assertion of public access. OpenStreetMap-derived coordinates and object references retain ODbL 1.0 attribution and license; they describe contemporary cartographic reference points, not historical attestations.",

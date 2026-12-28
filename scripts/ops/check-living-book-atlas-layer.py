@@ -80,4 +80,7 @@ for projection in (out,with_base,t):
     assert b'navigator.clipboard.writeText(value)' in projection
 assert b"lm.on('move zoom moveend zoomend',updateCoordinates)" in t
 assert t.index(b'<svg data-schematic') < t.index(b'<div class="atlas-coordinates"')
+p=copy.deepcopy(places);p['places'][0]['geometry_provenance']['precision']='hypothesis'
+hyp=render(places=p)[0]
+assert b'data-hypothesis="yes"' in hyp and 'hypothèse personnelle, non attestée'.encode() in hyp
 print('LIVING_BOOK_ATLAS_LAYER_TEST_PASS')

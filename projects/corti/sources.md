@@ -221,3 +221,8 @@ Chaque notice de document doit conserver son auteur, son titre, sa date (ou inte
 
 - [Archives de Corse — Plan Terrier, deux ensembles de rouleaux](https://data.corsica/datasets/le-plan-terrier-de-la-corse-archive-de-corse-et-de-vincennes) (Licence Ouverte 2.0 pour le jeu publié). [DRAAF — géoréférencement et index par commune](https://draaf.corse.agriculture.gouv.fr/le-plan-terrier-geo-reference-disponible-a648.html). [Géoplateforme — capacités WMTS](https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetCapabilities&VERSION=1.0.0) : GEOGRAPHICALGRIDSYSTEMS.TERRIER_V1 et TERRIER_V2, matrice PM_6_18, style nolegend, PNG ; tuiles Corte et secteur de Minesteggio vérifiées. Attribution IGN / Archives de Corse / archives militaires selon la version.
 - [Musée de la Corse — Mesure de l’île, Le Plan Terrier de la Corse 1770–1795](https://www.museudiacorsica.corsica/fr/produit/le-catalogue-mesure-de-lile/) : catalogue de l’exposition de 1997, 295 pages, contexte et études.
+
+## Recherches de microtoponymie et géographie historique
+
+- [Minesteggio — enquête sur les graphies](https://corti.acorsica.org/ressources/minesteggio-toponymie.html) : reprise documentaire du dossier hydro-toponymique, lecture du Terrier V1/V2, références administratives et scientifiques.
+- [Talkinon — enquête géohistorique](https://corti.acorsica.org/ressources/talkinon.html) : gazetteers, hypothèses de localisation et point candidat révisé.
