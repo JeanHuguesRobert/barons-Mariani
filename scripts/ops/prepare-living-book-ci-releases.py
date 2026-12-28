@@ -489,11 +489,13 @@ def require_current_local_source(repo, revision):
         if len(implementation_revision) != 2 or implementation_revision[1] != "refs/heads/main" or subprocess.run(
                 ["git","-C",str(implementation),"diff","--quiet",implementation_revision[0],"--","scripts",WORKFLOW],check=False).returncode:
             raise ValueError("Common publication implementation differs from main")
-    # The assembler reads content from immutable Git blobs. Independent
-    # editorial WIP or a content-only advance need not block it. Its actual
-    # executable scripts and Factory binding must match the published revision.
-    if subprocess.run(["git", "-C", str(repo), "diff", "--quiet", revision, "--",
-                       "scripts", WORKFLOW], check=False).returncode:
+    # In the original pipeline the source is also the executable consumer.
+    # For self-hosted delivery the common consumer was checked above; Factory
+    # modules and editorial inputs are read from exact committed Git objects.
+    # Never execute the mutable source scripts just because it hosts the book.
+    if implementation == repo and subprocess.run(
+            ["git", "-C", str(repo), "diff", "--quiet", revision, "--",
+             "scripts", WORKFLOW], check=False).returncode:
         raise ValueError("Local publication implementation differs from main")
     remote = release.git(repo, "ls-remote", "--exit-code", "origin", "refs/heads/main").decode().split()
     if remote != [revision, "refs/heads/main"]:
