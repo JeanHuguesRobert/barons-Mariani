@@ -10,7 +10,7 @@ document_role: source
 document_kind: blogpost
 visibility: public
 lifecycle_state: active
-status: "Article publié — nouveau complément éditorial préparé, validation Substack à venir"
+status: "Article publié — complément éditorial validé par le Principal et révision publique vérifiée"
 source_document: research/traceabilite_des_actes.md v0.15.3-research
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/comportements_passifs_agressifs_traceabilite_blogpost.md
 ai_assisted_by:
@@ -25,10 +25,10 @@ publication:
   published_at: "2026-12-27T15:04:47.793Z"
   post_id: "231107094"
   last_observed_update:
-    remote_updated_at: "2026-12-28T03:29:07.710Z"
-    source_commit: "c80edab05a8e0208728930e432e7ee3fdfe8e807"
-    body_html_sha256: "c1b42d1efcc2d160935d7d3b7d49ad9d4d638e05925df78e0822fa6890970b0d"
-    evidence: https://github.com/JeanHuguesRobert/ubikia/commit/b82160cbb4a10021241b18c48cd7d65df485f5d2
+    remote_updated_at: "2026-12-28T04:47:22.133Z"
+    source_commit: "14b9dd4d9bda7ad8318e443f16666ac5584faf7f"
+    body_html_sha256: "848d2714765b598e86d9d6317ef61d8e083d100a7c7061a7c1a8f9f759481881"
+    evidence: https://github.com/JeanHuguesRobert/ubikia/commit/277373be09361d5496f8befa0da7e8e2494b8b30
   url: "https://jeanhugues.substack.com/p/comportements-passif-agressif-qui"
   tags:
     - autonomie
