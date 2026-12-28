@@ -33,6 +33,22 @@ integration:
         target_place_ref: "place:corte-citadelle"
         basis: "explicit identity: same Citadelle de Corte"
         status: verified
+      - source_place_id: "corti:place:cours-paoli"
+        target_place_ref: "place:corte-cours-paoli"
+        basis: "explicit identity: same Cours Paoli of Corte"
+        status: verified
+      - source_place_id: "corti:place:place-paoli"
+        target_place_ref: "place:corte-place-paoli"
+        basis: "explicit identity: same Place Paoli of Corte"
+        status: verified
+      - source_place_id: "corti:place:gare"
+        target_place_ref: "place:corte-gare"
+        basis: "explicit identity: same Gare de Corte"
+        status: verified
+      - source_place_id: "corti:place:couvent-capucins"
+        target_place_ref: "place:corte-couvent-capucins"
+        basis: "explicit identity: same former Couvent des Capucins / L’Aiglon of Corte"
+        status: verified
 
 propagation:
   consumer: "JeanHuguesRobert/inseme"
@@ -41,6 +57,7 @@ propagation:
   generated_paths:
     - "packages/brique-oleole/src/data/corte-memory-places.js"
     - "packages/brique-oleole/src/data/corte-place-links.json"
+    - "packages/brique-oleole/src/data/corte-linked-place-seeds.js"
 
 purpose:
   - "Expose territorial memory alongside current observations."
