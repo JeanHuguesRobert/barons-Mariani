@@ -3,22 +3,21 @@ title: "Comportements passif agressif qui entravent la traçabilité des actes"
 subtitle: "Pour que l’autonomie n’efface jamais la responsabilité"
 author: "Jean Hugues Noël Robert, baron Mariani"
 date: "2026-12-27"
-version: "1.0"
+version: "1.1"
 language: fr
 license: CC BY-SA 4.0
 document_role: source
 document_kind: blogpost
 visibility: public
 lifecycle_state: active
-status: "Texte validé par le Principal — source pour Ubikia"
+status: "Article publié — complément éditorial préparé, mise à jour Substack à valider"
 source_document: research/traceabilite_des_actes.md v0.15.3-research
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/comportements_passifs_agressifs_traceabilite_blogpost.md
 ai_assisted_by:
   - ChatGPT
 review:
-  status: approved
-  reviewed_by:
-    - Jean Hugues Noël Robert
+  status: unreviewed
+  reviewed_by: []
 publication:
   destination: "Les Carnets du baron Mariani"
   platform: substack
@@ -239,3 +238,7 @@ Baron Mariani
 - [Gouvernement — Communiqué de Françoise Gatel, 27 octobre 2026](https://www.ecologie.gouv.fr/presse/autonomie-corse-apres-rejet-du-texte-senat-francoise-gatel-engagera-rapidement-concertation)
 - [Public Sénat — Rejet de la réforme constitutionnelle, 27 octobre 2026](https://www.publicsenat.fr/actualites/politique/statut-de-la-corse-le-senat-rejette-la-reforme-le-camp-autonomiste-claque-la-porte)
 - [Le Monde — Tentative de relance du processus de Beauvau, 12 décembre 2026](https://www.lemonde.fr/politique/article/2026/12/12/le-tandem-improbable-d-emmanuel-macron-et-gilles-simeoni-pour-sauver-le-processus-sur-l-autonomie-de-la-corse_6821177_823448.html)
+
+### Pour aller plus loin
+
+- [Le double paradoxe de la délégation à l'ère de l'intelligence artificielle](https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation) — la traçabilité comme condition commune de l'autonomie des agents et de la souveraineté de leurs mandants.
