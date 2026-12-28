@@ -19,6 +19,12 @@ Identifiant : `CAS-ROSE-1789`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.154; p.120 dates inconnues, année au tableau seulement.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Louis de Poli ; six enfants selon le récit. Signe le règlement de 1839. Les dates de naissance et décès sont inconnues dans le récit.
+
+*Source : Moussia (2010), p. 119–120.*
+
 ## Parents
 
 - [Raphaël III de Casabianca](casabianca-personne-cas-raphael-iii.md) — p.154.

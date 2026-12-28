@@ -49,3 +49,10 @@
 - Louise, fille d'Albert Cervoni : décès donné en 1859 alors que son père naît en 1850 ; ne pas corriger la date par conjecture.
 - Tableaux 4, 4 bis et 13–15 : relecture intégrale des pages 144–145 et 156–158. Les descendants de François-Marie III et de Charles, Louis et Frédien Donati sont détaillés jusqu'en 2010. La transcription nominative des personnes contemporaines non déjà publiques reste à traiter dans un périmètre familial autorisé ; le PDF intégral demeure accessible via la provenance existante. Le tableau 4 distingue Claire, fille de Pierre (1924–2014), du tableau 4 bis, Claire, fille de François-Marie III. Ne pas fusionner.
 - François-Xavier IV : les quatorze enfants énumérés p.82–84 sont maintenant représentés, y compris quatre enfants morts jeunes absents du relevé initial.
+
+## Patrimoine, titres, Marine
+
+- Retrouver la convention du Prieuré (30 mai 1839), les statuts de 1988 (RNA W2B2002617), les vingt photos de Cardoni et l’état du monument.
+- p.161 : attribution anachronique de la confirmation du 2 juin 1815 à Napoléon III ; acte à retrouver.
+- p.167 : titre de Premier consul en 1798 anachronique ; transformation de l’aviso-torpilleur datée 1919 puis 1912.
+- p.173 : cérémonie du kiosque en 2003, inauguration de la restitution donnée en 2004 par Cols bleus ; chronologie à vérifier.

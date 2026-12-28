@@ -20,6 +20,12 @@ Identifiant : `DONATI-ANGE-PHILIPPE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.158; p.135.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Médecin, descendant de Marie de Rivarola. Entreprend vers 1930 de réunir les descendants pour restaurer le tombeau familial de Bastia ; poursuit cette démarche jusqu’à sa mort en 1956.
+
+*Source : Moussia (2010), p. 119, 135.*
+
 ## Parents
 
 - [Frediano (Frédien) Donati](casabianca-personne-donati-fredien.md) — p.158.

@@ -103,3 +103,7 @@ Une entrée du sommaire n'est achevée que lorsque les personnes, événements, 
 ### Deuxième tranche biographique
 
 106 fiches enrichies sur 407 ; 120 entrées (102 issues de Moussia, 18 indépendantes). Les pages 57–84, 87–88 et 120–123 ont fourni de nouvelles notices et corrections, notamment sur Joyeux, le ministre François-Xavier III, Raphaël II, la branche sénatoriale et Ampugnani. Les tableaux 4, 4 bis et 13–15 ont été relus, mais la transcription nominative contemporaine demeure partielle ; les sources originales et la couverture sont préservées. 301 fiches publiques restent sans biographie individuelle.
+
+### Troisième tranche biographique et patrimoniale
+
+138 personnes enrichies par 153 entrées biographiques (dont 18 externes). Collation des Rossi, des sept filles de Raphaël III et des Donati ; dossier patrimoine, titres et mémoire maritime : convention de 1839, association de 1988, inventaire des actes de noblesse, trois variantes d’armoiries et sept unités navales (la dernière annoncée). Le texte du chapitre est enrichi sur le Prieuré.

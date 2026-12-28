@@ -18,6 +18,12 @@ Identifiant : `CAS-PIERRE-PAUL-IV`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.152.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Dit Loriodano ; quitte La Casabianca pour établir sa famille à Vescovato.
+
+*Source : Moussia (2010), p. 95.*
+
 ## Parents
 
 - [Rinuccio II de Casabianca](casabianca-personne-cas-rinuccio-ii.md) — p.152.

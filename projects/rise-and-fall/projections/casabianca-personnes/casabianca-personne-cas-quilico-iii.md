@@ -20,6 +20,12 @@ Identifiant : `CAS-QUILICO-III`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.153; p.96.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Chargé de fonctions par les gouverneurs génois ; élu Noble Douze en 1726. Cinq fils avec Teresa Giudicelli.
+
+*Source : Moussia (2010), p. 96.*
+
 ## Parents
 
 - [Francesco IV de Casabianca](casabianca-personne-cas-francesco-iv.md) — p.153.

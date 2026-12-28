@@ -20,6 +20,12 @@ Identifiant : `CAS-MARIANNE-1777`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.154.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Philippe-Jean de Suzzoni ; cinq enfants. Son époux signe le règlement du Prieuré en 1839 comme veuf.
+
+*Source : Moussia (2010), p. 119–120.*
+
 ## Parents
 
 - [Raphaël III de Casabianca](casabianca-personne-cas-raphael-iii.md) — p.154.

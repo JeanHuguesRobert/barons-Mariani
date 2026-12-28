@@ -18,6 +18,12 @@ Identifiant : `CAS-FELICITE-RAPHAEL-III`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.154.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Henri Rigo, procureur impérial à Ajaccio et Bastia ; quatre enfants, dont Antoine-Vincent, prêtre. Signe en 1839 comme veuve.
+
+*Source : Moussia (2010), p. 119–120.*
+
 ## Parents
 
 - [Raphaël III de Casabianca](casabianca-personne-cas-raphael-iii.md) — p.154.

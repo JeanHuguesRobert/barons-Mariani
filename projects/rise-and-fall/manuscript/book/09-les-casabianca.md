@@ -131,6 +131,14 @@ Leur fille Marie-Louise Mariani (1901–1983), qui épouse Jean Robert en 1939, 
 
 Marguerite et Pierre de Casabianca (1859–1944) étant sœur et frère, leurs descendants partagent François-Marie II et Joséphine Gregorj comme ancêtres. Cette parenté, déjà reconstruite dans le [dossier généalogique du Musée Mariani](../../../../musee-mariani/casabianca/README.md), constitue le lien entre le travail de Moussia et le présent Livre Vivant.
 
+## Une institution familiale pour préserver un patrimoine commun
+
+En 1839, quatorze ans après la mort de Raphaël III, ses descendants adoptent une convention pour conserver le tombeau de Bastia et la chapelle attenante. Selon les documents rapportés par Moussia, le patrimoine demeure indivis ; les chefs de famille contribuent à son entretien, une prieure élue administre les fonds et les conjoints ont également droit à la sépulture. La mémoire des ascendants devient ainsi une responsabilité collective transmissible.
+
+L'institution connaît cependant des périodes de délaissement. Au XXe siècle, plusieurs descendants tentent de la réactiver. En 1988, une association loi de 1901 est créée, avec une représentation des sept rameaux issus des filles de Raphaël. Elle est identifiable dans le Répertoire national des associations (W2B2002617). Ce précédent montre que la conservation du patrimoine familial repose sur des capacités d'organisation et de coopération, et pas seulement sur la possession d'un monument.
+
+Le [dossier patrimoine, titres et mémoire maritime](../annexes/casabianca-patrimoine-marine.md) reconstitue les étapes de cette histoire, les actes de noblesse, les variantes héraldiques et les sept bâtiments auxquels le nom Casabianca a été attribué ou annoncé.
+
 ## Les titres et les armoiries
 
 L'ouvrage de 2010 distingue les actes de reconnaissance de noblesse des Neri et des Rossi, les actes concernant Joseph-Marie, les titres de Raphaël et de François-Xavier et plusieurs compositions héraldiques.

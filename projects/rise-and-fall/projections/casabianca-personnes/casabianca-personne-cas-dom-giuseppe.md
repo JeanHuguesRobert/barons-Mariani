@@ -19,6 +19,12 @@ Identifiant : `CAS-DOM-GIUSEPPE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.153; p.97.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Prêtre, député du clergé de La Porta d’Ampugnani ; reconnaissance de noblesse du 14 juin 1771.
+
+*Source : Moussia (2010), p. 97.*
+
 ## Parents
 
 - [Pietro Francesco de Casabianca](casabianca-personne-cas-pietro-francesco.md) — p.153.

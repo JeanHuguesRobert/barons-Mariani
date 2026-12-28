@@ -19,6 +19,12 @@ Identifiant : `CAS-GIOVANO-QUILICO`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.152; p.96.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Prêtre séculier appelé à Rome en 1681, archidiacre de Mariana en 1685, puis pievano de Brando. Inhumé dans l’église Sainte-Monique de Brando en 1718.
+
+*Source : Moussia (2010), p. 96.*
+
 ## Parents
 
 - [Giocante II de Casabianca](casabianca-personne-cas-giocante-ii.md) — p.152.

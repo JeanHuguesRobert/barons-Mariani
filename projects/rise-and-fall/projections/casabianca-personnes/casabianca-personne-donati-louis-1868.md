@@ -20,6 +20,12 @@ Identifiant : `DONATI-LOUIS-1868`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.155; p.135.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fils posthume de François-Louis Donati, juge de paix en Algérie, puis contrôleur des douanes et percepteur. Époux de Jeanne Thiébault, sans enfant.
+
+*Source : Moussia (2010), p. 135.*
+
 ## Parents
 
 - [Adélaïde de Vidau](casabianca-personne-vidau-adelaide.md) — p.155.

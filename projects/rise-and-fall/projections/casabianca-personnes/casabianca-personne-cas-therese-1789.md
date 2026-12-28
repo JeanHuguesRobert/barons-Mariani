@@ -20,6 +20,12 @@ Identifiant : `CAS-THERESE-1789`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.154.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Philippe-Louis-Mathieu Biadelli ; sept enfants, dont Antoine, époux de Marie-Henriette de Casabianca. Signe avec son mari le règlement de 1839 ; le récit hésite entre 1843 et 1846 pour son décès.
+
+*Source : Moussia (2010), p. 119–120.*
+
 ## Parents
 
 - [Raphaël III de Casabianca](casabianca-personne-cas-raphael-iii.md) — p.154.

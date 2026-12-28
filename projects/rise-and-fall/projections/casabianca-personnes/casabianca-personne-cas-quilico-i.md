@@ -18,6 +18,12 @@ Identifiant : `CAS-QUILICO-I`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.152; mention 1564.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Moussia indique un anoblissement par le roi d’Aragon le 2 janvier 1564 ; l’acte doit être retrouvé. Père de Raffaello I et Vincenzo III.
+
+*Source : Moussia (2010), p. 95.*
+
 ## Parents
 
 - [Pierre-Paul IV de Casabianca](casabianca-personne-cas-pierre-paul-iv.md) — p.152.

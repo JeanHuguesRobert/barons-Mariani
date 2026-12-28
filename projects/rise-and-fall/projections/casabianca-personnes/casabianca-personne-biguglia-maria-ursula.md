@@ -20,6 +20,12 @@ Identifiant : `BIGUGLIA-MARIA-URSULA`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.154.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Issue d’une ancienne famille de Caporali selon Moussia ; épouse Raphaël III, huit enfants. Morte à Bastia le 4 mars 1826. Le Prieuré familial est consacré à leur mémoire.
+
+*Source : Moussia (2010), p. 118–120.*
+
 ## Enfants
 
 - [Françoise de Casabianca](casabianca-personne-cas-francoise-1765.md) — p.154.

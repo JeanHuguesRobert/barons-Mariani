@@ -21,7 +21,7 @@ Identifiant : `CAS-GIACOMO`.
 
 ## Biographie d’après Moussia
 
-Giacomo ou Jacopo, partisan de la France dès 1553 puis de Sampiero Corso ; défend Furiani, participe à la résistance à Gênes et exerce des responsabilités fiscales. Acteur majeur des affrontements entre Neri et Rossi selon les chroniques mobilisées par Moussia.
+Giacomo ou Jacopo, partisan de la France dès 1553 puis de Sampiero Corso ; défend Furiani, participe à la résistance à Gênes et exerce des responsabilités fiscales. Acteur majeur des affrontements entre Neri et Rossi selon les chroniques mobilisées par Moussia. Élu procureur envoyé auprès d’Henri II en 1556 ; reçu dans l’ordre de Saint-Michel selon la chronique. Après le traité de 1559, séjour à Rome, retour auprès de Sampiero en 1564. Exécuté à Bastia le 30 mai 1568, selon Filippini cité par Moussia.
 
 *Source : Moussia (2010), p. 101–103.*
 

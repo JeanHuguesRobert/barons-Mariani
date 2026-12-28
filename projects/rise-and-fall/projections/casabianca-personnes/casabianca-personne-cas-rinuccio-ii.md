@@ -18,6 +18,12 @@ Identifiant : `CAS-RINUCCIO-II`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.152.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Victime de la vendetta opposant les deux branches. Quatre fils : Pierre-Paul IV, Trojano, Fabrizio et Giacomo.
+
+*Source : Moussia (2010), p. 95.*
+
 ## Parents
 
 - [Teramo de Casabianca](casabianca-personne-cas-teramo.md) — p.152.

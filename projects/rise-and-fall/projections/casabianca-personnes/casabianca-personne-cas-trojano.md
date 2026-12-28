@@ -18,6 +18,12 @@ Identifiant : `CAS-TROJANO`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.152.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Chanoine, fils de Rinuccio II.
+
+*Source : Moussia (2010), p. 96.*
+
 ## Parents
 
 - [Rinuccio II de Casabianca](casabianca-personne-cas-rinuccio-ii.md) — p.152.

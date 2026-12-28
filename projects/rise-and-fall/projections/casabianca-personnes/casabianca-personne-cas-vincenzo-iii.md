@@ -19,6 +19,12 @@ Identifiant : `CAS-VINCENZO-III`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.152; capitaine.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Capitaine et membre des Nobles Douze selon le récit ; six enfants.
+
+*Source : Moussia (2010), p. 95–96.*
+
 ## Parents
 
 - [Quilico I de Casabianca](casabianca-personne-cas-quilico-i.md) — p.152.

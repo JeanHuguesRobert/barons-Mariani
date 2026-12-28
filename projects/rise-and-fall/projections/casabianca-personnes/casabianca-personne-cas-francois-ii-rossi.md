@@ -18,6 +18,12 @@ Identifiant : `CAS-FRANCOIS-II-ROSSI`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.153.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Membre du Conseil supérieur de Bastia ; exilé à Toulon pendant le royaume anglo-corse. Quatre filles avec Véronique Tardi (Cardi au tableau).
+
+*Source : Moussia (2010), p. 96.*
+
 ## Parents
 
 - [François-Marie IV de Casabianca](casabianca-personne-cas-francois-marie-iv.md) — p.153.

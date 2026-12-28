@@ -18,6 +18,12 @@ Identifiant : `CAS-NICOROSO`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.139; branche des Rossi; tableau p.152, mention 1451.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Emprisonné en 1451 par Galeazzo Fregosi, gouverneur génois de Bastia, qui jugeait trop grande la puissance des Caporali. Trois fils, Mariotto, Teramo et Nicolao.
+
+*Source : Moussia (2010), p. 95.*
+
 ## Parents
 
 - [Rinuccio de Casabianca](casabianca-personne-cas-rinuccio.md) — p.139.

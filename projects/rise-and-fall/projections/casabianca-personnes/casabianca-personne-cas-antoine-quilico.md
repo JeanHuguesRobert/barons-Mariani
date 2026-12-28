@@ -20,6 +20,12 @@ Identifiant : `CAS-ANTOINE-QUILICO`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.153; p.97.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Reconnu noble avec ses frères le 4 juin 1771 ; meurt en 1793 sans postérité.
+
+*Source : Moussia (2010), p. 97.*
+
 ## Parents
 
 - [Quilico III de Casabianca](casabianca-personne-cas-quilico-iii.md) — p.153.

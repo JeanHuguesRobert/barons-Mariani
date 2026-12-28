@@ -20,6 +20,12 @@ Identifiant : `CAS-FRANCESCO-IV`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.152; naissance tableau p.153; tableau p.153; p.96 : mort avant 1726 ; p.112 : 1661–1725; p.96.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Propriétaire de nombreuses terres dans les pièves d’Ampugnani et de Casinca ; membre des Nobles Douze en 1690. Deux mariages à l’origine des rameaux de Quilico III et Pietro-Francesco.
+
+*Source : Moussia (2010), p. 96.*
+
 ## Parents
 
 - [Quilico II de Casabianca](casabianca-personne-cas-quilico-ii.md) — p.152.

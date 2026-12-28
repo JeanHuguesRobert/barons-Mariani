@@ -63,3 +63,7 @@ Le registre [biographies.tsv](biographies.tsv) contient 82 entrées pour 75 pers
 ### Deuxième enrichissement biographique
 
 409 personnes, 641 relations, 407 fiches publiques ; 120 entrées biographiques pour 106 personnes, dont 18 confrontations indépendantes. Les 14 enfants de François-Xavier IV sont représentés. Les tableaux 4, 4 bis et 13–15 ont été relus intégralement ; leur descendance contemporaine n'est pas intégralement transcrite publiquement. Reprendre par les pages originales et la provenance, non par la mémoire de conversation.
+
+### Troisième tranche biographique et patrimoniale
+
+138 personnes enrichies par 153 entrées biographiques (dont 18 externes). Collation des Rossi, des sept filles de Raphaël III et des Donati ; dossier patrimoine, titres et mémoire maritime : convention de 1839, association de 1988, inventaire des actes de noblesse, trois variantes d’armoiries et sept unités navales (la dernière annoncée). Le texte du chapitre est enrichi sur le Prieuré.

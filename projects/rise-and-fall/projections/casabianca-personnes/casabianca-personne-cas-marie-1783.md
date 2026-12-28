@@ -20,6 +20,12 @@ Identifiant : `CAS-MARIE-1783`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.154; tableau p.155 sans dates; p.120 et 127 dates inconnues, années au tableau seulement; p.127 : trois enfants ; p.120 : deux filles.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Dominique-Charles de Rivarola ; signe avec lui le règlement de 1839. Par Fanny et Adélaïde de Vidau, ancêtre maternelle de Moussia.
+
+*Source : Moussia (2010), p. 119–120, 127.*
+
 ## Parents
 
 - [Raphaël III de Casabianca](casabianca-personne-cas-raphael-iii.md) — p.154.

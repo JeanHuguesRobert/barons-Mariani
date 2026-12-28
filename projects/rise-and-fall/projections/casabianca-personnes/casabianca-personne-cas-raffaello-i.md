@@ -20,6 +20,12 @@ Identifiant : `CAS-RAFFAELLO-I`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.152.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Enseigne, époux de Davittina, sans enfant. Testament en italien du 17 juin 1640, dont Moussia rapporte les dispositions religieuses pour Ampugnani, Venzolasca et Vescovato.
+
+*Source : Moussia (2010), p. 95.*
+
 ## Parents
 
 - [Quilico I de Casabianca](casabianca-personne-cas-quilico-i.md) — p.152.

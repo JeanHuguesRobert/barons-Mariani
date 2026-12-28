@@ -18,6 +18,12 @@ Identifiant : `CAS-GRIMALDO`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.152.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Possède deux grandes terres à Castellare-di-Casinca selon le récit.
+
+*Source : Moussia (2010), p. 95.*
+
 ## Parents
 
 - [Pierre-Paul IV de Casabianca](casabianca-personne-cas-pierre-paul-iv.md) — p.152.

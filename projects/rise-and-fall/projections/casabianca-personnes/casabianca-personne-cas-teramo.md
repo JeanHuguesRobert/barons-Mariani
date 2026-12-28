@@ -24,6 +24,10 @@ Partisan du duc de Milan, puis lieutenant de Giudicello de Gaggio ; adversaire d
 
 *Source : Moussia (2010), p. 17.*
 
+Nommé capitaine de la Terre de la Commune en 1468, dans le contexte du conflit entre Milan et les partisans des Leca.
+
+*Source : Moussia (2010), p. 95.*
+
 ## Parents
 
 - [Nicoroso de Casabianca](casabianca-personne-cas-nicoroso.md) — p.152.
