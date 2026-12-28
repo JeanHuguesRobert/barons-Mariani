@@ -257,6 +257,45 @@ def legacy_preview_projection(repo, revision, book, inherited, previous=None):
     return {path:html},inputs
 
 
+DOCUMENTARY_ROOT = Path("/srv/cogentia/artifacts/public")
+
+
+def documentary_objects(repo, revision, book, resource_files):
+    """Resolve explicitly public, immutable off-Git HTML by exact byte identity."""
+    source = f"projects/{book}/projections/documentary-objects.json"
+    if not git(repo, "ls-tree", revision, "--", source):
+        return {}, None
+    raw = git_bytes(repo, revision, source)
+    cfg = json.loads(raw)
+    if (cfg.get("schema"), cfg.get("visibility")) != ("living-book.documentary-objects/v1", "public"):
+        raise ValueError("Invalid documentary object manifest")
+    items = cfg.get("objects")
+    if not isinstance(items, list) or not 1 <= len(items) <= 64:
+        raise ValueError("Invalid documentary object selection")
+    changes, records = {}, {}
+    for item in items:
+        route, h, size = item.get("route"), item.get("sha256"), item.get("size")
+        if (not isinstance(route, str) or not ROUTE.fullmatch(route)
+                or route[1:] in resource_files or route[1:] in changes
+                or item.get("media_type") != "text/html"
+                or not isinstance(h, str) or not re.fullmatch(r"[a-f0-9]{64}", h)
+                or type(size) is not int or not 0 < size <= 32*1024*1024):
+            raise ValueError("Invalid documentary object declaration")
+        root = DOCUMENTARY_ROOT.resolve(strict=True)
+        path = root / h[:2] / (h + ".html")
+        if path.is_symlink() or path.parent.is_symlink() or not path.is_file():
+            raise ValueError("Missing documentary object: " + h)
+        if path.stat().st_size != size:
+            raise ValueError("Documentary object size mismatch")
+        data = path.read_bytes()
+        if len(data) != size or digest(data) != h:
+            raise ValueError("Documentary object digest mismatch")
+        data.decode("utf-8")
+        changes[route[1:]] = data
+        records[route[1:]] = {"sha256": h, "size": size}
+    return changes, {"source": source, "source_sha256": digest(raw), "files": records}
+
+
 def resource_overlay_plan(base, book, host, receipt, resource_files, previous=None,
                           working_link_pages=(), *, home_page="index.html",
                           entry_route="/", navigation_container="nav", site_changes=None):
@@ -408,10 +447,14 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
         raise ValueError("Initial release must not have a prior receipt")
     site_changes = committed_site_changes(repo, revision, book, managed_site_files)
     receipt, receipt_sha, resource_files = verify_resource_build(repo, revision, book, build)
+    external, documentary_meta = documentary_objects(repo, revision, book, resource_files)
+    if documentary_meta:
+        resource_files.update(documentary_meta["files"])
     inherited, old_resources, expected, changes, route_map = resource_overlay_plan(
         base, book, host, receipt, resource_files, previous, working_link_pages,
         home_page=home_page, entry_route=entry_route,
         navigation_container=navigation_container, site_changes=site_changes)
+    changes.update(external)
     preview_inputs, preview_meta = {}, {}
     if legacy_preview:
         if working_date is not None:
@@ -491,7 +534,7 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
             m=shell.model(shell_config,expected,host)
             projected={}
             for name in sorted(set(resource_files)|set(working_meta)|set(site_changes)|{home_page}):
-                if not name.endswith(".html") or name in m["exclude"] or name.startswith(("editions/","tract/")):
+                if name in external or not name.endswith(".html") or name in m["exclude"] or name.startswith(("editions/","tract/")):
                     continue
                 # Only working reader, resource or explicitly managed source
                 # pages; never sweep over inherited arbitrary HTML.
@@ -525,6 +568,7 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
     if site_changes:
         result["managed_site_inputs"] = {name: {"sha256": digest(data), "size": len(data)} for name,data in site_changes.items()}
     result.update(tract_meta)
+    if documentary_meta is not None: result["documentary_objects"] = documentary_meta
     if atlas_meta is not None:
         atlas_meta["served"]=resource_files[atlas_meta["route"][1:]]
         result["atlas_projection"]=atlas_meta

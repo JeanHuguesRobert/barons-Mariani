@@ -17,6 +17,8 @@ Ce dossier accompagne le [chapitre Les Casabianca](../book/09-les-casabianca.md)
 
 Rose-Marie de Casabianca, *La famille de Casabianca de 1400 à nos jours*, 2010, 192 p. L'exemplaire intégral a été retrouvé et consulté (voir [provenance](../../../../musee-mariani/casabianca/sources.md)). Le livre est attribué à Moussia et à la recherche préparatoire de Guite. Ses références permettent d'orienter la collation des originaux.
 
+[Consulter la transcription intégrale de Moussia (192 pages, recherche et navigation)](https://riseandfall.baronsmariani.org/ressources/moussia-2010.html). Les illustrations ne sont pas reproduites ; les tableaux sont à confronter au PDF original.
+
 ## Matrice de couverture
 
 Tous les ensembles du sommaire de 2010 (p. 191–192) sont recensés. « Synthèse » signifie traitement narratif initial et non couverture exhaustive des personnes et épisodes. Les états ci-dessous reflètent le relevé actuel ; ils distinguent couverture du récit, extraction des tableaux et corroboration externe. Le nombre de fiches biographiques ne mesure pas à lui seul la couverture : nombre de personnes ne sont connues de Moussia que par leur présence dans un tableau.

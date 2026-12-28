@@ -75,6 +75,33 @@ with tempfile.TemporaryDirectory(prefix="resource-release-test-") as tmp:
                       for p, info in release.inventory(build / "site").items()]
     }
     (build / "receipt.json").write_bytes(release.canonical(receipt))
+    # Explicit public off-Git document custody: exact bytes only.
+    object_root = root / "documentary-objects"
+    document = b"<!doctype html><title>Document</title>"
+    h = release.digest(document)
+    obj = object_root / h[:2] / (h+".html")
+    obj.parent.mkdir(parents=True)
+    obj.write_bytes(document)
+    release.DOCUMENTARY_ROOT = object_root
+    cfg = {"schema": "living-book.documentary-objects/v1", "visibility": "public",
+           "objects": [{"route": "/ressources/document.html", "sha256": h,
+                        "size": len(document), "media_type": "text/html"}]}
+    original_git_bytes, original_git = release.git_bytes, release.git
+    try:
+        release.git = lambda *a: b"fixture"
+        release.git_bytes = lambda *a: release.canonical(cfg)
+        files, meta = release.documentary_objects(repo, rev, "test", {})
+        assert files == {"ressources/document.html": document}
+        assert meta["files"]["ressources/document.html"]["sha256"] == h
+        must_fail(lambda: release.documentary_objects(repo,rev,"test",files), "Invalid documentary object declaration")
+        obj.write_bytes(b"x"*len(document))
+        must_fail(lambda: release.documentary_objects(repo,rev,"test",{}), "digest mismatch")
+        obj.unlink()
+        must_fail(lambda: release.documentary_objects(repo,rev,"test",{}), "Missing documentary object")
+        cfg["visibility"] = "private"
+        must_fail(lambda: release.documentary_objects(repo,rev,"test",{}), "Invalid documentary object manifest")
+    finally:
+        release.git_bytes, release.git = original_git_bytes, original_git
     fixture=release.inventory(base)
     fixture["book.epub"]={"sha256":formats["epub"]["sha256"],"size":formats["epub"]["size"]}
     projected,inputs=release.legacy_preview_projection(repo,rev,"test",fixture)

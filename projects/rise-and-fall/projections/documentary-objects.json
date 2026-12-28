@@ -1,0 +1,15 @@
+{
+  "schema": "living-book.documentary-objects/v1",
+  "visibility": "public",
+  "objects": [
+    {
+      "route": "/ressources/moussia-2010.html",
+      "sha256": "25e9a4b58ac6f609c1fcf9f35579f45ea49db470fb5a9ddf1e293dcc50d779a3",
+      "size": 742526,
+      "media_type": "text/html",
+      "title": "Rose-Marie de Casabianca — La famille de Casabianca de 1400 à nos jours (2010)",
+      "source_sha256": "cf1ac35acb0eae1636d0a6d90aaec26586a98139736dbfee16b9a53f33dc9def",
+      "derivation": "Transcription native paginée, lecteur Marked/DOMPurify, illustrations non reproduites ; diffusion publique décidée par le Principal le 28 décembre 2026."
+    }
+  ]
+}
