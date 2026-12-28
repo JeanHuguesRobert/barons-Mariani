@@ -42,7 +42,7 @@ Ces URL suivent la projection courante ; les empreintes identifient la version o
 
 ## Proposition de couverture — première intention éditoriale
 
-Titre principal : **CORTI**. Sous-titre : **Histoire et mémoire d’une ville**. Signature éditoriale : Institut Mariani / C.O.R.S.I.C.A. ; direction éditoriale Jean Hugues Noël Robert. Composition proposée : titre ample, typographie sobre, teintes de pierre et de schiste, vue historique documentée de la ville associée à une vue contemporaine prise depuis un point comparable, lorsque deux sources convenables sont disponibles. La relation entre ville ancienne et ville habitée doit être lisible ; la citadelle ne doit pas réduire l’histoire de Corte à son seul monument. Privilégier les documents dont la provenance, la date et les conditions de réutilisation sont établies. Une première maquette A5 de la face avant est désormais disponible dans [cover/cover.html](cover/cover.html). Elle juxtapose deux regards (gravure de 1868 et panorama de 2016), non une comparaison photographique depuis le même point. La composition est révisable, non validée et distincte de la projection actuelle du livre. Les références des originaux, crédits, licences, dimensions, empreintes et liens de provenance sont consignés dans [cover/iconography.json](cover/iconography.json). La prévisualisation a été obtenue avec Chromium et contrôlée visuellement ; CSS d’impression A5, sans fond perdu ni dos définitif. Elle est désormais reconstruite hors de Git selon la procédure ci-dessous. Ce contrôle ne qualifie pas encore un PDF de couverture imprimable ni la recomposition intérieure A5.
+Titre principal : **CORTI**. Sous-titre : **Histoire et mémoire d’une ville**. Signature éditoriale : Institut Mariani / C.O.R.S.I.C.A. ; direction éditoriale Jean Hugues Noël Robert. Composition proposée : titre ample, typographie sobre, teintes de pierre et de schiste, vue historique documentée de la ville associée à une vue contemporaine prise depuis un point comparable, lorsque deux sources convenables sont disponibles. La relation entre ville ancienne et ville habitée doit être lisible ; la citadelle ne doit pas réduire l’histoire de Corte à son seul monument. Privilégier les documents dont la provenance, la date et les conditions de réutilisation sont établies. Une première maquette A5 de la face avant est désormais disponible dans [cover/cover.html](cover/cover.html). Elle juxtapose deux regards (gravure de 1868 et panorama de 2016), non une comparaison photographique depuis le même point. La composition est révisable, non validée et distincte de la projection actuelle du livre. Les références des originaux, crédits, licences, dimensions, empreintes et liens de provenance sont consignés dans [cover/iconography.json](cover/iconography.json). La prévisualisation a été obtenue avec Chromium et contrôlée visuellement ; CSS d’impression A5, sans fond perdu ni dos définitif. Elle est désormais reconstruite hors de Git selon la procédure ci-dessous. La recomposition A5 et la couverture intégrée ont depuis fait l’objet de l’épreuve de travail décrite ci-dessous. La validation matérielle reste distincte.
 
 La quatrième de couverture conserve l’invitation à écrire ensemble l’histoire de Corte, le QR de contribution et le cartouche du modèle commun, avec champs de code d’exemplaire laissés vides. Voir `projections/back-cover.json`. Ne pas substituer un 3Code d’édition à un 3Code d’exemplaire.
 
@@ -50,7 +50,7 @@ La quatrième de couverture conserve l’invitation à écrire ensemble l’hist
 
 - Épreuve A4 : impression recto-verso, taille réelle, 25 feuilles pour les 49 pages, sans nouvelle identité d’exemplaire ; contrôle de lecture et annotation. Vérifier visuellement sommaire, tables, marges, accents, URL et QR avant toute diffusion.
 - Format de lecture proposé pour la première édition : A5 (148 × 210 mm), corps du texte recomposé à cette taille plutôt que simple réduction du PDF A4. Couverture souple pour la version accessible, version patrimoniale et personnalisation étudiées avec la Boutique. Aucun prix, grammage définitif, devis ou commande n’est fixé.
-- Le profil de Presse est déclaré à titre préparatoire ; la liste des éditions certifiables reste vide. La qualification A5, la couverture graphique, le nombre de pages final et le premier tirage physique sont des travaux à réaliser. Le registre ne doit pas attribuer d’exemplaire certifié avant gel.
+- Le profil de Presse est déclaré à titre préparatoire ; la liste des éditions certifiables reste vide. La première épreuve A5 illustrée est qualifiée numériquement ci-dessous ; la validation éditoriale de la couverture, la pagination finale et le premier tirage physique restent à réaliser. Le registre ne doit pas attribuer d’exemplaire certifié avant gel.
 
 Le modèle de tract générique est déjà disponible, et les campagnes Corti/I Corsi permettent de choisir une mission spécialisée. Pour ce prototype, aucun exemplaire n’est déclaré ou imprimé, aucune dépense engagée. La fabrication et la circulation ne pourront être constatées que par leurs événements propres.
 
@@ -75,3 +75,22 @@ python3 projects/corti/press/cover/materialize.py --output /tmp/corti-cover --pr
 ```
 
 La première commande récupère les deux fichiers exacts (taille et SHA-256 vérifiées) puis copie la composition HTML. La seconde réutilise les fichiers vérifiés et reconstruit l’aperçu. Le rendu peut varier avec le navigateur, les polices et l’encodeur ; on exige l’équivalence visuelle, pas l’identité binaire. Les empreintes de l’aperçu historique restent des observations, non une exigence de reproduction. La recette refuse un répertoire de sortie dans le checkout. Ne pas committer ses sorties. Les binaires déjà présents dans les anciens commits restent dans l’historique ; aucune réécriture de Git.
+
+## Première épreuve A5 illustrée — 28 décembre 2026
+
+Le moteur commun de la Factory accepte désormais une épreuve isolée au format A5, sans modifier la projection publique A4. La couverture existante est matérialisée à partir des deux références externes vérifiées et de sa recette HTML/CSS ; sa version de travail est rendue à 2 240 × 3 176 pixels (environ 384 ppp). Le manifeste et la recette sont versionnés, leurs sorties ne sont pas dans Git. Le colophon textuel conserve les crédits, licences et références. Le tract A5 intégré conserve le cartouche de 100 × 45 mm et le QR de 30 mm ; le tract détaché demeure A4.
+
+Depuis le dépôt Cogentia, avec les dépendances existantes et un répertoire de sortie neuf hors du Corpus :
+
+```sh
+WORK=$(mktemp -d)
+python3 ../barons-Mariani/projects/corti/press/cover/materialize.py \
+  --output "$WORK/cover" --print-image
+node scripts/living-book.js render ../barons-Mariani/projects/corti \
+  --out "$WORK/render" --date 2026-12-28 --pdf-format A5 \
+  --cover-materialization "$WORK/cover/cover-render.json"
+```
+
+Le PDF est produit dans `render/site/book.pdf`, accompagné de `render/receipt.json`. La Factory contrôle les identités de la recette, du manifeste, des sources déclarées et de la matérialisation avant rendu ; elle ne lance pas implicitement de téléchargement lors de la publication habituelle. Le mode d'épreuve refuse le mode de candidat final. Le résultat observé comprend 102 pages A5, le sommaire, les crédits consultables comme texte et le tract. Contrôle PDFium de la géométrie des pages et des caractères, inspection visuelle par échantillon, lecture indépendante du QR via OpenCV : URL exacte de contribution. Les tests de la Factory et de la Presse passent. Le PDF de travail n'est pas une édition gelée, ni un bon à tirer professionnel : pas de fond perdu, dos ni contrôle sur papier à ce stade. L'identité de l'édition n°1 reste `3BQ-DGK-10B`.
+
+Factory : [67bd5ceb](https://github.com/JeanHuguesRobert/cogentia/commit/67bd5cebec0ef2f47b11834e2371aa6a628e70f3).

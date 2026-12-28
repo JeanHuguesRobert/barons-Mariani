@@ -1,5 +1,5 @@
 {
-  "schema": "corti.iconography/v1",
+  "schema": "living-book.iconography/v1",
   "checked_at": "2026-12-28",
   "scope": "working-cover",
   "assets": [
@@ -107,8 +107,18 @@
         794
       ],
       "jpeg_quality": 90,
-      "sharp_observed": "0.35.5"
+      "sharp_observed": "0.35.5",
+      "print_image": {
+        "scale": 4,
+        "pixels": [
+          2240,
+          3176
+        ],
+        "jpeg_quality": 92,
+        "purpose": "A5 working print proof; rendered on demand outside Git"
+      }
     }
   },
-  "retention": "references-and-recipe-only"
+  "retention": "references-and-recipe-only",
+  "book_id": "corti"
 }
