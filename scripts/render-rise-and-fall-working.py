@@ -35,7 +35,7 @@ CHAPTERS = (
     '03-reality-case-rc01-1863.md', '04-reality-case-rc02-1924.md',
     '05-minesteggio-la-memoire-retrouve-un-nom.md',
     '06-deux-epoques-se-repondent.md', '07-chronologie-et-bifurcations.md',
-    '08-questions-ouvertes.md',
+    '08-questions-ouvertes.md', '09-les-casabianca.md',
 )
 MD = MarkdownIt('default', {'html': False, 'linkify': False, 'typographer': True}).enable('table')
 
@@ -94,7 +94,20 @@ def update_website(chapters: list[tuple[str, str, str]]) -> None:
                        f'<h2>{html.escape(title)}</h2></header>\n'
                        f'  <div class="chapter-content">\n{render(name, body)}  </div>\n'
                        f'</article>')
-            doc = replace_article(doc, f'chapitre-{index}', article)
+            article_id = f'chapitre-{index}'
+            if f'id="{article_id}"' in doc:
+                doc = replace_article(doc, article_id, article)
+            else:
+                doc = expect_replace(doc, '</main>', article + '\n</main>', article_id)
+            toc = f'<li><a href="#{article_id}">{html.escape(title)}</a></li>'
+            pattern = re.compile(r'<li><a href="#' + re.escape(article_id) + r'">.*?</a></li>')
+            if pattern.search(doc):
+                doc = pattern.sub(lambda _: toc, doc, count=1)
+            else:
+                previous = re.compile(r'<li><a href="#chapitre-' + str(index - 1) + r'">.*?</a></li>')
+                if len(previous.findall(doc)) != 1:
+                    raise ValueError(f'{article_id}: previous TOC entry absent or ambiguous')
+                doc = previous.sub(lambda match: match.group(0) + '\n      ' + toc, doc, count=1)
         doc = doc.replace(
             '<h3 style="margin-top:0;">Formats en préparation disponibles</h3>',
             '<h3 style="margin-top:0;">Formats de travail actualisés (non gelés)</h3>')

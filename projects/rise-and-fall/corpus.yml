@@ -89,6 +89,22 @@ sources:
     required: true
     note: "Open questions and research frontiers for Volume I."
 
+  - id: chapter-09-les-casabianca
+    path: projects/rise-and-fall/manuscript/book/09-les-casabianca.md
+    role: book-chapter
+    required: true
+    note: "Première synthèse d'un programme couvrant l'intégralité de Moussia (2010)."
+
+  - id: casabianca-dossier-sources
+    path: projects/rise-and-fall/manuscript/annexes/casabianca-dossier-sources.md
+    role: historical-critical-source-note
+    required: true
+
+  - id: casabianca-genealogy
+    path: musee-mariani/casabianca/README.md
+    role: genealogical-source
+    required: true
+
   - id: electoral-echo-1863-2026-note
     path: projects/rise-and-fall/investigation/notes/2026-09-30-echo-electoral-1863-2026.md
     role: comparative-investigation-note

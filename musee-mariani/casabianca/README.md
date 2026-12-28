@@ -43,3 +43,7 @@ L'ouvrage précise lui-même son statut : travail de vulgarisation familiale « 
 - `personnes.tsv` — futur relevé structuré personne/relations/source/preuve ;
 - `questions-ouvertes.md` — maillons à fermer et contradictions ;
 - `projection-marie-louise.md` — règles de sélection vers *Suicide Corse*.
+
+## Livre Vivant Rise & Fall
+
+Le chapitre [Les Casabianca — six siècles d’histoire corse](../../projects/rise-and-fall/manuscript/book/09-les-casabianca.md) et son [registre de couverture](../../projects/rise-and-fall/manuscript/annexes/casabianca-dossier-sources.md) prolongent ce dossier depuis le 28 décembre 2026. La phase de corroboration externe est ouverte ; les relations du graphe attribuées à Moussia conservent leur statut.

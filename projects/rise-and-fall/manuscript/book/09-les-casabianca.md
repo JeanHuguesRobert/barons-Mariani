@@ -1,0 +1,160 @@
+---
+title: "Les Casabianca — six siècles d'histoire corse"
+author: "Jean Hugues Noël Robert, baron Mariani (direction éditoriale)"
+generated_by: "ChatGPT — recherche, rédaction et synthèse"
+date: "2026-12-28"
+status: working-draft
+language: fr
+license: CC BY-SA 4.0
+document_role: book-chapter
+document_kind: historical-family-study
+visibility: public
+source_of_truth: false
+---
+
+# Les Casabianca — six siècles d'histoire corse
+
+*À Moussia, Rose-Marie de Casabianca, marraine de Jean Hugues, et à tous les cousins Casabianca. Noël 2026.*
+
+L'histoire des Mariani ne peut être écrite comme celle d'un nom isolé. Les familles se constituent et se transforment par les femmes autant que par les hommes, par les alliances, les amitiés, les métiers et les institutions auxquelles leurs membres participent. Pour comprendre ce que les Mariani reçoivent de leur alliance avec les Casabianca à la fin du XIXe siècle, il faut remonter bien au-delà de cette rencontre.
+
+De l'Ampugnani à la Casinca, de Venzolasca à Vescovato, de la Corse génoise aux assemblées françaises, les Casabianca traversent plusieurs transformations de la souveraineté. Leur histoire révèle des changements de nature des ressources dont dispose une famille : la terre, les charges publiques, les armes, le droit, l'instruction et, finalement, la mémoire elle-même.
+
+Une source exceptionnelle permet de suivre ces transformations : *La famille de Casabianca de 1400 à nos jours*, achevé en 2010 par Rose-Marie de Casabianca, dite Moussia. Ce chapitre prolonge son travail et celui de sa tante Guite. Il en propose une lecture historique autonome, enrichie de sources indépendantes. Le [dossier documentaire associé](../annexes/casabianca-dossier-sources.md) permet de retrouver les différentes branches, les références précises et les chantiers d'approfondissement.
+
+## Le pays des Caporali
+
+Le nom renvoie au village de La Casabianca, en Ampugnani, dans la Castagniccia. Avant que les patronymes et les particules ne prennent leur forme moderne, les chroniques désignent volontiers un homme par son prénom et sa localité : Rinuccio della Casabianca.
+
+Une tradition fait remonter la famille à Ugo Colonna, par son fils Bianco. Moussia elle-même écarte cette ascendance comme légendaire. Un autre récit, transmis par Giovanni della Grossa, fait de Santuculo, rescapé d'une vengeance seigneuriale au XIIIe siècle, le fondateur de la tour et du village. Ces traditions témoignent de la manière dont les familles et les communautés ont raconté leur origine ; elles ne suffisent pas à établir une chaîne de filiation.
+
+Le point de départ généalogique de l'enquête est le XVe siècle. Rinuccio appartient au monde des Caporali de la Terre du Commun. Ces notables interviennent entre les communautés villageoises, les autorités insulaires et les puissances qui disputent la Corse. Une fonction de représentation ou de commandement du populaire peut devenir, avec le temps, une ressource familiale durable. Elle ne s'identifie pas pour autant à un titre nobiliaire français.
+
+Rinuccio agit dans l'environnement de Vincentello d'Istria et des rivalités entre Gênes, l'Aragon et la papauté. Moussia lui attribue notamment un rôle dans les délibérations qui envisagent de placer la Corse sous souveraineté pontificale. Bien avant le XVIIIe siècle, les notables insulaires tentent de peser sur le choix du pouvoir qui gouverne l'île.
+
+La chronique familiale et l'étude de Michel Vergé-Franceschi, publiée en 1998 dans les *Cahiers de la Méditerranée*, convergent sur Rinuccio comme premier ancêtre connu. Les événements précis et les filiations de cette époque appellent le retour aux chroniques et aux actes contemporains.
+
+## Les Neri et les Rossi : une famille divisée
+
+Moussia fait descendre deux grandes branches des fils de Rinuccio, Pietro et Nicoroso : les Neri et les Rossi. Elle mentionne également Angeliotto, sans descendance connue. Les surnoms évoqueraient la couleur des cheveux des deux frères ; ils deviennent des désignations de partis dans les récits familiaux.
+
+Au XVe et au XVIe siècle, les divisions entre les deux lignées prennent une dimension politique et militaire. Pietro se trouve lié aux Leca ; son neveu Teramo figure dans le camp opposé lors des interventions milanaises. Les relations entre les factions et les puissances extérieures changent au gré des conflits.
+
+Le fils de Giudice, Giocante I (1479–1560), illustre la circulation des capitaines corses entre les théâtres italiens et français. Moussia lui consacre une notice et rapporte l'inscription de son monument funéraire. Bernardino, Pietro-Paolo, Valerio, Camillo, les fils de Vincenzo et les descendants de Francesco II forment d'autres rameaux que l'histoire générale de l'île ne permettrait pas, à elle seule, de distinguer.
+
+Au XVIe siècle, tandis que Sampiero Corso tente de renverser la domination génoise avec l'appui français, des Casabianca se retrouvent encore dans des camps différents. Pietro-Paolo I, chez les Neri, sert Gênes ; Giacomo et ses fils, chez les Rossi, sont associés dans le récit de Moussia aux entreprises de Sampiero. Orazio, fils de Vincenzo II, bénéficie selon elle d'une patente du grand-duc de Toscane Ferdinand de Médicis en 1589. Ces relations italiennes méritent une enquête propre.
+
+Le nom commun ne suffit pas à supprimer les antagonismes. La parenté peut augmenter une capacité d'action collective ; elle peut également transmettre les conséquences d'un conflit. Il faut examiner les alliances et les institutions concrètes qui rendent possible la coopération, ou au contraire la détruisent.
+
+La chronologie médiévale reste à consolider : le Pietro de Moussia est actif au milieu du XVe siècle et aurait vécu jusqu'en 1553, ce qui soulève une difficulté réelle d'identification.
+
+## De l'Ampugnani à la Casinca : les lieux de la durée
+
+Vers 1560, selon Moussia, Vincenzo II quitte La Casabianca pour Venzolasca. Une partie des Rossi s'établit à Vescovato. Une autre branche des Neri demeure dans l'Ampugnani avant de se prolonger, au XIXe siècle, en Normandie et à Bastia.
+
+Ces déplacements ne sont pas de simples changements d'adresse. Les villages de la Casinca ouvrent sur les terres cultivables de la plaine orientale et les circuits d'échange avec Bastia et le reste de la Méditerranée.
+
+Deux notices du service de l'Inventaire rendent tangible ce passé. À Venzolasca, le *palazzu Casabianca*, porté sur le Plan Terrier de 1774, pourrait remonter à la première moitié du XVIIIe siècle. Son soubassement comprend un moulin à huile à manège ([Inventaire IA2B000529](https://pop.culture.gouv.fr/notice/merimee/IA2B000529)). À Vescovato, une autre demeure familiale fait l'objet de la [notice IA2B000288](https://pop.culture.gouv.fr/notice/merimee/IA2B000288). Ces bâtiments constituent des points d'entrée pour une histoire économique de la famille, distincte du seul récit des charges et des titres.
+
+La question n'est donc pas seulement : de quelles maisons disposaient les Casabianca ? Il s'agit aussi de comprendre les activités que ces maisons rendaient possibles, les terres auxquelles elles étaient reliées, et la manière dont leur propriété et leurs usages ont évolué.
+
+## La Révolution de Corse : plusieurs fidélités
+
+Le XVIIIe siècle transforme profondément la condition des familles de notables. Les révoltes contre Gênes, le bref royaume de Théodore, le gouvernement national de Pascal Paoli et la conquête française ouvrent des choix auxquels aucune lignée n'apporte une réponse unique.
+
+Jean-Quilico de Casabianca (1718–1793), de la branche des Rossi, fournit un exemple particulièrement instructif. D'abord partisan de Théodore, il se rapproche ensuite du mouvement national corse. Moussia rapporte sa participation aux institutions paoliennes et cite sa correspondance avec Paoli. Après Ponte-Novo en 1769, il entre au service de la France. En 1779, Moussia le situe, avec Charles Bonaparte, dans une commission consacrée à l'instruction et à l'orientation professionnelle des enfants.
+
+Dans l'autre branche, Pierre III (1709–1779), établi à Venzolasca, épouse Marie-Marsilia Mariotti. Moussia cite son testament de 1772, confirmé en 1779 : elle y relève les dépenses consenties pour faire étudier deux de ses fils sur le continent. Son fils François-Marie, resté en Corse, assume quant à lui une trajectoire d'ancrage local. Ce document offre une prise concrète sur l'économie familiale de l'éducation : les ressources d'une génération financent les possibilités d'action de la suivante.
+
+François-Marie I, né en 1739, aurait siégé au Conseil supérieur de Bastia, représenté la noblesse aux États de Corse et participé au Parlement du royaume anglo-corse en 1794. Son frère Joseph-Marie entre au service militaire français. Un autre frère, François-Xavier II, mène également une carrière militaire. Les dates de naissance de Joseph-Marie varient dans les documents cités par Moussia ; elle retient 1745.
+
+Raphaël de Casabianca, des Rossi, rejoint le service français et devient général. Il défend Calvi contre les Britanniques en 1794, puis poursuit sa carrière sous la République et l'Empire. Le rapprochement de ces parcours avec celui de François-Marie montre que des parents pouvaient appartenir à des institutions politiquement adverses.
+
+Le travail de Moussia signale des reconnaissances de noblesse accordées à différents Casabianca en 1771 et 1772. Il importe de distinguer ces reconnaissances de l'ancienne qualité de Caporale et des titres individuels conférés plus tard.
+
+## Luce de Casabianca : le passage à la mémoire nationale
+
+Luc Julien Joseph, dit Luce de Casabianca (1762–1798), fils de Jean-Quilico, entre dans la Marine après une formation militaire. Il participe aux opérations navales de la guerre d'indépendance américaine, représente ensuite la Corse à la Convention nationale et siège au Conseil des Cinq-Cents. Il meurt avec son fils Giocante lors de la bataille d'Aboukir, en 1798, à bord de *L'Orient*.
+
+L'historien Michel Vergé-Franceschi lui a consacré une [étude substantielle](https://www.persee.fr/doc/camed_0395-9317_1998_num_57_1_1236), qui s'appuie notamment sur le mémoire de maîtrise de Fleur de Casabianca. Celle-ci ouvre une autre voie de coopération scientifique avec les travaux familiaux. Luce appartient à une génération pour laquelle l'instruction, les carrières militaires et la représentation politique rendent accessibles des espaces d'action très éloignés de la seule communauté d'origine.
+
+Le souvenir de sa mort et de celle de son fils a circulé dans la littérature européenne, notamment chez Felicia Hemans. Il s'est également inscrit dans la Marine française. Le nom d'une famille devient ainsi un bien symbolique collectif : sa transmission échappe désormais à la seule descendance biologique.
+
+## Les retrouvailles des Neri et des Rossi
+
+Il serait incomplet de raconter les affrontements des deux branches sans étudier leur rapprochement. Moussia relève deux unions qui renouent les liens entre leurs descendants :
+
+- En 1795, François-Louis Camille Giocante, dit Joyeux, des Neri, épouse Maria-Ilaria, fille du général Raphaël de Casabianca, des Rossi.
+- En 1815, son frère Pierre-Paul Rinuccio épouse Nina de Poli, petite-fille de Raphaël par sa mère Rose.
+
+La première union est indépendamment corroborée par la [notice biographique de la Cour des comptes](https://www.ccomptes.fr/fr/biographies/casabianca-francois-xavier-baron-puis-comte-de) consacrée à leur fils François-Xavier : elle donne la date du 9 septembre 1795, à Nice.
+
+Le mariage de François-Xavier lui-même avec Laure de Casabianca d'Aléria en 1822 prolonge ce réseau d'alliances à l'intérieur de la famille.
+
+Le rapprochement de ces branches, autrefois adversaires, ne signifie pas que tous leurs descendants adoptent désormais la même orientation politique. Il montre en revanche que les solidarités peuvent se reconstruire au-delà des antagonismes hérités.
+
+## Des Empires à la République : les branches d'en haut et sénatoriale
+
+Raphaël (1738–1825), né à Vescovato, devient sénateur du Premier Empire, puis pair de France. Sa [biographie au Sénat](https://www.senat.fr/pair-de-france/casabianca_raphaelpf0073.html) permet de suivre sa carrière au-delà des ruptures de 1814 et 1815.
+
+Son petit-fils François-Xavier (1796–1881), de la branche d'en haut de Venzolasca, se forme au droit. Avocat à Bastia, élu à la Constituante de 1848, il soutient Louis-Napoléon Bonaparte et exerce des responsabilités ministérielles, puis siège au Sénat du Second Empire. En 1864, il est nommé procureur général impérial à la Cour des comptes. Il revient à la Chambre des députés en 1876 ; son fils Joseph-Marie Raphaël lui succède en 1877. Les [notices du Sénat](https://www.senat.fr/senateur-2nd-empire/casabianca_francois_xavier0176e2.html) et de la Cour des comptes permettent de préciser cette trajectoire.
+
+Ce parcours ne saurait être confondu avec celui de Pierre-Paul, dit Paul de Casabianca (1839–1916), de la branche sénatoriale issue de Pierre-Paul Rinuccio. Candidat républicain face aux bonapartistes en 1881, il siège au Sénat de 1885 à 1903. La [notice du Sénat](https://www.senat.fr/senateur-3eme-republique/casabianca_de_paul1854r3.html) précise ses votes et sa réélection en 1894.
+
+L'histoire des Casabianca n'est donc pas celle d'une fidélité dynastique unique. Leur influence se déploie aussi bien sous les Empires que sous la République, avec des engagements divergents. C'est un contrepoint utile à l'étude de l'élection Mariani–Gavini de 1863.
+
+## La branche directe de Venzolasca : une tradition de droit et de service
+
+Selon le graphe familial reconstitué à partir de Moussia, la lignée directe des Neri passe de Rinuccio à Pietro I, Bernardino, Pietro-Paolo I, Vincenzo II, Pietro II, Francesco I, Giuseppe, Antonio-Paolo II, Francesco-Saverio I, puis Pierre III.
+
+Les générations suivantes illustrent un déplacement vers la magistrature. Pierre Joseph Vincent (1784–1840), fils de François-Marie I, fait des études de droit et entre à la cour d'appel de Bastia. François-Marie II Jean (1816–1896) devient avocat puis magistrat, et préside la cour d'assises. Moussia renvoie à son dossier aux Archives nationales, BB 6 II 75. Elle rapporte son indépendance vis-à-vis des factions locales : un trait à confronter aux archives professionnelles.
+
+François-Marie II épouse Joséphine Gregorj en 1853. De leur fils Pierre (1859–1944) vient la branche de Moussia. Pierre exerce lui-même de hautes fonctions judiciaires ; Moussia décrit ses travaux intellectuels et ses efforts pour aménager la demeure et les jardins de Venzolasca. La génération suivante comprend François-Marie III Luce (1894–1964). La Grande Guerre, ses carnets et sa correspondance donnent à son histoire une profondeur que les tableaux généalogiques seuls ne sauraient restituer.
+
+Les collatéraux ouvrent autant de trajectoires distinctes : les descendants du second mariage de Pierre Joseph Vincent avec Adeline Cipriani, le militaire Étienne Jean Sébastien, les alliances Lepidi, Gregorj, d'Angelis et Mariani. Les ramifications vers l'Ampugnani, la Normandie et Bastia doivent conserver leur place propre ; leur moindre visibilité dans les grandes histoires politiques ne les rend pas moins importantes dans l'histoire familiale.
+
+## Les femmes, les alliances et les Donati
+
+Moussia consacre une partie entière à la famille Donati, issue par les femmes des Rossi. Marie de Casabianca et Dominique-Charles de Rivarola constituent une articulation de cette généalogie ; les branches d'Étienne, de Frediano et de Louis Donati prolongent l'histoire en Corse et hors de l'île.
+
+Le mariage de François-Marie III avec Paule Donati en 1923 réunit à nouveau des descendants des Neri et des Rossi. Le livre de Moussia accorde une attention inhabituelle à la transmission familiale quotidienne, à l'éducation, aux solidarités, aux choix professionnels et à la vie des maisons.
+
+Il importe de ne pas donner à ces pages le statut d'une simple annexe aux carrières masculines. La continuité familiale dépend de l'éducation, des soins, de la conservation des archives, de l'entretien des lieux et de la circulation des récits.
+
+## Les Casabianca et les Mariani
+
+Le mariage de Marguerite de Casabianca (1861–1919), fille de François-Marie II et de Joséphine Gregorj, avec Pierre Mariani en 1893, relie directement les deux histoires.
+
+Leur fille Marie-Louise Mariani (1901–1983), qui épouse Jean Robert en 1939, prolonge cette transmission à travers le nom Robert. Moussia évoque son engagement dans les débuts du scoutisme corse et leurs vacances communes à Venzolasca et à Minesteggio. Les deux maisons appartiennent ainsi à une même géographie vécue de la parenté.
+
+Marguerite et Pierre de Casabianca (1859–1944) étant sœur et frère, leurs descendants partagent François-Marie II et Joséphine Gregorj comme ancêtres. Cette parenté, déjà reconstruite dans le [dossier généalogique du Musée Mariani](../../../../musee-mariani/casabianca/README.md), constitue le lien entre le travail de Moussia et le présent Livre Vivant.
+
+## Les titres et les armoiries
+
+L'ouvrage de 2010 distingue les actes de reconnaissance de noblesse des Neri et des Rossi, les actes concernant Joseph-Marie, les titres de Raphaël et de François-Xavier et plusieurs compositions héraldiques.
+
+La tour, le cyprès, le pin et la colombe sont au cœur des motifs décrits par Moussia. Les armes de Joseph-Marie comprennent d'autres éléments. Les variantes doivent être conservées avec leur attribution : il n'existe pas de raison de substituer un unique blason générique à tous les actes historiques.
+
+La devise familiale, *In bello leones, in pace colombae*, exprime une opposition entre le courage dans le conflit et la paix. Moussia la rattache à une inscription funéraire ancienne ; la forme latine et la date devront être collationnées sur le monument ou une reproduction fiable.
+
+## Sept bâtiments pour un même nom
+
+Moussia raconte en annexe la succession de six bâtiments de la Marine française : une embarcation égyptienne en 1798, un aviso à roues au XIXe siècle, un aviso-torpilleur, le sous-marin de la Seconde Guerre mondiale, un escorteur d'escadre et un sous-marin nucléaire d'attaque de type Rubis.
+
+Le plus célèbre d'entre eux, commandé par Jean L'Herminier, quitte Toulon en novembre 1942 et contribue à la libération de la Corse en 1943. Les [collections du ministère des Armées](https://bibliotheques-numeriques.defense.gouv.fr/document/23544d14-b347-4107-8bdf-b2deb9900879) et le [fonds du Service historique de la Défense](https://www.servicehistorique.sga.defense.gouv.fr/ark/1495536) permettent de poursuivre l'histoire de son équipage, de ses liens avec la Résistance et de sa mémoire publique. Le kiosque conservé à Bastia matérialise cette mémoire.
+
+En 2010, Moussia terminait son ouvrage en exprimant le souhait que le nom soit transmis à une nouvelle unité de la Marine.
+
+Depuis, le sous-marin nucléaire de type Rubis a été retiré du service actif en 2023 ([Marine nationale, 21 août 2023](https://www.defense.gouv.fr/marine/actualites/ultime-appareillage-du-sna-casabianca-son-retrait-du-service-actif)). Mais son souhait est en voie de réalisation : le nom Casabianca a été retenu pour le dernier sous-marin de la série Barracuda ([Marine nationale](https://www.colsbleus.defense.gouv.fr/fr/un-nouveau-commandant-pour-le-sous-marin-nucleaire-dattaque-casabianca)). Il ne s'agit pas encore d'une affirmation de mise en service.
+
+Le nom d'une famille se transmet donc aussi par une institution, des équipages et une mémoire commune. Six siècles après Rinuccio, il continue à être porté au-delà du cercle de la parenté.
+
+## Guite et Moussia : la transmission de la transmission
+
+En 1973, Marguerite de Casabianca, dite Guite, sœur Maria-Ancilla, commence à rassembler les pièces de l'histoire familiale. Elle sollicite des cousins, recueille des souvenirs et mobilise des compétences. Nicolas Battestini transforme ses matériaux en tableaux généalogiques. Philippe Donati approfondit plusieurs branches. Rose-Marie complète la recherche dans les archives militaires et civiles, puis reprend l'ensemble à l'occasion d'une réunion familiale en 2005.
+
+En 2010, elle rassemble les résultats dans un livre de 192 pages. Sa démarche est explicitement familiale, mais inscrit l'histoire de ses ancêtres dans celle de la Corse et de la France. La nouvelle enquête doit honorer cette ambition par la précision des références, l'ouverture aux contributions et la possibilité de corriger les filiations ou les récits au fur et à mesure des découvertes.
+
+Le cadeau que constitue ce chapitre n'est pas seulement un récit consacré aux ancêtres. C'est aussi une invitation à reprendre ensemble le travail de Guite et Moussia, à retrouver les pièces qu'elles avaient vues, à confronter leurs hypothèses à de nouvelles sources et à transmettre aux générations suivantes une mémoire qu'elles pourront continuer d'enrichir.
+
+Pour le Livre Vivant, chaque personne compte, y compris celle qui n'a laissé ni titre, ni discours, ni carrière publique. Un arbre n'est véritablement vivant que lorsqu'il donne à ses membres les moyens de retrouver leurs liens, de documenter leurs lieux et de transmettre à leur tour ce qu'ils savent.

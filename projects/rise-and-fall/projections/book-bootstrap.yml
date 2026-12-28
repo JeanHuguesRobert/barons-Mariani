@@ -62,6 +62,9 @@ editorial_plan:
       - id: B9
         title: "Questions ouvertes et chantiers de recherche"
         source: ../manuscript/book/08-questions-ouvertes.md
+      - id: B10
+        title: "Les Casabianca — six siècles d'histoire corse"
+        source: ../manuscript/book/09-les-casabianca.md
 
 chapters:
   - ../manuscript/book/00-ouverture.md
@@ -73,6 +76,7 @@ chapters:
   - ../manuscript/book/06-deux-epoques-se-repondent.md
   - ../manuscript/book/07-chronologie-et-bifurcations.md
   - ../manuscript/book/08-questions-ouvertes.md
+  - ../manuscript/book/09-les-casabianca.md
 
 outputs:
   required: [html]

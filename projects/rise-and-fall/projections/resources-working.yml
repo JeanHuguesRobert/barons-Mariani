@@ -1,6 +1,12 @@
 schema: living-book.selection/v0
 status: working
 resources:
+  - id: casabianca-chapitre
+    route: /ressources/casabianca.html
+    source: projects/rise-and-fall/manuscript/book/09-les-casabianca.md
+  - id: casabianca-dossier-sources
+    route: /ressources/casabianca-dossier-sources.html
+    source: projects/rise-and-fall/manuscript/annexes/casabianca-dossier-sources.md
   # BEGIN generated documentary directory
   - id: gaffory-annuaire
     route: /ressources/gaffory-annuaire.html
