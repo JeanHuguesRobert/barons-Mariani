@@ -57,7 +57,7 @@
     }
   ],
   "footer": {
-    "text": "Un Livre Vivant · C.O.R.S.I.C.A.",
+    "text": "Un Livre Vivant · Institut Mariani / C.O.R.S.I.C.A. · Direction éditoriale : Jean Hugues Noël Robert · CC BY-SA 4.0",
     "links": [
       {
         "label": "Notre Corpus vivant",
@@ -114,6 +114,12 @@
       "description": "Créer un exemplaire singulier ou transmettre une Bouteille à la Mer, avec le service contributif commun.",
       "label": "Campagnes et missions",
       "href": "campaigns.html"
+    },
+    {
+      "title": "Comprendre et relire le livre",
+      "description": "État de revue, décisions humaines, travail des agents IA, sources et épreuve A5.",
+      "label": "Consulter la revue",
+      "href": "ressources/revue.html"
     }
   ],
   "principles_heading": {
@@ -191,6 +197,12 @@
       "lead": "Première édition en préparation. Le texte est consultable librement ; aucune édition gelée ou offre imprimée n’est encore disponible.",
       "sections": [
         {
+          "title": "Épreuve publique A5",
+          "paragraphs": [
+            "Le livre se construit à ciel ouvert. L’épreuve du 28 décembre 2026 compte 102 pages. Consultez le PDF daté et le dossier de revue pour distinguer contributions humaines et IA, vérifications et questions ouvertes."
+          ]
+        },
+        {
           "title": "Première édition — 3BQ-DGK-10B",
           "paragraphs": [
             "Identité permanente de l’édition enregistrée dans le registre de John. Ce code identifie l’édition, non un exemplaire imprimé. Le contenu continue à évoluer jusqu’au gel."
@@ -210,6 +222,14 @@
         }
       ],
       "reading_links": [
+        {
+          "label": "Épreuve A5 du 28 décembre 2026",
+          "href": "https://github.com/JeanHuguesRobert/barons-Mariani/releases/download/working-proof/corti/2026-12-28-a5-019c03d4/book-a5-proof.pdf"
+        },
+        {
+          "label": "Comment le livre est construit et relu",
+          "href": "ressources/revue.html"
+        },
         {
           "label": "Lire le livre",
           "href": "book.html"
@@ -262,5 +282,132 @@
         "href": "magazine/index.html"
       }
     }
-  ]
+  ],
+  "site_shell": {
+    "primary": [
+      {
+        "label": "Accueil",
+        "href": "index.html"
+      },
+      {
+        "label": "Livre",
+        "href": "book.html"
+      },
+      {
+        "label": "Éditions",
+        "href": "parution/index.html"
+      },
+      {
+        "label": "Ressources",
+        "href": "ressources/index.html"
+      },
+      {
+        "label": "Magazine",
+        "href": "magazine/index.html"
+      },
+      {
+        "label": "Contribuer",
+        "href": "contribuer.html"
+      }
+    ],
+    "keep_original_footer": false,
+    "groups": [
+      {
+        "title": "Lire et conserver",
+        "links": [
+          {
+            "label": "Accueil de Corti",
+            "href": "index.html"
+          },
+          {
+            "label": "Le livre en ligne",
+            "href": "book.html"
+          },
+          {
+            "label": "PDF de travail A4",
+            "href": "book.pdf"
+          },
+          {
+            "label": "EPUB",
+            "href": "book.epub"
+          },
+          {
+            "label": "Éditions et épreuve A5",
+            "href": "parution/index.html"
+          },
+          {
+            "label": "Magazine",
+            "href": "magazine/index.html"
+          }
+        ]
+      },
+      {
+        "title": "Explorer Corte",
+        "links": [
+          {
+            "label": "Ressources documentaires",
+            "href": "ressources/index.html"
+          },
+          {
+            "label": "Chronologie",
+            "href": "ressources/chronologie.html"
+          },
+          {
+            "label": "Atlas",
+            "href": "ressources/atlas.html"
+          },
+          {
+            "label": "Plan du livre",
+            "href": "ressources/plan.html"
+          },
+          {
+            "label": "Avec mon IA",
+            "href": "assistants.html"
+          }
+        ]
+      },
+      {
+        "title": "Faire vivre le livre",
+        "links": [
+          {
+            "label": "Contribuer",
+            "href": "contribuer.html"
+          },
+          {
+            "label": "Huit missions",
+            "href": "ressources/missions.html"
+          },
+          {
+            "label": "Campagnes",
+            "href": "campaigns.html"
+          },
+          {
+            "label": "Tract Vivant",
+            "href": "tract/index.html"
+          }
+        ]
+      },
+      {
+        "title": "Comprendre et vérifier",
+        "links": [
+          {
+            "label": "Revue et transparence",
+            "href": "ressources/revue.html"
+          },
+          {
+            "label": "Mentions et responsabilité éditoriale",
+            "href": "mentions.html"
+          },
+          {
+            "label": "Sources du projet",
+            "href": "https://github.com/JeanHuguesRobert/barons-Mariani/tree/main/projects/corti"
+          },
+          {
+            "label": "Notre Corpus vivant",
+            "href": "https://corpus.fractavolta.com/"
+          }
+        ]
+      }
+    ]
+  }
 }

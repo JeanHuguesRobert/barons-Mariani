@@ -451,6 +451,36 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
         changes[name]=content
         expected[name]={"sha256":digest(content),"size":len(content)}
     tract_meta=add_tract_layer(repo,revision,book,host,base,build,inherited,expected,changes,previous,home_page,navigation_container,source_sitemap="sitemap.xml" in site_changes)
+    # Project shared navigation only over freshly verified working HTML.
+    # Record both source artifact identity and served presentation identity.
+    shell_meta = None
+    shell_source=f"projects/{book}/site/homepage.json"
+    if git(repo,"ls-tree",revision,"--",shell_source):
+        shell_raw=git_bytes(repo,revision,shell_source)
+        shell_config=json.loads(shell_raw)
+        if shell_config.get("site_shell") is not None:
+            if not initial and home_page not in site_changes:
+                raise ValueError("Site shell requires a freshly managed homepage")
+            shell_spec=importlib.util.spec_from_file_location("site_shell",Path(__file__).with_name("living-book-site-shell.py"))
+            shell=importlib.util.module_from_spec(shell_spec);shell_spec.loader.exec_module(shell)
+            m=shell.model(shell_config,expected,host)
+            projected={}
+            for name in sorted(set(resource_files)|set(working_meta)|set(site_changes)|{home_page}):
+                if not name.endswith(".html") or name in m["exclude"] or name.startswith(("editions/","tract/")):
+                    continue
+                # Only working reader, resource or explicitly managed source
+                # pages; never sweep over inherited arbitrary HTML.
+                raw=changes.get(name)
+                if raw is None and name in resource_files:raw=(build/"site"/name).read_bytes()
+                if raw is None:raise ValueError("Missing fresh shell input: "+name)
+                data=shell.render(raw,name,m)
+                info={"sha256":digest(data),"size":len(data)}
+                projected[name]={"input_sha256":digest(raw),**info}
+                expected[name]=info;changes[name]=data
+                if name in resource_files:resource_files[name]=info
+                if name in working_meta:working_meta[name]=info
+            shell_meta={"source":shell_source,"source_sha256":digest(shell_raw),"pages":projected,
+                        "implementation_sha256":digest(Path(shell_spec.origin).read_bytes())}
     tree_sha = digest(canonical(expected))
     dest = out / f"{book}-{'site' if initial else 'resources'}-{tree_sha}"
     result = {
@@ -470,6 +500,7 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
     if site_changes:
         result["managed_site_inputs"] = {name: {"sha256": digest(data), "size": len(data)} for name,data in site_changes.items()}
     result.update(tract_meta)
+    if shell_meta is not None: result["site_shell"]=shell_meta
     if preview_inputs:
         result.update(legacy_preview_inputs=preview_inputs,legacy_preview_files=preview_meta)
     if working_date is not None:
