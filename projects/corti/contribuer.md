@@ -6,7 +6,7 @@ ai_assisted_by: ["ChatGPT GPT-6.2"]
 date: "2026-12-09"
 last_modified_at: "2026-12-28"
 status: working-paper
-version: "0.3"
+version: "0.4"
 document_role: source
 document_kind: contribution-guide
 visibility: public
@@ -91,3 +91,15 @@ Retrouvez un édifice, un commerce, un chemin ou un lieu de sociabilité disparu
 Les contributions restent volontaires. Le formulaire prépare un brouillon ; vous choisissez de le transmettre et précisez ce qui peut être publié. Les sept missions locales sont désormais enregistrées dans la campagne Corti — Mémoire de la ville ; la mission relative aux Cortenais du monde réutilise la campagne I Corsi. Pour transmettre une mission avec un exemplaire singulier ou une Bouteille à la Mer, [consultez les campagnes et missions](https://corti.acorsica.org/campaigns.html). Le formulaire direct reste disponible, sans création d’exemplaire.
 
 Pour les Cortenais établis ailleurs, la [campagne commune I Corsi](https://diaspora.acorsica.org/web/campaigns.html#i-corsi) offre aussi une voie d’inscription volontaire et de mise en relation.
+
+## Enquêtes ouvertes : contribuer à une question en cours
+
+Le Livre Vivant peut aussi vous proposer une **enquête** plutôt qu’une simple collecte de souvenirs. Une enquête part d’une question encore ouverte : nous publions ce que nous savons, ce qui reste hypothétique et les observations qui permettraient d’avancer.
+
+Une enquête peut demander une chose très précise : retrouver une carte, identifier un lieu, vérifier une date, comparer deux sources, observer une ligne de vue, signaler un vestige ou apporter une contradiction.
+
+La première enquête de ce type porte sur un **possible réseau romain d’observation entre le Tavignano, Corte, Ponte Leccia et le Golo**, avec un point candidat au nord-est de Minesteggio.
+
+[Lire l’enquête dans le Magazine](https://corti.acorsica.org/ressources/magazine-enquete-reseau-romain.html) · [Lire le dossier de recherche](../projects/corti/research/reseau-romain-tavignano-golo.md).
+
+Une enquête peut aboutir à une confirmation, une réfutation, une nouvelle question ou une impasse documentée. Les contributions ne sont donc pas présumées confirmer l’hypothèse : une bonne objection peut faire progresser l’enquête davantage qu’un indice favorable.
