@@ -1,6 +1,7 @@
 ---
 title: "Talkinon — comparaison du relief et des bassins de visibilité"
 author: "Institut Mariani / C.O.R.S.I.C.A."
+affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-28"
 last_modified_at: "2026-12-28"
 version: "0.1"
