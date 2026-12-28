@@ -117,6 +117,19 @@ Les notices de Corti d’Eri sont ici des repères d’inventaire, non des trans
 
 Les chiffres du RP2023 (POP T2, FOR T1, LOG T5) sont des données de recensement, non des effectifs universitaires. Les notices photographiques servent de pistes de recherche. Le Musée donne 1843 pour les dernières maisons des Castellacce, distinct de la période 1835–1848 indiquée par Patrimoine Corse 3D.
 
+## Démographie et ancrage territorial (28 décembre 2026)
+
+- [Insee — Comprendre les populations de référence](https://www.insee.fr/fr/information/2553979).
+- [Insee — Population comptée à part](https://www.insee.fr/fr/metadonnees/definition/c1650).
+- [Insee — Les électeurs en 2026, Corte (REU)](https://www.insee.fr/fr/statistiques/8276873?geo=COM-2B096).
+- [Ministère de l’Intérieur — Municipales 2008, Corte](https://www.archives-resultats-elections.interieur.gouv.fr/resultats/municipales_2008/02B/02B096.php).
+- [Ministère de l’Intérieur — Municipales 2014, Corte](https://www.archives-resultats-elections.interieur.gouv.fr/resultats/MN2014/02B/02B096.php).
+- [Ministère de l’Intérieur — Municipales 2020, Corte](https://www.archives-resultats-elections.interieur.gouv.fr/resultats/municipales-2020/02B/02B096.php).
+- [Insee — Évolution et structure de la population en 2023, Corte](https://www.insee.fr/fr/statistiques/8999101?geo=COM-2B096).
+- [Service public — Inscription électorale et justificatif de domicile](https://www.service-public.gouv.fr/particuliers/vosdroits/F1965).
+
+Conserver distincts la population municipale (résidence habituelle), les effectifs universitaires, le REU sur liste principale et les inscrits des résultats électoraux. L’hypothèse de difficulté de fixation des jeunes est proposée par Jean Hugues Noël Robert ; les séries disponibles ne mesurent pas encore les trajectoires des diplômés.
+
 ## Extrait consulté : tome I, édition FeniXX
 
 [Extrait PDF de 37 pages, ISBN numérique 9782307352044](https://excerpts.numilog.com/books/9782307352044.pdf), vérifié le 9 décembre 2026. Original de 1989, ISBN 2-86523-025-2 ; exemplaire numérisé issu des collections de la BnF selon la notice de fin d'extrait.

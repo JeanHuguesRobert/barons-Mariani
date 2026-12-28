@@ -55,7 +55,7 @@ Le plan ci-dessous est une proposition originale inspirée des périodes et thè
 16. Guerres mondiales, transformations sociales et années 1939–1945.
 
 ## V. De 1945 à aujourd'hui
-17. Reconstructions, migrations, démographie et transformations de l'habitat.
+17. Reconstructions, migrations, démographie et transformations de l'habitat. Distinguer accueil temporaire lié aux études et installation durable ; confronter recensement, corps électoral, structure par âge et trajectoires des jeunes.
 18. Réouverture de l'Université en 1981 et ville étudiante : effets à documenter.
 19. Langue, culture, mobilisations, patrimoine, vie municipale et associative.
 20. Commerce, agriculture, tourisme, mobilités, eau et environnement.
