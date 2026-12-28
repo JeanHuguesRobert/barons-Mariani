@@ -49,6 +49,18 @@ Une autre source de synthèse précise que Pergola considère comme philologique
 
 Les travaux directs de Pergola sur **Santa Mariona di Talcini** portent précisément sur l'archéologie et la topographie de cette pieve rurale. ([Pergola, 1979](https://www.persee.fr/doc/mefr_0223-5110_1979_num_91_1_5176))
 
+### Localisation moderne actuellement enregistrée pour Talkinon
+
+Une source de gazetteer archéologique, Vici, enregistre **Talkinon** à `42.3218, 9.15729`, avec les identifiants **Pleiades 472133**, **DARE 31232** et Wikidata Q3388244. L'entrée classe le site comme *vicus* et indique « Not visible », sans période ni année renseignée. ([Vici, Talkinon](https://vici.org/vici/16670))
+
+Cette donnée est importante pour deux raisons. D'une part, elle montre que la localisation moderne actuellement réutilisée par un atlas archéologique place Talkinon pratiquement sur le secteur de Santa Mariona. D'autre part, elle ne constitue pas une preuve archéologique indépendante d'un établissement antique à cet endroit : il s'agit d'une localisation de base de données, elle-même reliée à Pleiades et DARE, sans description de vestige visible ni datation dans l'entrée consultée.
+
+Le **point candidat 42.324110, 9.153963** fourni par le Principal se situe à environ **375 m** de cette localisation gazetteer. Il est donc suffisamment proche pour tester une hypothèse différente : non pas nécessairement « Talkinon ailleurs », mais **un élément périphérique ou défensif associé au même dispositif territorial**. Cette possibilité reste entièrement hypothétique : aucune tour, garnison ou structure militaire n'est encore documentée sur ce point.
+
+Une difficulté documentaire supplémentaire doit être conservée : la table du *Barrington Atlas* rattache Talkinon à « Talcini? », tandis qu'une synthèse cartographique en ligne donne pour Pleiades 472133 une latitude `42.2318`, manifestement discordante avec `42.3218` fourni par Vici. Le site Pleiades lui-même est actuellement protégé par une page anti-bot, ce qui empêche une vérification directe immédiate. ([Barrington Atlas](https://assets.press.princeton.edu/B_ATLAS/BATL048_.pdf#page=8); [Pleiades](https://pleiades.stoa.org/places/472133))
+
+Nous devons donc conserver **42.3218, 9.15729** comme localisation secondaire actuellement exploitable, sans la qualifier de localisation définitive tant que la chaîne bibliographique de Pleiades/DARE n'a pas été vérifiée.
+
 ### Trois niveaux de localisation à ne pas confondre
 
 Les sources publiques font apparaître trois objets différents :
@@ -65,8 +77,8 @@ Cette coexistence des formulations est précisément ce qui autorise notre enqu�
 
 Le 28 décembre 2026, le Principal a fourni quatre repères géographiques précis qui permettent pour la première fois de tester la géométrie locale de l'hypothèse :
 
-- **Maison de Minesteggio** : repère privé fourni par le Principal ; coordonnées exactes conservées hors de la note publique ;
-- **ruisseau de l'Orta au droit de la maison** : repère privé fourni par le Principal ; coordonnées exactes conservées hors de la note publique ;
+- **Maison de Minesteggio** : 42.321920, 9.150262 ; lieu patrimonial public et futur centre du Musée Mariani des Possibles ;
+- **ruisseau de l'Orta au droit de la maison** : 42.321963, 9.150743 ; repère hydrologique de l'enquête ;
 - **point candidat pour une petite garnison / tour de guet** : 42.324110, 9.153963 ; hypothèse personnelle, sans preuve archéologique à ce stade ;
 - **Santa Mariona**, coordonnées publiques proches : 42.321765, 9.157643.
 
