@@ -34,7 +34,7 @@ review:
 
 ## Une place forte au carrefour des chemins
 
-La ville haute porte les traces d’une histoire méditerranéenne. Du château, on domine les vallées et les voies qui relient le nord et le sud de l’île. C’est cette situation, au cœur du territoire de Talcini, qui donne à Corte une importance différente de celle des ports. La fortification entreprise en 1419 par Vincentello d’Istria s’inscrit dans la rivalité entre Gênes et la couronne d’Aragon. Mais une forteresse ne vit pas seule : elle suppose des approvisionnements, des artisans, des chemins, des réserves d’eau et des habitants.
+La ville haute porte les traces d’une histoire méditerranéenne. Du château, on domine les vallées et les voies qui relient le nord et le sud de l’île. C’est cette situation, au cœur du territoire de Talcini, qui donne à Corte une importance différente de celle des ports. La fortification entreprise par Vincentello d’Istria s’inscrit dans la rivalité entre Gênes et la couronne d’Aragon. Le Musée de la Corse situe sa construction en 1419, la [notice Mérimée](https://pop.culture.gouv.fr/notice/merimee/PA00099192) en 1420 ; cette divergence reste à éclaircir. Mais une forteresse ne vit pas seule : elle suppose des approvisionnements, des artisans, des chemins, des réserves d’eau et des habitants.
 
 La présentation de la citadelle par Patrimoine Corse 3D situe sa reprise par les Génois en 1438. Les citernes et le four dont les Génois dotent le site témoignent des besoins matériels d’une garnison. La ville civile se développe au contact de ces installations. Il ne faut toutefois pas projeter le tracé des remparts français du XVIIIe siècle sur la cité du XVe siècle : l’emprise de la place forte a évolué.
 

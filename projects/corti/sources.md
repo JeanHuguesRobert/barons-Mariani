@@ -64,7 +64,7 @@ Les dates et les références sont reliées dans la [chronologie de Corti](https
 
 - [Mérimée — Annonciation](https://pop.culture.gouv.fr/notice/merimee/PA00099193).
 - [Mérimée — Sainte-Croix](https://pop.culture.gouv.fr/notice/merimee/PA00099191).
-- [Mérimée — Maison Gaffori](https://pop.culture.gouv.fr/notice/merimee/PA00135324).
+- [Mérimée — immeuble du 2 place Gaffori](https://pop.culture.gouv.fr/notice/merimee/PA00135324) ; [Office de tourisme — demeure Gaffori](https://tourisme-centrecorse.corsica/une-decouverte-patrimoniale-de-corte-2/). Le rapprochement cadastral reste à vérifier.
 - [Inventaire — monument Gaffori](https://pop.culture.gouv.fr/notice/merimee/IA2B001773).
 - [1755 — notice critique Gaffori](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/1755/sources/notice-jean-pierre-gaffori.md).
 - [1755 — dossier critique Gaffori](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/1755/sources/enquete-osint-gaffori-2026-11-17.md).
@@ -207,3 +207,9 @@ L'extrait et les ouvrages sont des ressources tierces : leur régime propre ne s
 Archives municipales (délibérations, recensements, plans, état civil selon accès), Archives de Corse, fonds universitaire, Société historique de Corte, Musée de la Corse, archives cadastrales, POP/Mérimée, presse ancienne, associations, collections familiales, témoignages. Rechercher la nouvelle édition de Suberbielle et les références bibliographiques directes ou indirectes dans le Corpus. Ne pas présumer un accord de coopération.
 
 Chaque notice de document doit conserver son auteur, son titre, sa date (ou intervalle), sa localisation, son URL ou cote, ses droits, la date de consultation, les faits précis qu'elle soutient et les incertitudes. Un témoignage est une trace imputable, pas une preuve automatique de tous les faits rapportés. Les transcriptions exactes sont séparées des interprétations et des reconstitutions.
+
+## Patrimoine bâti et données ouvertes (28 décembre 2026)
+
+- [Ministère de la Culture — immeubles protégés](https://www.data.gouv.fr/datasets/immeubles-proteges-au-titre-des-monuments-historiques-2) : Licence Ouverte v2.0 ; neuf notices renvoyées par la [requête filtrée 2B096](https://tabular-api.data.gouv.fr/api/resources/3a52af4a-f9da-4dcc-8110-b07774dfb3bc/data/?COG_Insee_lors_de_la_protection__exact=2B096&page_size=100). Les points et les dates figurent dans l’[atlas](https://corti.acorsica.org/ressources/atlas.html) et la [chronologie](https://corti.acorsica.org/ressources/chronologie.html), sans prétendre à une couverture exhaustive.
+- [Mérimée — citadelle](https://pop.culture.gouv.fr/notice/merimee/PA00099192) : date 1420, distincte du 1419 indiqué par le Musée de la Corse.
+- [Mérimée — Maison Arrighi de Casanova](https://pop.culture.gouv.fr/notice/merimee/PA00099265) : reconstruction en 1760, naissance de Joseph Bonaparte le 7 janvier 1768, inscription en 1990.

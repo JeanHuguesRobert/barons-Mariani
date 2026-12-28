@@ -7,12 +7,20 @@
       "id": "corti:place:citadelle",
       "name": "Citadelle / place forte",
       "type": "fortification",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1484849530291,
+          42.3055388934592
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
         "cortideri:574",
         "corte-3d",
-        "citadelle-actuelle"
+        "citadelle-actuelle",
+        "merimee-citadelle",
+        "merimee-open-data"
       ],
       "events": [
         "corti:event:castellu-1419",
@@ -22,13 +30,27 @@
         "corti:event:citadelle-public-1984",
         "corti:event:reprise-genoise-1438",
         "corti:event:legion-1962",
-        "corti:event:musee-1997"
+        "corti:event:musee-1997",
+        "corti:event:protection-citadelle-1977"
       ],
       "manuscript_chapters": [
         "manuscript/03-du-castellu-aux-castellacce.md",
         "manuscript/03a-la-formation-de-la-cite.md",
         "manuscript/06-de-la-garnison-a-la-ville-universitaire.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "merimee-open-data",
+        "reference": "PA00099192",
+        "observed_at": "2026-12-28",
+        "source_notice_modified_at": "2026-12-15",
+        "role": "point de repérage publié, non levé topographique ni périmètre de protection"
+      },
+      "protection": {
+        "reference": "PA00099192",
+        "status": "classé MH partiellement",
+        "date": "1977-08-10",
+        "source": "merimee-citadelle"
+      }
     },
     {
       "id": "corti:place:rue-colonel-feracci",
@@ -51,22 +73,43 @@
       "id": "corti:place:chapelle-sainte-croix",
       "name": "Chapelle Sainte-Croix",
       "type": "édifice",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14973268791827,
+          42.3066503845529
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
         "cortideri:673",
         "cortideri:3872",
         "cortideri:3767",
-        "sainte-croix"
+        "sainte-croix",
+        "merimee-open-data"
       ],
       "events": [
         "corti:event:sainte-croix-1911",
-        "corti:event:sainte-croix-1634"
+        "corti:event:sainte-croix-1634",
+        "corti:event:protection-chapelle-sainte-croix-1985"
       ],
       "manuscript_chapters": [
         "manuscript/05-une-ville-au-quotidien.md",
         "manuscript/03a-la-formation-de-la-cite.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "merimee-open-data",
+        "reference": "PA00099191",
+        "observed_at": "2026-12-28",
+        "source_notice_modified_at": "2026-07-24",
+        "role": "point de repérage publié, non levé topographique ni périmètre de protection"
+      },
+      "protection": {
+        "reference": "PA00099191",
+        "status": "inscrit MH",
+        "date": "1985-09-06",
+        "source": "sainte-croix"
+      }
     },
     {
       "id": "corti:place:a-riccia",
@@ -349,20 +392,41 @@
       "id": "corti:place:palais-national",
       "name": "Palais National (siège des institutions paoliennes)",
       "type": "édifice historique",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14921290451318,
+          42.3050296271266
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
         "merimee-palais-national",
         "livre-1755",
-        "universite-campus"
+        "universite-campus",
+        "merimee-open-data"
       ],
       "events": [
-        "corti:event:corte-capitale-1755"
+        "corti:event:corte-capitale-1755",
+        "corti:event:protection-palais-national-1975"
       ],
       "manuscript_chapters": [
         "manuscript/03-du-castellu-aux-castellacce.md",
         "manuscript/07-habiter-corti-au-vingt-et-unieme-siecle.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "merimee-open-data",
+        "reference": "PA00099195",
+        "observed_at": "2026-12-28",
+        "source_notice_modified_at": "2026-04-16",
+        "role": "point de repérage publié, non levé topographique ni périmètre de protection"
+      },
+      "protection": {
+        "reference": "PA00099195",
+        "status": "inscrit MH",
+        "date": "1975-04-28",
+        "source": "merimee-palais-national"
+      }
     },
     {
       "id": "corti:place:campus-grossetti",
@@ -432,17 +496,37 @@
       "id": "corti:place:san-giovanni",
       "name": "San Giovanni",
       "type": "ensemble religieux",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16795844276172,
+          42.2932244884339
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
-        "merimee-san-giovanni"
+        "merimee-san-giovanni",
+        "merimee-open-data"
       ],
       "events": [
         "corti:event:san-giovanni-recherche-1968"
       ],
       "manuscript_chapters": [
         "manuscript/02a-corte-avant-corte.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "merimee-open-data",
+        "reference": "PA00099194",
+        "observed_at": "2026-12-28",
+        "source_notice_modified_at": "2026-07-24",
+        "role": "point de repérage publié, non levé topographique ni périmètre de protection"
+      },
+      "protection": {
+        "reference": "PA00099194",
+        "status": "classé MH",
+        "date": "1968-03-27",
+        "source": "merimee-san-giovanni"
+      }
     },
     {
       "id": "corti:place:santa-mariona",
@@ -464,18 +548,39 @@
       "id": "corti:place:annonciation",
       "name": "Église de l’Annonciation",
       "type": "édifice religieux",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14963099276638,
+          42.3048173146581
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
-        "annonciation"
+        "annonciation",
+        "merimee-open-data"
       ],
       "events": [
         "corti:event:annonciation-1459",
-        "corti:event:annonciation-1655"
+        "corti:event:annonciation-1655",
+        "corti:event:protection-annonciation-1973"
       ],
       "manuscript_chapters": [
         "manuscript/03a-la-formation-de-la-cite.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "merimee-open-data",
+        "reference": "PA00099193",
+        "observed_at": "2026-12-28",
+        "source_notice_modified_at": "2026-07-24",
+        "role": "point de repérage publié, non levé topographique ni périmètre de protection"
+      },
+      "protection": {
+        "reference": "PA00099193",
+        "status": "inscrit MH partiellement",
+        "date": "1973-05-02",
+        "source": "annonciation"
+      }
     },
     {
       "id": "corti:place:maison-gaffori",
@@ -484,12 +589,14 @@
       "geometry": null,
       "status": "documentary-seed",
       "sources": [
-        "gaffori-maison"
+        "office-tourisme-patrimoine",
+        "gaffori-monument"
       ],
       "events": [],
       "manuscript_chapters": [
         "manuscript/03b-de-theodore-a-paoli.md"
-      ]
+      ],
+      "note": "La demeure dite Gaffori est signalée près de la statue, face à l’Annonciation. Son identité cadastrale avec le 2 place Gaffori (PA00135324) reste à établir."
     },
     {
       "id": "corti:place:monument-gaffori",
@@ -707,7 +814,7 @@
       "relations": [
         {
           "type": "identified_with",
-          "target": "corti:place:santa-mariona-di-talcini",
+          "target": "corti:place:santa-mariona",
           "status": "hypothesis-in-secondary-literature"
         },
         {
@@ -717,7 +824,7 @@
         },
         {
           "type": "related_to",
-          "target": "corti:place:castellu-di-tusani",
+          "target": "corti:place:castellu-tusani",
           "status": "territorial-context-only"
         }
       ],
@@ -725,8 +832,154 @@
         "manuscript/02a-corte-avant-corte.md"
       ],
       "notes": "Ne pas cartographier sans preuve. Voir projects/corti/research/talkinon-geohistory.md."
+    },
+    {
+      "id": "corti:place:maison-arrighi-casanova",
+      "name": "Maison Arrighi de Casanova",
+      "type": "édifice historique",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14934098022558,
+          42.3053298112817
+        ]
+      },
+      "status": "documentary-seed",
+      "sources": [
+        "merimee-arrighi-casanova",
+        "merimee-open-data"
+      ],
+      "events": [
+        "corti:event:protection-maison-arrighi-casanova-1990",
+        "corti:event:reconstruction-arrighi-1760",
+        "corti:event:naissance-joseph-bonaparte-1768"
+      ],
+      "manuscript_chapters": [
+        "manuscript/03b-de-theodore-a-paoli.md"
+      ],
+      "geometry_provenance": {
+        "source": "merimee-open-data",
+        "reference": "PA00099265",
+        "observed_at": "2026-12-28",
+        "source_notice_modified_at": "2026-03-04",
+        "role": "point de repérage publié, non levé topographique ni périmètre de protection"
+      },
+      "protection": {
+        "reference": "PA00099265",
+        "status": "inscrit MH",
+        "date": "1990-01-30",
+        "source": "merimee-arrighi-casanova"
+      }
+    },
+    {
+      "id": "corti:place:immeuble-1-cours-paoli",
+      "name": "Immeuble du 1 cours Paoli",
+      "type": "édifice",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.15081809975117,
+          42.30569925214
+        ]
+      },
+      "status": "documentary-seed",
+      "sources": [
+        "merimee-1-cours-paoli",
+        "merimee-open-data"
+      ],
+      "events": [
+        "corti:event:protection-immeuble-1-cours-paoli-1995"
+      ],
+      "manuscript_chapters": [
+        "manuscript/05-une-ville-au-quotidien.md"
+      ],
+      "geometry_provenance": {
+        "source": "merimee-open-data",
+        "reference": "PA00135323",
+        "observed_at": "2026-12-28",
+        "source_notice_modified_at": "2025-11-28",
+        "role": "point de repérage publié, non levé topographique ni périmètre de protection"
+      },
+      "protection": {
+        "reference": "PA00135323",
+        "status": "inscrit MH partiellement",
+        "date": "1995-01-24",
+        "source": "merimee-1-cours-paoli"
+      }
+    },
+    {
+      "id": "corti:place:immeuble-2-place-gaffori",
+      "name": "Immeuble du 2 place Gaffori",
+      "type": "édifice",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14972538228889,
+          42.3051701910023
+        ]
+      },
+      "status": "documentary-seed",
+      "sources": [
+        "gaffori-maison",
+        "merimee-open-data"
+      ],
+      "events": [
+        "corti:event:protection-immeuble-2-place-gaffori-1995"
+      ],
+      "manuscript_chapters": [
+        "manuscript/03b-de-theodore-a-paoli.md"
+      ],
+      "geometry_provenance": {
+        "source": "merimee-open-data",
+        "reference": "PA00135324",
+        "observed_at": "2026-12-28",
+        "source_notice_modified_at": "2025-11-28",
+        "role": "point de repérage publié, non levé topographique ni périmètre de protection"
+      },
+      "protection": {
+        "reference": "PA00135324",
+        "status": "inscrit MH partiellement",
+        "date": "1995-01-24",
+        "source": "gaffori-maison"
+      }
+    },
+    {
+      "id": "corti:place:immeuble-11-rue-feracci",
+      "name": "Immeuble du 11 rue Colonel-Feracci",
+      "type": "édifice",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14981529230823,
+          42.3061407805138
+        ]
+      },
+      "status": "documentary-seed",
+      "sources": [
+        "merimee-11-rue-feracci",
+        "merimee-open-data"
+      ],
+      "events": [
+        "corti:event:protection-immeuble-11-rue-feracci-1995"
+      ],
+      "manuscript_chapters": [
+        "manuscript/05-une-ville-au-quotidien.md"
+      ],
+      "geometry_provenance": {
+        "source": "merimee-open-data",
+        "reference": "PA00135325",
+        "observed_at": "2026-12-28",
+        "source_notice_modified_at": "2025-11-28",
+        "role": "point de repérage publié, non levé topographique ni périmètre de protection"
+      },
+      "protection": {
+        "reference": "PA00135325",
+        "status": "inscrit MH partiellement",
+        "date": "1995-01-24",
+        "source": "merimee-11-rue-feracci"
+      }
     }
   ],
-  "rule": "References locate topics in source documents, not verified coordinates, historical boundaries or assertions of present existence.",
+  "rule": "References locate topics in source documents. Published geometry is a sourced point of reference, not a surveyed location, historical boundary, protection perimeter or assertion of public access.",
   "source_registry": "../chronology/evenements.json"
 }

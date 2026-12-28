@@ -4,7 +4,8 @@ author: unknown
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 date: "2026-12-09"
-version: "0.1"
+version: "0.2"
+last_modified_at: "2026-12-28"
 status: working-paper
 document_role: source
 document_kind: research-note
@@ -31,7 +32,7 @@ review:
 
 L'atlas relie le récit aux lieux, aux événements, aux personnes et aux documents, selon l'approche GIS de [Survey](https://github.com/JeanHuguesRobert/survey/blob/main/docs/GIS_IMPACT_ANALYSIS.md) et les travaux cartographiques de [L'Orta](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/orta/atlas/README.md). Il constitue une extension éditoriale ; aucun moteur cartographique particulier n'est introduit ici.
 
-Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 41 entrées documentaires, reliées à des références de [Corti d'Eri](https://corti.acorsica.org/ressources/inventaire-cortideri.html) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Les géométries restent nulles tant qu'une localisation et sa source n'ont pas été vérifiées.
+Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 46 entrées documentaires, reliées à des références de [Corti d'Eri](https://corti.acorsica.org/ressources/inventaire-cortideri.html) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Neuf entrées disposent d’un point de repérage publié dans les données ouvertes du ministère de la Culture ; les autres restent sans géométrie.
 
 | Lieu | Nature proposée | Articles de repérage |
 |---|---|---|
@@ -66,9 +67,9 @@ Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blo
 | Talkinon / Talcinum — localisation à établir | site antique hypothétique | [Enquête géohistorique Talkinon / Minesteggio](../research/talkinon-geohistory.md) |
 
 | Église de l’Annonciation | édifice religieux | [Mérimée — Annonciation](https://pop.culture.gouv.fr/notice/merimee/PA00099193) |
-| Maison Gaffori | édifice historique | [Mérimée — Maison Gaffori](https://pop.culture.gouv.fr/notice/merimee/PA00135324) |
+| Maison Gaffori | édifice historique | [Office de tourisme — demeure Gaffori](https://tourisme-centrecorse.corsica/une-decouverte-patrimoniale-de-corte-2/) |
 | Monument de Gaffori | monument commémoratif | [Inventaire — monument Gaffori](https://pop.culture.gouv.fr/notice/merimee/IA2B001773) |
-| Place Gaffori | place | [Mérimée — Maison Gaffori](https://pop.culture.gouv.fr/notice/merimee/PA00135324), [Inventaire — monument Gaffori](https://pop.culture.gouv.fr/notice/merimee/IA2B001773) |
+| Place Gaffori | place | [Mérimée — 2 place Gaffori](https://pop.culture.gouv.fr/notice/merimee/PA00135324), [Inventaire — monument Gaffori](https://pop.culture.gouv.fr/notice/merimee/IA2B001773) |
 
 | Monument de Pascal Paoli | monument commémoratif | [Mérimée IA2B001774 — monument Paoli](https://pop.culture.gouv.fr/notice/merimee/IA2B001774) |
 | Monument du duc de Padoue | monument commémoratif | [Inventaire — monument du duc de Padoue](https://pop.culture.gouv.fr/notice/merimee/IA2B001768) |
@@ -81,6 +82,10 @@ Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blo
 | Bâtiment Docteur Edmond Simeoni | équipement universitaire | [Université de Corse — Plan des campus](https://www.universita.corsica/fr/universita/plan-des-campus/) |
 | Musée de la Corse | musée | [Musée de la Corse — Le musée](https://www.museudiacorsica.corsica/fr/le-musee/), [Le Journal des Arts, 4 juillet 1997 — Le nouveau Musée de la Corse](https://www.lejournaldesarts.fr/patrimoine/museu-di-corsica-le-nouveau-musee-de-la-corse-98808) |
 | École Porette | école | [Corti d’Eri — Le livre de notre vie à l’école Porette de 1975 à 1979](http://cortideri.fr/?p=3987), [Corti d’Eri — L’école Porette dans les années 70](http://cortideri.fr/?p=6947) |
+| Maison Arrighi de Casanova | édifice historique | [Mérimée PA00099265](https://pop.culture.gouv.fr/notice/merimee/PA00099265) |
+| Immeuble du 1 cours Paoli | édifice | [Mérimée PA00135323](https://pop.culture.gouv.fr/notice/merimee/PA00135323) |
+| Immeuble du 2 place Gaffori | édifice | [Mérimée PA00135324](https://pop.culture.gouv.fr/notice/merimee/PA00135324) |
+| Immeuble du 11 rue Colonel-Feracci | édifice | [Mérimée PA00135325](https://pop.culture.gouv.fr/notice/merimee/PA00135325) |
 
 Le « campus Grossetti » de la notice photographique de 1998 et le campus Grimaldi, situé dans le quartier Grossetti selon le plan universitaire actuel, restent deux repères documentaires reliés à une possible continuité de lieu. Leur identité et les changements de dénomination restent à établir avant fusion des notices.
 
@@ -91,3 +96,21 @@ Une notice de lieu peut recevoir des variantes de nom, géométries datées et s
 Premier chantier transversal : les fontaines et les noms de lieux. Le dossier [Minesteggio–Panate](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/enquete_hydro_toponymique_source_minesteggio_panate.md) fournit une piste à relier au répertoire sans transformer ses hypothèses en faits établis. La chronologie, les personnes historiques et les sources iconographiques pourront partager ces identifiants.
 
 Une contribution particulièrement utile consiste à identifier le lieu et la date d'une photographie ancienne. Les coordonnées ne sont pas inventées ; la localisation des personnes privées ne fait pas partie de cette démarche.
+
+## Premiers points cartographiques : monuments historiques
+
+Le 28 décembre 2026, une [requête ciblée](https://tabular-api.data.gouv.fr/api/resources/3a52af4a-f9da-4dcc-8110-b07774dfb3bc/data/?COG_Insee_lors_de_la_protection__exact=2B096&page_size=100) sur le [jeu de données Mérimée du ministère de la Culture](https://www.data.gouv.fr/datasets/immeubles-proteges-au-titre-des-monuments-historiques-2) (Licence Ouverte 2.0) a retourné neuf notices pour le code INSEE 2B096 au moment de la protection. Les points WGS84 publiés permettent de situer les édifices, mais ne sont pas un relevé de terrain ni le périmètre légal de leur protection. Les liens ci-dessous ouvrent un repère sur OpenStreetMap ; la source de chaque coordonnée reste Mérimée.
+
+| Lieu | Notice | Protection | Date | Carte |
+|---|---|---|---|---|
+| Citadelle / place forte | [PA00099192](https://pop.culture.gouv.fr/notice/merimee/PA00099192) | classé MH partiellement | 1977-08-10 | [Voir sur la carte](https://www.openstreetmap.org/?mlat=42.3055389&mlon=9.1484850#map=18/42.3055389/9.1484850) |
+| San Giovanni | [PA00099194](https://pop.culture.gouv.fr/notice/merimee/PA00099194) | classé MH | 1968-03-27 | [Voir sur la carte](https://www.openstreetmap.org/?mlat=42.2932245&mlon=9.1679584#map=18/42.2932245/9.1679584) |
+| Église de l’Annonciation | [PA00099193](https://pop.culture.gouv.fr/notice/merimee/PA00099193) | inscrit MH partiellement | 1973-05-02 | [Voir sur la carte](https://www.openstreetmap.org/?mlat=42.3048173&mlon=9.1496310#map=18/42.3048173/9.1496310) |
+| Palais National | [PA00099195](https://pop.culture.gouv.fr/notice/merimee/PA00099195) | inscrit MH | 1975-04-28 | [Voir sur la carte](https://www.openstreetmap.org/?mlat=42.3050296&mlon=9.1492129#map=18/42.3050296/9.1492129) |
+| Chapelle Sainte-Croix | [PA00099191](https://pop.culture.gouv.fr/notice/merimee/PA00099191) | inscrit MH | 1985-09-06 | [Voir sur la carte](https://www.openstreetmap.org/?mlat=42.3066504&mlon=9.1497327#map=18/42.3066504/9.1497327) |
+| Maison Arrighi de Casanova | [PA00099265](https://pop.culture.gouv.fr/notice/merimee/PA00099265) | inscrit MH | 1990-01-30 | [Voir sur la carte](https://www.openstreetmap.org/?mlat=42.3053298&mlon=9.1493410#map=18/42.3053298/9.1493410) |
+| Immeuble du 1 cours Paoli | [PA00135323](https://pop.culture.gouv.fr/notice/merimee/PA00135323) | inscrit MH partiellement | 1995-01-24 | [Voir sur la carte](https://www.openstreetmap.org/?mlat=42.3056993&mlon=9.1508181#map=18/42.3056993/9.1508181) |
+| Immeuble du 2 place Gaffori | [PA00135324](https://pop.culture.gouv.fr/notice/merimee/PA00135324) | inscrit MH partiellement | 1995-01-24 | [Voir sur la carte](https://www.openstreetmap.org/?mlat=42.3051702&mlon=9.1497254#map=18/42.3051702/9.1497254) |
+| Immeuble du 11 rue Colonel-Feracci | [PA00135325](https://pop.culture.gouv.fr/notice/merimee/PA00135325) | inscrit MH partiellement | 1995-01-24 | [Voir sur la carte](https://www.openstreetmap.org/?mlat=42.3061408&mlon=9.1498153#map=18/42.3061408/9.1498153) |
+
+Cette requête ne constitue pas un inventaire exhaustif du patrimoine de Corte ni des protections en vigueur. Les arrêtés récents et les autres bases patrimoniales constituent des sources complémentaires. Le 2 place Gaffori est inscrit sous le titre générique « Immeuble » ; son identité avec la demeure historique dite Gaffori reste à établir.

@@ -34,13 +34,13 @@ review:
 
 # Chronologie historique de Corte
 
-Sélection de 60 repères : événements historiques et jalons de la recherche archéologique. Les périodes antérieures à 1419 sont abordées dans le chapitre « Corte avant Corte » ; les dates de fouilles et publications ci-dessous ne sont pas celles de l’occupation des sites.
+Sélection de 70 repères : événements historiques et jalons de la recherche archéologique. Les périodes antérieures à 1419 sont abordées dans le chapitre « Corte avant Corte » ; les dates de fouilles et publications ci-dessous ne sont pas celles de l’occupation des sites.
 
 Les synthèses institutionnelles ou historiques permettent de situer les grands événements. Une notice documentaire de Corti d'Eri permet de repérer une photographie ou un texte, sans établir à elle seule chaque détail de sa légende. La date d'un document ne doit pas être confondue avec celle de l'événement qu'il représente. Les dates au jour près sont conservées seulement lorsqu'elles figurent dans la source citée.
 
 | Date | Repère | Lieu associé | Nature de preuve | Source |
 |---|---|---|---|---|
-| 1419 | Construction du château de Corte | Citadelle / place forte | Synthèse institutionnelle / historique | [Musée de la Corse — La Citadelle](https://www.museudiacorsica.corsica/fr/la-citadelle/) |
+| 1419 / 1420 | Construction du château de Corte (datation divergente) | Citadelle / place forte | Synthèse institutionnelle / historique | [Musée de la Corse — La Citadelle](https://www.museudiacorsica.corsica/fr/la-citadelle/), [Mérimée PA00099192](https://pop.culture.gouv.fr/notice/merimee/PA00099192) |
 | 1731 | Revendication d'une université insulaire | — | Synthèse institutionnelle / historique | [Université de Corse — Historique](https://www.universita.corsica/fr/universita/historique/), [1755 — chronologie et sources](https://1755.acorsica.org/chronologie.html) |
 | 1755 | Corte devient le centre des institutions paoliennes | Palais National (siège des institutions paoliennes) | Synthèse institutionnelle / historique | [Mérimée PA00099195 — Palais National](https://pop.culture.gouv.fr/notice/merimee/PA00099195), [1755 — chronologie et sources](https://1755.acorsica.org/chronologie.html) |
 | 1765-01-03 | Ouverture de l'Université paolienne | — | Synthèse institutionnelle / historique | [Université de Corse — Historique](https://www.universita.corsica/fr/universita/historique/), [J.-A. Cancellieri, documents inédits (1765–1768)](https://m3c.universita.corsica/s/fr/page/documents-inedits-universite-pasquale-paoli) |
@@ -115,12 +115,29 @@ Les synthèses institutionnelles ou historiques permettent de situer les grands 
 
 | Date | Repère | Lieu associé | Nature de preuve | Source |
 |---|---|---|---|---|
-| 1968 | Classement de l’ensemble religieux de San Giovanni | San Giovanni | Jalon documentaire ou archéologique | [Mérimée PA00099194 — San Giovanni](https://pop.culture.gouv.fr/notice/merimee/PA00099194) |
+| 1968-03-27 | Classement de l’ensemble religieux de San Giovanni | San Giovanni | Jalon documentaire ou archéologique | [Mérimée PA00099194 — San Giovanni](https://pop.culture.gouv.fr/notice/merimee/PA00099194) |
 | 1979 | Publication de l’étude de Philippe Pergola sur Talcini | Santa Mariona di Talcini | Jalon documentaire ou archéologique | [Pergola — Santa Mariona di Talcini](https://m3c.universita.corsica/s/fr/item/9522) |
 | 1981 – 1985 | Fouilles de Castellu di Tusani | Castellu di Tusani | Jalon documentaire ou archéologique | [Pergola et Vismara — Castellu (1989)](https://www.editions-msh.fr/livre/castellu-haute-corse/) |
 | 2013 | Ouverture annoncée du chantier de Suaricce | Suaricce | Jalon documentaire ou archéologique | [Université de Corse — chantier Suaricce](https://ricerca.universita.corsica/plugins/actu/actu-front.php?id=1338) |
 | 2024 | Début de la mission archéologique de Poggio del Palazzo | Poggio del Palazzo | Jalon documentaire ou archéologique | [AOROC — mission Poggio del Palazzo](https://archeo.ens.fr/mission/poggio-del-palazzo/) |
 
-Les nuances et incertitudes propres à chaque repère, les identifiants de lieux, les chapitres candidats du plan général et les chapitres déjà rédigés figurent dans [evenements.json](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/chronology/evenements.json). Les références croisées rejoignent l'[atlas](https://corti.acorsica.org/ressources/atlas.html), qui ne possède pas encore de géométries vérifiées.
+Les nuances et incertitudes propres à chaque repère, les identifiants de lieux, les chapitres candidats du plan général et les chapitres déjà rédigés figurent dans [evenements.json](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/chronology/evenements.json). Les références croisées rejoignent l'[atlas](https://corti.acorsica.org/ressources/atlas.html), qui dispose de neuf points de repérage sourcés dans Mérimée.
 
 Pour la période paolienne, la [chronologie de 1755](https://1755.acorsica.org/chronologie.html) approfondit la séquence institutionnelle et constitutionnelle. Pour la mémoire photographique, voir l'[inventaire de Corti d'Eri](https://corti.acorsica.org/ressources/inventaire-cortideri.html).
+
+### Patrimoine bâti : histoire des édifices et des protections
+
+La date d’une protection n’est pas celle de la construction. Ces jalons complètent le classement de San Giovanni en 1968 déjà mentionné ci-dessus.
+
+| Date | Repère | Lieu associé | Nature de preuve | Source |
+|---|---|---|---|---|
+| 1760 | Reconstruction de la maison Arrighi de Casanova après un incendie | Maison Arrighi de Casanova | Notice de protection | [PA00099265](https://pop.culture.gouv.fr/notice/merimee/PA00099265) |
+| 1768-01-07 | Naissance de Joseph Bonaparte à Corte | Maison Arrighi de Casanova | Notice de protection | [PA00099265](https://pop.culture.gouv.fr/notice/merimee/PA00099265) |
+| 1973-05-02 | Inscription partielle de l’Annonciation | Église de l’Annonciation | Notice de protection | [PA00099193](https://pop.culture.gouv.fr/notice/merimee/PA00099193) |
+| 1975-04-28 | Inscription du Palais National | Palais National | Notice de protection | [PA00099195](https://pop.culture.gouv.fr/notice/merimee/PA00099195) |
+| 1977-08-10 | Classement partiel de la citadelle | Citadelle / place forte | Notice de protection | [PA00099192](https://pop.culture.gouv.fr/notice/merimee/PA00099192) |
+| 1985-09-06 | Inscription de Sainte-Croix | Chapelle Sainte-Croix | Notice de protection | [PA00099191](https://pop.culture.gouv.fr/notice/merimee/PA00099191) |
+| 1990-01-30 | Inscription de la maison Arrighi de Casanova | Maison Arrighi de Casanova | Notice de protection | [PA00099265](https://pop.culture.gouv.fr/notice/merimee/PA00099265) |
+| 1995-01-24 | Inscription partielle du 1 cours Paoli | Immeuble du 1 cours Paoli | Notice de protection | [PA00135323](https://pop.culture.gouv.fr/notice/merimee/PA00135323) |
+| 1995-01-24 | Inscription partielle du 11 rue Colonel-Feracci | Immeuble du 11 rue Colonel-Feracci | Notice de protection | [PA00135325](https://pop.culture.gouv.fr/notice/merimee/PA00135325) |
+| 1995-01-24 | Inscription partielle du 2 place Gaffori | Immeuble du 2 place Gaffori | Notice de protection | [PA00135324](https://pop.culture.gouv.fr/notice/merimee/PA00135324) |

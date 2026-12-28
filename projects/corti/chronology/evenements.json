@@ -265,7 +265,7 @@
     },
     "gaffori-maison": {
       "url": "https://pop.culture.gouv.fr/notice/merimee/PA00135324",
-      "label": "Mérimée — Maison Gaffori",
+      "label": "Mérimée — immeuble du 2 place Gaffori (identification historique à vérifier)",
       "kind": "historical-reference"
     },
     "gaffori-monument": {
@@ -472,6 +472,58 @@
       "url": "http://cortideri.fr/?p=10568",
       "label": "Corti d’Eri — KYRN Magazine Octobre 1991 : Université, La décennie prodigieuse ? 81/91",
       "kind": "documentary-notice"
+    },
+    "merimee-open-data": {
+      "url": "https://www.data.gouv.fr/datasets/immeubles-proteges-au-titre-des-monuments-historiques-2",
+      "kind": "open-government-dataset",
+      "label": "Ministère de la Culture — immeubles protégés (Licence Ouverte v2.0)",
+      "query_url": "https://tabular-api.data.gouv.fr/api/resources/3a52af4a-f9da-4dcc-8110-b07774dfb3bc/data/?COG_Insee_lors_de_la_protection__exact=2B096&page_size=100",
+      "observed_at": "2026-12-28"
+    },
+    "office-tourisme-patrimoine": {
+      "url": "https://tourisme-centrecorse.corsica/une-decouverte-patrimoniale-de-corte-2/",
+      "kind": "institutional-synthesis",
+      "label": "Office de tourisme du Centre Corse — découverte patrimoniale"
+    },
+    "talkinon-geohistory": {
+      "url": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/research/talkinon-geohistory.md",
+      "kind": "corpus-cross-reference",
+      "label": "Enquête géohistorique Talkinon / Minesteggio"
+    },
+    "pergola-1979": {
+      "url": "https://www.persee.fr/doc/mefr_0223-5110_1979_num_91_1_5176",
+      "kind": "archaeological-research-reference",
+      "label": "Philippe Pergola — Une pieve rurale corse (1979)"
+    },
+    "pergola-1991": {
+      "url": "https://www.persee.fr/doc/mefr_1123-9883_1991_num_103_2_3204",
+      "kind": "archaeological-research-reference",
+      "label": "Philippe Pergola — Topographie chrétienne (1991)"
+    },
+    "talkinon-santa-mariona-secondary": {
+      "url": "https://fr.wikipedia.org/wiki/Pieve_Santa_Mariona_di_Talcini",
+      "kind": "secondary-reference",
+      "label": "Pieve Santa Mariona di Talcini — synthèse secondaire"
+    },
+    "merimee-citadelle": {
+      "url": "https://pop.culture.gouv.fr/notice/merimee/PA00099192",
+      "kind": "historical-reference",
+      "label": "Mérimée — Citadelle / place forte"
+    },
+    "merimee-arrighi-casanova": {
+      "url": "https://pop.culture.gouv.fr/notice/merimee/PA00099265",
+      "kind": "historical-reference",
+      "label": "Mérimée — Maison Arrighi de Casanova"
+    },
+    "merimee-1-cours-paoli": {
+      "url": "https://pop.culture.gouv.fr/notice/merimee/PA00135323",
+      "kind": "historical-reference",
+      "label": "Mérimée — Immeuble du 1 cours Paoli"
+    },
+    "merimee-11-rue-feracci": {
+      "url": "https://pop.culture.gouv.fr/notice/merimee/PA00135325",
+      "kind": "historical-reference",
+      "label": "Mérimée — Immeuble du 11 rue Colonel-Feracci"
     }
   },
   "events": [
@@ -483,7 +535,8 @@
       "label": "Construction du château de Corte",
       "evidence": "institutional-synthesis",
       "sources": [
-        "musee-citadelle"
+        "musee-citadelle",
+        "merimee-citadelle"
       ],
       "places": [
         "corti:place:citadelle"
@@ -492,7 +545,7 @@
         5,
         6
       ],
-      "note": "Le Musée distingue le château médiéval de la citadelle française ultérieure.",
+      "note": "Le Musée distingue le château médiéval de la citadelle française ultérieure. Le Musée indique 1419 ; Mérimée PA00099192 indique 1420. Divergence conservée, relation début/achèvement non démontrée.",
       "manuscript_chapters": [
         "manuscript/03-du-castellu-aux-castellacce.md"
       ]
@@ -1407,9 +1460,9 @@
     },
     {
       "id": "corti:event:san-giovanni-recherche-1968",
-      "start": "1968",
+      "start": "1968-03-27",
       "end": null,
-      "precision": "year",
+      "precision": "day",
       "label": "Classement de l’ensemble religieux de San Giovanni",
       "evidence": "archaeological-research-reference",
       "sources": [
@@ -1422,7 +1475,7 @@
         2,
         4
       ],
-      "note": "Église, baptistère et vestiges voisins ; datations à confronter aux recherches.",
+      "note": "Église, baptistère et vestiges voisins ; datations à confronter aux recherches. Date exacte de l’arrêté : 27 mars 1968.",
       "manuscript_chapters": [
         "manuscript/02a-corte-avant-corte.md"
       ]
@@ -1772,6 +1825,226 @@
       "note": "Après rénovation.",
       "manuscript_chapters": [
         "manuscript/07-habiter-corti-au-vingt-et-unieme-siecle.md"
+      ]
+    },
+    {
+      "id": "corti:event:protection-citadelle-1977",
+      "start": "1977-08-10",
+      "end": null,
+      "precision": "day",
+      "label": "Classement partiel de la citadelle",
+      "evidence": "historical-reference",
+      "sources": [
+        "merimee-citadelle"
+      ],
+      "places": [
+        "corti:place:citadelle"
+      ],
+      "plan_chapters": [
+        6,
+        12
+      ],
+      "note": "Selon la notice Mérimée ; la protection ne date pas la construction.",
+      "manuscript_chapters": [
+        "manuscript/03-du-castellu-aux-castellacce.md"
+      ]
+    },
+    {
+      "id": "corti:event:protection-annonciation-1973",
+      "start": "1973-05-02",
+      "end": null,
+      "precision": "day",
+      "label": "Inscription partielle de l’Annonciation",
+      "evidence": "historical-reference",
+      "sources": [
+        "annonciation"
+      ],
+      "places": [
+        "corti:place:annonciation"
+      ],
+      "plan_chapters": [
+        5,
+        6
+      ],
+      "note": "Selon la notice Mérimée ; la protection ne date pas la construction.",
+      "manuscript_chapters": [
+        "manuscript/03a-la-formation-de-la-cite.md"
+      ]
+    },
+    {
+      "id": "corti:event:protection-palais-national-1975",
+      "start": "1975-04-28",
+      "end": null,
+      "precision": "day",
+      "label": "Inscription du Palais National",
+      "evidence": "historical-reference",
+      "sources": [
+        "merimee-palais-national"
+      ],
+      "places": [
+        "corti:place:palais-national"
+      ],
+      "plan_chapters": [
+        8,
+        9
+      ],
+      "note": "Selon la notice Mérimée ; la protection ne date pas la construction.",
+      "manuscript_chapters": [
+        "manuscript/03b-de-theodore-a-paoli.md"
+      ]
+    },
+    {
+      "id": "corti:event:protection-chapelle-sainte-croix-1985",
+      "start": "1985-09-06",
+      "end": null,
+      "precision": "day",
+      "label": "Inscription de Sainte-Croix",
+      "evidence": "historical-reference",
+      "sources": [
+        "sainte-croix"
+      ],
+      "places": [
+        "corti:place:chapelle-sainte-croix"
+      ],
+      "plan_chapters": [
+        5,
+        6
+      ],
+      "note": "Selon la notice Mérimée ; la protection ne date pas la construction.",
+      "manuscript_chapters": [
+        "manuscript/03a-la-formation-de-la-cite.md"
+      ]
+    },
+    {
+      "id": "corti:event:protection-maison-arrighi-casanova-1990",
+      "start": "1990-01-30",
+      "end": null,
+      "precision": "day",
+      "label": "Inscription de la maison Arrighi de Casanova",
+      "evidence": "historical-reference",
+      "sources": [
+        "merimee-arrighi-casanova"
+      ],
+      "places": [
+        "corti:place:maison-arrighi-casanova"
+      ],
+      "plan_chapters": [
+        8,
+        9
+      ],
+      "note": "Selon la notice Mérimée ; la protection ne date pas la construction.",
+      "manuscript_chapters": [
+        "manuscript/03b-de-theodore-a-paoli.md"
+      ]
+    },
+    {
+      "id": "corti:event:protection-immeuble-1-cours-paoli-1995",
+      "start": "1995-01-24",
+      "end": null,
+      "precision": "day",
+      "label": "Inscription partielle du 1 cours Paoli",
+      "evidence": "historical-reference",
+      "sources": [
+        "merimee-1-cours-paoli"
+      ],
+      "places": [
+        "corti:place:immeuble-1-cours-paoli"
+      ],
+      "plan_chapters": [
+        17,
+        20
+      ],
+      "note": "Selon la notice Mérimée ; la protection ne date pas la construction.",
+      "manuscript_chapters": [
+        "manuscript/05-une-ville-au-quotidien.md"
+      ]
+    },
+    {
+      "id": "corti:event:protection-immeuble-2-place-gaffori-1995",
+      "start": "1995-01-24",
+      "end": null,
+      "precision": "day",
+      "label": "Inscription partielle du 2 place Gaffori",
+      "evidence": "historical-reference",
+      "sources": [
+        "gaffori-maison"
+      ],
+      "places": [
+        "corti:place:immeuble-2-place-gaffori"
+      ],
+      "plan_chapters": [
+        8,
+        9
+      ],
+      "note": "Selon la notice Mérimée ; la protection ne date pas la construction.",
+      "manuscript_chapters": [
+        "manuscript/03b-de-theodore-a-paoli.md"
+      ]
+    },
+    {
+      "id": "corti:event:protection-immeuble-11-rue-feracci-1995",
+      "start": "1995-01-24",
+      "end": null,
+      "precision": "day",
+      "label": "Inscription partielle du 11 rue Colonel-Feracci",
+      "evidence": "historical-reference",
+      "sources": [
+        "merimee-11-rue-feracci"
+      ],
+      "places": [
+        "corti:place:immeuble-11-rue-feracci"
+      ],
+      "plan_chapters": [
+        17,
+        20
+      ],
+      "note": "Selon la notice Mérimée ; la protection ne date pas la construction.",
+      "manuscript_chapters": [
+        "manuscript/05-une-ville-au-quotidien.md"
+      ]
+    },
+    {
+      "id": "corti:event:reconstruction-arrighi-1760",
+      "start": "1760",
+      "end": null,
+      "precision": "year",
+      "label": "Reconstruction de la maison Arrighi de Casanova après un incendie",
+      "evidence": "historical-reference",
+      "sources": [
+        "merimee-arrighi-casanova"
+      ],
+      "places": [
+        "corti:place:maison-arrighi-casanova"
+      ],
+      "plan_chapters": [
+        8,
+        9
+      ],
+      "note": "Selon la notice de protection ; archives primaires à rechercher.",
+      "manuscript_chapters": [
+        "manuscript/03b-de-theodore-a-paoli.md"
+      ]
+    },
+    {
+      "id": "corti:event:naissance-joseph-bonaparte-1768",
+      "start": "1768-01-07",
+      "end": null,
+      "precision": "day",
+      "label": "Naissance de Joseph Bonaparte à Corte",
+      "evidence": "historical-reference",
+      "sources": [
+        "merimee-arrighi-casanova"
+      ],
+      "places": [
+        "corti:place:maison-arrighi-casanova"
+      ],
+      "plan_chapters": [
+        8,
+        9
+      ],
+      "note": "Selon la notice de protection ; archives primaires à rechercher.",
+      "manuscript_chapters": [
+        "manuscript/03b-de-theodore-a-paoli.md"
       ]
     }
   ],

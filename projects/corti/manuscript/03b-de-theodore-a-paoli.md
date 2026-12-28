@@ -59,6 +59,8 @@ Il ne s’agit pas de réduire l’université de 1765 à l’idée d’un homme
 
 Élu général en juillet 1755 à la consulte de Casabianca, Pascal Paoli installe à Corte les institutions de la Corse indépendante. La consulte de novembre adopte une Constitution. La ville accueille l’administration, les délibérations et, en 1765, l’université. Pendant cette période, l’histoire locale se confond pour partie avec celle des nouvelles institutions insulaires. L’arrivée des étudiants et des visiteurs, les besoins des services publics et les échanges entre les communautés deviennent des sujets centraux pour l’histoire de la ville.
 
+La maison Arrighi de Casanova, reconstruite en 1760 après un incendie selon sa [notice Mérimée](https://pop.culture.gouv.fr/notice/merimee/PA00099265), témoigne d’une autre dimension de cette histoire. Joseph Bonaparte y naît le 7 janvier 1768, alors que son père réside à Corte. Cette naissance relie l’histoire de la ville à celle de la famille Bonaparte avant même l’annexion française. La notice situe l’événement ; les registres originaux restent à consulter.
+
 La fin de l’expérience paolienne en 1769 ne fait pas disparaître les bâtiments ni les mémoires. Elle ouvre une nouvelle phase de leur histoire : la transformation militaire de la citadelle et le devenir des familles qui avaient vécu au temps de l’indépendance.
 
 Pour lire les documents constitutionnels et leur interprétation, le lecteur peut poursuivre dans le [Livre Vivant 1755](https://1755.acorsica.org/). Pour l’histoire de l’université, le chapitre suivant revient sur ses deux périodes d’existence.
@@ -70,5 +72,5 @@ Pour lire les documents constitutionnels et leur interprétation, le lecteur peu
 - [René Galliani — compte rendu des Mémoires de Costa (1974)](https://www.persee.fr/doc/dhs_0070-6760_1974_num_6_1_2790_t1_0356_0000_3).
 - [LUMI — L’université, une affaire constitutionnelle ?](https://lumi.univ-corse.fr/luniversite-une-affaire-constitutionnelle-la-contribution-du-constitutionnalisme-corse-des-lumieres/).
 - [Erick Miceli — La création de l’università](https://lumi.univ-corse.fr/la-creation-de-luniversita-vue-par-les-agents-de-lintelligence-genoise-a-rome-1755-1765/).
-- [Mérimée — Maison Gaffori](https://pop.culture.gouv.fr/notice/merimee/PA00135324).
+- [Office de tourisme — demeure Gaffori](https://tourisme-centrecorse.corsica/une-decouverte-patrimoniale-de-corte-2/) ; [Mérimée — immeuble du 2 place Gaffori](https://pop.culture.gouv.fr/notice/merimee/PA00135324), identité cadastrale à vérifier.
 - [Inventaire — monument Gaffori](https://pop.culture.gouv.fr/notice/merimee/IA2B001773).
