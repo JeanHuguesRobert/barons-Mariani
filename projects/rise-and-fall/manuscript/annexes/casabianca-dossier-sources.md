@@ -239,3 +239,7 @@ L’annexe [Manuscrits et provenance](casabianca-manuscrits-provenance.md) est c
 ### Provenance Biadelli — troisième recherche extérieure
 
 Les index consulaires de Buenos Aires (film P14637, actes 1893-57 et 1895-15) précisent l’identité des fils du comte Biadelli ; piste d’arrivée maritime en 1928. Trois fiches historiques nouvelles, cinq liens dont trois hypothétiques ; provenance extérieure explicite dans le générateur. Le dossier 393QO carton 399 et l’inventaire C.70.219 de Compiègne sont désormais des localisateurs précis. Voir [Manuscrits et provenance](casabianca-manuscrits-provenance.md).
+
+### Manuscrits et travaux universitaires — quatrième recherche
+
+[Annexe de provenance](casabianca-manuscrits-provenance.md) : thèse Beaucour sur Jean Sari identifiée et localisée dans le Sudoc, cotes TH 132 à Lille et TH 249 (1)–(5) à l’Institut de France ; tome III p.132 cité indépendamment en 1999. Trois ensembles de pages du mémoire Fleur repérés dans Moussia, et photocopie du brouillon Germiny avec correspondance 1963–1964 attestée p.6. Bibliographie originale enrichie sans modifier les références de Moussia.

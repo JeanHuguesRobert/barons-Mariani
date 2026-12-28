@@ -121,3 +121,7 @@ Quatre entrées indépendantes supplémentaires (427 au total), annuaires, somma
 ### Provenance extérieure des fiches — Biadelli-Zubiaurre
 
 434 personnes, 677 relations, 433 fiches, 381 personnes enrichies, 435 notices. Trois fiches historiques hors Moussia, cinq liens dont trois hypothétiques. Le générateur résout les sources primaires extérieures dans les notices liées et indique la provenance des relations. Les nombres du bilan Moussia restent des instantanés de sa première exploration.
+
+### Quatrième passe de localisation des manuscrits
+
+Beaucour : Sudoc 086496123 et 040861554, exemplaires localisés par XML et multiwhere. Fleur : pp.34–42,129–130,158–166 à retrouver. Germiny : brouillon photocopié et lettres 1963–1964 attestés par Moussia. Aucun changement de graphe.

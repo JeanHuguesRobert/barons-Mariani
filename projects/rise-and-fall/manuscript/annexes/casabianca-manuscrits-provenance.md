@@ -125,3 +125,53 @@ Le [répertoire de La Courneuve, série 393QO](https://archivesdiplomatiques.dip
 La BnF recense [Napoléon à l'île d'Elbe, Fernand Beaucour, 2000](https://catalogue.bnf.fr/ark%3A/12148/cb376462068), publication de dix feuillets du Centre d'études napoléoniennes. Ne pas l'assimiler à la thèse citée par Moussia. Le [Centre d'études napoléoniennes](https://www.c-e-n.net/publications) et la [notice d'auteur Persée](https://www.persee.fr/authority/279566) fournissent deux entrées pour identifier cette dernière. Le mémoire de Fleur et le manuscrit de Germiny restent à localiser.
 
 La priorité de la prochaine tranche est de retrouver les autres manuscrits (#193) en parallèle de ces références précises, sans répéter les accès bloqués aux mêmes registres. Les données de la présente passe proviennent de notices et d'index publics ; aucun acte original, dossier de don ou correspondance de Leclerc n'a été lu. Aucune demande envoyée, aucun achat.
+
+## Quatrième passe — les autres travaux antérieurs à Moussia
+
+### Fernand Beaucour : exemplaires localisés
+
+L'identification de la thèse citée p.179 est maintenant fortement corroborée. Le titre exact est *Un fidèle de l'Empereur en son époque : Jean Mathieu Alexandre Sari (1792–1862)*. La [notice Sudoc 086496123](https://www.sudoc.fr/086496123) donne Lille III, 1972, Société de sauvegarde du Château impérial de Pont de Briques, Paris et Wimereux, cinq volumes (974, 492, 855 pages, selon la description). L'[autre notice, 040861554](https://www.sudoc.fr/040861554), sous le titre variant *Un fidèle serviteur de l'Empire : Jean Sari*, indique Louis Trénard comme directeur, thèse de troisième cycle, Lille III, 1972 ; la date de publication bibliographique 1973 apparaît aussi. Ne pas normaliser les différences de notices.
+
+La consultation directe des [données XML 086496123](https://www.sudoc.fr/086496123.xml) et [040861554](https://www.sudoc.fr/040861554.xml) et des services de localisation [multiwhere 086496123](https://www.sudoc.fr/services/multiwhere/086496123) et [040861554](https://www.sudoc.fr/services/multiwhere/040861554) a réussi le 28 décembre 2026 (HTTP 200). Les interfaces HTML étaient inaccessibles via le moteur de consultation.
+
+| Établissement | Cote | Notice |
+|---|---|---|
+| Lille, bibliothèque Georges Lefebvre (HARTIS) | TH 132 | 086496123 |
+| Bibliothèque de l'Institut de France, Paris | TH 249 (1) à (5) | 086496123 |
+| Lille, Agora | 50.377-1972-12 | 040861554 |
+
+La [notice Open Library OL58243767M](https://openlibrary.org/books/OL58243767M.json), interrogée en JSON (HTTP 200), décrit trois tomes répartis en cinq volumes, quarante feuillets de planches, un tirage à cent exemplaires, et précise les parties : texte ; notes et références ; notices biographiques et généalogiques. Identifiants OCLC 3943095 et 23634056 ; provenance des données Harvard. Les quarante feuillets de planches ne sont pas la pagination totale. Moussia qualifiait la thèse de jamais éditée : le catalogue démontre au moins l'existence d'une diffusion matérielle limitée, sans permettre de conclure à une édition commerciale ordinaire.
+
+Le renvoi de 1999 dans *Biographie expliquée de Raymond-Théodore Troplong*, Revue d'histoire des facultés de droit et de la science juridique, no 20, pp.93–120, [p.102, note 62](https://univ-droit.fr/docs/recherche/rhfd/pdf/020-1999/20-1999_p093-120.pdf#page=10), cite explicitement Beaucour, tome III, p.132, à propos de Raphaël. Cette référence rend l'identification du travail de Moussia très solide. La note confirme aussi que le millésime 1737 circule dans les sources, mais ne constitue pas un acte de naissance. La capture visuelle du PDF n'a pas abouti ; le passage est consulté par son texte indexé.
+
+**Action discriminante :** obtenir la table ou l'index du tome III et les pages concernant les Casabianca, notamment p.132, ainsi que les notes correspondantes. Le jugement critique de Moussia sur les 21 pages n'est pas encore vérifiable. Aucun volume complet lu, aucune demande envoyée. La notice de [Persée](https://www.persee.fr/authority/279566) et le [Centre d'études napoléoniennes](https://en.c-e-n.net/publications) sont des entrées complémentaires pour les travaux de l'auteur.
+
+### Fleur de Casabianca : trois ensembles documentaires identifiés
+
+Le [mémoire de Fleur](https://www.persee.fr/doc/camed_0395-9317_1998_num_57_1_1236) est attesté par Michel Vergé-Franceschi, qui reconnaît sa contribution à son article de 1998. La transcription de Moussia apporte des localisateurs précis :
+
+| Dans le mémoire de Fleur | Contenu rapporté par Moussia | Localisateur dans Moussia |
+|---|---|---|
+| pp.34–42 | Deux documents sur la scolarité et l'éducation au collège de Juilly | p.106, note 2 |
+| pp.129–130 | Rapport du contre-amiral Gantheaume après Aboukir | p.108, note 2 |
+| pp.158–166 | Texte du rapport ou discours de Luce sur l'organisation de la Marine, 18 janvier 1796 | p.107 |
+
+La [bibliothèque de Fels de l'ICP](https://bibliotheques.icp.fr/opac/article/theses-et-memoires/type_doc_these) annonce une collection de thèses et mémoires soutenus à l'ICP. Le site a retourné HTTP 403 lors de l'accès direct depuis Fracta2 ; aucune cote individuelle trouvée. La [présentation officielle des bibliothèques](https://www.icp.fr/recherche/bibliotheques) offre une route de coopération documentaire. Les [archives historiques de l'ICP](https://www.icp.fr/recherche/archives) indiquent par ailleurs un délai de cinquante ans pour leurs fonds ordinaires ; ne pas confondre ces conditions avec celles du dépôt de mémoire à la bibliothèque.
+
+La demande utile est désormais identifiable : mémoire de maîtrise d'histoire, Fleur de Casabianca, *Luce de Casabianca*, 1996, dactylographié, avec recherche de l'exemplaire, du sommaire et des trois ensembles ci-dessus. Il reste à vérifier si les sources primaires reproduites sont accessibles séparément, notamment dans les archives parlementaires et de la Marine.
+
+### Joseph de Germiny : du brouillon aux correspondances
+
+La p.6 de Moussia apporte un renseignement décisif absent du simple relevé bibliographique : le comte a échangé des lettres avec son père entre juillet 1963 et janvier 1964 pendant la rédaction de l'étude ; Guite et Moussia disposaient d'une photocopie du brouillon. La bibliographie date le manuscrit de 1968–1971. Il faut donc distinguer la correspondance, le brouillon familial et un état ultérieur éventuel, plutôt que supposer un exemplaire unique.
+
+Une [étude généalogique de la maison d'Ornano, Aubenas, 1979](https://commons.wikimedia.org/wiki/File:Armoiries_primitives_de_la_Maison_d%27Ornano.jpg) est également attribuée à Joseph de Germiny dans la provenance d'une illustration publiée par un membre de la famille. C'est une piste vers ses autres travaux et leurs détenteurs, non une localisation du manuscrit Casabianca. L'ouvrage *Le Cap Corse* de Michel Vergé-Franceschi, [notice M3C de l'Université de Corse](https://m3c.universita.corsica/s/en/item/797), identifie une section à partir de la p.348 consacrée à la branche Franceschi issue de Samanno, dont descendent les Cervoni et les Germiny. La généalogie de ces alliances mérite confrontation avec les pp.61–62 de Moussia, sans déduire une filiation particulière du seul sommaire.
+
+Aucune cote du manuscrit Casabianca ou de la correspondance 1963–1964 n'a été trouvée dans cette recherche. Les deux ensembles sont à rechercher en priorité dans la documentation familiale dont Moussia atteste la possession.
+
+### Philippe Donati et les archives de Paule
+
+Moussia p.6 signale un arbre complet depuis 1400 dressé par Philippe Donati et son travail particulier sur les Rivarola. P.133 note 1, elle indique une transcription intégrale de 344 pages des lettres de Paule et de ses frères (1914–1916). Ce sont deux objets documentaires distincts. Aucune localisation publique de la transcription n'a été identifiée dans cette passe.
+
+### Bilan de la recherche en largeur #193
+
+Un ensemble majeur (Beaucour) est localisé en bibliothèque, trois ensembles de pages précis sont identifiés pour Fleur, et la provenance familiale du brouillon de Germiny est mieux établie. Les Mémoires et Notices de François-Xavier restent à localiser ; les pistes Biadelli et Compiègne sont conservées. La prochaine étape utile est de passer au paquet #195 pour les actes et chroniques accessibles, tout en conservant ces demandes documentaires préparables par référence exacte. Aucune demande externe ni acquisition effectuée.
