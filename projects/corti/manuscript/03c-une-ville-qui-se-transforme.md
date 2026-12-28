@@ -59,6 +59,8 @@ En 1851, une commission cortenaise se constitue pour élever un monument à Pasc
 
 Quelques années plus tard, une autre initiative rend hommage à Jean-Thomas Arrighi de Casanova, duc de Padoue, né à Corte en 1778 et mort en 1853. La délibération municipale du 20 novembre 1862 lance le projet. Auguste Bartholdi réalise le bronze et dessine son piédestal ; le monument est inauguré le 17 mai 1868. Ces dates sont données par l’Inventaire, qui cite les délibérations et les comptes de la commune.
 
+Le 19 mai 1868, Edward Lear arrive à Corte pendant les dernières réjouissances : rues illuminées, musiciens, foule et hébergements saturés. Le 21 mai, il décrit la statue neuve au bord de l'avenue arborée de l'entrée nord de la ville. Son [journal](https://archive.org/details/journaloflandsca00lear) (1870, pp. 167–173) permet de relier le monument à la vie urbaine, au-delà de sa seule histoire administrative.
+
 Les deux figures occupent aujourd’hui des espaces publics de la même ville. Paoli représente le souvenir de l’indépendance ; le duc de Padoue, celui de l’Empire et de la carrière d’un Cortenais dans ses institutions. Leur coexistence montre que la mémoire d’une ville peut accueillir des héritages politiques différents. Les souscriptions, les travaux de terrassement et les cérémonies font aussi partie de l’histoire de ceux qui ont participé à la construction de ces monuments.
 
 ### Une entreprise commune de mémoire

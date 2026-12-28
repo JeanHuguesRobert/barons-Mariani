@@ -274,3 +274,5 @@ Chaque notice de document doit conserver son auteur, son titre, sa date (ou inte
 - [Musée d'Orsay — monument à Paoli](https://anosgrandshommes.musee-orsay.fr/index.php/Detail/objects/4031) : inauguration le 11 juin 1854.
 - [De Baecque — lot 16, compte rendu des fêtes de Corte en mai 1868](https://www.debaecque.fr/lot/80150/8045437-lot-bonaparte-napoleon-prince-inauguration-du-monument-eleve) : notice bibliographique, texte non consulté.
 - [CPIE — Corti d'Eri](https://www.cpie-centrecorse.fr/cpie/presentation/%7BId%7D/%7BName%7D?ID=217606) et [Corse Net Infos — coopération CortiNUM, décembre 2023](https://www.corsenetinfos.corsica/Corti-d-Eri--pour-remonter-le-temps_a75403.html) : fonds photographique et archives orales, pistes de coopération.
+
+- [Edward Lear, *Journal of a Landscape Painter in Corsica*, 1870](https://archive.org/details/journaloflandsca00lear), pp. 164–173 : séjour à Corte du 19 au 21 mai 1868, fêtes du duc de Padoue et paysage urbain ; [notice M3C](https://m3c.universita.corsica/s/co/item/1421).

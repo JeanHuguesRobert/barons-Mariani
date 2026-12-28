@@ -55,6 +55,12 @@ Pour chaque image, rechercher l'auteur, la date, le lieu et la provenance permet
 
 Une histoire du quotidien ne remplace pas l'histoire politique. Elle la complète en faisant apparaître ce que les décisions, les infrastructures et les événements changent dans la vie concrète.
 
+## Une promenade à Corte en 1868
+
+Le journal d'Edward Lear permet de suivre le quotidien de la ville à la veille du chemin de fer. Les 19 et 20 mai 1868, il dessine près des ponts et dans une châtaigneraie située au-delà du confluent des deux rivières, où des bancs bordent une promenade ombragée. Près de la Restonica, les passages répétés de mulets chargés de bois l'obligent à se déplacer pour continuer son dessin. Le 21 mai, il prend un café à 25 centimes et aperçoit un cerf apprivoisé sur la place Paoli. Son auberge est tenue par Pietro Giovanni Andrei et ses deux filles. Le voyageur situe également la statue du duc de Padoue, toute neuve, sur une petite place le long de l'avenue arborée qui mène vers Bastia. ([Lear, 1870, pp. 164–173](https://archive.org/details/journaloflandsca00lear).)
+
+Ces scènes rendent perceptibles les circulations, les lieux de rencontre et les métiers de la ville avant la gare.
+
 ## Les fêtes religieuses, une mémoire en mouvement
 
 Les chapelles ne sont pas uniquement des objets d'histoire architecturale. Elles restent des lieux de rassemblement. Le 13 juin, la fête de saint Antoine relie l'église paroissiale à la chapelle du faubourg. L'Office de tourisme décrit la bénédiction et la distribution des petits pains traditionnels, les *paniotti di Sant'Antone*. Un [reportage du 13 juin 2025](https://www.corsenetinfos.corsica/Corte-les-fideles-reunis-des-l-aube-pour-celebrer-la-Saint-Antoine_a85111.html) documente la procession de la veille depuis l'Annonciation, avec la Cunfraterna di San Teofalu, et les rassemblements matinaux à la chapelle.
@@ -71,7 +77,7 @@ Le 17 mai, le calendrier catholique célèbre saint Pascal Baylon, franciscain e
 
 Le fonds Corti d'Eri recense deux photographies de courses d'ânes sur le cours en mai 1948 ([notice 4693](http://cortideri.fr/?p=4693)). La légende ne précise pas le jour ni la fête. Un autre jalon est certain : le dimanche 17 mai 2015, à l'occasion de l'inauguration de la place Paoli rénovée par la municipalité de Tony Sindali, la presse rapporte la reprise de la tradition de la Saint-Pascal ([article du 21 mai 2015](https://www.corsicainfurmazione.org/77973/corse-inauguration-de-la-place-paoli-a-corte/2015/)). Cela atteste une interruption antérieure, sans en dater le début.
 
-Le 17 mai 1868, Corte inaugurait déjà un monument, celui du duc de Padoue. Un compte rendu imprimé à Bastia la même année décrit les réjouissances à partir du 16 mai ; son texte reste à retrouver. La coïncidence des dates ne suffit pas à établir l'existence de la Saint-Pascal en 1868.
+Le 17 mai 1868, Corte inaugurait déjà un monument, celui du duc de Padoue. Un compte rendu imprimé à Bastia la même année décrit les réjouissances à partir du 16 mai ; son texte reste à retrouver. Mais le peintre anglais Edward Lear arrive le 19 mai, à la fin de ces réjouissances. Son [journal de voyage](https://archive.org/details/journaloflandsca00lear) (1870, pp. 167–168) décrit les illuminations, la musique, les rues pleines de monde et l'hôtel de l'Europe bondé. La fête se prolonge toute la nuit. La coïncidence des dates ne suffit pas à établir l'existence de la Saint-Pascal en 1868.
 
 La présence du monument de Pascal Paoli invite à rechercher une éventuelle dimension civique de la fête, distincte du culte de saint Pascal Baylon ; le programme de la fête ancienne est à retrouver. Le mât de cocagne reste un élément de tradition orale à documenter. Une fête de ce type permettait de partager des jeux, de se retrouver et de faire vivre les espaces publics. Le [dossier d'enquête](https://corti.acorsica.org/ressources/saint-pascal.html) recueille ces pistes et les questions à poser aux habitants.
 

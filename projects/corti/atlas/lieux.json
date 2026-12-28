@@ -325,13 +325,15 @@
         "merimee-statue-paoli",
         "osm:way:804053767",
         "saint-pascal-enquete",
-        "saint-pascal-2015"
+        "saint-pascal-2015",
+        "lear-corte-1868"
       ],
       "events": [
         "corti:event:paoli-statue-1854",
         "corti:event:marche-1950",
         "corti:event:place-paoli-1853",
-        "corti:event:saint-pascal-reprise-2015"
+        "corti:event:saint-pascal-reprise-2015",
+        "corti:event:lear-corte-1868"
       ],
       "manuscript_chapters": [
         "manuscript/05-une-ville-au-quotidien.md",
@@ -405,13 +407,15 @@
         "cortideri:861",
         "padoue-inventaire",
         "monument-morts-corte",
-        "osm:way:1134665747"
+        "osm:way:1134665747",
+        "lear-corte-1868"
       ],
       "events": [
         "corti:event:bartholdi-1865",
         "corti:event:padoue-1902",
         "corti:event:padoue-inauguration-1868",
-        "corti:event:monument-morts-1924"
+        "corti:event:monument-morts-1924",
+        "corti:event:lear-corte-1868"
       ],
       "manuscript_chapters": [
         "manuscript/03c-une-ville-qui-se-transforme.md"
@@ -918,9 +922,12 @@
       "status": "documentary-seed",
       "sources": [
         "office-tourisme-patrimoine",
-        "gaffori-monument"
+        "gaffori-monument",
+        "lear-corte-1868"
       ],
-      "events": [],
+      "events": [
+        "corti:event:lear-corte-1868"
+      ],
       "manuscript_chapters": [
         "manuscript/03b-de-theodore-a-paoli.md",
         "manuscript/03f-les-gaffori-et-la-sincere-amitie.md"
@@ -1017,12 +1024,14 @@
         "merimee-statue-paoli",
         "osm:node:9008616608",
         "paoli-adresse-fabiani-vente-2026",
-        "paoli-e-monumen"
+        "paoli-e-monumen",
+        "lear-corte-1868"
       ],
       "events": [
         "corti:event:commission-paoli-1851",
         "corti:event:paoli-statue-1854",
-        "corti:event:adresse-paoli-vente-2026"
+        "corti:event:adresse-paoli-vente-2026",
+        "corti:event:lear-corte-1868"
       ],
       "manuscript_chapters": [
         "manuscript/03c-une-ville-qui-se-transforme.md"
@@ -1058,12 +1067,14 @@
       "status": "documentary-seed",
       "sources": [
         "padoue-inventaire",
-        "osm:node:5808778506"
+        "osm:node:5808778506",
+        "lear-corte-1868"
       ],
       "events": [
         "corti:event:padoue-deliberation-1862",
         "corti:event:padoue-inauguration-1868",
-        "corti:event:bartholdi-1865"
+        "corti:event:bartholdi-1865",
+        "corti:event:lear-corte-1868"
       ],
       "manuscript_chapters": [
         "manuscript/03c-une-ville-qui-se-transforme.md"
@@ -1077,7 +1088,7 @@
         "coordinate_method": "OSM node",
         "license": "ODbL-1.0"
       },
-      "note": "Auguste Bartholdi ; bronze daté 1866, inauguration le 17 mai 1868. Ensemble des quatre principaux monuments sculptés de Corte.",
+      "note": "Auguste Bartholdi ; bronze daté 1866, inauguration le 17 mai 1868. Ensemble des quatre principaux monuments sculptés de Corte. Lear observe la statue neuve le 21 mai 1868, sur une place de l’avenue arborée de l’entrée de Bastia.",
       "related_links": [
         {
           "label": "Les quatre monuments sculptés",

@@ -5,7 +5,7 @@ affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 date: "2026-12-28"
 last_modified_at: "2026-12-28"
-version: "0.2"
+version: "0.3"
 status: working-paper
 document_role: source
 document_kind: research-note
@@ -52,6 +52,12 @@ La [notice de l'Inventaire général IA2B001768](https://pop.culture.gouv.fr/not
 
 Une source contemporaine particulièrement prometteuse est signalée dans le [catalogue De Baecque, lot 16](https://www.debaecque.fr/lot/80150/8045437-lot-bonaparte-napoleon-prince-inauguration-du-monument-eleve) : *Inauguration du monument élevé au général de division Arrighi de Casanova, duc de Padoue*, compte rendu des fêtes de Corte à partir du 16 mai 1868, Bastia, Ollagnier, 1868, 85 pages. L'attribution à de Forville est donnée entre crochets par le catalogue. Le lot collectif a été vendu 128 euros frais compris ; aucun exemplaire n'a été acquis pour cette enquête. Le texte intégral reste à localiser et à lire, notamment pour le programme des jeux, les lieux, les participants et une éventuelle mention de la Saint-Pascal. La seule coïncidence des dates n'établit ni l'origine ni l'ancienneté de la fête annuelle.
 
+## Un témoin direct : Edward Lear, 19–21 mai 1868
+
+Edward Lear, *Journal of a Landscape Painter in Corsica*, Londres, Robert John Bush, 1870, [exemplaire numérisé](https://archive.org/details/journaloflandsca00lear), pp. 164–173 (texte OCR consulté le 28 décembre 2026 ; [notice M3C](https://m3c.universita.corsica/s/co/item/1421)). Le peintre arrive le 19 mai au crépuscule. Il décrit aux pp. 167–168 les illuminations, les décors transparents, la musique et la foule, l'hôtel de l'Europe complet et le dîner donné par le président Corteggiani au duc, au général et à d'autres invités. Il présente ce jour comme le dernier de trois jours de fêtes liés au dévoilement de la statue ; le bruit se prolonge toute la nuit. Le catalogue du compte rendu de 1868 fait débuter les manifestations le 16 mai : les deux sources n'ont pas nécessairement le même périmètre. Lear n'assiste pas à l'inauguration du 17 mai et ne nomme pas la Saint-Pascal. Il confirme l'ampleur de la fête civique, non sa relation à une tradition annuelle.
+
+Le 20 mai, Lear dessine près du pont de la Restonica puis dans une châtaigneraie au-delà du confluent, où une promenade est aménagée avec des bancs (pp. 169–170). Il observe des mulets portant du bois. Le 21 mai, il note le prix d'un café (25 centimes), la présence d'un cerf apprivoisé sur la place de Paoli, et situe la statue toute neuve d'Arrighi sur une petite place bordant l'avenue arborée de l'entrée depuis Bastia (pp. 172–173). Il identifie l'auberge où il a finalement logé : Pietro Giovanni Andrei, avec ses deux filles. Ces observations enrichissent l'histoire du paysage et de la vie quotidienne ; le site précis de la promenade, de l'hôtel et de l'auberge reste à établir. La planche XXVII, déjà mobilisée pour la couverture du Livre Vivant, appartient à ce même séjour.
+
 ## Des archives orales et des amis de la mémoire cortenaise
 
 Le [CPIE A Rinascita](https://www.cpie-centrecorse.fr/cpie/presentation/%7BId%7D/%7BName%7D?ID=217606) a lancé Corti d'Eri en 2013. Le [reportage du 14 décembre 2023](https://www.corsenetinfos.corsica/Corti-d-Eri--pour-remonter-le-temps_a75403.html) annonce sa coopération avec CortiNUM : environ 4 000 photographies recueillies et une centaine d'heures d'entretiens avec des Cortenais nés avant 1945 dans le cadre de *Tandu in Corti*. Il évoque aussi des parcours mémoriels par QR codes et un projet d'exposition sur les commerces. Ces fonds constituent une piste concrète pour dater les dernières fêtes, retrouver les emplacements et identifier les animations ; leur contenu précis sur la Saint-Pascal n'a pas encore été examiné. Le Livre Vivant peut contribuer en reliant les notices, les témoignages et les lieux de l'atlas, sans dupliquer les fonds.
@@ -67,3 +73,9 @@ Les recherches web n'ont pas fourni la date de cessation ni de preuve indépenda
 
 Le récit rejoint le chapitre « Une ville au quotidien », les fiches [cours Paoli](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-cours-paoli) et [place Paoli](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-place-paoli). La tradition des ânes constitue aussi une piste de coopération avec le [Livre Vivant Rossignol](https://rossignol.baronsmariani.org/). Aucun nouveau point de carte n'est nécessaire tant que le lieu exact du mât n'est pas connu.
 
+
+## Organisation de la recherche — 28 décembre 2026
+
+**Autonome :** dépouiller les récits de voyage numérisés et les catalogues ; confronter les planches XXVII à XXIX aux cartes et photographies ; rechercher la presse de mai 1868 et les programmes de fêtes ; exploiter les notices de Corti d'Eri. Le [Journal de la Corse](https://catalogue.bnf.fr/ark:/12148/cb34417246c) est signalé dans Gallica ; la requête Issues pour 1868 a renvoyé HTTP 403 (Cloudflare) depuis Fracta2. Les numéros de mai n'ont pas été lus : essayer d'autres collections et voies de consultation publiques. L'accès HTTPS direct à Corti d'Eri a échoué au niveau TLS.
+
+**Dépendances extérieures, distinctes du travail autonome :** localisation ou reproduction du compte rendu Ollagnier de 1868 ; consultation des programmes et délibérations non numérisés ; accès aux entretiens Tandu in Corti et aux photographies originales 4693 si elles restent indisponibles en ligne ; témoignages datés sur la cessation et le mât. Suivi dans le [paquet #188](https://github.com/JeanHuguesRobert/barons-Mariani/issues/188). Aucune demande envoyée ; ces dépendances ne suspendent pas les autres recherches.

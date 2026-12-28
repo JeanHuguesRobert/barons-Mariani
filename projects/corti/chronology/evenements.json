@@ -1041,6 +1041,11 @@
       "url": "https://www.debaecque.fr/lot/80150/8045437-lot-bonaparte-napoleon-prince-inauguration-du-monument-eleve",
       "kind": "documentary-notice",
       "label": "Catalogue de vente, lot 16 — compte rendu des fêtes de Corte en mai 1868"
+    },
+    "lear-corte-1868": {
+      "url": "https://archive.org/details/journaloflandsca00lear",
+      "kind": "historical-reference",
+      "label": "Edward Lear — Journal of a Landscape Painter in Corsica (1870), pp. 164–173"
     }
   },
   "events": [
@@ -1551,6 +1556,33 @@
       "note": "Date de cérémonie, distincte de l’inscription 1867. La cérémonie coïncide avec la Saint-Pascal ; un compte rendu imprimé des fêtes à partir du 16 mai est signalé, mais son texte et le lien avec la fête annuelle restent à établir.",
       "manuscript_chapters": [
         "manuscript/03c-une-ville-qui-se-transforme.md"
+      ]
+    },
+    {
+      "id": "corti:event:lear-corte-1868",
+      "start": "1868-05-19",
+      "end": "1868-05-21",
+      "precision": "day",
+      "label": "Edward Lear séjourne à Corte pendant et après les fêtes du duc de Padoue",
+      "evidence": "historical-reference",
+      "sources": [
+        "lear-corte-1868"
+      ],
+      "places": [
+        "corti:place:place-padoue",
+        "corti:place:monument-padoue",
+        "corti:place:place-paoli",
+        "corti:place:monument-paoli",
+        "corti:place:maison-gaffori"
+      ],
+      "plan_chapters": [
+        14,
+        23
+      ],
+      "note": "Témoignage direct : illuminations, musique, foule le 19 mai ; visite de la maison Gaffori (extérieur) le 20 ; statues de Paoli et Padoue le 21. Ne nomme pas la Saint-Pascal.",
+      "manuscript_chapters": [
+        "manuscript/03c-une-ville-qui-se-transforme.md",
+        "manuscript/05-une-ville-au-quotidien.md"
       ]
     },
     {
