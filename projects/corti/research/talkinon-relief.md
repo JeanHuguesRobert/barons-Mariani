@@ -4,7 +4,7 @@ author: "Institut Mariani / C.O.R.S.I.C.A."
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-28"
 last_modified_at: "2026-12-28"
-version: "0.3"
+version: "0.4"
 status: working-paper
 document_role: source
 document_kind: research-note
@@ -134,3 +134,19 @@ Huit nouveaux profils directs IGN ont été obtenus, coordonnées explicites con
 | Maison de Minesteggio | −3,85 | −0,74 | +3,97 |
 
 Une marge positive signifie une ligne de vue théorique dégagée aux points échantillonnés. Les petites marges sont sensibles aux erreurs et à la végétation ; en particulier, Santa Mariona à 5 m reste limite. Ce résultat établit l'intérêt topographique de l'emplacement, non l'existence historique d'une tour. Les [profils numériques directs](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/research/relief/promontoire-3d.json) sont conservés. Le point 38 reste la proposition 2D initiale.
+
+
+## Accessibilité du promontoire
+
+Le 28 décembre 2026, le Principal estime que le point 44 offre un point de vue exceptionnel sur Corte et qu'il est nettement plus accessible depuis la ville que le Monte Cecu. Cette appréciation ajoute un critère à la comparaison topographique : non seulement ce qu'un observateur pourrait voir, mais aussi l'effort nécessaire pour atteindre et occuper le site.
+
+Les profils directs IGN déjà conservés dans `relief/promontoire-3d.json` et `relief/samples.json` (maximum local E du Monte Cecu) permettent une première comparaison, sans nouvelle acquisition :
+
+| Repère de départ | Distance au promontoire (m) | Dénivelé net (m) | Distance au Monte Cecu (m) | Dénivelé net (m) |
+|---|---:|---:|---:|---:|
+| Place Paoli | 1948 | 211 | 2796 | 321 |
+| Citadelle | 1963 | 165 | 2824 | 275 |
+| Gare | 2120 | 248 | 2898 | 358 |
+| U Casinu | 1292 | 178 | 2159 | 288 |
+
+Depuis la place Paoli, le promontoire est environ 30 % plus proche et 110 m moins élevé que le sommet. Distances à vol d'oiseau et dénivelés nets, non distances pédestres, dénivelés cumulés ou temps de marche. Il reste à rechercher les chemins effectivement praticables, leurs pentes, leurs obstacles et, pour l'enquête historique, leurs attestations anciennes. Un poste de guet régulièrement occupé pourrait bénéficier d'un accès plus facile pour les relèves, le ravitaillement et les communications : c'est un critère fonctionnel de l'hypothèse, non une preuve d'occupation ancienne. Le point 44 reste également un candidat à étudier comme belvédère naturel contemporain.
