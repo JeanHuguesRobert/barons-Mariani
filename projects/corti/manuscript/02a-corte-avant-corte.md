@@ -80,6 +80,24 @@ Le Principal a identifié, comme hypothèse personnelle, un point révisé à **
 
 Cette situation justifie de distinguer dans l'atlas quatre niveaux : le nom antique `Talkinon`, le territoire/pieve `Talcini`, la localisation de travail `Santa Mariona / I Bagni` et les points candidats permettant de tester la géographie locale.
 
+## Un possible réseau de regards : du Tavignano au Golo
+
+L'enquête sur Talkinon et Minesteggio ouvre une question plus large que la seule localisation d'un établissement antique. La géographie de Corte peut être lue comme un nœud entre deux grands systèmes de vallée : le **Tavignano**, qui relie l'intérieur oriental à Aléria, et le **Golo**, auquel on accède vers Ponte Leccia.
+
+Une boucle géographique à tester relie ainsi **Aléria → Tavignano → Corte / Minesteggio → Ponte Leccia → Golo → mer**. Il ne s'agit pas encore d'affirmer une route romaine continue. Il s'agit de reconnaître un ensemble de corridors, de seuils et de passages dont la surveillance aurait pu avoir une valeur stratégique.
+
+Aléria domine le Tavignano et son estuaire ; les reliefs entre Venaco et Ponte Leccia sont entaillés par le Tavignano, le Golo et leurs affluents ; Ponte Leccia constitue un carrefour de vallées, notamment avec la Casaluna, l'Asco et la Tartagine. ([Jehasse, 1961](https://www.persee.fr/doc/crai_0065-0536_1961_num_105_2_11359); [Grelou, 1972](https://www.persee.fr/doc/medit_0025-8296_1972_num_10_2_1427); [Atlas des paysages — vallée du Golu](https://www.corse.developpement-durable.gouv.fr/IMG/pdf/3-13-Vallee_du_Golu.pdf))
+
+Cette géographie rencontre un contexte romain déjà documenté : les recherches sur la moyenne vallée du Tavignano discutent un *praesidium* vers Poggio di Venaco / Riventosa, interprété comme un point de contrôle des voies de pénétration vers l'intérieur. ([Zucca, *Corse romaine*](https://iris.uniss.it/bitstream/11388/261445/1/Zucca_R_Corsica_romana.pdf))
+
+Une nouvelle hypothèse peut donc être testée : un tel dispositif aurait pu être complété par des points d'observation plus petits, éventuellement de type *specula*, placés sur des hauteurs et reliés par visibilité. La comparaison avec les tours génoises est ici **fonctionnelle et topographique**, non une affirmation de continuité historique.
+
+Le point candidat **42.323699, 9.155066**, au nord-est de Minesteggio, devient ainsi un objet particulièrement intéressant à tester : non pas seulement « y avait-il une tour ? », mais **ce relief constitue-t-il un point remarquablement efficace pour observer plusieurs corridors du système Tavignano–Corte–Ponte Leccia–Golo ?**
+
+Le test doit être géométrique avant d'être interprétatif : modèle numérique de terrain, vuesheds, hauteurs d'observation différenciées et recherche inverse des autres points offrant plusieurs intervisibilités. Une convergence archéologique, topographique et documentaire serait nécessaire avant de transformer cette hypothèse en proposition historique.
+
+Voir la [note de recherche dédiée au réseau romain Tavignano–Corte–Golo](../research/reseau-romain-tavignano-golo.md).
+
 ## Ce que les travaux de Pergola ajoutent à cette longue durée
 
 L’étude de 1979 ne présente pas Santa Mariona comme un simple édifice isolé : elle traite ensemble l’église, son environnement, la topographie et le problème de la reconstitution d’une pieve rurale. Pergola insiste précisément sur les lacunes documentaires et sur la nécessité de croiser fouilles, sources historiques et enquête topographique. Cette méthode est utile au Livre Vivant : elle interdit de transformer une tradition locale, un toponyme ou une datation stylistique en certitude historique sans chaîne de preuves. ([Pergola, 1979](https://www.persee.fr/doc/mefr_0223-5110_1979_num_91_1_5176))
