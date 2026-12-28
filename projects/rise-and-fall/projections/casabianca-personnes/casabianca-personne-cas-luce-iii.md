@@ -31,6 +31,10 @@ Moussia cite l'acte de baptême du 13 janvier 1763 à Saint-Martin de Vescovato 
 
 *Source : Moussia (2010), p. 105–107.*
 
+Moussia retrace la mémoire matérielle de Luce : buste réalisé par Courtet en 1872, déplacé de Versailles vers l'Arc de Triomphe puis le musée naval de Toulon ; copie exposée à Corte en 2009. Elle rapporte la dénomination d'une rue de Bastia en 1941, les fouilles d'Aboukir et les commémorations de Vescovato en 2002. Un couvert ayant appartenu à Luce est transmis en 1827 à un cousin Neri, selon Moussia.
+
+*Source : Moussia (2010), p. 108–109.*
+
 ## Sources indépendantes et confrontation
 
 L'article de Michel Vergé-Franceschi, publié en 1998, mobilise notamment le mémoire de maîtrise de Fleur de Casabianca. Il confirme le décès de Luce et de Giocante à Aboukir ; ce mémoire constitue une piste de coopération et de recherche.

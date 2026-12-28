@@ -75,6 +75,21 @@ Les six premiers sont recensés par Moussia (pp.167–176). La septième unité 
 
 Le livre de 2010 se termine par le souhait de Moussia que la Marine transmette le nom à une autre unité. L'annonce officielle de la future unité confirme que cette transmission est prévue. C'est un prolongement documentaire particulièrement significatif de son travail.
 
+## La mémoire de Luce et Giocante au-delà des bâtiments de la Marine
+
+Moussia consigne plusieurs repères supplémentaires (pp.108–109), qui permettent de suivre la transmission publique et familiale du souvenir d'Aboukir :
+
+| Date | Objet ou événement rapporté | Localisateur |
+|---|---|---|
+| 1827 | Couvert de Luce transmis par Véronique de la branche Rossi à Pierre de la branche Neri pour la naissance de son fils Luce ; Moussia en indique la conservation en 2010. | 108, note 1 |
+| 1872 | Buste de Luce réalisé par Courtet, placé à Versailles ; déplacement à l'Arc de Triomphe en 1929, puis au musée naval de Toulon. | 108 |
+| 30 septembre 1941 | Dénomination d'une rue de Bastia en mémoire du commandant Luce. | 109 |
+| 1983–1985 | Fouilles sous-marines d'Aboukir conduites par Jacques Dumas ; nouvelle campagne à partir de 1996 sous la direction de Franck Goddio. | 109 |
+| 3–4 août 2002 | Commémorations à Vescovato : travaux scolaires, conférences, stèle et place dédiée à Luce et Giocante. | 109 |
+| 2009 | Copie du buste présentée à Corte lors de l'exposition « Napoléon et les Corses ». | 108 |
+
+Ce relevé est issu de Moussia ; l'identification des objets, des archives des cérémonies et des lieux de conservation actuels reste dans #196. Le couvert de 1827 constitue aussi un témoignage de la transmission entre les deux branches anciennes.
+
 ## Sources de Moussia à retrouver
 
 La plaquette de l'aspirant Pimor de 1984, les deux ouvrages du commandant L'Herminier (1949, 1952), les travaux de Lepotier, Gambiez, Griffi et Preziosi, Blanchard, ainsi que le journal de bord de l'enseigne Cabon publié dans Cols bleus en 2007. Les photographies, archives des chantiers, cérémonies, emblèmes et témoignages familiaux forment un corpus distinct. Ne pas confondre le kiosque original et sa restitution à Bastia ; le récit p.173 date une cérémonie du 4 novembre 2003, tandis que des publications ultérieures donnent une inauguration en 2004 : vérifier la chronologie.

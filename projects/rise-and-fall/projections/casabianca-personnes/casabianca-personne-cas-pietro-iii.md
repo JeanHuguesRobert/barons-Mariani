@@ -27,6 +27,10 @@ Baptisé à Venzolasca en 1709, épouse Marie-Marsilia Mariotti de Borgo. Testam
 
 *Source : Moussia (2010), p. 22, 27.*
 
+Moussia indique expressément n'avoir trouvé aucun document établissant un rôle de Pietro III dans les troubles politiques de 1729 à 1769. Sa réserve éventuelle à l'égard des insurrections populaires reste une hypothèse de l'autrice.
+
+*Source : Moussia (2010), p. 26.*
+
 ## Parents
 
 - [Francesco-Saverio I de Casabianca](casabianca-personne-cas-francesco-saverio-i.md) — Moussia, relevé antérieur.

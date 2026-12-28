@@ -30,6 +30,10 @@ Médiateur entre les chefs corses dans les années 1740, commandant d'Ampugnani,
 
 *Source : Moussia (2010), p. 105–106.*
 
+Moussia le compte parmi les Nobles Douze en 1770, 1772, 1773 et 1781. En 1779, il participe avec Charles de Bonaparte à une commission de six membres chargée de l'orientation professionnelle des enfants, d'après Louis Villat.
+
+*Source : Moussia (2010), p. 25–26.*
+
 ## Parents
 
 - [Quilico III de Casabianca](casabianca-personne-cas-quilico-iii.md) — p.153.

@@ -1,0 +1,248 @@
+---
+title: "Casabianca — audit paginé de couverture de Moussia"
+author: "Jean Hugues Noël Robert, baron Mariani"
+date: "2026-12-28"
+language: fr
+document_role: source-dossier
+document_kind: documentary-audit
+visibility: public
+status: working-draft
+update_policy: UP-DEFAULT-REVIEWED
+generated_by: ChatGPT
+---
+
+# Audit paginé de couverture de Moussia
+
+[Lire Moussia (2010)](https://riseandfall.baronsmariani.org/ressources/moussia-2010.html) · [Dossier des sources](casabianca-dossier-sources.md) · [Annuaire](https://riseandfall.baronsmariani.org/ressources/casabianca-annuaire.html)
+
+Première passe de couverture structurelle, 28 décembre 2026. Source : transcription native paginée de *La famille de Casabianca de 1400 à nos jours*, 192 pages, SHA-256 de la transcription de travail `78609a7d2d8fb49ad4ea8db04e8052588df22f259cb58ee090e5550672ca1745`. Le PDF reste la source primaire ; aucune nouvelle copie intégrale dans Git.
+
+## Méthode et limites
+
+Chaque page a été classée et rapprochée des localisateurs explicites des TSV canoniques (biographies, personnes, relations, bibliographie, index). Un intervalle de pages est développé en pages individuelles. Les nombres sont des **comptages d'entrées citant la page**, pas des nombres de faits vérifiés. Un renvoi large ne démontre ni l'exploitation de chaque épisode ni l'exhaustivité. Les relations sans localisateur explicite ne sont pas imputées arbitrairement à une page ; une référence narrative peut exister dans le chapitre sans renvoi biographique. Les classes et les tâches restantes relèvent d'un jugement éditorial, pas d'un score automatique de complétude. Les tableaux ne sont pas validés par le seul texte extrait. Les notes des pages de titre restent à examiner si elles contiennent des informations historiques.
+
+## Résultat de la passe
+
+| Classe | Pages |
+|---|---:|
+| Paratexte | 19 |
+| Blanche | 27 |
+| Récit | 106 |
+| Tableau | 19 |
+| Patrimoine | 12 |
+| Image | 1 |
+| Bibliographie | 3 |
+| Index | 3 |
+| Sommaire | 2 |
+
+Sur 106 pages de récit, 102 portent au moins un renvoi biographique direct après la présente tranche. Avant celle-ci, 10 pages n’en avaient pas (9, 10, 11, 21, 23, 24, 25, 26, 108, 109). Il en reste 4 (9, 21, 23, 24). Les pages sans renvoi sont principalement du contexte historique, déjà partiellement exploité dans le récit ; elles ne sont pas assimilées à des pages ignorées. Le registre atteint 225 personnes enrichies et 266 entrées.
+
+## Priorités de collation en largeur
+
+1. Pages 9–12, 21, 23–26 : distinguer contexte institutionnel, vie économique, faits familiaux et hypothèses de Moussia. La tranche présente complète Rinuccio, Jean-Quilico, Pietro III et le contexte du XVIIe siècle ; pp.23–24 restent à détailler.
+2. Pages 45–49, 63–76, 113–118 : une longue notice biographique masque de nombreux actes, lettres et épisodes. Faire une liste d'assertions distinctes avant de rechercher les originaux (#193/#195).
+3. Pages 108–109 : mémoire matérielle de Luce et Giocante et notice de Faustine, maintenant enrichies ; retrouver les objets et archives dans #196.
+4. Pages 139–158 : contrôler les traits de filiation, homonymes et descendants récents. Le nombre de personnes et d'arêtes ne mesure pas la couverture des cellules du tableau. Les branches récentes n'ont pas encore été intégralement transcrites.
+5. Pages 161–163 et 167–176 : compléter l'inventaire patrimonial et visuel, chronologie des unités et monuments, sans attendre la recherche des actes originaux.
+6. Pages 179–187 : collationner la bibliographie et l'index avec les références effectives ; distinguer personnes du graphe, personnes externes et notions.
+
+Les recherches spécialisées restent dans #193–196 et #97. La présente passe ne les déclenche pas.
+
+## Inventaire des 192 pages
+
+B = notices biographiques ; P = personnes ; R = relations ; Bib = bibliographie ; I = index. « Renvoi » ne signifie pas « intégralement couvert ».
+
+| Page | Classe | Ensemble | B | P | R | Bib | I | État | Travail restant |
+|---:|---|---|---:|---:|---:|---:|---:|---|---|
+| 1 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
+| 2 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 3 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
+| 4 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 5 | Récit | Avant-propos | 3 | 1 | 0 | 0 | 0 | Renvoi biographique | Réseau et provenance ; fonds #193 |
+| 6 | Récit | Avant-propos | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Réseau et provenance ; fonds #193 |
+| 7 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
+| 8 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 9 | Récit | Origines | 0 | 0 | 0 | 0 | 0 | Pas de renvoi bio direct | Chroniques, Caporali et Rinuccio ; #193/#195 |
+| 10 | Récit | Origines | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Chroniques, Caporali et Rinuccio ; #193/#195 |
+| 11 | Récit | Origines | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Chroniques, Caporali et Rinuccio ; #193/#195 |
+| 12 | Récit | Origines | 2 | 2 | 0 | 0 | 0 | Renvoi biographique | Chroniques, Caporali et Rinuccio ; #193/#195 |
+| 13 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
+| 14 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 15 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
+| 16 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 17 | Récit | Neri anciens | 3 | 1 | 0 | 0 | 0 | Renvoi biographique | Filiations ; contexte socio-économique p.21 |
+| 18 | Récit | Neri anciens | 4 | 2 | 0 | 0 | 0 | Renvoi biographique | Filiations ; contexte socio-économique p.21 |
+| 19 | Récit | Neri anciens | 3 | 2 | 0 | 0 | 0 | Renvoi biographique | Filiations ; contexte socio-économique p.21 |
+| 20 | Récit | Neri anciens | 5 | 7 | 0 | 0 | 0 | Renvoi biographique | Filiations ; contexte socio-économique p.21 |
+| 21 | Récit | Neri anciens | 0 | 0 | 0 | 0 | 0 | Pas de renvoi bio direct | Filiations ; contexte socio-économique p.21 |
+| 22 | Récit | Pietro III et Révolution | 1 | 1 | 0 | 0 | 0 | Renvoi biographique | Contexte pp.23–26 ; actes et fratries #195 |
+| 23 | Récit | Pietro III et Révolution | 0 | 0 | 0 | 0 | 0 | Pas de renvoi bio direct | Contexte pp.23–26 ; actes et fratries #195 |
+| 24 | Récit | Pietro III et Révolution | 0 | 0 | 0 | 0 | 0 | Pas de renvoi bio direct | Contexte pp.23–26 ; actes et fratries #195 |
+| 25 | Récit | Pietro III et Révolution | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Contexte pp.23–26 ; actes et fratries #195 |
+| 26 | Récit | Pietro III et Révolution | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Contexte pp.23–26 ; actes et fratries #195 |
+| 27 | Récit | Pietro III et Révolution | 3 | 1 | 0 | 0 | 0 | Renvoi biographique | Contexte pp.23–26 ; actes et fratries #195 |
+| 28 | Récit | Pietro III et Révolution | 6 | 1 | 0 | 0 | 0 | Renvoi biographique | Contexte pp.23–26 ; actes et fratries #195 |
+| 29 | Récit | Lignée directe récente | 5 | 4 | 0 | 0 | 0 | Renvoi biographique | Carrières, migrations ; descendants récents à collationner |
+| 30 | Récit | Lignée directe récente | 3 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières, migrations ; descendants récents à collationner |
+| 31 | Récit | Lignée directe récente | 2 | 1 | 0 | 0 | 0 | Renvoi biographique | Carrières, migrations ; descendants récents à collationner |
+| 32 | Récit | Lignée directe récente | 3 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières, migrations ; descendants récents à collationner |
+| 33 | Récit | Lignée directe récente | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières, migrations ; descendants récents à collationner |
+| 34 | Récit | Lignée directe récente | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières, migrations ; descendants récents à collationner |
+| 35 | Récit | Lignée directe récente | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières, migrations ; descendants récents à collationner |
+| 36 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 37 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
+| 38 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 39 | Récit | Collatéraux Neri | 4 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
+| 40 | Récit | Collatéraux Neri | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
+| 41 | Récit | Collatéraux Neri | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
+| 42 | Récit | Collatéraux Neri | 5 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
+| 43 | Récit | Collatéraux Neri | 8 | 4 | 0 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
+| 44 | Récit | Collatéraux Neri | 8 | 3 | 0 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
+| 45 | Récit | Joseph-Marie | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Décomposer la longue notice et contrôler actes #195 |
+| 46 | Récit | Joseph-Marie | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Décomposer la longue notice et contrôler actes #195 |
+| 47 | Récit | Joseph-Marie | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Décomposer la longue notice et contrôler actes #195 |
+| 48 | Récit | Joseph-Marie | 4 | 0 | 0 | 0 | 0 | Renvoi biographique | Décomposer la longue notice et contrôler actes #195 |
+| 49 | Récit | Joseph-Marie | 6 | 0 | 1 | 0 | 0 | Renvoi biographique | Décomposer la longue notice et contrôler actes #195 |
+| 50 | Récit | Neri et Mariani | 3 | 0 | 0 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
+| 51 | Récit | Neri et Mariani | 8 | 5 | 2 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
+| 52 | Récit | Neri et Mariani | 6 | 0 | 0 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
+| 53 | Récit | Neri et Mariani | 4 | 4 | 0 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
+| 54 | Récit | Neri et Mariani | 5 | 5 | 0 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
+| 55 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
+| 56 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 57 | Récit | Joyeux | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrière et mémoires ; #193/#195 |
+| 58 | Récit | Joyeux | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrière et mémoires ; #193/#195 |
+| 59 | Récit | Joyeux | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrière et mémoires ; #193/#195 |
+| 60 | Récit | Joyeux | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrière et mémoires ; #193/#195 |
+| 61 | Récit | Joyeux | 6 | 1 | 0 | 0 | 0 | Renvoi biographique | Carrière et mémoires ; #193/#195 |
+| 62 | Récit | Joyeux | 4 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrière et mémoires ; #193/#195 |
+| 63 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
+| 64 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
+| 65 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
+| 66 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
+| 67 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
+| 68 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
+| 69 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
+| 70 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
+| 71 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
+| 72 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
+| 73 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
+| 74 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
+| 75 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
+| 76 | Récit | François-Xavier III et Raphaël II | 3 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
+| 77 | Récit | François-Xavier III et Raphaël II | 4 | 8 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
+| 78 | Récit | François-Xavier III et Raphaël II | 6 | 3 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
+| 79 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
+| 80 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 81 | Récit | Branche sénatoriale | 1 | 1 | 0 | 0 | 0 | Renvoi biographique | Carrières, réforme et maison ; collation |
+| 82 | Récit | Branche sénatoriale | 4 | 6 | 0 | 0 | 0 | Renvoi biographique | Carrières, réforme et maison ; collation |
+| 83 | Récit | Branche sénatoriale | 4 | 2 | 0 | 0 | 0 | Renvoi biographique | Carrières, réforme et maison ; collation |
+| 84 | Récit | Branche sénatoriale | 5 | 5 | 8 | 0 | 0 | Renvoi biographique | Carrières, réforme et maison ; collation |
+| 85 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
+| 86 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 87 | Récit | Ampugnani, Normandie, Bastia | 7 | 9 | 0 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
+| 88 | Récit | Ampugnani, Normandie, Bastia | 13 | 15 | 4 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
+| 89 | Récit | Ampugnani, Normandie, Bastia | 7 | 10 | 4 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
+| 90 | Récit | Ampugnani, Normandie, Bastia | 10 | 10 | 0 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
+| 91 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
+| 92 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 93 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
+| 94 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 95 | Récit | Rossi directs | 11 | 1 | 0 | 0 | 0 | Renvoi biographique | Filiations, variantes et actes #195 |
+| 96 | Récit | Rossi directs | 14 | 10 | 0 | 0 | 0 | Renvoi biographique | Filiations, variantes et actes #195 |
+| 97 | Récit | Rossi directs | 5 | 6 | 0 | 0 | 0 | Renvoi biographique | Filiations, variantes et actes #195 |
+| 98 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 99 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
+| 100 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 101 | Récit | Giacomo et Jean-Quilico | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Engagements, correspondance et actes #195 |
+| 102 | Récit | Giacomo et Jean-Quilico | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Engagements, correspondance et actes #195 |
+| 103 | Récit | Giacomo et Jean-Quilico | 3 | 0 | 0 | 0 | 0 | Renvoi biographique | Engagements, correspondance et actes #195 |
+| 104 | Récit | Giacomo et Jean-Quilico | 2 | 1 | 0 | 0 | 0 | Renvoi biographique | Engagements, correspondance et actes #195 |
+| 105 | Récit | Giacomo et Jean-Quilico | 5 | 2 | 0 | 0 | 0 | Renvoi biographique | Engagements, correspondance et actes #195 |
+| 106 | Récit | Luce, Giocante et Faustine | 6 | 3 | 0 | 0 | 0 | Renvoi biographique | Carrière, mémoire et témoignages ; #193/#196 |
+| 107 | Récit | Luce, Giocante et Faustine | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrière, mémoire et témoignages ; #193/#196 |
+| 108 | Récit | Luce, Giocante et Faustine | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrière, mémoire et témoignages ; #193/#196 |
+| 109 | Récit | Luce, Giocante et Faustine | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrière, mémoire et témoignages ; #193/#196 |
+| 110 | Récit | Luce, Giocante et Faustine | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrière, mémoire et témoignages ; #193/#196 |
+| 111 | Récit | Luce, Giocante et Faustine | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrière, mémoire et témoignages ; #193/#196 |
+| 112 | Récit | Luce, Giocante et Faustine | 1 | 1 | 0 | 0 | 0 | Renvoi biographique | Carrière, mémoire et témoignages ; #193/#196 |
+| 113 | Récit | Raphaël III et descendants | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Actes, lettres et sept rameaux ; #194/#195 |
+| 114 | Récit | Raphaël III et descendants | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Actes, lettres et sept rameaux ; #194/#195 |
+| 115 | Récit | Raphaël III et descendants | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Actes, lettres et sept rameaux ; #194/#195 |
+| 116 | Récit | Raphaël III et descendants | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Actes, lettres et sept rameaux ; #194/#195 |
+| 117 | Récit | Raphaël III et descendants | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Actes, lettres et sept rameaux ; #194/#195 |
+| 118 | Récit | Raphaël III et descendants | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Actes, lettres et sept rameaux ; #194/#195 |
+| 119 | Récit | Raphaël III et descendants | 8 | 0 | 0 | 0 | 0 | Renvoi biographique | Actes, lettres et sept rameaux ; #194/#195 |
+| 120 | Récit | Raphaël III et descendants | 13 | 9 | 0 | 0 | 0 | Renvoi biographique | Actes, lettres et sept rameaux ; #194/#195 |
+| 121 | Récit | Raphaël III et descendants | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Actes, lettres et sept rameaux ; #194/#195 |
+| 122 | Récit | Raphaël III et descendants | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Actes, lettres et sept rameaux ; #194/#195 |
+| 123 | Récit | Raphaël III et descendants | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Actes, lettres et sept rameaux ; #194/#195 |
+| 124 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 125 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
+| 126 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 127 | Récit | Donati et Rivarola | 11 | 8 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
+| 128 | Récit | Donati et Rivarola | 2 | 2 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
+| 129 | Récit | Donati et Rivarola | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
+| 130 | Récit | Donati et Rivarola | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
+| 131 | Récit | Donati et Rivarola | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
+| 132 | Récit | Donati et Rivarola | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
+| 133 | Récit | Donati et Rivarola | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
+| 134 | Récit | Donati et Rivarola | 7 | 12 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
+| 135 | Récit | Donati et Rivarola | 2 | 6 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
+| 136 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 137 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
+| 138 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 139 | Tableau | Tableaux | 0 | 3 | 2 | 0 | 0 | Collation partielle | Collation visuelle et descendants récents |
+| 140 | Tableau | Tableaux | 0 | 38 | 40 | 0 | 0 | Collation partielle | Collation visuelle et descendants récents |
+| 141 | Tableau | Tableaux | 0 | 21 | 29 | 0 | 0 | Collation partielle | Collation visuelle et descendants récents |
+| 142 | Tableau | Tableaux | 0 | 25 | 37 | 0 | 0 | Collation partielle | Collation visuelle et descendants récents |
+| 143 | Tableau | Tableaux | 0 | 48 | 65 | 0 | 0 | Collation partielle | Collation visuelle et descendants récents |
+| 144 | Tableau | Tableaux | 0 | 6 | 8 | 0 | 0 | Collation partielle | Collation visuelle et descendants récents |
+| 145 | Tableau | Tableaux | 0 | 0 | 0 | 0 | 0 | Collation partielle | Collation visuelle et descendants récents |
+| 146 | Tableau | Tableaux | 0 | 52 | 85 | 0 | 0 | Collation partielle | Collation visuelle et descendants récents |
+| 147 | Tableau | Tableaux | 0 | 27 | 39 | 0 | 0 | Collation partielle | Collation visuelle et descendants récents |
+| 148 | Tableau | Tableaux | 0 | 22 | 31 | 0 | 0 | Collation partielle | Collation visuelle et descendants récents |
+| 149 | Tableau | Tableaux | 0 | 31 | 48 | 0 | 0 | Collation partielle | Collation visuelle et descendants récents |
+| 150 | Tableau | Tableaux | 0 | 22 | 36 | 0 | 0 | Collation partielle | Collation visuelle et descendants récents |
+| 151 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 152 | Tableau | Tableaux | 0 | 30 | 32 | 0 | 0 | Collation partielle | Collation visuelle et descendants récents |
+| 153 | Tableau | Tableaux | 0 | 29 | 47 | 0 | 0 | Collation partielle | Collation visuelle et descendants récents |
+| 154 | Tableau | Tableaux | 0 | 16 | 24 | 0 | 0 | Collation partielle | Collation visuelle et descendants récents |
+| 155 | Tableau | Tableaux | 0 | 26 | 41 | 0 | 0 | Collation partielle | Collation visuelle et descendants récents |
+| 156 | Tableau | Tableaux | 0 | 6 | 8 | 0 | 0 | Collation partielle | Collation visuelle et descendants récents |
+| 157 | Tableau | Tableaux | 0 | 6 | 9 | 0 | 0 | Collation partielle | Collation visuelle et descendants récents |
+| 158 | Tableau | Tableaux | 0 | 16 | 26 | 0 | 0 | Collation partielle | Collation visuelle et descendants récents |
+| 159 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
+| 160 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 161 | Patrimoine | Titres et armoiries | 0 | 0 | 0 | 0 | 0 | Annexe existante | Annexe patrimoniale ; actes #195 et iconographie #196 |
+| 162 | Patrimoine | Titres et armoiries | 0 | 0 | 0 | 0 | 0 | Annexe existante | Annexe patrimoniale ; actes #195 et iconographie #196 |
+| 163 | Image | Armoiries | 0 | 0 | 0 | 0 | 0 | À collationner | Consulter original p.163 (#196) |
+| 164 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 165 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
+| 166 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 167 | Patrimoine | Mémoire navale | 0 | 0 | 0 | 0 | 0 | Annexe existante | Annexe patrimoniale ; archives et monuments #196 |
+| 168 | Patrimoine | Mémoire navale | 0 | 0 | 0 | 0 | 0 | Annexe existante | Annexe patrimoniale ; archives et monuments #196 |
+| 169 | Patrimoine | Mémoire navale | 0 | 0 | 0 | 0 | 0 | Annexe existante | Annexe patrimoniale ; archives et monuments #196 |
+| 170 | Patrimoine | Mémoire navale | 0 | 0 | 0 | 0 | 0 | Annexe existante | Annexe patrimoniale ; archives et monuments #196 |
+| 171 | Patrimoine | Mémoire navale | 0 | 0 | 0 | 0 | 0 | Annexe existante | Annexe patrimoniale ; archives et monuments #196 |
+| 172 | Patrimoine | Mémoire navale | 0 | 0 | 0 | 0 | 0 | Annexe existante | Annexe patrimoniale ; archives et monuments #196 |
+| 173 | Patrimoine | Mémoire navale | 0 | 0 | 0 | 0 | 0 | Annexe existante | Annexe patrimoniale ; archives et monuments #196 |
+| 174 | Patrimoine | Mémoire navale | 0 | 0 | 0 | 0 | 0 | Annexe existante | Annexe patrimoniale ; archives et monuments #196 |
+| 175 | Patrimoine | Mémoire navale | 0 | 0 | 0 | 0 | 0 | Annexe existante | Annexe patrimoniale ; archives et monuments #196 |
+| 176 | Patrimoine | Mémoire navale | 0 | 0 | 0 | 0 | 0 | Annexe existante | Annexe patrimoniale ; archives et monuments #196 |
+| 177 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
+| 178 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 179 | Bibliographie | Bibliographie | 0 | 0 | 0 | 22 | 0 | Relevé existant | Références structurées ; localisation différée |
+| 180 | Bibliographie | Bibliographie | 0 | 0 | 0 | 21 | 0 | Relevé existant | Références structurées ; localisation différée |
+| 181 | Bibliographie | Bibliographie | 0 | 0 | 0 | 17 | 0 | Relevé existant | Références structurées ; localisation différée |
+| 182 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 183 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
+| 184 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 185 | Index | Index | 0 | 0 | 0 | 0 | 42 | Relevé existant | Entrées structurées ; homonymes à résoudre |
+| 186 | Index | Index | 0 | 0 | 0 | 0 | 41 | Relevé existant | Entrées structurées ; homonymes à résoudre |
+| 187 | Index | Index | 0 | 0 | 0 | 0 | 17 | Relevé existant | Entrées structurées ; homonymes à résoudre |
+| 188 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 189 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
+| 190 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
+| 191 | Sommaire | Sommaire | 0 | 0 | 0 | 0 | 0 | Relevé existant | Matrice thématique existante |
+| 192 | Sommaire | Sommaire | 0 | 0 | 0 | 0 | 0 | Relevé existant | Matrice thématique existante |

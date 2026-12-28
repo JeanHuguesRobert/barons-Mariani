@@ -34,6 +34,8 @@ Le point de départ généalogique de l'enquête est le XVe siècle. Rinuccio ap
 
 Rinuccio agit dans l'environnement de Vincentello d'Istria et des rivalités entre Gênes, l'Aragon et la papauté. Moussia lui attribue notamment un rôle dans les délibérations qui envisagent de placer la Corse sous souveraineté pontificale. Bien avant le XVIIIe siècle, les notables insulaires tentent de peser sur le choix du pouvoir qui gouverne l'île.
 
+Cette fonction de représentation est au cœur de la lecture de Moussia : elle rappelle que les Caporali sont initialement des représentants élus du populaire, dont les charges peuvent devenir héréditaires. Les historiens qu'elle cite soulignent les tensions nées de ce glissement. Rinuccio, participant au synode de 1426, s'oppose à Vincentello en 1433 ; consulté en 1435, il devient l'un des promoteurs de l'offre de souveraineté pontificale en 1440. La période aboutit au transfert de l'administration de l'île à l'Office de Saint-Georges en 1453. Moussia situe ainsi les choix des Casabianca dans une succession d'expériences institutionnelles, sans les confondre avec une souveraineté familiale (pp.9–12).
+
 La chronique familiale et l'étude de Michel Vergé-Franceschi, publiée en 1998 dans les *Cahiers de la Méditerranée*, convergent sur Rinuccio comme premier ancêtre connu. Les événements précis et les filiations de cette époque appellent le retour aux chroniques et aux actes contemporains.
 
 ## Les Neri et les Rossi : une famille divisée
@@ -60,6 +62,8 @@ Deux notices du service de l'Inventaire rendent tangible ce passé. À Venzolasc
 
 La question n'est donc pas seulement : de quelles maisons disposaient les Casabianca ? Il s'agit aussi de comprendre les activités que ces maisons rendaient possibles, les terres auxquelles elles étaient reliées, et la manière dont leur propriété et leurs usages ont évolué.
 
+Moussia consacre également une page à la vie économique et intellectuelle du XVIIe siècle (p.21). Elle confronte les interprétations de Pierre Antonetti et de Michel Vergé-Franceschi : poids des notables fonciers, progrès agricoles, émigrations militaires et civiles, essor des échanges méditerranéens. Elle relève en particulier la fondation à Venzolasca en 1645 de l'Accademia dei Vagabondi, transférée à Bastia en 1659. Ce jalon rappelle que les capacités intellectuelles ne sont pas un simple produit tardif des carrières continentales.
+
 ## La branche demeurée en Ampugnani et ses prolongements
 
 La branche issue de Vincenzo I ne s'est pas installée en Casinca avec les autres Neri. Elle est longtemps restée moins visible dans les chroniques. Moussia indique avoir trouvé la pièce décisive pour la rattacher à l'arbre commun : une déclaration de noblesse établie le 16 juin 1879 par le notaire Le Barbier à Dieppe. Cette piste rappelle combien la mobilité des descendants peut déplacer les traces de l'histoire familiale bien loin des lieux d'origine.
@@ -73,6 +77,8 @@ Les éléments de cette section proviennent des pages 87–90 de Moussia ; les f
 ## La Révolution de Corse : plusieurs fidélités
 
 Le XVIIIe siècle transforme profondément la condition des familles de notables. Les révoltes contre Gênes, le bref royaume de Théodore, le gouvernement national de Pascal Paoli et la conquête française ouvrent des choix auxquels aucune lignée n'apporte une réponse unique.
+
+Moussia rappelle que les Casabianca siègent dans les institutions issues de cette nouvelle période : Jean-Quilico parmi les Nobles Douze à partir de 1770, François-Marie en 1773 et 1781, Raphaël en 1775. En 1779, Jean-Quilico et Charles de Bonaparte participent à une commission sur l'orientation professionnelle des enfants. Elle note en revanche ne disposer d'aucune pièce attestant un rôle de Pietro III durant les décennies révolutionnaires (pp.25–26). Il serait donc erroné d'attribuer automatiquement les engagements d'un membre à toute la famille.
 
 Jean-Quilico de Casabianca (1718–1793), de la branche des Rossi, fournit un exemple particulièrement instructif. D'abord partisan de Théodore, il se rapproche ensuite du mouvement national corse. Moussia rapporte sa participation aux institutions paoliennes et cite sa correspondance avec Paoli. Après Ponte-Novo en 1769, il entre au service de la France. En 1779, Moussia le situe, avec Charles Bonaparte, dans une commission consacrée à l'instruction et à l'orientation professionnelle des enfants.
 

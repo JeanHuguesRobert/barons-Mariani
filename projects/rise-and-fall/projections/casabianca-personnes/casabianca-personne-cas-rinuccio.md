@@ -19,6 +19,12 @@ Identifiant : `CAS-RINUCCIO`.
 - **Source :** Rose-Marie de Casabianca (2010), p.12; tableau p.139; mention 1440.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Selon Moussia, Rinuccio est associé à Vincentello d'Istria, participe au synode provincial de 1426, se retourne contre Vincentello en 1433 et soutient ensuite Polo della Rocca. En 1435 il est consulté sur le projet pontifical ; promoteur du synode de 1440, il contribue à offrir la souveraineté de l'île au pape. Date du décès inconnue. Chronologie à confronter aux chroniques.
+
+*Source : Moussia (2010), p. 10–12.*
+
 ## Sources indépendantes et confrontation
 
 L'historien situe Rinuccio en 1444 et mentionne Pietro et Nicroso comme auteurs des deux branches. Il n'énumère pas Angeliotto dans ce passage, ce qui ne suffit pas à contredire Moussia.

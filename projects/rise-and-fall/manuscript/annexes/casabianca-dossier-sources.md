@@ -21,6 +21,8 @@ Rose-Marie de Casabianca, *La famille de Casabianca de 1400 à nos jours*, 2010,
 
 ## Matrice de couverture
 
+[Audit paginé des 192 pages](casabianca-audit-couverture.md) : rapprochement explicite des localisateurs et des types de contenu. Ce relevé est plus fin que la matrice thématique, mais ne constitue pas encore une collation exhaustive des assertions.
+
 Tous les ensembles du sommaire de 2010 (p. 191–192) sont recensés. « Synthèse » signifie traitement narratif initial et non couverture exhaustive des personnes et épisodes. Les états ci-dessous reflètent le relevé actuel ; ils distinguent couverture du récit, extraction des tableaux et corroboration externe. Le nombre de fiches biographiques ne mesure pas à lui seul la couverture : nombre de personnes ne sont connues de Moussia que par leur présence dans un tableau.
 
 | Pages | Ensemble de Moussia | État du nouveau chapitre / travail restant |
@@ -52,11 +54,11 @@ Tous les ensembles du sommaire de 2010 (p. 191–192) sont recensés. « Synthè
 | 127–128 | Marie de Casabianca, Dominique-Charles de Rivarola | Notices Rivarola–Vidau–Donati ; liens du graphe ; actes #195 |
 | 128–134 | Étienne Donati, descendants, Paule | Notices Étienne, Charles, Louis et Paule, récit de Paule enrichi ; correspondance 344 pages #193 |
 | 134–135 | Frediano Donati, descendants | Notices Frediano, Angèle, Fanny et Ange-Philippe ; descendants partiels |
-| 135–136 | Louis Donati | Notice Louis Donati ; descendants partiels |
+| 135 | Louis Donati | Notice Louis Donati ; descendants partiels |
 | 139–143 | Tableaux 1, 1 bis, 2 et partie historique du tableau 3 | Tronc et collatéraux historiques transcrits ; corrections de filiation p.51 ; générations contemporaines partielles |
 | 144–145 | Tableaux 4 et 4 bis | Tableaux relus ; première partie historique transcrite ; descendants contemporains partiels |
 | 146–150 | Tableaux 5 à 9 | Tronc historique et collatéraux de la branche d’en haut, sénatoriale, Ampugnani, Normandie et Bastia ; descendants récents à compléter |
-| 151 | Page blanche | Sans données |
+| 136 et 151 | Pages blanches | Sans données |
 | 152–155 | Tableaux 10, 10 bis, 11 et 12 | Rossi et raccord Rivarola–Vidau–Donati : tronc et personnes nommées historiques transcrits |
 | 156–158 | Tableaux 13 à 15 | Premières générations Donati et de Mari transcrites ; descendants récents à compléter |
 | 161–163 | Actes, titres de noblesse, armoiries | Annexe patrimoine/titres et variantes d’armoiries ; actes #195 et héraldique #196 |
@@ -129,3 +131,7 @@ Pages 5–6, 29–35, 52–54, 57–61 et 132–134 relues. Le récit met en rel
 ### Rossi : médiation, alliances et continuité des lignées
 
 Pages 95–106 et 120–123 relues ; 224 personnes enrichies par 261 entrées. Seize notices nouvelles, sur des personnes déjà recensées. Le récit distingue désormais les engagements successifs et la médiation de Jean-Quilico, le parcours de Pierre-François et la continuité des Rossi par les sept filles de Raphaël. Les Notices de François-Xavier et la biographie anonyme de Vincennes restent à retrouver dans #193/#195 ; aucun approfondissement externe entrepris ici. Les descendants récents restent partiellement recensés.
+
+### Audit paginé — première passe
+
+Les 192 pages sont classées dans l’audit lié ci-dessus. 225 personnes enrichies, 266 entrées biographiques. Enrichissements ciblés : Rinuccio, Pietro III, Jean-Quilico, Faustine et mémoire de Luce. La collation des assertions des longues notices reste à mener.
