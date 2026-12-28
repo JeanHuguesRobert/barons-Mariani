@@ -34,7 +34,7 @@ review:
 
 # Chronologie historique de Corte
 
-Première sélection de 26 repères allant de 1419 à 1998. Elle articule les institutions et la vie des habitants. La préhistoire, l'Antiquité et les périodes antérieures au château restent à documenter.
+Sélection de 31 repères : événements historiques et jalons de la recherche archéologique. Les périodes antérieures à 1419 sont abordées dans le chapitre « Corte avant Corte » ; les dates de fouilles et publications ci-dessous ne sont pas celles de l’occupation des sites.
 
 Les synthèses institutionnelles ou historiques permettent de situer les grands événements. Une notice documentaire de Corti d'Eri permet de repérer une photographie ou un texte, sans établir à elle seule chaque détail de sa légende. La date d'un document ne doit pas être confondue avec celle de l'événement qu'il représente. Les dates au jour près sont conservées seulement lorsqu'elles figurent dans la source citée.
 
@@ -66,6 +66,16 @@ Les synthèses institutionnelles ou historiques permettent de situer les grands 
 | 1981 | Réouverture de l'Université de Corse à Corte | — | Synthèse institutionnelle / historique | [Université de Corse — Historique](https://www.universita.corsica/fr/universita/historique/), [Corti d’Eri 2280](http://cortideri.fr/?p=2280) |
 | 1984 | Ouverture de la citadelle au public | Citadelle / place forte | Synthèse institutionnelle / historique | [Musée de la Corse — La Citadelle](https://www.museudiacorsica.corsica/fr/la-citadelle/) |
 | 1998 | Rentrée universitaire au campus Grossetti (notice) | Campus Grossetti | Notice documentaire | [Corti d’Eri 6704](http://cortideri.fr/?p=6704) |
+
+### Jalons de la recherche archéologique
+
+| Date | Repère | Lieu associé | Nature de preuve | Source |
+|---|---|---|---|---|
+| 1968 | Classement de l’ensemble religieux de San Giovanni | San Giovanni | Jalon documentaire ou archéologique | [Mérimée PA00099194 — San Giovanni](https://pop.culture.gouv.fr/notice/merimee/PA00099194) |
+| 1979 | Publication de l’étude de Philippe Pergola sur Talcini | Santa Mariona di Talcini | Jalon documentaire ou archéologique | [Pergola — Santa Mariona di Talcini](https://m3c.universita.corsica/s/fr/item/9522) |
+| 1981 – 1985 | Fouilles de Castellu di Tusani | Castellu di Tusani | Jalon documentaire ou archéologique | [Pergola et Vismara — Castellu (1989)](https://www.editions-msh.fr/livre/castellu-haute-corse/) |
+| 2013 | Ouverture annoncée du chantier de Suaricce | Suaricce | Jalon documentaire ou archéologique | [Université de Corse — chantier Suaricce](https://ricerca.universita.corsica/plugins/actu/actu-front.php?id=1338) |
+| 2024 | Début de la mission archéologique de Poggio del Palazzo | Poggio del Palazzo | Jalon documentaire ou archéologique | [AOROC — mission Poggio del Palazzo](https://archeo.ens.fr/mission/poggio-del-palazzo/) |
 
 Les nuances et incertitudes propres à chaque repère, les identifiants de lieux, les chapitres candidats du plan général et les chapitres déjà rédigés figurent dans [evenements.json](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/chronology/evenements.json). Les références croisées rejoignent l'[atlas](../atlas/README.md), qui ne possède pas encore de géométries vérifiées.
 

@@ -31,7 +31,7 @@ review:
 
 L'atlas relie le récit aux lieux, aux événements, aux personnes et aux documents, selon l'approche GIS de [Survey](https://github.com/JeanHuguesRobert/survey/blob/main/docs/GIS_IMPACT_ANALYSIS.md) et les travaux cartographiques de [L'Orta](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/orta/atlas/README.md). Il constitue une extension éditoriale ; aucun moteur cartographique particulier n'est introduit ici.
 
-Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 22 entrées documentaires initiales, reliées à des références de [Corti d'Eri](../annexes/inventaire-cortideri.md) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Les géométries restent nulles tant qu'une localisation et sa source n'ont pas été vérifiées.
+Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 27 entrées documentaires, reliées à des références de [Corti d'Eri](../annexes/inventaire-cortideri.md) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Les géométries restent nulles tant qu'une localisation et sa source n'ont pas été vérifiées.
 
 | Lieu | Nature proposée | Articles de repérage |
 |---|---|---|
@@ -57,6 +57,12 @@ Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blo
 | Caserne Padoue | édifice | [Musée de la Corse](https://www.museudiacorsica.corsica/fr/la-citadelle/) |
 | Palais National | édifice | [Mérimée PA00099195](https://pop.culture.gouv.fr/notice/merimee/PA00099195) |
 | Campus Grossetti | campus | [6704](http://cortideri.fr/?p=6704) |
+
+| Poggio del Palazzo | site archéologique | [AOROC — mission Poggio del Palazzo](https://archeo.ens.fr/mission/poggio-del-palazzo/) |
+| Suaricce | gisement préhistorique et protohistorique | [Université de Corse — chantier Suaricce](https://ricerca.universita.corsica/plugins/actu/actu-front.php?id=1338) |
+| Castellu di Tusani | établissement rural antique | [Pergola et Vismara — Castellu (1989)](https://www.editions-msh.fr/livre/castellu-haute-corse/) |
+| San Giovanni | ensemble religieux | [Mérimée PA00099194 — San Giovanni](https://pop.culture.gouv.fr/notice/merimee/PA00099194) |
+| Santa Mariona di Talcini | église piévane | [Pergola — Santa Mariona di Talcini](https://m3c.universita.corsica/s/fr/item/9522) |
 
 Les entrées sont reliées aux chapitres du manuscrit déjà rédigés et aux identifiants d'événements de la [chronologie](../chronology/README.md). Le registre des sources est partagé par les fichiers JSON de la chronologie et de l'atlas.
 

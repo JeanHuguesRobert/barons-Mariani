@@ -4,7 +4,7 @@ author: unknown
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 date: "2026-12-09"
-last_modified_at: "2026-12-09"
+last_modified_at: "2026-12-28"
 status: working-paper
 version: "0.1"
 document_role: source
@@ -48,6 +48,14 @@ review:
 - [Mérimée IA2B001774, monument de Paoli](https://pop.culture.gouv.fr/notice/merimee/IA2B001774) : souscription, dénomination de la place et érection en 1854.
 
 Les dates et les références sont reliées dans la [chronologie de Corti](chronology/README.md).
+
+## Archéologie du territoire antérieur à 1419 (28 décembre 2026)
+
+- [AOROC, mission Poggio del Palazzo](https://archeo.ens.fr/mission/poggio-del-palazzo/) : mission dirigée par Daniel Istria depuis 2024 ; occupation du site sur environ 3 500 ans, identification avec Ouenikion proposée par l’équipe. Programme scientifique consulté, non rapport final de fouilles.
+- [Université de Corse, chantier Suaricce](https://ricerca.universita.corsica/plugins/actu/actu-front.php?id=1338) : prospections 2011–2012 et ouverture annoncée du sondage de 2013 ; résultats détaillés à rechercher.
+- Philippe Pergola et Cinzia Vismara (dir.), [Castellu (Haute-Corse)](https://www.editions-msh.fr/livre/castellu-haute-corse/), 1989 ; [compte rendu REA](https://www.persee.fr/doc/rea_0035-2004_1990_num_92_3_5573_t1_0452_0000_2), 1990. Notice éditoriale et compte rendu consultés, monographie intégrale à obtenir.
+- [Mérimée PA00099194](https://pop.culture.gouv.fr/notice/merimee/PA00099194) : ensemble religieux de San Giovanni ; [Bulletin monumental, 1961](https://www.persee.fr/doc/bulmo_0007-473x_1961_num_119_2_8808_t1_0151_0000_2) : compte rendu historique des fouilles. Ne pas figer la datation des phases en cours de réexamen.
+- Philippe Pergola, [Une pieve rurale corse : Santa Mariona di Talcini](https://m3c.universita.corsica/s/fr/item/9522), 1979, Médiathèque Culturelle de la Corse, 9522. Notice consultée ; étude intégrale à lire.
 
 ## Extrait consulté : tome I, édition FeniXX
 

@@ -1,10 +1,11 @@
 schema: living-book.selection/v0
 status: working
 frozen: false
-updated: '2026-12-12'
+updated: '2026-12-28'
 chapters:
 - manuscript/01-ouverture.md
 - manuscript/02-territoire-nom-emblemes.md
+- manuscript/02a-corte-avant-corte.md
 - manuscript/03-du-castellu-aux-castellacce.md
 - manuscript/04-deux-universites-une-ville.md
 - manuscript/05-une-ville-au-quotidien.md

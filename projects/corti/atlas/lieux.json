@@ -1,7 +1,7 @@
 {
   "schema": "corti.atlas-place-seeds/v1",
   "status": "working",
-  "date": "2026-12-09",
+  "date": "2026-12-28",
   "places": [
     {
       "id": "corti:place:citadelle",
@@ -339,6 +339,86 @@
       ],
       "manuscript_chapters": [
         "manuscript/04-deux-universites-une-ville.md"
+      ]
+    },
+    {
+      "id": "corti:place:poggio-del-palazzo",
+      "name": "Poggio del Palazzo",
+      "type": "site archéologique",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "aoroc-poggio"
+      ],
+      "events": [
+        "corti:event:poggio-del-palazzo-recherche-2024"
+      ],
+      "manuscript_chapters": [
+        "manuscript/02a-corte-avant-corte.md"
+      ]
+    },
+    {
+      "id": "corti:place:suaricce",
+      "name": "Suaricce",
+      "type": "gisement préhistorique et protohistorique",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "lisa-suaricce"
+      ],
+      "events": [
+        "corti:event:suaricce-recherche-2013"
+      ],
+      "manuscript_chapters": [
+        "manuscript/02a-corte-avant-corte.md"
+      ]
+    },
+    {
+      "id": "corti:place:castellu-tusani",
+      "name": "Castellu di Tusani",
+      "type": "établissement rural antique",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "pergola-vismara-castellu"
+      ],
+      "events": [
+        "corti:event:castellu-tusani-recherche-1981"
+      ],
+      "manuscript_chapters": [
+        "manuscript/02a-corte-avant-corte.md"
+      ]
+    },
+    {
+      "id": "corti:place:san-giovanni",
+      "name": "San Giovanni",
+      "type": "ensemble religieux",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "merimee-san-giovanni"
+      ],
+      "events": [
+        "corti:event:san-giovanni-recherche-1968"
+      ],
+      "manuscript_chapters": [
+        "manuscript/02a-corte-avant-corte.md"
+      ]
+    },
+    {
+      "id": "corti:place:santa-mariona",
+      "name": "Santa Mariona di Talcini",
+      "type": "église piévane",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "pergola-talcini"
+      ],
+      "events": [
+        "corti:event:santa-mariona-recherche-1979"
+      ],
+      "manuscript_chapters": [
+        "manuscript/02a-corte-avant-corte.md"
       ]
     }
   ],
