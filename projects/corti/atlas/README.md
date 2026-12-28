@@ -32,7 +32,7 @@ review:
 
 L'atlas relie le récit aux lieux, aux événements, aux personnes et aux documents, selon l'approche GIS de [Survey](https://github.com/JeanHuguesRobert/survey/blob/main/docs/GIS_IMPACT_ANALYSIS.md) et les travaux cartographiques de [L'Orta](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/orta/atlas/README.md). Il constitue une extension éditoriale dont la projection interactive utilise la brique cartographique générique des Livres Vivants.
 
-Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 62 entrées documentaires, reliées à des références de [Corti d'Eri](https://corti.acorsica.org/ressources/inventaire-cortideri.html) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Quarante-sept entrées disposent d’un repère cartographique, dont 46 repères documentaires et un point hypothétique : neuf issus de Mérimée, trente d’OpenStreetMap, un d’une notice mémorielle, un de Hub’Eau, trois de la BD TOPO et deux fournis par le Principal pour Minesteggio et U Casinu, ainsi que le point 44 de l’hypothèse de tour de guet. Quinze notices sont sans marqueur, dont une proposition archivée.
+Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 62 entrées documentaires, reliées à des références de [Corti d'Eri](https://corti.acorsica.org/ressources/inventaire-cortideri.html) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Quarante-neuf entrées disposent d’un repère cartographique, dont 48 repères documentaires et un point hypothétique : neuf issus de Mérimée, trente et un d’OpenStreetMap, un d’une notice mémorielle, un de Hub’Eau, un de la BAN, trois de la BD TOPO et deux fournis par le Principal pour Minesteggio et U Casinu, ainsi que le point 44 de l’hypothèse de tour de guet. Treize notices sont sans marqueur, dont une proposition archivée.
 
 | Lieu | Nature proposée | Articles de repérage |
 |---|---|---|
@@ -179,7 +179,7 @@ La boucle conceptuelle **Aléria → Tavignano → Corte / Minesteggio → Ponte
 
 ## Trois lieux documentaires supplémentaires
 
-Le couvent des Capucins, U Casinu et le siège historique de La Sincère Amitié sont désormais reliés aux nouveaux chapitres et à la chronologie. Les Capucins et le siège de la loge restent sans coordonnées. U Casinu est désormais le [point 39](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-u-casinu-gaffory), à 42.312069, 9.147867, coordonnées fournies par Jean Hugues Noël Robert le 28 décembre 2026. Minesteggio conserve son point 37 et Talkinon son point candidat 44.
+Le couvent des Capucins, U Casinu et le siège historique de La Sincère Amitié sont désormais reliés aux nouveaux chapitres et à la chronologie. Le siège de la loge reste sans coordonnées ; les Capucins sont désormais repérés au point 48. U Casinu est désormais le [point 39](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-u-casinu-gaffory), à 42.312069, 9.147867, coordonnées fournies par Jean Hugues Noël Robert le 28 décembre 2026. Minesteggio conserve son point 37 et Talkinon son point candidat 44.
 
 ## Minesteja et Minesteghju — deux repères distincts
 
@@ -199,4 +199,6 @@ Le point 44 reprend les coordonnées affinées par le Principal en 3D : 42.32264
 
 ## Patrimoine religieux
 
-Le numéro 38 libéré est réaffecté au [couvent Saint-François](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-couvent-saint-francois). Les points 45–47 correspondent à Saint-Pancrace, Saint-Antoine et Saint-Théophile. Saint-Marcel et San Brancaccio entrent dans le catalogue sans localisation qualifiée. Voir l’[inventaire religieux](https://corti.acorsica.org/ressources/patrimoine-religieux.html). Les autres numéros sont inchangés.
+Le numéro 38 libéré est réaffecté au [couvent Saint-François](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-couvent-saint-francois). Les points 45–47 correspondent à Saint-Pancrace, Saint-Antoine et Saint-Théophile. Saint-Marcel est désormais repéré au point 49 (place actuelle), et San Brancaccio est rapproché de Saint-Pancrace, sans marqueur supplémentaire. Voir l’[inventaire religieux](https://corti.acorsica.org/ressources/patrimoine-religieux.html). Les autres numéros sont inchangés.
+
+Les [Capucins / L’Aiglon (48)](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-couvent-capucins) et [Saint-Marcel (49)](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-saint-marcel) ont des repères d’adresse ou de secteur, et non des emprises anciennes établies. Les quatre monuments sculptés sont regroupés dans l’[inventaire religieux et mémoriel](https://corti.acorsica.org/ressources/patrimoine-religieux.html).

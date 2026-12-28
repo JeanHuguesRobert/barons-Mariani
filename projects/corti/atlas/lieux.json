@@ -858,7 +858,8 @@
       "events": [
         "corti:event:annonciation-1459",
         "corti:event:annonciation-1655",
-        "corti:event:protection-annonciation-1973"
+        "corti:event:protection-annonciation-1973",
+        "corti:event:saint-marcel-1771"
       ],
       "manuscript_chapters": [
         "manuscript/03a-la-formation-de-la-cite.md"
@@ -931,7 +932,14 @@
         "precision": "mapped-object",
         "coordinate_method": "OSM node",
         "license": "ODbL-1.0"
-      }
+      },
+      "note": "Émile Aldebert ; inauguration le 23 décembre 1900. Ensemble des quatre principaux monuments sculptés de Corte.",
+      "related_links": [
+        {
+          "label": "Les quatre monuments sculptés",
+          "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html#les-quatre-principaux-monuments-sculptés"
+        }
+      ]
     },
     {
       "id": "corti:place:place-gaffori",
@@ -998,7 +1006,14 @@
         "precision": "mapped-object",
         "coordinate_method": "OSM node",
         "license": "ODbL-1.0"
-      }
+      },
+      "note": "Jean-Pierre-Victor Huguenin ; monument inauguré en 1854. Ensemble des quatre principaux monuments sculptés de Corte.",
+      "related_links": [
+        {
+          "label": "Les quatre monuments sculptés",
+          "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html#les-quatre-principaux-monuments-sculptés"
+        }
+      ]
     },
     {
       "id": "corti:place:monument-padoue",
@@ -1032,7 +1047,14 @@
         "precision": "mapped-object",
         "coordinate_method": "OSM node",
         "license": "ODbL-1.0"
-      }
+      },
+      "note": "Auguste Bartholdi ; bronze daté 1866, inauguration le 17 mai 1868. Ensemble des quatre principaux monuments sculptés de Corte.",
+      "related_links": [
+        {
+          "label": "Les quatre monuments sculptés",
+          "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html#les-quatre-principaux-monuments-sculptés"
+        }
+      ]
     },
     {
       "id": "corti:place:jardin-mairie",
@@ -1096,7 +1118,14 @@
         "role": "repère publié au fond de la place du duc de Padoue, emplacement précis à vérifier sur place",
         "precision": "representative-area",
         "coordinate_method": "Coordonnées du lien cartographique de la notice Corsicafan, corroboration de la situation générale par l’Office de tourisme"
-      }
+      },
+      "note": "Inauguré en 1924 ; terrain donné par Pierre Mariani, issu des jardins du couvent selon la clarification familiale. Le repère actuel est approximatif. Ensemble des quatre principaux monuments sculptés de Corte.",
+      "related_links": [
+        {
+          "label": "Les quatre monuments sculptés",
+          "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html#les-quatre-principaux-monuments-sculptés"
+        }
+      ]
     },
     {
       "id": "corti:place:campus-mariani",
@@ -1619,37 +1648,6 @@
       "geometry": null
     },
     {
-      "id": "corti:place:couvent-capucins",
-      "name": "Ancien couvent des Capucins / L’Aiglon",
-      "type": "ensemble religieux et culturel",
-      "geometry": null,
-      "status": "documentary-seed",
-      "sources": [
-        "capucins-dossier",
-        "capucins-2020",
-        "capucins-2025"
-      ],
-      "events": [
-        "corti:event:capucins-fondation-1620",
-        "corti:event:capucins-vente-1845",
-        "corti:event:capucins-projet-2020"
-      ],
-      "manuscript_chapters": [
-        "manuscript/03e-les-capucins.md"
-      ],
-      "note": "Ensemble historique dont les emprises successives restent à établir. Tradition d’inhumation de Gaffori, sépulture non identifiée. Selon la clarification familiale donnée par Jean Hugues Noël Robert le 28 décembre 2026, Mariani a acheté le couvent. Son cousin le duc de Padoue lui avait confié la gestion de ses biens en Corse : cette situation explique la confusion de la brochure municipale, qui présente le duc comme acquéreur le 28 février 1845. Pierre Mariani a ensuite vendu le couvent et donné une partie de ses jardins à la ville.",
-      "related_links": [
-        {
-          "label": "Looking for Gaffory",
-          "url": "https://riseandfall.baronsmariani.org/revolutions-lumineuses.html"
-        },
-        {
-          "label": "Inventaire du patrimoine religieux",
-          "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html"
-        }
-      ]
-    },
-    {
       "id": "corti:place:u-casinu-gaffory",
       "name": "U Casinu / Casino Gaffory",
       "type": "domaine historique",
@@ -1932,17 +1930,24 @@
       "sources": [
         "osm:way:412857460",
         "ot-patrimoine-religieux",
-        "corti-patrimoine-religieux"
+        "corti-patrimoine-religieux",
+        "terrier-geoplateforme",
+        "brancazio-furiani",
+        "saint-pancrace-corsicatheque"
       ],
       "events": [],
       "manuscript_chapters": [
         "manuscript/03e-les-capucins.md"
       ],
-      "note": "Chapelle à nef unique et abside semi-circulaire. Origine possiblement médiévale ; restauration de 2014 selon l’Office de tourisme.",
+      "note": "Chapelle à nef unique et abside semi-circulaire. Origine possiblement médiévale ; restauration de 2014 selon l’Office de tourisme. Le Terrier mentionne à proximité San Brancaccio ruinée, probablement une ancienne forme de San Pancraziu. Le parallèle documenté à Furiani et le rapprochement spatial sont détaillés dans l’inventaire religieux. La continuité matérielle reste à établir.",
       "related_links": [
         {
           "label": "Inventaire du patrimoine religieux",
           "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html"
+        },
+        {
+          "label": "San Brancaccio — attestation du Terrier",
+          "url": "https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-san-brancaccio"
         }
       ],
       "geometry_provenance": {
@@ -2031,48 +2036,125 @@
       }
     },
     {
-      "id": "corti:place:saint-marcel",
-      "name": "Ancienne église Saint-Marcel",
-      "type": "église disparue",
-      "status": "documentary-seed",
-      "geometry": null,
-      "sources": [
-        "saint-marcel-mairie",
-        "corti-patrimoine-religieux"
-      ],
-      "events": [],
-      "manuscript_chapters": [
-        "manuscript/03e-les-capucins.md"
-      ],
-      "note": "Ancienne église de confrérie selon la mairie ; localisation et chronologie de disparition à établir.",
-      "related_links": [
-        {
-          "label": "Inventaire du patrimoine religieux",
-          "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html"
-        }
-      ]
-    },
-    {
       "id": "corti:place:san-brancaccio",
-      "name": "San Brancaccio — chapelle ruinée signalée sur le Terrier",
-      "type": "chapelle disparue / à vérifier",
-      "status": "documentary-seed",
+      "name": "San Brancaccio — ancien vocable probable de Saint-Pancrace",
+      "type": "attestation historique à rapprocher",
+      "status": "possible-historical-alias",
       "geometry": null,
       "sources": [
         "terrier-geoplateforme",
-        "corti-patrimoine-religieux"
+        "corti-patrimoine-religieux",
+        "brancazio-furiani",
+        "saint-pancrace-corsicatheque"
       ],
       "events": [],
       "manuscript_chapters": [
         "manuscript/02a-corte-avant-corte.md"
       ],
-      "note": "Lecture de travail de la mention « Chapel San Brancaccio ruinée » dans le secteur Minesteggio sur le Terrier, à collationner avec la planche originale. Aucun point proposé à ce stade.",
+      "note": "Les deux Terriers géoréférencés montrent la mention San Brancaccio ruinée. Le symbole de croix/bâtiment repéré sur V1 vers 42.319284, 9.148327 est à environ 26 m de Saint-Pancrace actuel, écart inférieur aux décalages de géoréférencement rapportés par la DRAAF. À Furiani, Vidal et Haurillon attestent San Brancazio en 1700 comme forme ancienne de San Pancraziu. Convergence forte en faveur du même vocable à Corte ; identité matérielle de la chapelle ruinée et de l’édifice actuel à établir. Pas de second marqueur pour éviter un doublon prématuré.",
+      "related_links": [
+        {
+          "label": "Inventaire du patrimoine religieux",
+          "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html"
+        },
+        {
+          "label": "Chapelle Saint-Pancrace — point 45",
+          "url": "https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-saint-pancrace"
+        }
+      ]
+    },
+    {
+      "id": "corti:place:couvent-capucins",
+      "name": "Ancien couvent des Capucins / L’Aiglon",
+      "type": "ensemble religieux et culturel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.150019,
+          42.308823
+        ]
+      },
+      "status": "documentary-seed",
+      "sources": [
+        "capucins-dossier",
+        "capucins-2020",
+        "capucins-2025",
+        "capucins-ban30",
+        "capucins-ban30ter",
+        "capucins-aiglon-cinema",
+        "capucins-domaine-2020"
+      ],
+      "events": [
+        "corti:event:capucins-fondation-1620",
+        "corti:event:capucins-vente-1845",
+        "corti:event:capucins-projet-2020",
+        "corti:event:aiglon-cinema-1930",
+        "corti:event:aiglon-projet-2025"
+      ],
+      "manuscript_chapters": [
+        "manuscript/03e-les-capucins.md"
+      ],
+      "note": "Ensemble historique dont les emprises successives restent à établir. Tradition d’inhumation de Gaffori, sépulture non identifiée. Selon la clarification familiale donnée par Jean Hugues Noël Robert le 28 décembre 2026, Mariani a acheté le couvent. Son cousin le duc de Padoue lui avait confié la gestion de ses biens en Corse : cette situation explique la confusion de la brochure municipale, qui présente le duc comme acquéreur le 28 février 1845. Pierre Mariani a ensuite vendu le couvent et donné une partie de ses jardins à la ville. Le lieu est situé aux 30–30 ter cours Paoli, face au jardin de la mairie, comme le précise le Principal. L’ancienne chapelle est aménagée en 1930 en cinéma L’Aiglon selon le reportage de 2025 ; salle de 350 fauteuils, également utilisée pour spectacles et concerts. Fermeture dans les années 1980 (début de décennie dans le reportage de 2025, 1985 dans le dossier antérieur). Acquisition et projet culturel annoncés en février 2025 par Marc-Antoine Campana. Repère d’adresse, emprises distinctes à préciser.",
+      "related_links": [
+        {
+          "label": "Looking for Gaffory",
+          "url": "https://riseandfall.baronsmariani.org/revolutions-lumineuses.html"
+        },
+        {
+          "label": "Inventaire du patrimoine religieux",
+          "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html"
+        }
+      ],
+      "geometry_provenance": {
+        "source": "capucins-ban30",
+        "reference": "BAN 2b096_0331_00030 ; OSM node 13447025336 concordant",
+        "observed_at": "2026-12-28",
+        "role": "Repère d’adresse du 30 cours Paoli, en face du jardin de la mairie ; non centre de la chapelle ni emprise historique",
+        "precision": "representative-area",
+        "coordinate_method": "Géocodage BAN, contrôlé avec adresse du cinéma et témoignage local"
+      }
+    },
+    {
+      "id": "corti:place:saint-marcel",
+      "name": "Ancienne église Saint-Marcel",
+      "type": "église disparue",
+      "status": "documentary-seed",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1516563,
+          42.3052723
+        ]
+      },
+      "sources": [
+        "saint-marcel-mairie",
+        "corti-patrimoine-religieux",
+        "saint-marcel-1771",
+        "osm:way:1134665734",
+        "osm:way:1364110051"
+      ],
+      "events": [
+        "corti:event:saint-marcel-1771"
+      ],
+      "manuscript_chapters": [
+        "manuscript/03e-les-capucins.md"
+      ],
+      "note": "Ancienne paroissiale de Corte, également fréquentée par les confréries. Après sa ruine définitive, l’Annonciation devient paroissiale en 1771, selon le bulletin municipal de décembre 2016, p. 3. Le Principal situe l’ancienne église près de la place Paoli ; la place Saint-Marcel (Piazza San Marcè) conserve son nom. Le point situe cette place et non l’emprise certaine du bâtiment disparu.",
       "related_links": [
         {
           "label": "Inventaire du patrimoine religieux",
           "url": "https://corti.acorsica.org/ressources/patrimoine-religieux.html"
         }
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "osm:way:1134665734",
+        "reference": "way/1134665734 ; proximité de way/1364110051",
+        "observed_at": "2026-12-28",
+        "role": "Repère de la place Saint-Marcel actuelle, proche de la place Paoli, conformément à l’indication du Principal ; emplacement exact de l’ancienne église non démontré",
+        "precision": "representative-area",
+        "coordinate_method": "Centre de boîte englobante Overpass",
+        "license": "ODbL-1.0"
+      }
     }
   ],
   "rule": "References locate topics in source documents. Published geometry is a sourced point of reference, not a surveyed location, historical boundary, protection perimeter or assertion of public access. OpenStreetMap-derived coordinates and object references retain ODbL 1.0 attribution and license; they describe contemporary cartographic reference points, not historical attestations.",

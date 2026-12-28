@@ -928,6 +928,59 @@
       "license": "ODbL-1.0",
       "attribution": "© OpenStreetMap contributors",
       "observed_at": "2026-12-28"
+    },
+    "capucins-ban30": {
+      "url": "https://data.geopf.fr/geocodage/search?q=30%20cours%20Paoli%20Corte&citycode=2B096&limit=4",
+      "label": "Base Adresse Nationale — 30 cours Paoli, Corte",
+      "kind": "institutional-open-data",
+      "observed_at": "2026-12-28"
+    },
+    "capucins-ban30ter": {
+      "url": "https://data.geopf.fr/geocodage/search?q=30%20ter%20cours%20Paoli%20Corte&citycode=2B096&limit=4",
+      "label": "Base Adresse Nationale — 30 ter cours Paoli, Corte",
+      "kind": "institutional-open-data",
+      "observed_at": "2026-12-28"
+    },
+    "capucins-aiglon-cinema": {
+      "url": "https://salles-cinema.com/anciens-cinemas/aiglon-corte-corse",
+      "label": "Salles-cinema.com — ancien cinéma L’Aiglon, reportage et photographies",
+      "kind": "historical-reference"
+    },
+    "capucins-domaine-2020": {
+      "url": "https://politique.pappers.fr/commune/document/7c227d0ce5acea4c950370fadb5838a9",
+      "label": "Avis du Domaine — ancien cinéma L’Aiglon, 30 ter cours Paoli",
+      "kind": "historical-reference"
+    },
+    "saint-marcel-1771": {
+      "url": "https://www.mairie-corte.fr/catalog_repository/uploads/16/newsletter_2016_culture_dcembre.pdf#page=3",
+      "label": "Mairie de Corte — Culture et Patrimoine n°1, décembre 2016, p. 3",
+      "kind": "historical-reference"
+    },
+    "osm:way:1134665734": {
+      "url": "https://www.openstreetmap.org/way/1134665734",
+      "label": "OpenStreetMap — Place Saint-Marcel",
+      "kind": "open-cartographic-data",
+      "observed_at": "2026-12-28",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    "osm:way:1364110051": {
+      "url": "https://www.openstreetmap.org/way/1364110051",
+      "label": "OpenStreetMap — seconde voie de la place Saint-Marcel",
+      "kind": "open-cartographic-data",
+      "observed_at": "2026-12-28",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    "brancazio-furiani": {
+      "url": "https://journals.openedition.org/adlfi/22672",
+      "label": "Vidal et Haurillon — Furiani, San Pancraziu, ADLFI (2017), §1",
+      "kind": "historical-reference"
+    },
+    "saint-pancrace-corsicatheque": {
+      "url": "https://www.corsicatheque.com/Histoire-patrimoine/Sites-historiques/Chapelle-San-Pancraziu-de-Corte",
+      "label": "Corsicathèque — chapelle San Pancraziu de Corte",
+      "kind": "historical-reference"
     }
   },
   "events": [
@@ -2837,6 +2890,77 @@
       "note": "Rapport RP-62162-FR, §4.2.2 ; alimentation gravitaire des fontaines documentée.",
       "manuscript_chapters": [
         "manuscript/02b-menasteggio.md"
+      ]
+    },
+    {
+      "id": "corti:event:saint-marcel-1771",
+      "start": "1771",
+      "end": null,
+      "precision": "year",
+      "label": "Après la ruine de Saint-Marcel, l’Annonciation devient paroissiale",
+      "evidence": "historical-reference",
+      "sources": [
+        "saint-marcel-1771"
+      ],
+      "places": [
+        "corti:place:saint-marcel",
+        "corti:place:annonciation"
+      ],
+      "plan_chapters": [
+        13,
+        14,
+        15
+      ],
+      "note": "Bulletin municipal de décembre 2016, p. 3.",
+      "manuscript_chapters": [
+        "manuscript/03e-les-capucins.md"
+      ]
+    },
+    {
+      "id": "corti:event:aiglon-cinema-1930",
+      "start": "1930",
+      "end": null,
+      "precision": "year",
+      "label": "Aménagement de l’ancienne chapelle des Capucins en cinéma L’Aiglon",
+      "evidence": "historical-reference",
+      "sources": [
+        "capucins-2025",
+        "capucins-aiglon-cinema"
+      ],
+      "places": [
+        "corti:place:couvent-capucins"
+      ],
+      "plan_chapters": [
+        13,
+        14,
+        15
+      ],
+      "note": "Date rapportée par la presse en 2025. Salle de spectacles et de cinéma.",
+      "manuscript_chapters": [
+        "manuscript/03e-les-capucins.md"
+      ]
+    },
+    {
+      "id": "corti:event:aiglon-projet-2025",
+      "start": "2025",
+      "end": null,
+      "precision": "year",
+      "label": "Acquisition de l’ancien Aiglon et projet culturel annoncé",
+      "evidence": "historical-reference",
+      "sources": [
+        "capucins-2025"
+      ],
+      "places": [
+        "corti:place:couvent-capucins"
+      ],
+      "plan_chapters": [
+        13,
+        14,
+        15
+      ],
+      "note": "Reportage de février 2025 ; distinguer projet et réalisation.",
+      "manuscript_chapters": [
+        "manuscript/03e-les-capucins.md"
       ]
     }
   ],

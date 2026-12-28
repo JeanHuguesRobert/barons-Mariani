@@ -34,7 +34,7 @@ review:
 
 # Chronologie historique de Corte
 
-Sélection de 88 repères : événements historiques et jalons de la recherche archéologique. Les périodes antérieures à 1419 sont abordées dans le chapitre « Corte avant Corte » ; les dates de fouilles et publications ci-dessous ne sont pas celles de l’occupation des sites.
+Sélection de 91 repères : événements historiques et jalons de la recherche archéologique. Les périodes antérieures à 1419 sont abordées dans le chapitre « Corte avant Corte » ; les dates de fouilles et publications ci-dessous ne sont pas celles de l’occupation des sites.
 
 Les synthèses institutionnelles ou historiques permettent de situer les grands événements. Une notice documentaire de Corti d'Eri permet de repérer une photographie ou un texte, sans établir à elle seule chaque détail de sa légende. La date d'un document ne doit pas être confondue avec celle de l'événement qu'il représente. Les dates au jour près sont conservées seulement lorsqu'elles figurent dans la source citée.
 
@@ -121,7 +121,7 @@ Les synthèses institutionnelles ou historiques permettent de situer les grands 
 | 2013 | Ouverture annoncée du chantier de Suaricce | Suaricce | Jalon documentaire ou archéologique | [Université de Corse — chantier Suaricce](https://ricerca.universita.corsica/plugins/actu/actu-front.php?id=1338) |
 | 2024 | Début de la mission archéologique de Poggio del Palazzo | Poggio del Palazzo | Jalon documentaire ou archéologique | [AOROC — mission Poggio del Palazzo](https://archeo.ens.fr/mission/poggio-del-palazzo/) |
 
-Les nuances et incertitudes propres à chaque repère, les identifiants de lieux, les chapitres candidats du plan général et les chapitres déjà rédigés figurent dans [evenements.json](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/chronology/evenements.json). Les références croisées rejoignent l'[atlas](https://corti.acorsica.org/ressources/atlas.html), qui dispose de 47 repères cartographiques, dont 46 documentaires et un hypothétique ; voir l’atlas pour la répartition des provenances.
+Les nuances et incertitudes propres à chaque repère, les identifiants de lieux, les chapitres candidats du plan général et les chapitres déjà rédigés figurent dans [evenements.json](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/chronology/evenements.json). Les références croisées rejoignent l'[atlas](https://corti.acorsica.org/ressources/atlas.html), qui dispose de 49 repères cartographiques, dont 48 documentaires et un hypothétique ; voir l’atlas pour la répartition des provenances.
 
 Pour la période paolienne, la [chronologie de 1755](https://1755.acorsica.org/chronologie.html) approfondit la séquence institutionnelle et constitutionnelle. Pour la mémoire photographique, voir l'[inventaire de Corti d'Eri](https://corti.acorsica.org/ressources/inventaire-cortideri.html).
 
@@ -169,3 +169,9 @@ La date d’une protection n’est pas celle de la construction. Ces jalons comp
 | 1778 | Achèvement de la fontaine des Quatre Canons | [Musée de la Corse — La fontaine des quatre canons à Corti (1769–1778)](https://www.museudiacorsica.corsica/fr/collections/la-fontaine-des-quatre-canons-a-corti-1769-1778/) |
 | 2001 | Aménagement communal et début de l’étude hydrogéologique rapportés | [Corse Net Infos — Les fontaines historiques de Corte, un héritage en péril (2024)](https://www.corsenetinfos.corsica/Les-fontaines-historiques-de-Corte-un-heritage-en-peril_a79939.html) |
 | 2012-10-22 | Jaugeage de Minesteghju par le BRGM | [BRGM RP-62162-FR, §4.2.2, jaugeage du 22 octobre 2012](https://infoterre.brgm.fr/rapports/RP-62162-FR.pdf#page=23) |
+
+### Saint-Marcel et l’Aiglon
+
+- 1771 : transfert de la paroisse à l’Annonciation après la ruine de Saint-Marcel.
+- 1930 : aménagement de l’ancienne chapelle des Capucins en cinéma.
+- 2025 : acquisition et projet culturel annoncé. Voir les [notices](https://corti.acorsica.org/ressources/patrimoine-religieux.html).
