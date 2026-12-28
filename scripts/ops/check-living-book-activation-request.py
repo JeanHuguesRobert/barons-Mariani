@@ -37,6 +37,20 @@ with tempfile.TemporaryDirectory() as td:
     try: m.activation_request(*args)
     except ValueError: pass
     else: raise AssertionError('Accepted changed receipt')
+# Reader-only sites still carry an immutable working-release receipt.
+with tempfile.TemporaryDirectory() as td:
+    root=Path(td);receipts=root/'receipts';receipts.mkdir()
+    seed=root/'seed';seed.mkdir();(seed/'index.html').write_text('working')
+    files=m.release.inventory(seed);tree=m.release.digest(m.release.canonical(files))
+    base=root/('book-site-'+tree);seed.rename(base)
+    previous=receipts/base.name/'receipt.json';previous.parent.mkdir()
+    previous.write_text(json.dumps({'book_id':'book','schema':'living-book.initial-site-release/v1',
+        'release':base.name,'files':files,'tree_sha256':tree}))
+    assert m.previous_receipt(base,'book',receipts,None)==previous
+    (base/'index.html').write_text('tampered')
+    try:m.previous_receipt(base,'book',receipts,None)
+    except ValueError:pass
+    else:raise AssertionError('Accepted tampered reader-only release')
 print('LIVING_BOOK_ACTIVATION_REQUEST_TEST_PASS')
 
 # Explicit publish opt-in: the exact handoff reaches the fixed client, not sudo.

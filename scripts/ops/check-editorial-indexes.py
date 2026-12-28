@@ -16,7 +16,7 @@ for config in sorted(a.repo.glob("projects/*/site/editorial-indexes.json")):
     cfg=json.loads(config.read_text())
     if any(i.get("reader")=="candidate.html" for i in cfg["indexes"]): continue # legacy reader tested separately
     build=a.artifact/book
-    receipt=json.loads((build/"receipt.json").read_text())
+    receipt=json.loads((build/"receipt.json").read_text()) if (build/"receipt.json").is_file() else {"resources":[]}
     routes={r["source"]:r["route"].lstrip("/") for r in receipt["resources"]}
     pages={i["page"]:(config.parent/i["page"]).read_text() for i in cfg["indexes"]}
     for route in routes.values():

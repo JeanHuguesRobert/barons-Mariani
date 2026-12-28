@@ -137,8 +137,9 @@ def verify(repo, revision, book, host, date, directory):
     return d,digest(raw),files
 
 
-def attach(repo, factory, artifact):
-    profiles = sibling('living-book-publication-profiles').load_profiles()
+def attach(repo, factory, artifact, profile_path=None):
+    loader = sibling('living-book-publication-profiles')
+    profiles = loader.load_profiles(profile_path) if profile_path else loader.load_profiles()
     receipt_path = artifact/'build-receipt.json'; receipt = json.loads(receipt_path.read_bytes())
     revision = receipt['corpus_revision']
     if git(repo,'rev-parse','HEAD').decode().strip()!=revision or git(factory,'rev-parse','HEAD').decode().strip()!=receipt['factory_revision']:
@@ -161,4 +162,5 @@ def attach(repo, factory, artifact):
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--repo',type=Path,required=True); parser.add_argument('--factory',type=Path,required=True); parser.add_argument('--artifact',type=Path,required=True)
-    a=parser.parse_args(); attach(a.repo.resolve(strict=True),a.factory.resolve(strict=True),a.artifact.resolve(strict=True))
+    parser.add_argument('--profiles',type=Path)
+    a=parser.parse_args(); attach(a.repo.resolve(strict=True),a.factory.resolve(strict=True),a.artifact.resolve(strict=True),a.profiles)

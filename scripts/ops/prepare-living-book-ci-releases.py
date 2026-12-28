@@ -30,15 +30,23 @@ profiles_spec = importlib.util.spec_from_file_location("publication_profiles", P
     "living-book-publication-profiles.py"))
 profiles_module = importlib.util.module_from_spec(profiles_spec)
 profiles_spec.loader.exec_module(profiles_module)
-PROFILES = profiles_module.load_profiles()
-SITES = profiles_module.sites(PROFILES)
-WORKING_LINK_PAGES = {book: tuple(p.get("working_link_pages", ())) for book, p in PROFILES.items()}
-MANAGED_SITE_FILES = {book: tuple(p.get("managed_site_files", ())) for book, p in PROFILES.items()}
-LAYOUTS = {book: {k: p[k] for k in ("home_page", "entry_route", "navigation_container", "legacy_preview", "legacy_working_revision") if k in p}
-           for book, p in PROFILES.items()}
-BOOTSTRAP = {book: p["bootstrap_site"] for book, p in PROFILES.items() if "bootstrap_site" in p}
-COMPOSERS = {book: p["composition_adapter"] for book, p in PROFILES.items() if "composition_adapter" in p}
-WORKING_BOOKS = {book for book, p in PROFILES.items() if p.get("working_projection")}
+SELF_HOSTED = False
+
+def configure_profiles(profiles=None, *, self_hosted=False):
+    """Select one committed source's operational profile set for this process."""
+    global PROFILES, SITES, WORKING_LINK_PAGES, MANAGED_SITE_FILES, LAYOUTS, BOOTSTRAP, COMPOSERS, WORKING_BOOKS, SELF_HOSTED
+    SELF_HOSTED = self_hosted
+    PROFILES = profiles if profiles is not None else profiles_module.load_profiles()
+    SITES = profiles_module.sites(PROFILES)
+    WORKING_LINK_PAGES = {book: tuple(p.get("working_link_pages", ())) for book, p in PROFILES.items()}
+    MANAGED_SITE_FILES = {book: tuple(p.get("managed_site_files", ())) for book, p in PROFILES.items()}
+    LAYOUTS = {book: {k: p[k] for k in ("home_page", "entry_route", "navigation_container", "legacy_preview", "legacy_working_revision") if k in p}
+               for book, p in PROFILES.items()}
+    BOOTSTRAP = {book: p["bootstrap_site"] for book, p in PROFILES.items() if "bootstrap_site" in p}
+    COMPOSERS = {book: p["composition_adapter"] for book, p in PROFILES.items() if "composition_adapter" in p}
+    WORKING_BOOKS = {book for book, p in PROFILES.items() if p.get("working_projection")}
+
+configure_profiles()
 working_spec = importlib.util.spec_from_file_location("working_layer", Path(__file__).with_name("living-book-working-layer.py"))
 working_layer = importlib.util.module_from_spec(working_spec)
 working_spec.loader.exec_module(working_layer)
@@ -58,9 +66,9 @@ def composition_adapter(book):
 
 
 def previous_receipt(base, book, directory, adapter):
-    if not (base / "ressources").exists():
-        return None
     previous = directory / base.name / "receipt.json"
+    if not previous.exists() and not (base / "ressources").exists():
+        return None
     if not previous.is_file() or previous.is_symlink():
         raise ValueError("Missing previous resource release receipt: " + book)
     old = json.loads(previous.read_bytes())
@@ -101,6 +109,8 @@ def committed_site(repo, revision, prefix, destination):
 
 
 def pinned_factory(repo, revision):
+    if SELF_HOSTED:
+        return revision
     workflow = release.git_bytes(repo, revision, WORKFLOW).decode()
     pins = re.findall(r"repository: JeanHuguesRobert/cogentia\s+ref: ([a-f0-9]{40})\b", workflow)
     if len(pins) != 1:
@@ -297,7 +307,9 @@ def verify_build(repo, revision, artifact, built):
     if {p.name for p in artifact.iterdir()} != {"build-receipt.json", *ids}:
         raise ValueError("Unexpected artifact entries")
     projections = {}
-    tract_required = "# tract-layer-required/v1" in release.git_bytes(repo,built,WORKFLOW).decode()
+    if SELF_HOSTED and built != revision:
+        raise ValueError("Self-hosted delivery requires exact source revision")
+    tract_required = SELF_HOSTED or "# tract-layer-required/v1" in release.git_bytes(repo,built,WORKFLOW).decode()
     if tract_required and not all("tract_model" in item for item in books):
         raise ValueError("Missing declared tract models in CI receipt")
     for item in books:
@@ -305,14 +317,19 @@ def verify_build(repo, revision, artifact, built):
         if item["status"] not in ("BUILT_VERIFIED", "REUSED_VERIFIED"):
             raise ValueError("Unverified CI artifact")
         build = artifact / book
-        expected_entries = {"site", "receipt.json"} | ({"working"} if book in WORKING_BOOKS else set()) | ({"tract"} if "tract_model" in item else set())
+        resource_selected = bool(release.git(repo, "ls-tree", built, "--", f"projects/{book}/{SELECTION}"))
+        expected_entries = ({"site", "receipt.json"} if resource_selected else set()) | ({"working"} if book in WORKING_BOOKS else set()) | ({"tract"} if "tract_model" in item else set())
         if build.is_symlink() or {p.name for p in build.iterdir()} != expected_entries:
             raise ValueError("Unexpected projection build entries")
-        pr, digest, _ = release.verify_resource_build(repo, built, book, build)
-        if (digest != item["projection_receipt_sha256"]
-                or pr["input_sha256"] != item["input_sha256"]
-                or pr["artifacts"] != item["artifacts"]):
-            raise ValueError("CI-to-projection receipt mismatch")
+        pr = None
+        if resource_selected:
+            pr, digest, _ = release.verify_resource_build(repo, built, book, build)
+            if (digest != item["projection_receipt_sha256"]
+                    or pr["input_sha256"] != item["input_sha256"]
+                    or pr["artifacts"] != item["artifacts"]):
+                raise ValueError("CI-to-projection receipt mismatch")
+        elif book not in WORKING_BOOKS or any(k in item for k in ("projection_receipt_sha256","input_sha256","artifacts")):
+            raise ValueError("Reader-only delivery requires a declared working layer without resource claims")
         if book in WORKING_BOOKS:
             wr, ws, wf = working_layer.verify(repo, built, book, SITES[book][1], working_layer.selection_identity(repo, built, book)[0], build / "working")
             if ws != item.get("working_projection_sha256") or wf != item.get("working_artifacts"):
@@ -329,11 +346,12 @@ def verify_build(repo, revision, artifact, built):
             raise ValueError("Unexpected undeclared working projection")
         if "tract_model" in item:
             layer=release.tract_layer()
-            if "# tract-biography-required/v1" in release.git_bytes(repo,built,WORKFLOW).decode() and {p.name for p in (build/"tract").iterdir()}!=layer.NAMES:
+            if (SELF_HOSTED or "# tract-biography-required/v1" in release.git_bytes(repo,built,WORKFLOW).decode()) and {p.name for p in (build/"tract").iterdir()}!=layer.NAMES:
                 raise ValueError("Missing declared biography layer")
             for rev in {built,revision}:
                 layer.verify(repo,rev,book,SITES[book][1],build/"tract",item["tract_model"])
-        projections[book] = pr
+        if pr is not None:
+            projections[book] = pr
     freshness = prove_equivalent_inputs(repo, built, revision, projections)
     return receipt, projections, {"build_revision": built, "composition_revision": revision,
                                  "freshness": freshness}
@@ -461,9 +479,16 @@ LOCAL_ADAPTER = Path("/srv/cogentia/repos/operium/scripts/ops/reconcile-living-b
 
 def require_current_local_source(repo, revision):
     """The executable checkout and its profile/Factory bindings must be canonical."""
-    if (Path(__file__).resolve().parents[2] != repo or
-            release.git(repo, "symbolic-ref", "--short", "HEAD").decode().strip() != "main"):
+    implementation = Path(__file__).resolve().parents[2]
+    if release.git(repo, "symbolic-ref", "--short", "HEAD").decode().strip() != "main":
         raise ValueError("Local publication requires canonical main checkout")
+    if implementation != repo:
+        if not SELF_HOSTED:
+            raise ValueError("Unexpected publication source")
+        implementation_revision = release.git(implementation, "ls-remote", "--exit-code", "origin", "refs/heads/main").decode().split()
+        if len(implementation_revision) != 2 or implementation_revision[1] != "refs/heads/main" or subprocess.run(
+                ["git","-C",str(implementation),"diff","--quiet",implementation_revision[0],"--","scripts",WORKFLOW],check=False).returncode:
+            raise ValueError("Common publication implementation differs from main")
     # The assembler reads content from immutable Git blobs. Independent
     # editorial WIP or a content-only advance need not block it. Its actual
     # executable scripts and Factory binding must match the published revision.
@@ -577,6 +602,20 @@ def latest_successful_run(repo,revision):
     raise ValueError("No applicable canonical resource CI run")
 
 
+def configure_source(repo, revision, profile_path):
+    if profile_path is None:
+        return
+    if not re.fullmatch(r"projects/[a-z0-9-]+/deploy/publication-profiles\.json", profile_path):
+        raise ValueError("Invalid source publication profile locator")
+    factory = Path(os.environ.get("LIVING_BOOK_FACTORY_REPO", "/srv/cogentia/repos/cogentia")).resolve()
+    if repo.resolve() != factory:
+        raise ValueError("Explicit local profile currently requires self-hosted Factory source")
+    with tempfile.TemporaryDirectory(prefix="lbf-source-profile-") as td:
+        path = Path(td)/"profiles.json"
+        path.write_bytes(release.git_bytes(repo, revision, profile_path))
+        configure_profiles(profiles_module.load_profiles(path), self_hosted=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repo", type=Path, required=True)
@@ -594,9 +633,17 @@ def main():
     parser.add_argument("--previous-receipts", type=Path,
                         default=Path("/var/lib/cogentia/state/living-book-resource-receipts"),
                         help="Durable live-verification receipt store (override for tests or other origins); do not retain temporary release trees as a receipt store")
-    parser.add_argument("--book", action="append", choices=sorted(SITES),
+    parser.add_argument("--profiles", help="Committed self-hosted publication profile path")
+    parser.add_argument("--book", action="append",
                         help="Prepare selected books after verifying the complete CI artifact")
     args = parser.parse_args()
+    source_repo = args.repo.resolve(strict=True)
+    source_revision = release.git(source_repo, "rev-parse", "origin/main").decode().strip()
+    if args.profiles and not (args.latest_local or args.local_artifact):
+        parser.error("Explicit profiles require local delivery")
+    configure_source(source_repo, source_revision, args.profiles)
+    if args.book and not set(args.book) <= SITES.keys():
+        parser.error("Unknown book in selected source profile")
     if args.local_artifact is not None:
         if args.publish:parser.error("Local artifact preparation does not authorize publication")
         if not args.local_receipt_sha256:parser.error("--local-receipt-sha256 required")
@@ -616,7 +663,7 @@ def main():
     revision = release.git(repo, "rev-parse", "origin/main").decode().strip()
     if args.latest_local:
         require_current_local_source(repo, revision)
-        with receive_local_build(repo, revision) as (artifact, verified):
+        with receive_local_build(repo, revision, root=LOCAL_COMPUTE / repo.name if SELF_HOSTED else LOCAL_COMPUTE) as (artifact, verified):
             result = prepare_verified(repo, revision, artifact, args.out,
                                       args.previous_receipts.resolve(strict=True), verified,
                                       selected_books=args.book)

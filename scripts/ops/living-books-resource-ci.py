@@ -104,7 +104,7 @@ def require_clean_inputs(root):
         raise ValueError("Build requires committed input trees: " + str(root))
 
 
-def build(repo, factory, cache, artifact, tracts, planned=None):
+def build(repo, factory, cache, artifact, tracts, planned=None, profiles=None):
     """Run the same build locally or remotely; never publish or select a provider."""
     repo, factory = (Path(p).resolve(strict=True) for p in (repo, factory))
     cache, artifact, tracts = (Path(p).absolute() for p in (cache, artifact, tracts))
@@ -112,9 +112,15 @@ def build(repo, factory, cache, artifact, tracts, planned=None):
         require_clean_inputs(root)
     revision, factory_revision = git_revision(repo), git_revision(factory)
     spec = importlib.util.spec_from_file_location("build_verifier",
-        repo / "scripts/ops/prepare-living-book-ci-releases.py")
+        Path(__file__).with_name("prepare-living-book-ci-releases.py"))
     verifier = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(verifier)
+    if profiles is not None:
+        if repo != factory:
+            raise ValueError("Explicit profile build requires self-hosted source")
+        if not re.fullmatch(r"projects/[a-z0-9-]+/deploy/publication-profiles\.json",profiles):
+            raise ValueError("Invalid source publication profile locator")
+        verifier.configure_profiles(verifier.profiles_module.load_profiles(repo/profiles), self_hosted=True)
     if verifier.pinned_factory(repo, revision) != factory_revision:
         raise ValueError("Factory checkout differs from committed pin")
     paths = [p.resolve() for p in (cache, artifact, tracts)]
@@ -148,10 +154,18 @@ def build(repo, factory, cache, artifact, tracts, planned=None):
         result = root / "result.json"
         with result.open("xb") as f:
             run(node, f)
-        finish(planned, result, cache, stage, revision, factory_revision)
-        ops = repo / "scripts/ops"
+        summary = finish(planned, result, cache, stage, revision, factory_revision)
+        selected = {i["book_id"] for i in summary["books"]}
+        for book in sorted(set(verifier.SITES)-selected):
+            if book not in verifier.WORKING_BOOKS:
+                raise ValueError("Missing selected resource or working reader: "+book)
+            (stage/book).mkdir()
+            summary["books"].append({"book_id":book,"status":"BUILT_VERIFIED"})
+        (stage/"build-receipt.json").write_bytes(canonical(summary)+b"\n")
+        ops = Path(__file__).resolve().parent
+        profile_args = ["--profiles",str(repo/profiles)] if profiles is not None else []
         run([sys.executable, "-B", str(ops / "living-book-working-layer.py"),
-             "--repo", str(repo), "--factory", str(factory), "--artifact", str(stage)])
+             "--repo", str(repo), "--factory", str(factory), "--artifact", str(stage), *profile_args])
         run([sys.executable, "-B", str(ops / "check-editorial-indexes.py"),
              "--repo", str(repo), "--artifact", str(stage)])
         run([sys.executable, "-B", str(ops / "build-living-book-tract-models.py"),
@@ -178,6 +192,7 @@ if __name__ == "__main__":
         for arg in ("repo", "factory", "cache", "artifact", "tracts"):
             parser.add_argument("--" + arg, required=True, type=Path)
         parser.add_argument("--planned", type=Path)
+        parser.add_argument("--profiles")
         args = parser.parse_args(sys.argv[2:])
         print(json.dumps(build(**vars(args)), sort_keys=True))
     elif len(sys.argv) == 3 and sys.argv[1] == "plan":
