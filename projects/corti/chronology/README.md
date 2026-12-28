@@ -34,7 +34,7 @@ review:
 
 # Chronologie historique de Corte
 
-Sélection de 31 repères : événements historiques et jalons de la recherche archéologique. Les périodes antérieures à 1419 sont abordées dans le chapitre « Corte avant Corte » ; les dates de fouilles et publications ci-dessous ne sont pas celles de l’occupation des sites.
+Sélection de 40 repères : événements historiques et jalons de la recherche archéologique. Les périodes antérieures à 1419 sont abordées dans le chapitre « Corte avant Corte » ; les dates de fouilles et publications ci-dessous ne sont pas celles de l’occupation des sites.
 
 Les synthèses institutionnelles ou historiques permettent de situer les grands événements. Une notice documentaire de Corti d'Eri permet de repérer une photographie ou un texte, sans établir à elle seule chaque détail de sa légende. La date d'un document ne doit pas être confondue avec celle de l'événement qu'il représente. Les dates au jour près sont conservées seulement lorsqu'elles figurent dans la source citée.
 
@@ -66,6 +66,20 @@ Les synthèses institutionnelles ou historiques permettent de situer les grands 
 | 1981 | Réouverture de l'Université de Corse à Corte | — | Synthèse institutionnelle / historique | [Université de Corse — Historique](https://www.universita.corsica/fr/universita/historique/), [Corti d’Eri 2280](http://cortideri.fr/?p=2280) |
 | 1984 | Ouverture de la citadelle au public | Citadelle / place forte | Synthèse institutionnelle / historique | [Musée de la Corse — La Citadelle](https://www.museudiacorsica.corsica/fr/la-citadelle/) |
 | 1998 | Rentrée universitaire au campus Grossetti (notice) | Campus Grossetti | Notice documentaire | [Corti d’Eri 6704](http://cortideri.fr/?p=6704) |
+
+### Formation de la cité et révolutions corses
+
+| Date | Repère | Lieu associé | Nature de preuve | Source |
+|---|---|---|---|---|
+| 1438 | Reprise génoise de Corte | Citadelle / place forte | Référence historique | [Patrimoine Corse 3D — citadelle](https://www.patrimoine-corse-3d.corsica/modeles/citadelle-de-corte/) |
+| 1459 | Construction de l’église de l’Annonciation | Église de l’Annonciation | Référence historique | [Mérimée — Annonciation](https://pop.culture.gouv.fr/notice/merimee/PA00099193) |
+| 1634 | Chapelle de la confrérie Sainte-Croix | Chapelle Sainte-Croix | Référence historique | [Mérimée — Sainte-Croix](https://pop.culture.gouv.fr/notice/merimee/PA00099191) |
+| 1655 | Agrandissement de l’Annonciation | Église de l’Annonciation | Référence historique | [Mérimée — Annonciation](https://pop.culture.gouv.fr/notice/merimee/PA00099193) |
+| 1736 | Projet universitaire dans la Constitution théodorienne | Contexte insulaire | Référence historique | [LUMI — L’université, une affaire constitutionnelle ?](https://lumi.univ-corse.fr/luniversite-une-affaire-constitutionnelle-la-contribution-du-constitutionnalisme-corse-des-lumieres/) |
+| 1753 | Assassinat de Gaffori à Corte | Contexte insulaire | Référence historique | [1755 — dossier critique Gaffori](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/1755/sources/enquete-osint-gaffori-2026-11-17.md) |
+| 1753-10-24 | Cérémonie funéraire publique pour Gaffori | Contexte insulaire | Référence historique | [1755 — dossier critique Gaffori](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/1755/sources/enquete-osint-gaffori-2026-11-17.md) |
+| 1755-10-19 | Lettre de Paoli sur les papiers de Gaffori | Contexte insulaire | Référence historique | [Erick Miceli — La création de l’università](https://lumi.univ-corse.fr/la-creation-de-luniversita-vue-par-les-agents-de-lintelligence-genoise-a-rome-1755-1765/), [1755 — dossier critique Gaffori](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/1755/sources/enquete-osint-gaffori-2026-11-17.md) |
+| 1900-12-23 | Inauguration du monument de Gaffori | Monument de Gaffori, Place Gaffori | Référence historique | [Inventaire — monument Gaffori](https://pop.culture.gouv.fr/notice/merimee/IA2B001773) |
 
 ### Jalons de la recherche archéologique
 

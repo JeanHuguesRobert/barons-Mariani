@@ -10,17 +10,20 @@
       "geometry": null,
       "status": "documentary-seed",
       "sources": [
-        "cortideri:574"
+        "cortideri:574",
+        "corte-3d"
       ],
       "events": [
         "corti:event:castellu-1419",
         "corti:event:fortifications-1769",
         "corti:event:caserne-padoue-1776",
         "corti:event:castellacce-1830",
-        "corti:event:citadelle-public-1984"
+        "corti:event:citadelle-public-1984",
+        "corti:event:reprise-genoise-1438"
       ],
       "manuscript_chapters": [
-        "manuscript/03-du-castellu-aux-castellacce.md"
+        "manuscript/03-du-castellu-aux-castellacce.md",
+        "manuscript/03a-la-formation-de-la-cite.md"
       ]
     },
     {
@@ -49,13 +52,16 @@
       "sources": [
         "cortideri:673",
         "cortideri:3872",
-        "cortideri:3767"
+        "cortideri:3767",
+        "sainte-croix"
       ],
       "events": [
-        "corti:event:sainte-croix-1911"
+        "corti:event:sainte-croix-1911",
+        "corti:event:sainte-croix-1634"
       ],
       "manuscript_chapters": [
-        "manuscript/05-une-ville-au-quotidien.md"
+        "manuscript/05-une-ville-au-quotidien.md",
+        "manuscript/03a-la-formation-de-la-cite.md"
       ]
     },
     {
@@ -419,6 +425,70 @@
       ],
       "manuscript_chapters": [
         "manuscript/02a-corte-avant-corte.md"
+      ]
+    },
+    {
+      "id": "corti:place:annonciation",
+      "name": "Église de l’Annonciation",
+      "type": "édifice religieux",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "annonciation"
+      ],
+      "events": [
+        "corti:event:annonciation-1459",
+        "corti:event:annonciation-1655"
+      ],
+      "manuscript_chapters": [
+        "manuscript/03a-la-formation-de-la-cite.md"
+      ]
+    },
+    {
+      "id": "corti:place:maison-gaffori",
+      "name": "Maison Gaffori",
+      "type": "édifice historique",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "gaffori-maison"
+      ],
+      "events": [],
+      "manuscript_chapters": [
+        "manuscript/03b-de-theodore-a-paoli.md"
+      ]
+    },
+    {
+      "id": "corti:place:monument-gaffori",
+      "name": "Monument de Gaffori",
+      "type": "monument commémoratif",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "gaffori-monument"
+      ],
+      "events": [
+        "corti:event:gaffori-monument-1900"
+      ],
+      "manuscript_chapters": [
+        "manuscript/03b-de-theodore-a-paoli.md"
+      ]
+    },
+    {
+      "id": "corti:place:place-gaffori",
+      "name": "Place Gaffori",
+      "type": "place",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "gaffori-maison",
+        "gaffori-monument"
+      ],
+      "events": [
+        "corti:event:gaffori-monument-1900"
+      ],
+      "manuscript_chapters": [
+        "manuscript/03b-de-theodore-a-paoli.md"
       ]
     }
   ],

@@ -252,6 +252,61 @@
       "url": "https://m3c.universita.corsica/s/fr/item/9522",
       "kind": "archaeological-research-reference",
       "label": "Pergola — Santa Mariona di Talcini"
+    },
+    "annonciation": {
+      "url": "https://pop.culture.gouv.fr/notice/merimee/PA00099193",
+      "label": "Mérimée — Annonciation",
+      "kind": "historical-reference"
+    },
+    "sainte-croix": {
+      "url": "https://pop.culture.gouv.fr/notice/merimee/PA00099191",
+      "label": "Mérimée — Sainte-Croix",
+      "kind": "historical-reference"
+    },
+    "gaffori-maison": {
+      "url": "https://pop.culture.gouv.fr/notice/merimee/PA00135324",
+      "label": "Mérimée — Maison Gaffori",
+      "kind": "historical-reference"
+    },
+    "gaffori-monument": {
+      "url": "https://pop.culture.gouv.fr/notice/merimee/IA2B001773",
+      "label": "Inventaire — monument Gaffori",
+      "kind": "historical-reference"
+    },
+    "gaffori-etude": {
+      "url": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/1755/sources/notice-jean-pierre-gaffori.md",
+      "label": "1755 — notice critique Gaffori",
+      "kind": "historical-reference"
+    },
+    "gaffori-archives": {
+      "url": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/1755/sources/enquete-osint-gaffori-2026-11-17.md",
+      "label": "1755 — dossier critique Gaffori",
+      "kind": "historical-reference"
+    },
+    "costa-galliani": {
+      "url": "https://www.persee.fr/doc/dhs_0070-6760_1974_num_6_1_2790_t1_0356_0000_3",
+      "label": "René Galliani — compte rendu des Mémoires de Costa (1974)",
+      "kind": "historical-reference"
+    },
+    "universite-theodore": {
+      "url": "https://lumi.univ-corse.fr/luniversite-une-affaire-constitutionnelle-la-contribution-du-constitutionnalisme-corse-des-lumieres/",
+      "label": "LUMI — L’université, une affaire constitutionnelle ?",
+      "kind": "historical-reference"
+    },
+    "miceli-universite": {
+      "url": "https://lumi.univ-corse.fr/la-creation-de-luniversita-vue-par-les-agents-de-lintelligence-genoise-a-rome-1755-1765/",
+      "label": "Erick Miceli — La création de l’università",
+      "kind": "historical-reference"
+    },
+    "corte-3d": {
+      "url": "https://www.patrimoine-corse-3d.corsica/modeles/citadelle-de-corte/",
+      "label": "Patrimoine Corse 3D — citadelle",
+      "kind": "historical-reference"
+    },
+    "corte-medievale": {
+      "url": "https://www.corsicatheque.com/Histoire/Moyen-Age/Corte-au-moyen-age",
+      "label": "Corsicathèque — Corte au Moyen Âge",
+      "kind": "historical-reference"
     }
   },
   "events": [
@@ -278,6 +333,94 @@
       ]
     },
     {
+      "id": "corti:event:reprise-genoise-1438",
+      "start": "1438",
+      "end": null,
+      "precision": "year",
+      "label": "Reprise génoise de Corte",
+      "evidence": "historical-reference",
+      "sources": [
+        "corte-3d"
+      ],
+      "places": [
+        "corti:place:citadelle"
+      ],
+      "plan_chapters": [
+        5,
+        6
+      ],
+      "note": "Date donnée par Patrimoine Corse 3D.",
+      "manuscript_chapters": [
+        "manuscript/03a-la-formation-de-la-cite.md"
+      ]
+    },
+    {
+      "id": "corti:event:annonciation-1459",
+      "start": "1459",
+      "end": null,
+      "precision": "year",
+      "label": "Construction de l’église de l’Annonciation",
+      "evidence": "historical-reference",
+      "sources": [
+        "annonciation"
+      ],
+      "places": [
+        "corti:place:annonciation"
+      ],
+      "plan_chapters": [
+        4,
+        6
+      ],
+      "note": "Date de campagne donnée par la notice Mérimée.",
+      "manuscript_chapters": [
+        "manuscript/03a-la-formation-de-la-cite.md"
+      ]
+    },
+    {
+      "id": "corti:event:sainte-croix-1634",
+      "start": "1634",
+      "end": null,
+      "precision": "year",
+      "label": "Chapelle de la confrérie Sainte-Croix",
+      "evidence": "historical-reference",
+      "sources": [
+        "sainte-croix"
+      ],
+      "places": [
+        "corti:place:chapelle-sainte-croix"
+      ],
+      "plan_chapters": [
+        4,
+        7
+      ],
+      "note": "Date indiquée dans la notice de protection.",
+      "manuscript_chapters": [
+        "manuscript/03a-la-formation-de-la-cite.md"
+      ]
+    },
+    {
+      "id": "corti:event:annonciation-1655",
+      "start": "1655",
+      "end": null,
+      "precision": "year",
+      "label": "Agrandissement de l’Annonciation",
+      "evidence": "historical-reference",
+      "sources": [
+        "annonciation"
+      ],
+      "places": [
+        "corti:place:annonciation"
+      ],
+      "plan_chapters": [
+        4,
+        6
+      ],
+      "note": "Création de la nef latérale.",
+      "manuscript_chapters": [
+        "manuscript/03a-la-formation-de-la-cite.md"
+      ]
+    },
+    {
       "id": "corti:event:revendication-universitaire-1731",
       "start": "1731",
       "end": null,
@@ -296,6 +439,66 @@
       "note": "Contexte insulaire ; ne pas localiser la revendication à Corte sans document.",
       "manuscript_chapters": [
         "manuscript/04-deux-universites-une-ville.md"
+      ]
+    },
+    {
+      "id": "corti:event:theodore-universite-1736",
+      "start": "1736",
+      "end": null,
+      "precision": "year",
+      "label": "Projet universitaire dans la Constitution théodorienne",
+      "evidence": "historical-reference",
+      "sources": [
+        "universite-theodore"
+      ],
+      "places": [],
+      "plan_chapters": [
+        8,
+        10
+      ],
+      "note": "Article 16 ; événement insulaire, pas une fondation cortenaise.",
+      "manuscript_chapters": [
+        "manuscript/03b-de-theodore-a-paoli.md"
+      ]
+    },
+    {
+      "id": "corti:event:gaffori-mort-1753",
+      "start": "1753",
+      "end": null,
+      "precision": "year",
+      "label": "Assassinat de Gaffori à Corte",
+      "evidence": "historical-reference",
+      "sources": [
+        "gaffori-archives"
+      ],
+      "places": [],
+      "plan_chapters": [
+        8,
+        9
+      ],
+      "note": "2 octobre mieux étayé selon Bitossi ; variantes conservées dans 1755. Pas de localisation précise attribuée.",
+      "manuscript_chapters": [
+        "manuscript/03b-de-theodore-a-paoli.md"
+      ]
+    },
+    {
+      "id": "corti:event:gaffori-ceremonie-1753",
+      "start": "1753-10-24",
+      "end": null,
+      "precision": "day",
+      "label": "Cérémonie funéraire publique pour Gaffori",
+      "evidence": "historical-reference",
+      "sources": [
+        "gaffori-archives"
+      ],
+      "places": [],
+      "plan_chapters": [
+        8,
+        9
+      ],
+      "note": "Date selon la correspondance étudiée par Bitossi, distincte de l’inhumation.",
+      "manuscript_chapters": [
+        "manuscript/03b-de-theodore-a-paoli.md"
       ]
     },
     {
@@ -318,6 +521,27 @@
       "note": "La notice Mérimée situe le siège du Parlement dans cet édifice de 1755 à 1769 ; voir aussi le Livre Vivant 1755.",
       "manuscript_chapters": [
         "manuscript/03-du-castellu-aux-castellacce.md"
+      ]
+    },
+    {
+      "id": "corti:event:paoli-lettre-1755",
+      "start": "1755-10-19",
+      "end": null,
+      "precision": "day",
+      "label": "Lettre de Paoli sur les papiers de Gaffori",
+      "evidence": "historical-reference",
+      "sources": [
+        "miceli-universite",
+        "gaffori-archives"
+      ],
+      "places": [],
+      "plan_chapters": [
+        9,
+        10
+      ],
+      "note": "Référence identifiée par Miceli ; texte original à consulter.",
+      "manuscript_chapters": [
+        "manuscript/03b-de-theodore-a-paoli.md"
       ]
     },
     {
@@ -513,6 +737,29 @@
       ],
       "note": "",
       "manuscript_chapters": []
+    },
+    {
+      "id": "corti:event:gaffori-monument-1900",
+      "start": "1900-12-23",
+      "end": null,
+      "precision": "day",
+      "label": "Inauguration du monument de Gaffori",
+      "evidence": "historical-reference",
+      "sources": [
+        "gaffori-monument"
+      ],
+      "places": [
+        "corti:place:monument-gaffori",
+        "corti:place:place-gaffori"
+      ],
+      "plan_chapters": [
+        14,
+        23
+      ],
+      "note": "Date donnée par la notice d’inventaire.",
+      "manuscript_chapters": [
+        "manuscript/03b-de-theodore-a-paoli.md"
+      ]
     },
     {
       "id": "corti:event:padoue-1902",

@@ -57,6 +57,22 @@ Les dates et les références sont reliées dans la [chronologie de Corti](chron
 - [Mérimée PA00099194](https://pop.culture.gouv.fr/notice/merimee/PA00099194) : ensemble religieux de San Giovanni ; [Bulletin monumental, 1961](https://www.persee.fr/doc/bulmo_0007-473x_1961_num_119_2_8808_t1_0151_0000_2) : compte rendu historique des fouilles. Ne pas figer la datation des phases en cours de réexamen.
 - Philippe Pergola, [Une pieve rurale corse : Santa Mariona di Talcini](https://m3c.universita.corsica/s/fr/item/9522), 1979, Médiathèque Culturelle de la Corse, 9522. Notice consultée ; étude intégrale à lire.
 
+## Formation de la cité et révolutions corses (28 décembre 2026)
+
+- [Mérimée — Annonciation](https://pop.culture.gouv.fr/notice/merimee/PA00099193).
+- [Mérimée — Sainte-Croix](https://pop.culture.gouv.fr/notice/merimee/PA00099191).
+- [Mérimée — Maison Gaffori](https://pop.culture.gouv.fr/notice/merimee/PA00135324).
+- [Inventaire — monument Gaffori](https://pop.culture.gouv.fr/notice/merimee/IA2B001773).
+- [1755 — notice critique Gaffori](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/1755/sources/notice-jean-pierre-gaffori.md).
+- [1755 — dossier critique Gaffori](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/1755/sources/enquete-osint-gaffori-2026-11-17.md).
+- [René Galliani — compte rendu des Mémoires de Costa (1974)](https://www.persee.fr/doc/dhs_0070-6760_1974_num_6_1_2790_t1_0356_0000_3).
+- [LUMI — L’université, une affaire constitutionnelle ?](https://lumi.univ-corse.fr/luniversite-une-affaire-constitutionnelle-la-contribution-du-constitutionnalisme-corse-des-lumieres/).
+- [Erick Miceli — La création de l’università](https://lumi.univ-corse.fr/la-creation-de-luniversita-vue-par-les-agents-de-lintelligence-genoise-a-rome-1755-1765/).
+- [Patrimoine Corse 3D — citadelle](https://www.patrimoine-corse-3d.corsica/modeles/citadelle-de-corte/).
+- [Corsicathèque — Corte au Moyen Âge](https://www.corsicatheque.com/Histoire/Moyen-Age/Corte-au-moyen-age).
+
+Les Mémoires de Costa sont repérés par le compte rendu de Galliani, non lus intégralement. La notice Gaffori et son dossier critique dans 1755 conservent les divergences et les cotes archivistiques.
+
 ## Extrait consulté : tome I, édition FeniXX
 
 [Extrait PDF de 37 pages, ISBN numérique 9782307352044](https://excerpts.numilog.com/books/9782307352044.pdf), vérifié le 9 décembre 2026. Original de 1989, ISBN 2-86523-025-2 ; exemplaire numérisé issu des collections de la BnF selon la notice de fin d'extrait.
