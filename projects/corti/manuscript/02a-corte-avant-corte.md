@@ -58,7 +58,15 @@ L’ensemble religieux de San Giovanni conserve des vestiges d’édifices médi
 
 Au nord de la ville, Santa Mariona di Talcini témoigne d’un autre centre de vie religieuse. Philippe Pergola lui a consacré en 1979 une étude sur l’archéologie et la topographie médiévales de cette pieve rurale. Une piève associait un territoire et des communautés autour d’une organisation ecclésiastique. Comprendre ses contours, ses églises et leurs relations éclaire la manière dont la société se structurait avant le développement de la cité fortifiée.
 
-#### Talkinon : une localisation moins certaine qu'il n'y paraît
+#### Ce que dit réellement le Barrington Atlas
+
+Le *Barrington Atlas of the Greek and Roman World* place **Talkinon** en D2 et donne comme « Modern Name / Location » **Talcini?**. La référence bibliographique indiquée est précisément Moracchini-Mazel 1989, pp. 31-32. Le point d'interrogation n'est pas décoratif : la documentation générale de Pleiades précise qu'il correspond au niveau « less certain » de l'association entre un nom antique et une localisation. ([Barrington Atlas, Map 48](https://assets.press.princeton.edu/B_ATLAS/BATL048_.pdf#page=8); [Pleiades, Uncertainty](https://pleiades.stoa.org/help/uncertainty))
+
+L'introduction de la même planche est encore plus explicite pour la Corse : faute d'une documentation archéologique et épigraphique comparable à celle disponible ailleurs, **la plupart des localisations des toponymes de Ptolémée restent hypothétiques**. Les auteurs indiquent que Jehasse (1976) et Moracchini-Mazel (1989) sont les deux grandes reconstructions récentes, tout en rappelant que le schéma général peut être correct sans permettre d'associer avec certitude un nom à un site archéologique précis. ([Barrington Atlas, Map 48](https://assets.press.princeton.edu/B_ATLAS/BATL048_.pdf#page=8))
+
+Cette formulation donne au lecteur de Corti la bonne échelle de confiance : **Talkinon/Talcini est une reconstruction historiographique solide comme piste, mais sa localisation fine reste ouverte.**
+
+### Talkinon : une localisation moins certaine qu'il n'y paraît
 
 Les gazetteers antiques permettent aujourd'hui de documenter non seulement le nom de **Talkinon**, mais aussi les incertitudes de sa localisation. Le *Digital Atlas of the Roman Empire* (DARE 31232) associe Talkinon/Talcini à Corte et propose les coordonnées **42.3218, 9.15729**, avec une précision annoncée de **2 km**. Le RDF indique explicitement une correspondance avec Pleiades 472133, tout en rapprochant le lieu de Santa Mariona di Talcini et de Wikidata.
 
