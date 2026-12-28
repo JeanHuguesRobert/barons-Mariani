@@ -33,3 +33,6 @@ extensions:
   - cases
   - genealogy
   - living-book-press
+
+projection:
+  selection: projections/reader-working.yml

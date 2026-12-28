@@ -1,0 +1,19 @@
+{
+  "schema": "living-book.selection/v0",
+  "status": "working",
+  "frozen": false,
+  "updated": "2026-12-28",
+  "source_scope": "corpus-public",
+  "chapters": [
+    "projects/rise-and-fall/manuscript/book/00-ouverture.md",
+    "projects/rise-and-fall/manuscript/book/01-methode-deux-passes.md",
+    "projects/rise-and-fall/manuscript/book/02-antoine-dominique-et-titre-1813.md",
+    "projects/rise-and-fall/manuscript/book/03-reality-case-rc01-1863.md",
+    "projects/rise-and-fall/manuscript/book/04-reality-case-rc02-1924.md",
+    "projects/rise-and-fall/manuscript/book/05-minesteggio-la-memoire-retrouve-un-nom.md",
+    "projects/rise-and-fall/manuscript/book/06-deux-epoques-se-repondent.md",
+    "projects/rise-and-fall/manuscript/book/07-chronologie-et-bifurcations.md",
+    "projects/rise-and-fall/manuscript/book/08-questions-ouvertes.md",
+    "projects/rise-and-fall/manuscript/book/09-les-casabianca.md"
+  ]
+}

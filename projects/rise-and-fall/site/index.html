@@ -156,7 +156,7 @@
     font-weight: 600;
   }
   nav.site-nav a { color: var(--link-color); text-decoration: none; }
-  nav.site-nav a:hover, nav.site-nav a.active { text-decoration: underline; color: var(--call-border); }
+  nav.site-nav a:hover, nav.site-nav a[aria-current="page"] { text-decoration: underline; color: var(--call-border); }
   .btn-preview {
     display: inline-block;
     padding: 0.6rem 1.2rem;
@@ -265,13 +265,17 @@
 </head>
 <body>
 
-<nav class="site-nav">
-  <a href="/" class="active">Accueil</a>
-  <a href="/editions/volume-1-preview/">Livre Vivant (Volume I Preview)</a>
-  <a href="/contribuer.html">Participer &amp; Contribuer</a>
-  <a href="/guide.html">Guide Public</a>
-  <a href="/mentions-legales.html">Mentions Légales</a>
+<header class="site" style="margin:0;text-align:left">
+<nav class="site-nav" aria-label="Navigation principale">
+  <a href="index.html" aria-current="page">Accueil</a>
+  <a href="book.html">Livre en préparation</a>
+  <a href="/ressources/index.html">Ressources</a>
+  <a href="revolutions-lumineuses.html">Magazine</a>
+  <a href="contribuer.html">Participer &amp; Contribuer</a>
+  <a href="guide.html">Guide Public</a>
+  <a href="mentions-legales.html">Mentions Légales</a>
 </nav>
+</header>
 
 <header>
   <div style="text-align:left;">
@@ -294,7 +298,8 @@
   <div class="cover-motto-sub">La fidélité est la force des humbles — écu de travail ; le timbre est un tortil</div>
   <div style="margin-top: 1.4rem;">
     <span class="instable-pill">Projection intermédiaire instable</span><br>
-    <a href="/editions/volume-1-preview/" class="btn-preview">Lire la préversion du Volume I (Livre Vivant) &rarr;</a>
+    <a href="/book.html" class="btn-preview">Lire le livre en préparation &rarr;</a>
+    <p><a href="/ressources/casabianca.html">Les Casabianca</a> · <a href="/ressources/casabianca-annuaire.html">Annuaire généalogique</a> · <a href="/editions/volume-1-preview/">Préversion historique du Volume I</a></p>
   </div>
 </div>
 

@@ -32,6 +32,8 @@
     "rise-and-fall": {
       "origin_slug": "riseandfall",
       "canonical_host": "riseandfall.baronsmariani.org",
+      "working_projection": true,
+      "legacy_working_revision": "1cb7940ccebb386ae9d7196cc48690b601501c98",
       "working_link_pages": [
         "revolutions-lumineuses.html"
       ],
@@ -39,6 +41,7 @@
         "/ressources/gaffory-annuaire.html"
       ],
       "managed_site_files": [
+        "index.html",
         "contribuer.html"
       ]
     },

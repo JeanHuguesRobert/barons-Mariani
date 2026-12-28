@@ -19,6 +19,9 @@ assert set(m.MANAGED_SITE_FILES['musee']) == {'index.html','boutique.html','maga
 for book in ('commons','institut','musee','orta','rise-and-fall','school','village'):
     assert 'contribuer.html' in m.MANAGED_SITE_FILES[book]
 assert {'orta', 'musee', 'privai'} <= m.WORKING_BOOKS and 'capable' not in m.WORKING_BOOKS
+assert 'rise-and-fall' in m.WORKING_BOOKS
+assert 'index.html' in m.MANAGED_SITE_FILES['rise-and-fall']
+assert m.LAYOUTS['rise-and-fall']['legacy_working_revision'] == '1cb7940ccebb386ae9d7196cc48690b601501c98'
 assert m.LAYOUTS['privai']['legacy_working_revision'] == 'be8b57f71066fbbb083c0889b50021cedd5dcf1b'
 assert 'guide.html' in m.MANAGED_SITE_FILES['privai']
 assert m.COMPOSERS['capable'] == 'prepare-capable-composed-release'

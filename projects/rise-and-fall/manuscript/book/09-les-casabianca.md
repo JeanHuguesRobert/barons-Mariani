@@ -20,9 +20,9 @@ L'histoire des Mariani ne peut être écrite comme celle d'un nom isolé. Les fa
 
 De l'Ampugnani à la Casinca, de Venzolasca à Vescovato, de la Corse génoise aux assemblées françaises, les Casabianca traversent plusieurs transformations de la souveraineté. Leur histoire révèle des changements de nature des ressources dont dispose une famille : la terre, les charges publiques, les armes, le droit, l'instruction et, finalement, la mémoire elle-même.
 
-Une source exceptionnelle permet de suivre ces transformations : *La famille de Casabianca de 1400 à nos jours*, achevé en 2010 par Rose-Marie de Casabianca, dite Moussia. Ce chapitre prolonge son travail et celui de sa tante Guite. Il en propose une lecture historique autonome, enrichie de sources indépendantes. Le [dossier documentaire associé](../annexes/casabianca-dossier-sources.md) permet de retrouver les différentes branches, les références précises et les chantiers d'approfondissement.
+Une source exceptionnelle permet de suivre ces transformations : *La famille de Casabianca de 1400 à nos jours*, achevé en 2010 par Rose-Marie de Casabianca, dite Moussia. Ce chapitre prolonge son travail et celui de sa tante Guite. Il en propose une lecture historique autonome, enrichie de sources indépendantes. Le [dossier documentaire associé](https://riseandfall.baronsmariani.org/ressources/casabianca-dossier-sources.html) permet de retrouver les différentes branches, les références précises et les chantiers d'approfondissement.
 
-L’[annuaire généalogique des Casabianca](../../projections/casabianca-personnes/casabianca-annuaire.md) permet de parcourir les personnes et leurs relations documentées, génération par génération.
+L’[annuaire généalogique des Casabianca](https://riseandfall.baronsmariani.org/ressources/casabianca-annuaire.html) permet de parcourir les personnes et leurs relations documentées, génération par génération.
 
 ## Le pays des Caporali
 
@@ -147,7 +147,7 @@ En 1839, quatorze ans après la mort de Raphaël III, ses descendants adoptent u
 
 L'institution connaît cependant des périodes de délaissement. Au XXe siècle, plusieurs descendants tentent de la réactiver. En 1988, une association loi de 1901 est créée, avec une représentation des sept rameaux issus des filles de Raphaël. Elle est identifiable dans le Répertoire national des associations (W2B2002617). Ce précédent montre que la conservation du patrimoine familial repose sur des capacités d'organisation et de coopération, et pas seulement sur la possession d'un monument.
 
-Le [dossier patrimoine, titres et mémoire maritime](../annexes/casabianca-patrimoine-marine.md) reconstitue les étapes de cette histoire, les actes de noblesse, les variantes héraldiques et les sept bâtiments auxquels le nom Casabianca a été attribué ou annoncé.
+Le [dossier patrimoine, titres et mémoire maritime](https://riseandfall.baronsmariani.org/ressources/casabianca-patrimoine-marine.html) reconstitue les étapes de cette histoire, les actes de noblesse, les variantes héraldiques et les sept bâtiments auxquels le nom Casabianca a été attribué ou annoncé.
 
 ## Les titres et les armoiries
 
