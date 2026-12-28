@@ -26,6 +26,10 @@ Assistante sociale diplômée en 1938, directrice d'école en 1943. Entre chez l
 
 *Source : Moussia (2010), p. 30–31.*
 
+À partir de 1973, mobilise les documents familiaux, Antoinette de Béranger, Gaston d'Angelis, les archives communiquées par le général Gambiez et le travail de mise en tableaux de Nicolas Battestini. Le livre distingue son enquête préparatoire de celle de Moussia.
+
+*Source : Moussia (2010), p. 5–6.*
+
 ## Parents
 
 - [Pierre Joseph Jacques Antoine de Casabianca](casabianca-personne-cas-pierre-1859.md) — p.143.

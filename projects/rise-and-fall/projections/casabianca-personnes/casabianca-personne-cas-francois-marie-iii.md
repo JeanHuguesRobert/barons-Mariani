@@ -27,6 +27,10 @@ Reçu à l'École des mines de Paris en 1914, ancien combattant décoré, ingén
 
 *Source : Moussia (2010), p. 31–32.*
 
+Moussia décrit le conflit social de 1936 dans l'usine de Vitry et les relations de confiance entre son père et les grévistes. Elle situe son élection municipale à Sceaux en 1945 sur la liste du Parti républicain libéral.
+
+*Source : Moussia (2010), p. 32.*
+
 ## Parents
 
 - [Pierre Joseph Jacques Antoine de Casabianca](casabianca-personne-cas-pierre-1859.md) — Moussia, relevé antérieur.

@@ -101,7 +101,7 @@ Il serait incomplet de raconter les affrontements des deux branches sans étudie
 
 La première union est indépendamment corroborée par la [notice biographique de la Cour des comptes](https://www.ccomptes.fr/fr/biographies/casabianca-francois-xavier-baron-puis-comte-de) consacrée à leur fils François-Xavier : elle donne la date du 9 septembre 1795, à Nice.
 
-Le mariage de François-Xavier lui-même avec Laure de Casabianca d'Aléria en 1822 prolonge ce réseau d'alliances à l'intérieur de la famille.
+Le mariage de François-Xavier lui-même avec Laure de Casabianca d'Aléria en 1822 prolonge ce réseau d'alliances à l'intérieur de la famille. En 1848, Marie-Henriette, leur fille, épouse Antoine Biadelli, petit-fils de Raphaël III par Thérèse (Moussia, pp.77, 120). Ces unions, puis celle de François-Marie III et Paule Donati en 1923, rendent les deux branches de nouveau inséparables dans la généalogie de leurs descendants.
 
 Le rapprochement de ces branches, autrefois adversaires, ne signifie pas que tous leurs descendants adoptent désormais la même orientation politique. Il montre en revanche que les solidarités peuvent se reconstruire au-delà des antagonismes hérités.
 
@@ -125,11 +125,23 @@ François-Marie II épouse Joséphine Gregorj en 1853. De leur fils Pierre (1859
 
 Les collatéraux ouvrent autant de trajectoires distinctes : les descendants du second mariage de Pierre Joseph Vincent avec Adeline Cipriani, le militaire Étienne Jean Sébastien, les alliances Lepidi, Gregorj, d'Angelis et Mariani. Les ramifications vers l'Ampugnani, la Normandie et Bastia doivent conserver leur place propre ; leur moindre visibilité dans les grandes histoires politiques ne les rend pas moins importantes dans l'histoire familiale.
 
+### De la magistrature à l'industrie : la transformation des capacités familiales
+
+Le passage à la magistrature ne se résume pas à l'obtention de charges prestigieuses. Pierre de Casabianca, après avoir été premier président à Besançon puis conseiller à la Cour de cassation, s'investit dans les sociétés de patronage des jeunes justiciables et des personnes sorties de prison. Après sa retraite en 1934, il continue à intervenir en faveur des habitants de Venzolasca. Sa traduction annotée du Code pénal italien de 1930, publiée en français en 1932, illustre également la circulation des savoirs juridiques entre la France et l'Italie. Ce travail est identifié dans le [catalogue universitaire japonais](https://webfront2.nii.ac.jp/ncid/BB17851728).
+
+Son fils François-Marie III suit une voie différente. Admis à l'École des mines de Paris en 1914, il fait la guerre avant d'exercer comme ingénieur en Sarre, puis dans les industries métallurgiques françaises. En 1929, il rejoint la Compagnie générale d'électricité et prend la direction technique de la Manufacture des isolants et objets moulés à Vitry. Moussia relate la confiance que lui manifestent des grévistes lors du conflit social de 1936 et les démarches qu'il accomplit pendant l'Occupation pour soustraire des ouvriers au travail obligatoire en Allemagne. Élu au conseil municipal de Sceaux en 1945, il prolonge sa carrière industrielle par un engagement local. Ces épisodes, rapportés par sa fille aux pages 31–32, invitent à étudier les rapports entre responsabilité professionnelle et service collectif.
+
+La génération suivante s'inscrit davantage encore dans une économie internationale : Pierre Charles Joseph, diplômé de HEC, travaille dans l'industrie textile en Alsace puis dans plusieurs pays africains, jusqu'à sa retraite en 1985 (pp.34–35). D'une génération à la suivante, les ressources familiales deviennent de moins en moins dépendantes de la propriété foncière corse.
+
+Moussia propose elle-même, aux pages 29 et 31, une interprétation de ce changement. François-Marie II est le premier de sa lignée directe né à Bastia plutôt qu'au village ; les carrières continentales allongent ensuite la distance avec les lieux familiaux. Elle compare les trois mois de congés que son grand-père Pierre consacrait chaque année à Bastia et Venzolasca aux trois semaines de ses descendants. À ses yeux, cette évolution réduit progressivement la présence et l'influence insulaires de la famille. Le constat éclaire un aspect de *Rise & Fall* : une augmentation de certaines capacités individuelles peut s'accompagner d'une diminution de la capacité collective à agir dans le territoire d'origine.
+
 ## Les femmes, les alliances et les Donati
 
 Moussia consacre une partie entière à la famille Donati, issue par les femmes des Rossi. Marie de Casabianca et Dominique-Charles de Rivarola constituent une articulation de cette généalogie ; les branches d'Étienne, de Frediano et de Louis Donati prolongent l'histoire en Corse et hors de l'île.
 
 Le mariage de François-Marie III avec Paule Donati en 1923 réunit à nouveau des descendants des Neri et des Rossi. Le livre de Moussia accorde une attention inhabituelle à la transmission familiale quotidienne, à l'éducation, aux solidarités, aux choix professionnels et à la vie des maisons.
+
+Le portrait de Paule permet de suivre cette transmission à hauteur d'une vie. Après avoir perdu ses parents jeune, elle poursuit ses études et obtient le brevet supérieur en 1914. Les années de guerre la rapprochent de ses frères mobilisés : Philippe Donati transcrira plus tard 344 pages de leur correspondance de 1914 à 1916. Le mariage de Paule en 1923 et son installation en Sarre, puis à Sceaux, donnent à cette histoire une nouvelle dimension géographique. Pendant la Seconde Guerre mondiale, elle contribue au ravitaillement familial par son travail et son jardin ; son engagement paroissial se prolonge notamment dans la collecte de vêtements de 1954 après l'appel de l'abbé Pierre (pp.132–134).
 
 Il importe de ne pas donner à ces pages le statut d'une simple annexe aux carrières masculines. La continuité familiale dépend de l'éducation, des soins, de la conservation des archives, de l'entretien des lieux et de la circulation des récits.
 
@@ -172,6 +184,12 @@ Le nom d'une famille se transmet donc aussi par une institution, des équipages 
 ## Guite et Moussia : la transmission de la transmission
 
 En 1973, Marguerite de Casabianca, dite Guite, sœur Maria-Ancilla, commence à rassembler les pièces de l'histoire familiale. Elle sollicite des cousins, recueille des souvenirs et mobilise des compétences. Nicolas Battestini transforme ses matériaux en tableaux généalogiques. Philippe Donati approfondit plusieurs branches. Rose-Marie complète la recherche dans les archives militaires et civiles, puis reprend l'ensemble à l'occasion d'une réunion familiale en 2005.
+
+Le travail généalogique de Guite est lui-même l'aboutissement d'une trajectoire professionnelle et religieuse. Diplômée d'une école d'assistantes sociales en 1938, elle en devient directrice en 1943. Entrée chez les Dominicaines de Béthanie en 1946, elle exerce des responsabilités de formation et de direction, puis supervise à partir de 1971 l'installation d'une communauté à Saint-Sulpice-de-Favières. C'est à la fin de ces travaux qu'elle commence son enquête familiale. Ses compétences de relation, d'organisation et de correspondance deviennent les instruments de la recherche (pp.5 et 30–31).
+
+Son réseau mérite d'être reconnu : Antoinette de Béranger, conservatrice du musée du Débarquement à Arromanches, lui communique des pièces familiales ; Gaston d'Angelis contribue par sa mémoire des personnes et des lieux ; le général Gambiez facilite l'accès aux archives militaires et maritimes. Battestini transforme les matériaux en tableaux, et Philippe Donati apporte ses propres travaux généalogiques. Moussia indique avoir fait réaliser des centaines de photocopies, notamment à Vincennes et aux archives départementales d'Ajaccio en septembre 1977, avant le transfert des documents concernant la Haute-Corse. Son frère Pierre lui confie en outre les actes de noblesse et autres documents conservés par leur père (pp.5–6).
+
+Rose-Marie de Casabianca n'est pas seulement la continuatrice de Guite. Historienne de formation, elle travaille dans l'édition de 1948 à 1966, puis enseigne la psychologie à l'Institut catholique de Paris et exerce auprès d'enfants en convalescence jusqu'en 1986. Ses travaux publiés portent successivement sur les loisirs des enfants, leur sociabilité, leur éveil social et leur vie spirituelle. La [bibliographie structurée de son livre](https://riseandfall.baronsmariani.org/ressources/casabianca-bibliographie-index.html) en conserve les quatre références. Le souci de la transmission entre générations traverse ainsi son œuvre professionnelle autant que son entreprise généalogique (p.33).
 
 En 2010, elle rassemble les résultats dans un livre de 192 pages. Sa démarche est explicitement familiale, mais inscrit l'histoire de ses ancêtres dans celle de la Corse et de la France. La nouvelle enquête doit honorer cette ambition par la précision des références, l'ouverture aux contributions et la possibilité de corriger les filiations ou les récits au fur et à mesure des découvertes.
 

@@ -26,6 +26,10 @@ Né à Bastia le 28 janvier 1924, carrière aux éditions Hachette, attaché à 
 
 *Source : Moussia (2010), p. 52.*
 
+Cousin de Moussia, reconnu par Guite pour sa mémoire, contribue à la recherche familiale.
+
+*Source : Moussia (2010), p. 5.*
+
 ## Parents
 
 - [François d'Angelis](casabianca-personne-dangelis-francois-1882.md) — p.143.

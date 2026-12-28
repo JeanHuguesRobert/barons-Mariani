@@ -30,6 +30,10 @@ Pendant la Seconde Guerre mondiale, contribue au ravitaillement de sa famille pa
 
 *Source : Moussia (2010), p. 133–134.*
 
+Obtient le brevet supérieur en juin 1914 ; les lettres échangées avec ses frères pendant la Grande Guerre ont été transcrites par Philippe Donati en 344 pages. Son rôle auprès de sa belle-sœur au début des années 1920 explique le surnom familial Manou.
+
+*Source : Moussia (2010), p. 132–133.*
+
 ## Parents
 
 - [Étienne Donati](casabianca-personne-donati-etienne.md) — p.155.

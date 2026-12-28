@@ -23,19 +23,19 @@ Tous les ensembles du sommaire de 2010 (p. 191–192) sont recensés. « Synthè
 
 | Pages | Ensemble de Moussia | État du nouveau chapitre / travail restant |
 |---|---|---|
-| 5–6 | Origine du livre, Guite, Battestini, Donati, sources | Synthèse ; inventorier les archives de la recherche |
+| 5–6 | Origine du livre, Guite, Battestini, Donati, sources | Réseau des contributeurs et provenance des pièces dans le récit ; recherche des fonds différée #193 |
 | 9–12 | Origines, Rinuccio, Caporali, Neri/Rossi | Synthèse + Vergé-Franceschi ; contrôler chroniques |
 | 17–19 | Pietro I, Bernardino, Pietro-Paolo I, Vincenzo II | Synthèse + graphe partiel ; homonymes, dates, actes |
 | 20–21 | Pietro II et quatre générations suivantes | Notices de la lignée directe ; Moussia indique le peu de renseignements disponibles ; chroniques différées #195 |
 | 22–26 | Pietro III et enfants, Révolution de Corse | Synthèse ; testament et neuf enfants à documenter |
 | 27–28 | François-Marie I, Pierre Joseph Vincent | Synthèse ; actes, charges, fratries |
-| 29–31 | François-Marie II, Pierre Joseph Jacques Antoine | Synthèse ; dossiers judiciaires, descendance |
-| 31–35 | François-Marie III Luce, Pierre Charles Joseph et descendants | Synthèse ; histoire contemporaine, correspondance et inventaire familial |
+| 29–31 | François-Marie II, Pierre Joseph Jacques Antoine | Notices François-Marie II et Pierre ; patronage, traduction juridique, dates à confronter #195 |
+| 31–35 | François-Marie III Luce, Pierre Charles Joseph et descendants | Notices historiques et analyse du passage vers industrie/continent ; portraits Guite et Moussia ; descendants récents partiels |
 | 39–43 | Fils de Pietro I, Giocante I, Valerio I, Camillo I, Orazio I | Notices des collatéraux anciens enrichies ; actes et monument différés #195/#196 |
 | 43–45 | Francesco II, enfants de Francesco-Saverio I, François-Xavier II | Notices et liens des collatéraux complétés ; identités et actes à contrôler #195 |
 | 45–49 | Joseph-Marie et descendants | Notices Joseph-Marie et descendants enrichies ; divergences de dates/filiation explicites ; enquête #195 |
 | 49–52 | Descendants de Pierre Joseph Vincent | Notices des descendants enrichies ; Charlotte corrigée p.51 ; transmission des maisons à approfondir |
-| 52–54 | Descendants de François-Marie II | Synthèse Mariani/d'Angelis ; toutes les branches à traiter |
+| 52–54 | Descendants de François-Marie II | Notices des quatre enfants et de plusieurs collatéraux ; descendants récents partiels |
 | 57–62 | François-Louis Camille Joyeux | Notice Joyeux enrichie, sources Cour des comptes ; actes et Mémoires #193/#195 |
 | 62–77 | François-Xavier III | Notices du ministre et enfants, sources Cour des comptes/Sénat ; manuscrits #193 |
 | 77–78 | Raphaël II Joseph Marie | Notice Raphaël II et plusieurs descendants ; divergences documentaires #195 |
@@ -48,7 +48,7 @@ Tous les ensembles du sommaire de 2010 (p. 191–192) sont recensés. « Synthè
 | 105–112 | Luce III et enfants | Notices Luce, Giocante, neveu Luce ; mémoire Fleur #193, sources navales #196 |
 | 112–123 | Raphaël III et enfants | Notices Raphaël, enfants, Prieuré ; pièces militaires #195 et patrimoine #194 |
 | 127–128 | Marie de Casabianca, Dominique-Charles de Rivarola | Notices Rivarola–Vidau–Donati ; liens du graphe ; actes #195 |
-| 128–134 | Étienne Donati, descendants, Paule | Notices Étienne, Charles, Louis et Paule ; correspondance 344 pages #193 |
+| 128–134 | Étienne Donati, descendants, Paule | Notices Étienne, Charles, Louis et Paule, récit de Paule enrichi ; correspondance 344 pages #193 |
 | 134–135 | Frediano Donati, descendants | Notices Frediano, Angèle, Fanny et Ange-Philippe ; descendants partiels |
 | 135–136 | Louis Donati | Notice Louis Donati ; descendants partiels |
 | 139–143 | Tableaux 1, 1 bis, 2 et partie historique du tableau 3 | Tronc et collatéraux historiques transcrits ; corrections de filiation p.51 ; générations contemporaines partielles |
@@ -119,3 +119,7 @@ Une entrée du sommaire n'est achevée que lorsque les personnes, événements, 
 ### État consolidé — parcours en largeur
 
 409 personnes, 641 relations, 407 fiches ; 205 personnes enrichies par 236 entrées biographiques. Les pages 87–90 et 105–118 sont davantage représentées. Les notices narratives disponibles doivent être distinguées des simples mentions généalogiques. La matrice n’atteste pas encore l’exhaustivité du récit ni des tableaux récents. Les enquêtes longues sont conservées dans #193–196 et #97 ; le chapitre doit progresser sans les attendre.
+
+### Nouvelle tranche narrative — travail, ancrage et transmission
+
+Pages 5–6, 29–35, 52–54, 57–61 et 132–134 relues. Le récit met en relation les carrières judiciaires, industrielles et internationales avec la diminution de la présence insulaire observée par Moussia elle-même (pp.29, 31) ; le parcours de Guite, celui de Moussia et les contributions des proches sont davantage documentés. Les notices atteignent 208 personnes et 245 entrées. Les tableaux récents restent partiels. Les fonds et actes originaux demeurent dans les paquets différés.

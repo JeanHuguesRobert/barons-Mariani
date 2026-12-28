@@ -26,6 +26,10 @@ Conservatrice du musée du débarquement d'Arromanches après son père ; décor
 
 *Source : Moussia (2010), p. 78.*
 
+Descend de François-Xavier II par la branche d'en haut ; communique des documents familiaux à Guite au début de son enquête.
+
+*Source : Moussia (2010), p. 5.*
+
 ## Parents
 
 - [Solange](casabianca-personne-arquinvilliers-solange.md) — p.146.

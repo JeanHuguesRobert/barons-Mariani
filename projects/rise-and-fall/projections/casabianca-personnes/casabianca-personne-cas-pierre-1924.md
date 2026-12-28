@@ -26,6 +26,10 @@ Né le 29 janvier 1924 à Dillingen (Sarre). Diplômé de HEC en 1945, volontair
 
 *Source : Moussia (2010), p. 34–35.*
 
+Communique à sa sœur Moussia des actes de noblesse et autres pièces familiales que leur père avait conservés.
+
+*Source : Moussia (2010), p. 6.*
+
 ## Sources indépendantes et confrontation
 
 Décès à Neuilly-sur-Seine le 23 avril 2014, inhumation prévue dans le caveau familial de Venzolasca. Confirme les liens de premier niveau déjà mentionnés dans l'index du Musée.

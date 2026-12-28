@@ -20,6 +20,12 @@ Identifiant : `CAS-ETIENNE-1926`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.144.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fils de François-Marie III et Paule Donati, né en 1926, mort en 1930 ; inhumé dans la tombe familiale de Bastia. Moussia rappelle la place de cet enfant dans sa fratrie.
+
+*Source : Moussia (2010), p. 33.*
+
 ## Parents
 
 - [François-Marie III Luce de Casabianca](casabianca-personne-cas-francois-marie-iii.md) — p.144.

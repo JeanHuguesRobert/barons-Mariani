@@ -20,6 +20,12 @@ Identifiant : `NADAL-M`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.143; p.29; mariage à Bastia le 19 juin 1893.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fille d'un procureur général issu d'une famille aveyronnaise ; épouse Pierre de Casabianca à Bastia le 19 juin 1893. Moussia la décrit comme une personne sociable et optimiste. Morte le 26 juin 1951 ; ses restes et ceux de son époux sont transférés dans la tombe familiale de Bastia.
+
+*Source : Moussia (2010), p. 29–30.*
+
 ## Enfants
 
 - [Marguerite (Guite, sœur Maria-Ancilla) de Casabianca](casabianca-personne-cas-guite-1903.md) — p.143.

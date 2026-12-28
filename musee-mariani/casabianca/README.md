@@ -81,3 +81,7 @@ Le registre [biographies.tsv](biographies.tsv) contient 82 entrées pour 75 pers
 ### Ampugnani, Normandie et Bastia — couverture en largeur
 
 205 personnes enrichies, 236 entrées. Relecture p.54 (voix de Guite), pp.87–90 et 105–118 ; nouvelle section du chapitre, matrice de couverture mise à jour. Enquêtes longues #193–196 maintenues différées.
+
+### Travail, ancrage corse et transmission
+
+Le chapitre enrichi relie les biographies à l’analyse de Moussia sur les migrations professionnelles, et développe les contributions de Guite, Moussia et Paule (pp.5–6, 29–35, 132–134). 208 personnes enrichies par 245 entrées ; aucun nouveau nom contemporain ajouté.
