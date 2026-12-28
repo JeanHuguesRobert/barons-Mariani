@@ -41,3 +41,15 @@ Un index de décès du 16e arrondissement de Paris identifie Louis Napoléon Luc
 Un arbre indexé attribue Louis Napoléon Lucien Biadelli au couple Antoine Philippe Pierre François Xavier Biadelli et Marie-Henriette de Casabianca. Cette piste concorde avec Masson et le témoignage de Moussia ; l’acte d’état civil reste à examiner.
 
 *Source : [ANCESTRY-INDEX — Marie-Henriette de Casabianca, arbre indexé](https://www.ancestry.mx/genealogy/records/marie-henriette-de-casabianca-24-bvsy72).*
+
+L’annuaire rapporte le mariage du comte Biadelli avec Dolorès Zubiaurre le 2 mai 1890, deux fils Joseph-Napoléon (20 juillet 1893) et Antoine (12 mars 1895) et une adresse parisienne en 1902. Rapprochement du comte avec Lucien très plausible, à confirmer par les actes.
+
+*Source : [ANNUAIRE-HERALDIQUE-1902 — p.232, Biadelli](https://www.psbenlyonnais.fr/wp-content/uploads/2014/01/N6562428_PDF_201_300.pdf#page=34).*
+
+Le journal annonce les souvenirs du colonel Biadelli publiés par son fils dans le numéro du 22 novembre 1913, ainsi qu’un portrait du colonel et deux lettres de Napoléon III reproduites en fac-similé dans la partie illustrée. Le numéro complet reste à consulter.
+
+*Source : [SALUT-PUBLIC-1913 — 23 novembre 1913, p.3, sommaire de La Revue hebdomadaire](https://lectura2.territorium.io/presse/69SALUTPUBLI/PDF/1913/69SALUTPUBLI-19131123-P-003.pdf).*
+
+L’annuaire situe le comte Biadelli et la comtesse née de Zubiaurre au 42 rue Decamps (Paris 16e), et le comte Antoine à la même adresse. Cette piste historique peut orienter la recherche dans les archives fiscales et les recensements.
+
+*Source : [TOUT-PARIS-1923 — p.456, entrée Biadelli](https://brittlebooks.library.illinois.edu/brittlebooks_closed/Books2009-03/0001toupar/0001touparv01923/0001touparv01923.pdf#page=158).*

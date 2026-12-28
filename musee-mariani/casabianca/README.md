@@ -113,3 +113,7 @@ Relecture pp.95–106 et 120–123 ; 224 personnes enrichies, 261 entrées. Méd
 ### Deuxième exploration — manuscrits
 
 Quatre entrées indépendantes ajoutées à Lucien Biadelli, dont deux passages de Masson, un index d'état civil et une piste généalogique. 423 entrées biographiques, 378 personnes enrichies ; personnes et relations inchangées. Voir le dossier manuscrits et provenance.
+
+### Deuxième passe de provenance Biadelli
+
+Quatre entrées indépendantes supplémentaires (427 au total), annuaires, sommaire de 1913 et notice CTHS. Graphe inchangé ; les descendants identifiés extérieurement sont documentés dans l’annexe avant extension de la provenance des fiches.

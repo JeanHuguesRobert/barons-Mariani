@@ -231,3 +231,7 @@ L'audit présente maintenant un bilan de la première exploration en largeur, av
 ### Deuxième exploration : manuscrits et provenance
 
 [Première recherche extérieure du paquet #193](casabianca-manuscrits-provenance.md) : les Mémoires et Notices complets ne sont pas encore localisés. Deux passages de Masson (1907) documentent la possession par Lucien Biadelli d'une lettre et d'un livre annoté par Napoléon. Un index de décès parisien en 1929 et une publication de souvenirs militaires en 1913 orientent la recherche. Le dossier distingue les textes consultables et les localisations restant à établir.
+
+### Provenance Biadelli — deuxième recherche extérieure
+
+L’annexe [Manuscrits et provenance](casabianca-manuscrits-provenance.md) est complétée par les annuaires parisiens 1901–1923, la famille Biadelli-Zubiaurre, un sommaire contemporain du récit de 1913 et les pistes de collections Leclerc–Vicaire (1926, vente 2024) et Compiègne (don 1970). Les actes et le fascicule complet restent à consulter.

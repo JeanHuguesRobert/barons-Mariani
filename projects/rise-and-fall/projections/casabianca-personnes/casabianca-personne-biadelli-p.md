@@ -26,6 +26,12 @@ Identifiant : `BIADELLI-P`.
 
 *Source : Moussia (2010), p. 120.*
 
+## Sources indépendantes et confrontation
+
+Le CTHS donne Filippo Luiggi Matteo Biadelli né le 26 avril 1783 à Bastia, mort le 2 avril 1847 à Paris, avocat, magistrat et membre de sociétés savantes corses ; juge d’instruction à Toulon de 1836 à 1842.
+
+*Source : [CTHS-106295 — Notice prosopographique](https://cths.fr/an/savant.php?id=106295).*
+
 ## Enfants
 
 - [Antoine Biadelli](casabianca-personne-biadelli-antoine.md) — p.146.

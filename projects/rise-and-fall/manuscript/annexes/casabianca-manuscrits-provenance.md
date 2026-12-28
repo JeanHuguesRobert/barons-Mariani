@@ -57,3 +57,39 @@ La convergence rend cette identification très plausible. Le registre d'état ci
 4. Si les recherches publiques ne suffisent pas, préparer une demande de localisation circonscrite à l'ICP et aux institutions dépositaires identifiées. Les fonds familiaux et travaux voisins sont des possibilités de coopération, pas des dépôts présumés.
 
 Les autres enquêtes #194–196 et #97 restent différées. Cette passe ne prétend pas résoudre toutes les localisations.
+
+## Deuxième passe — la famille du copiste et la dispersion des collections
+
+### État civil et annuaires
+
+La recherche du registre Paris 16e **16D 138** est confirmée par [l'index Geneanet](https://pt.geneanet.org/registos/view/189107/30?individu_filter=11776047) : il couvre les actes 1 à 300, du 1er janvier au 3 février 1929, et contient Louis Napoléon Lucien Biadelli. Le formulaire de consultation des [Archives de Paris](https://archives.paris.fr/archives-numerisees/etat-civil-de-paris/etat-civil-a-partir-de-1860/consulter-les-actes-detat-civil) n'a pas répondu dans le délai de la sonde ; la consultation directe de Geneanet a retourné HTTP 403. Aucun numéro d'acte individuel ni image d'acte lu dans cette passe. Ces échecs d'accès ne signifient pas que le registre soit absent.
+
+Les annuaires apportent de nouveaux localisateurs :
+
+| Source | Données rapportées |
+|---|---|
+| [Tout-Paris, 1901](https://brittlebooks.library.illinois.edu/brittlebooks_closed/Books2009-03/0001toupar/0001touparv01901/0001touparv01901.pdf#page=106) | Comtesse Biadelli née de Casabianca et comte époux de Zubiaurre à la même adresse, 22 avenue d'Eylau, Paris 16e. |
+| [Annuaire héraldique, 1902, p.232](https://www.psbenlyonnais.fr/wp-content/uploads/2014/01/N6562428_PDF_201_300.pdf#page=34) | Mariage du comte avec Dolorès Zubiaurre le 2 mai 1890 ; Joseph-Napoléon né le 20 juillet 1893 et Antoine né le 12 mars 1895 ; même adresse. |
+| [Tout-Paris, 1908](https://brittlebooks.library.illinois.edu/brittlebooks_closed/Books2009-03/0001toupar/0001touparv01908/0001touparv01908.pdf#page=130) | Comte et comtesse née Dolorès Zubiaurre au 16 quai de Passy ; comtesse Thérèse avenue d'Eylau. |
+| [Tableau d'honneur de la guerre 1914–1918, 1921](https://www.horizon14-18.eu/wa_files/morts_pour_la_france_1914_1918.pdf#page=89) | Napoléon-Joseph Biadelli, né le 20 juillet 1893, fils aîné du comte et de Dolorès, décédé le 27 juillet 1916. Le texte le dit petit-fils du colonel Biadelli et rappelle ses liens Casabianca. |
+| [Tout-Paris, 1923, p.456](https://brittlebooks.library.illinois.edu/brittlebooks_closed/Books2009-03/0001toupar/0001touparv01923/0001touparv01923.pdf#page=158) | Couple Biadelli-Zubiaurre et comte Antoine au 42 rue Decamps, Paris 16e ; comtesse Thérèse toujours avenue d'Eylau. |
+
+Les deux fils et l'épouse sont ainsi repérés dans des sources extérieures. Ils ne sont pas encore ajoutés au graphe : l'identification du comte avec Lucien doit être corroborée par les actes, et le générateur courant attribue encore systématiquement les fiches à Moussia. La prochaine extension de l'annuaire devra rendre explicite la provenance extérieure des nouvelles personnes, sans fausse attribution au texte familial. Les noms et dates ci-dessus constituent un relevé documentaire, non un rattachement définitif.
+
+### Les souvenirs du colonel et leur partie illustrée
+
+Le [Salut public du 23 novembre 1913, p.3](https://lectura2.territorium.io/presse/69SALUTPUBLI/PDF/1913/69SALUTPUBLI-19131123-P-003.pdf) annonce, dans le sommaire de La Revue hebdomadaire du 22 novembre, le récit De Paris à Metz, 1870, édité par le fils du colonel. Le sommaire de la partie illustrée annonce aussi un portrait du colonel et deux fac-similés de lettres de Napoléon III. Ces éléments doivent être cherchés ensemble : un volume de texte relié peut omettre le supplément illustré.
+
+La [notice BnF de La Revue hebdomadaire](https://catalogue.bnf.fr/ark:/12148/cb34350607j.public) identifie le périodique et renvoie à [Gallica](https://gallica.bnf.fr/ark:/12148/cb34350607j/date). L'accès au calendrier 1913 et au service Issues a retourné HTTP 403 depuis Fracta2 ; une recherche par titre et année dans Internet Archive n'a donné aucun résultat. Il reste à identifier le fascicule numérisé et son supplément. Les résultats actuels corroborent la publication et son contenu annoncé, non la lecture de l'article intégral.
+
+### Un circuit de provenance distinct : Henri Leclerc et Jean Vicaire
+
+Le catalogue [L'Empire à Fontainebleau, 24 mars 2024, lot 127](https://www.gazette-drouot.com/telechargement/catalogue?venteId=148112#page=46) décrit une relique attribuée à Napoléon Ier, remise par l'abbé Vignali à Louis Biadelli et Thérèse de Casabianca, puis passée chez le libraire Henri Leclerc et dans la collection Jean Vicaire. Le lot est annoncé avec une lettre de Leclerc à Vicaire datée de 1926 et une carte du comte Biadelli. La description est également publiée par [l'expert Jean-Claude Dey en mars 2024](https://www.jeanclaudedey-expert.com/archives/archives/03-2024). Il ne s'agit pas de deux attestations indépendantes de l'authenticité de l'objet. La carte évoque une arrière-grand-mère Thérèse : ne pas attribuer automatiquement le signataire à Lucien, pour qui la filiation supposée en ferait une grand-mère. Antoine pourrait être concerné, à vérifier. Le résultat de la vente et la localisation actuelle ne sont pas établis. Le catalogue donne aussi des dates différentes de Moussia pour le couple Biadelli-Casabianca ; conserver les variantes.
+
+Un autre indice provient du [catalogue scientifique des peintures de Compiègne](https://compiegne-peintures.fr/essais/musees_du_second_empire.php), qui mentionne un don du comte Biadelli en 1970 : une œuvre de Guillemet sur l'annonce de la victoire de Magenta. Le prénom du donateur reste à établir. Ce don offre une piste institutionnelle pour les collections de la génération suivante, sans prouver une transmission des Mémoires.
+
+La [notice CTHS de Filippo Luiggi Matteo Biadelli](https://cths.fr/an/savant.php?id=106295) précise ses dates (26 avril 1783, Bastia ; 2 avril 1847, Paris), ses fonctions de magistrat et son appartenance à des sociétés d'instruction publique. Elle fournit une autre entrée dans les archives de cette branche.
+
+### Suite
+
+Préserver les références des annuaires et du supplément illustré. Rechercher d'abord le mariage de 1890, la naissance des deux fils et l'acte de décès indexé en 1929, puis les fonds des libraires Leclerc et Vicaire et la provenance du don de 1970. Les registres des [successions de Paris](https://archives.paris.fr/archives-numerisees/archives-fiscales/successions) offrent un moyen complémentaire de rechercher la transmission des collections historiques, dans le respect des autorisations applicables. Aucune investigation de succession n'a été effectuée dans cette passe. Les captures des PDF par le moteur de consultation ont échoué ; les données ont été relevées dans les textes indexés, et le contrôle visuel reste à faire. Aucun achat ni contact.
