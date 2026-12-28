@@ -63,6 +63,7 @@ Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blo
 | Castellu di Tusani | établissement rural antique | [Pergola et Vismara — Castellu (1989)](https://www.editions-msh.fr/livre/castellu-haute-corse/) |
 | San Giovanni | ensemble religieux | [Mérimée PA00099194 — San Giovanni](https://pop.culture.gouv.fr/notice/merimee/PA00099194) |
 | Santa Mariona di Talcini | église piévane | [Pergola — Santa Mariona di Talcini](https://m3c.universita.corsica/s/fr/item/9522) |
+| Talkinon / Talcinum — localisation à établir | site antique hypothétique | [Enquête géohistorique Talkinon / Minesteggio](../research/talkinon-geohistory.md) |
 
 | Église de l’Annonciation | édifice religieux | [Mérimée — Annonciation](https://pop.culture.gouv.fr/notice/merimee/PA00099193) |
 | Maison Gaffori | édifice historique | [Mérimée — Maison Gaffori](https://pop.culture.gouv.fr/notice/merimee/PA00135324) |

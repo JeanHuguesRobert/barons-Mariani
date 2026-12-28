@@ -690,6 +690,41 @@
       "manuscript_chapters": [
         "manuscript/06-de-la-garnison-a-la-ville-universitaire.md"
       ]
+    },
+    {
+      "id": "corti:place:talkinon-problematic",
+      "name": "Talkinon / Talcinum — localisation à établir",
+      "type": "site antique hypothétique",
+      "geometry": null,
+      "status": "problematic-node",
+      "sources": [
+        "talkinon-geohistory",
+        "pergola-1979",
+        "pergola-1991",
+        "talkinon-santa-mariona-secondary"
+      ],
+      "events": [],
+      "relations": [
+        {
+          "type": "identified_with",
+          "target": "corti:place:santa-mariona-di-talcini",
+          "status": "hypothesis-in-secondary-literature"
+        },
+        {
+          "type": "candidate_area",
+          "target": "minesteggio-north-ridge",
+          "status": "principal-hypothesis-unlocated"
+        },
+        {
+          "type": "related_to",
+          "target": "corti:place:castellu-di-tusani",
+          "status": "territorial-context-only"
+        }
+      ],
+      "manuscript_chapters": [
+        "manuscript/02a-corte-avant-corte.md"
+      ],
+      "notes": "Ne pas cartographier sans preuve. Voir projects/corti/research/talkinon-geohistory.md."
     }
   ],
   "rule": "References locate topics in source documents, not verified coordinates, historical boundaries or assertions of present existence.",
