@@ -3,7 +3,7 @@ title: "Musée — Registre des éditions"
 author: "Jean Hugues Noël Robert, baron Mariani"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-11-15"
-last_modified_at: "2026-12-25"
+last_modified_at: "2026-12-28"
 status: working-paper
 language: fr
 license: CC BY-SA 4.0
@@ -40,3 +40,5 @@ Les dix fichiers de l’archive ont été téléchargés sans authentification e
 ## N° 2 — en préparation
 
 **3Code 3V7-76X-4KE** · Identité `ce64a717-5c6f-42db-8f04-013b6c90dddd` · Révision 1 du registre. Le numéro 2 a été créé lors du gel et reprend la sélection du numéro 1 comme point de départ.
+
+La sélection active est [n2-working.yml](../projections/n2-working.yml), reliée à [l’identité courante](../projections/edition-identity.json). Le 28 décembre 2026, rapprochement en lecture seule du registre souverain : n°1 frozen, révision 1, empreinte du manifeste conforme ; n°2 preparing, révision 1, successeur du n°1. La [sélection historique du n°1](../projections/n1-working.yml) est retirée du circuit de fabrication ; elle ne remplace pas l’archive gelée.

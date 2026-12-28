@@ -3,7 +3,7 @@ title: "Musée — Architecture du Livre Vivant"
 author: "Jean Hugues Noël Robert, baron Mariani"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-11-15"
-last_modified_at: "2026-11-15"
+last_modified_at: "2026-12-28"
 status: working-paper
 language: fr
 license: CC BY-SA 4.0
@@ -35,13 +35,15 @@ projects/musee/
   living-book.yml             manifeste Living Book Factory
   corpus.yml                  frontières documentaires
   editorial-architecture.md   régime de preuve et actualisation
-  manuscript/n1/              Livre — numéro 1 en préparation
+  manuscript/n1/              Sources vivantes reprises pour le numéro 2
   magazine/                   journal d'activité daté
   annexes/                    index des sources et preuves
-  projections/n1-working.yml  projection évolutive, non gelée
-  editions/index.md           registre des gels (aucun)
+  projections/n2-working.yml  sélection active, non gelée
+  projections/edition-identity.json  identité du numéro courant
+  projections/n1-working.yml  sélection historique retirée
+  editions/index.md           registre des gels (n°1 gelé le 25 décembre 2026)
   site/                       projection HTML dérivée
-  deploy/README.md            état de déploiement (non déployé)
+  deploy/README.md            documentation de déploiement
 ```
 
 Le Livre peut être validé par l'outillage `living-book` du Corpus dans un environnement où le script est accessible. **Aucune exécution de ce validateur n'est présumée** par la seule création des fichiers. Le déploiement est sous la responsabilité opérationnelle d'Operium.

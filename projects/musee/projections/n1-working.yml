@@ -1,10 +1,10 @@
 schema: musee.projection.v0
 id: n1-working
-status: working
-frozen: false
+status: archived
+frozen: true
 language: fr
 updated: "2026-12-25"
-edition_identity: projections/edition-identity.json
+edition_identity: projections/n1-identity.json
 title: "Musée Mariani des Possibles n°1 — Construire le Musée"
 subtitle: "Le Musée en train de se faire"
 question: "Comment le Musée peut-il conserver les traces du passé tout en expérimentant la réactivation de capacités anciennes ?"
@@ -23,5 +23,6 @@ boutique_public_page: projects/musee/site/boutique.html
 annexes: projects/musee/annexes/README.md
 public_page: projects/musee/site/index.html
 rule: >
-  Projection éditoriale non gelée. Les sources du sous-corpus et du manuscrit
-  demeurent souveraines ; une page HTML n'établit pas un déploiement effectif.
+  Sélection historique retirée du circuit de travail. Ne pas reconstruire
+  le numéro gelé depuis les sources vivantes : l'archive du 25 décembre 2026
+  fait foi (voir editions/index.md). La sélection active est n2-working.yml.

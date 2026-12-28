@@ -4,7 +4,7 @@ status: working
 frozen: false
 language: fr
 updated: "2026-12-25"
-edition_identity: projections/n2-identity.json
+edition_identity: projections/edition-identity.json
 title: "Musée Mariani des Possibles n°2 — Le Musée en train de se faire"
 subtitle: "Le Musée en train de se faire"
 question: "Comment le Musée peut-il conserver les traces du passé tout en expérimentant la réactivation de capacités anciennes ?"
