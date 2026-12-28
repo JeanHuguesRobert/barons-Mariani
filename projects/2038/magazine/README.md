@@ -35,3 +35,4 @@ Le Magazine accueille le delta vivant de l'enquête : nouvelles observations, ve
 
 - **Chroniques locales :** actualité directe de la recherche.
 - **Flux fédéré :** articles et deltas syndiqués depuis les Livres Vivants frères, avec préservation stricte de la provenance et de l'autorité source.
+- **Travaux futurs :** [Olé Olé — travaux futurs](2026-12-28-ole-ole-travaux-futurs.md), alimentés directement par les paquets cognitifs encore ouverts.
