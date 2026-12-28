@@ -135,7 +135,7 @@ Relevé de Rose-Marie de Casabianca (2010), bibliographie pp.179–181 et index 
 | GIOCANTE II (R) | 96, 109–111, 152 | Ambiguïté : [Giocante II de Casabianca](../../projections/casabianca-personnes/casabianca-personne-cas-giocante-ii.md) ; [Giocante de Casabianca](../../projections/casabianca-personnes/casabianca-personne-cas-giocante-1787.md) |
 | GIOCANTE IV (N) | 96, 153, 161 | Ambiguïté : [Giocante IV de Casabianca](../../projections/casabianca-personnes/casabianca-personne-cas-giocante-iv.md) |
 | GIOVONI Arthur | 171 | personne externe |
-| GUITE (N) | 5, 28–31, 51, 54, 78, 83, 84 | [Marguerite (Guite, sœur Maria-Ancilla) de Casabianca](../../projections/casabianca-personnes/casabianca-personne-cas-guite-1903.md) |
+| GUITE (N) | 5, 28–31, 51, 54, 78, 83, 84 | [Marguerite Marie Joséphine Lucy (Guite, sœur Maria-Ancilla) de Casabianca](../../projections/casabianca-personnes/casabianca-personne-cas-guite-1903.md) |
 | HENRI II (roi) | 101, 102 | personne externe |
 | L’HERMINIER Jean | 168–172 | personne externe |
 | HUGO Victor | 77 | personne externe |

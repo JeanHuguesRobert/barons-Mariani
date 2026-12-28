@@ -228,7 +228,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Marguerite de Casabianca](casabianca-personne-cas-marguerite-1861.md) | 1861 | 1919-09-17 |
 | [Marguerite de Casabianca](casabianca-personne-cas-marguerite-1987.md) | — | 1987 |
 | [Marguerite de Casabianca](casabianca-personne-cas-marguerite-raphael-ii.md) | — | 1947 |
-| [Marguerite (Guite, sœur Maria-Ancilla) de Casabianca](casabianca-personne-cas-guite-1903.md) | 1903 | 1996 |
+| [Marguerite Marie Joséphine Lucy (Guite, sœur Maria-Ancilla) de Casabianca](casabianca-personne-cas-guite-1903.md) | 1903-11-02 | 1996-10-21 |
 | [Maria de Casabianca](casabianca-personne-cas-maria-andrea.md) | — | — |
 | [Maria-Graziosa de Casabianca](casabianca-personne-cas-maria-graziosa-1777.md) | 1777 | 1778 |
 | [Maria-Ilaria de Casabianca](casabianca-personne-cas-maria-ilaria.md) | 1773 | 1840 |

@@ -28,7 +28,7 @@ Fille d'un procureur général issu d'une famille aveyronnaise ; épouse Pierre 
 
 ## Enfants
 
-- [Marguerite (Guite, sœur Maria-Ancilla) de Casabianca](casabianca-personne-cas-guite-1903.md) — p.143.
+- [Marguerite Marie Joséphine Lucy (Guite, sœur Maria-Ancilla) de Casabianca](casabianca-personne-cas-guite-1903.md) — p.143.
 - [François-Marie III Luce de Casabianca](casabianca-personne-cas-francois-marie-iii.md) — p.143.
 
 ## Conjoints

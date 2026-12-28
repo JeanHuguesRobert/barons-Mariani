@@ -42,7 +42,8 @@ def generate():
     seen=set()
     for b in rows('biographies.tsv'):
         assert b['personne'] in by and b['notice'] and b['localisateur']
-        assert b['statut'] in {'rapporte','source_independante'}
+        assert b['statut'] in {'rapporte','source_independante','temoignage'}
+        if b['statut']=='temoignage':assert b['source'].startswith('TEMOIGNAGE-')
         assert (b['statut']=='source_independante')==bool(b['url'])
         key=(b['personne'],b['source'],b['localisateur'])
         assert key not in seen,key
@@ -88,13 +89,13 @@ def generate():
         for key,label in [('naissance','Naissance / baptême'),('deces','Décès'),('lieux','Lieux')]:
             if p[key]:body+=f'- **{label} :** {p[key]}\n'
         body+=f'- **Source :** {source_label(p)}, {p["pages_notes"]}.\n- **Statut :** {p["statut_source"]}.\n\n'
-        for status,title in [('rapporte','Biographie d’après Moussia'),('source_independante','Sources indépendantes et confrontation')]:
+        for status,title in [('rapporte','Biographie d’après Moussia'),('temoignage','Témoignages familiaux attribués'),('source_independante','Sources indépendantes et confrontation')]:
             entries=[b for b in bios[i] if b['statut']==status]
             if entries:
                 body+=f'## {title}\n\n'
                 for b in entries:
                     loc=b['localisateur']
-                    cite=f'[{b["source"]} — {loc}]({b["url"]})' if b['url'] else f'Moussia (2010), {loc}'
+                    cite=f'[{b["source"]} — {loc}]({b["url"]})' if b['url'] else (loc if b['statut']=='temoignage' else f'Moussia (2010), {loc}')
                     body+=f'{b["notice"]}\n\n*Source : {cite}.*\n\n'
         for title,items in [('Parents',[(r['sujet'],r) for r in rels if r['relation']=='parent_de' and r['objet']==i]),('Enfants',[(r['objet'],r) for r in rels if r['relation']=='parent_de' and r['sujet']==i]),('Conjoints',[(r['objet'] if r['sujet']==i else r['sujet'],r) for r in rels if r['relation']=='conjoint_de' and i in (r['sujet'],r['objet'])])]:
             # Do not project personal relationship data for a modern nonselected subject.

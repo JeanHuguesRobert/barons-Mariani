@@ -129,3 +129,7 @@ Beaucour : Sudoc 086496123 et 040861554, exemplaires localisés par XML et multi
 ### Deuxième exploration — interventions parlementaires
 
 LC01 : opinion de Luce, 28 nivôse an IV, Moniteur t. XXVII p.256 et pp.258–259, texte OCR consulté. 436 entrées biographiques (+1), graphe inchangé. Analyse et références dans l'annexe actes et correspondances.
+
+### Notice approfondie de Guite
+
+La fiche CAS-GUITE-1903 comporte 13 entrées : cinq issues du récit de Moussia, un témoignage familial attribué et sept références extérieures. Le générateur distingue désormais les témoignages familiaux non publiés ailleurs des sources documentaires, sans leur donner un lien fictif ni les attribuer à Moussia. Personnes et relations inchangées.

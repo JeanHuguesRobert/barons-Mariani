@@ -48,7 +48,7 @@ La revue confirme sa naissance le 14 juin 1859 à Bastia, ses nominations à Bes
 ## Enfants
 
 - [François-Marie III Luce de Casabianca](casabianca-personne-cas-francois-marie-iii.md) — Moussia, relevé antérieur.
-- [Marguerite (Guite, sœur Maria-Ancilla) de Casabianca](casabianca-personne-cas-guite-1903.md) — p.143.
+- [Marguerite Marie Joséphine Lucy (Guite, sœur Maria-Ancilla) de Casabianca](casabianca-personne-cas-guite-1903.md) — p.143.
 
 ## Conjoints
 
