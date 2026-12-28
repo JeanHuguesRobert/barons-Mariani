@@ -15,10 +15,16 @@ license: CC BY-SA 4.0
 
 Identifiant : `DONATI-PAULE-1925`.
 
-- **Naissance / baptême :** 1925
-- **Décès :** 2007
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.156.
+- **Naissance / baptême :** 1925-12-06
+- **Décès :** 2007-12-25
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.156; dates précises p.130.
 - **Statut :** rapporte.
+
+## Biographie d’après Moussia
+
+Née le 6 décembre 1925, décédée le 25 décembre 2007. Fille de Charles Donati et Yvonne Colonna d'Istria ; épouse Charles-Louis de Blois, trois filles, puis Louis de Beaumont.
+
+*Source : Moussia (2010), p. 130.*
 
 ## Parents
 

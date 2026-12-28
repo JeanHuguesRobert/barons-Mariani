@@ -18,6 +18,12 @@ Identifiant : `VIDAU-LOUIS-FILS`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.155.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fils unique de Charles-François de Vidau et Isabelle Berneau ; sans postérité selon Moussia.
+
+*Source : Moussia (2010), p. 127.*
+
 ## Parents
 
 - [Charles-François de Vidau](casabianca-personne-vidau-charles-francois.md) — p.155.

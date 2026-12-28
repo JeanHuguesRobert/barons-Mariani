@@ -28,4 +28,4 @@ Fils de Marie de Casabianca et Dominique-Charles de Rivarola ; décès en 1821, 
 ## Parents
 
 - [Marie de Casabianca](casabianca-personne-cas-marie-1783.md) — p.155.
-- [Dominique-Charles de Rivarola](casabianca-personne-rivarola-dominique-charles.md) — p.155.
+- [Dominique-Charles (Rivarola-Barbaggi) de Rivarola](casabianca-personne-rivarola-dominique-charles.md) — p.155.

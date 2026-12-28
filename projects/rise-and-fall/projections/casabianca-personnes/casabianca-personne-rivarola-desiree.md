@@ -29,7 +29,7 @@ Identifiant : `RIVAROLA-DESIREE`.
 ## Parents
 
 - [Marie de Casabianca](casabianca-personne-cas-marie-1783.md) — p.155.
-- [Dominique-Charles de Rivarola](casabianca-personne-rivarola-dominique-charles.md) — p.155.
+- [Dominique-Charles (Rivarola-Barbaggi) de Rivarola](casabianca-personne-rivarola-dominique-charles.md) — p.155.
 
 ## Enfants
 

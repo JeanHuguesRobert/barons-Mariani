@@ -20,6 +20,12 @@ Identifiant : `LORENZI-MAURICE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.158; p.134.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fils de Fanny de Mari et Pierre Lorenzi ; époux de Gilette Ouledi, deux enfants.
+
+*Source : Moussia (2010), p. 134.*
+
 ## Parents
 
 - [Fanny de Mari](casabianca-personne-mari-fanny-1925.md) — p.158.

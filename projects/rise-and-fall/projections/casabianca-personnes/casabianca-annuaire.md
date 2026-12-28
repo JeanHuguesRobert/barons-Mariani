@@ -13,9 +13,9 @@ license: CC BY-SA 4.0
 
 Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de Casabianca (2010), complétée par des renvois au récit. Couverture historique des Neri, Rossi, branche d’en haut, branche sénatoriale, Ampugnani, Normandie, Bastia et Donati. Les tableaux de descendance contemporaine sont encore partiels. Les parenthèses de la source indiquent une mention datée, et non une naissance. Les relations sont rapportées par Moussia ; elles ne constituent pas une vérification indépendante des actes.
 
-**421 personnes disposant d’une fiche.**
+**425 personnes disposant d’une fiche.**
 
-**304 fiches enrichies de notices biographiques**, avec distinction entre le récit familial et les sources indépendantes.
+**338 fiches enrichies de notices biographiques**, avec distinction entre le récit familial et les sources indépendantes.
 
 [Lire le chapitre Les Casabianca](https://riseandfall.baronsmariani.org/ressources/casabianca.html) · [Dossier de sources](https://riseandfall.baronsmariani.org/ressources/casabianca-dossier-sources.html) · [Bibliographie et index](https://riseandfall.baronsmariani.org/ressources/casabianca-bibliographie-index.html)
 
@@ -66,6 +66,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Henri Baille de Coselbonne](casabianca-personne-coselbonne-henri.md) | 1813 | 1886 |
 | [Ilaria Baille de Coselbonne](casabianca-personne-coselbonne-ilaria.md) | 1860 | 1930 |
 | [Y. Balohé](casabianca-personne-balohe-y.md) | — | — |
+| [Anna-Porzia Barbaggi](casabianca-personne-barbaggi-anna-porzia.md) | — | 1822 |
 | [Anne-Marie Barnavon](casabianca-personne-barnavon-anne-marie.md) | — | — |
 | [Colonel Bay](casabianca-personne-bay-colonel.md) | — | — |
 | [Marie Benedetti](casabianca-personne-benedetti-marie.md) | — | — |
@@ -92,7 +93,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Adélaïde Cipriani](casabianca-personne-cipriani-adelaide.md) | 1800 | 1876 |
 | [A. Colombani](casabianca-personne-colombani-a.md) | — | — |
 | [Marie Colombani](casabianca-personne-colombani-marie.md) | vers 1902 | 2005-09 |
-| [Yvonne Colonna d'Istria](casabianca-personne-colonna-distria-yvonne.md) | 1890 | 1957 |
+| [Yvonne Colonna d'Istria](casabianca-personne-colonna-distria-yvonne.md) | 1890-11-22 | 1957-12-12 |
 | [Angéline Colonna de Lecca](casabianca-personne-colonna-de-lecca-a.md) | 1895 | 1945 |
 | [Caroline Colonna de Lecca](casabianca-personne-colonna-de-lecca-caroline.md) | 1896 | 1970 |
 | [Marc-Antoine Colonna de Lecca](casabianca-personne-colonna-de-lecca-ma.md) | — | — |
@@ -106,7 +107,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Joseph d'Angelis](casabianca-personne-dangelis-joseph-1884.md) | 1884 | 1971 |
 | [André Courtet d'Arquinvilliers](casabianca-personne-arquinvilliers-a.md) | 1859 | 1936 |
 | [Louis de Beaumont](casabianca-personne-beaumont-louis.md) | — | — |
-| [Charles-Louis de Blois](casabianca-personne-blois-charles-louis.md) | 1930 | 1968 |
+| [Charles-Louis de Blois](casabianca-personne-blois-charles-louis.md) | 1930-10-03 | 1968-03-11 |
 | [Pierre de Buttafoco](casabianca-personne-buttafoco-p.md) | 1753 | 1803 |
 | [Louis de Béranger](casabianca-personne-beranger-l.md) | 1888 | 1964 |
 | [L. H. de Cas (nom d’usage)](casabianca-personne-cas-reverend-lh-de-cas.md) | — | — |
@@ -342,9 +343,12 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Philippe-Marie de Poli](casabianca-personne-poli-philippe-marie.md) | — | — |
 | [Elisabeth de Quatrebarbes](casabianca-personne-quatrebarbes-elisabeth.md) | — | — |
 | [Antoine de Rivarola](casabianca-personne-rivarola-antoine.md) | — | 1821 |
-| [Dominique-Charles de Rivarola](casabianca-personne-rivarola-dominique-charles.md) | 1772-10-04 | 1844-12-21 |
+| [Antonio de Rivarola](casabianca-personne-rivarola-antonio.md) | 1719-12-03 | 1795-03-02 |
+| [Domenico de Rivarola](casabianca-personne-rivarola-domenico.md) | 1687 | 1748-04-02 |
+| [Dominique-Charles (Rivarola-Barbaggi) de Rivarola](casabianca-personne-rivarola-dominique-charles.md) | 1772-10-04 | 1844-12-21 |
 | [Désirée de Rivarola](casabianca-personne-rivarola-desiree.md) | 1800 | 1875 |
 | [Fanny de Rivarola](casabianca-personne-rivarola-fanny.md) | 1809-10-17 | 1852-05-26 |
+| [Nicolò (Nicolo) de Rivarola](casabianca-personne-rivarola-nicolo.md) | 1646 | — |
 | [Dom Jean de Suzzoni](casabianca-personne-suzzoni-dom-jean.md) | — | — |
 | [Philippe-Jean de Suzzoni](casabianca-personne-suzzoni-p.md) | 1769 | 1843 |
 | [Raphaël de Suzzoni](casabianca-personne-suzzoni-raphael.md) | — | 1870-08-06 |
@@ -358,10 +362,10 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Cecilia de Zerbi](casabianca-personne-zerbi-cecilia.md) | — | — |
 | [Marie-Marguerite Decoularé-Delafontaine](casabianca-personne-decoulare-mm.md) | 1894 | 1945 |
 | [Silvia di Carlopio](casabianca-personne-carlopio-silvia.md) | — | — |
-| [Alain Donati](casabianca-personne-donati-alain-1932.md) | 1932 | 1993 |
+| [Alain Donati](casabianca-personne-donati-alain-1932.md) | 1932-04-07 | 1993-05-02 |
 | [Ange-Philippe Donati](casabianca-personne-donati-ange-philippe.md) | 1900-05-18 | 1956-11-25 |
 | [Angèle Donati](casabianca-personne-donati-angele.md) | 1892-12-04 | 1955-08-25 |
-| [Bernard Donati](casabianca-personne-donati-bernard-1935.md) | 1935 | 2003 |
+| [Bernard Donati](casabianca-personne-donati-bernard-1935.md) | 1935-02-05 | 2003-08-16 |
 | [Charles Donati](casabianca-personne-donati-charles.md) | 1891-12-08 | 1945-11-07 |
 | [Fanny Donati](casabianca-personne-donati-fanny-1894.md) | 1894-12-09 | 1919-07-20 |
 | [Fanny Donati](casabianca-personne-donati-fanny-1927.md) | 1927-05-24 | — |
@@ -374,7 +378,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Louis Donati](casabianca-personne-donati-louis-1894.md) | 1894-03-13 | 1971-09-20 |
 | [Marie-Laure Donati](casabianca-personne-donati-marie-laure.md) | 1929-12-21 | — |
 | [Paule Donati](casabianca-personne-donati-paule.md) | 1896 | 1973 |
-| [Paule Donati](casabianca-personne-donati-paule-1925.md) | 1925 | 2007 |
+| [Paule Donati](casabianca-personne-donati-paule-1925.md) | 1925-12-06 | 2007-12-25 |
 | [Étienne Donati](casabianca-personne-donati-etienne.md) | 1862-11-23 | 1913-09-14 |
 | [Doria](casabianca-personne-doria-epouse-angelo.md) | — | — |
 | [Calidonia (Caledonia) Doria](casabianca-personne-doria-calidonia.md) | — | — |
@@ -394,7 +398,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Teresa Giudicelli](casabianca-personne-giudicelli-teresa.md) | — | — |
 | [Joséphine Gregorj](casabianca-personne-cas-josephine-gregorj.md) | 1832 | 1927 |
 | [Colette Hérilier](casabianca-personne-herilier-colette.md) | — | — |
-| [Juliette Krieg-Lavanant](casabianca-personne-krieg-lavanant-juliette.md) | 1906 | 1985 |
+| [Juliette Krieg-Lavanant](casabianca-personne-krieg-lavanant-juliette.md) | 1906-07-06 | 1985-03-18 |
 | [Adrienne Lainay](casabianca-personne-lainay-adrienne.md) | 1861 | 1948 |
 | [Claude Lanoir](casabianca-personne-lanoir-claude.md) | 1932 | 1992 |
 | [Andrée Legay](casabianca-personne-legay-andree.md) | — | — |
@@ -437,7 +441,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Jeanne Thiébault](casabianca-personne-thiebault-j.md) | 1869 | 1971 |
 | [Marie-Joséphine Thomasi](casabianca-personne-thomasi-mj.md) | — | — |
 | [Antoine-Joseph Tomasi](casabianca-personne-tomasi-antoine-joseph.md) | — | — |
-| [Anne-Marie Velly](casabianca-personne-velly-anne-marie.md) | 1931 | 2007 |
+| [Anne-Marie Velly](casabianca-personne-velly-anne-marie.md) | 1931-07-24 | 2007-06-21 |
 | [Henri Virgitti](casabianca-personne-virgitti-h.md) | — | — |
 | [Rose-Marie Vittini](casabianca-personne-vittini-rm.md) | 1861-06-27 | 1905-02-18 |
 | [Pierre (récit) / R. (tableau) Vogin](casabianca-personne-vogin-r.md) | — | — |

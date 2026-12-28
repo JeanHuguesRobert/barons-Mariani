@@ -17,7 +17,7 @@ Identifiant : `DONATI-CHARLES`.
 
 - **Naissance / baptême :** 1891-12-08
 - **Décès :** 1945-11-07
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.155; dates précises du récit, voir biographies.tsv.
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.155; dates précises du récit, voir biographies.tsv; baccalauréat 1809 p.128, année incompatible avec naissance 1891 (1909 probable).
 - **Statut :** rapporte.
 
 ## Biographie d’après Moussia

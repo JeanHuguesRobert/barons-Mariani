@@ -18,6 +18,12 @@ Identifiant : `VOGIN-R`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.155; seconde union; p.127.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Pierre Vogin dans le récit, R. Vogin au tableau 12 ; second époux de Désirée, sans postérité de cette union.
+
+*Source : Moussia (2010), p. 127.*
+
 ## Conjoints
 
 - [Désirée de Rivarola](casabianca-personne-rivarola-desiree.md) — p.155.

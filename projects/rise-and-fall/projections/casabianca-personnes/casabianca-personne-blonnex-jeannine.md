@@ -20,6 +20,12 @@ Identifiant : `BLONNEX-JEANNINE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.156.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse François Donati, dit Cecco, en 1959 ; deux enfants.
+
+*Source : Moussia (2010), p. 129.*
+
 ## Conjoints
 
 - [François Donati](casabianca-personne-donati-francois-1921.md) — p.156.

@@ -97,3 +97,7 @@ Relecture pp.95–106 et 120–123 ; 224 personnes enrichies, 261 entrées. Méd
 ### Tableaux 5–10 bis : collation narrative
 
 422 personnes, 661 relations, 304 personnes enrichies par 345 entrées ; 421 fiches sélectionnées. Deux personnes historiques ajoutées et contradiction p.112 explicitée. Voir dossier des sources.
+
+### Rivarola et Donati : derniers tableaux
+
+426 personnes, 666 relations, 425 fiches sélectionnées, 338 personnes enrichies par 379 entrées. Quatre ascendants Rivarola-Barbaggi ajoutés, 30 fiches existantes enrichies ; contradictions préservées. Voir le dossier des sources.

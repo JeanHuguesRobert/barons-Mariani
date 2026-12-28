@@ -35,6 +35,9 @@ resources:
   - id: casabianca-personne-balohe-y
     route: /ressources/casabianca-personne-balohe-y.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-balohe-y.md
+  - id: casabianca-personne-barbaggi-anna-porzia
+    route: /ressources/casabianca-personne-barbaggi-anna-porzia.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-barbaggi-anna-porzia.md
   - id: casabianca-personne-barnavon-anne-marie
     route: /ressources/casabianca-personne-barnavon-anne-marie.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-barnavon-anne-marie.md
@@ -1163,15 +1166,24 @@ resources:
   - id: casabianca-personne-rivarola-antoine
     route: /ressources/casabianca-personne-rivarola-antoine.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-rivarola-antoine.md
+  - id: casabianca-personne-rivarola-antonio
+    route: /ressources/casabianca-personne-rivarola-antonio.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-rivarola-antonio.md
   - id: casabianca-personne-rivarola-desiree
     route: /ressources/casabianca-personne-rivarola-desiree.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-rivarola-desiree.md
+  - id: casabianca-personne-rivarola-domenico
+    route: /ressources/casabianca-personne-rivarola-domenico.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-rivarola-domenico.md
   - id: casabianca-personne-rivarola-dominique-charles
     route: /ressources/casabianca-personne-rivarola-dominique-charles.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-rivarola-dominique-charles.md
   - id: casabianca-personne-rivarola-fanny
     route: /ressources/casabianca-personne-rivarola-fanny.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-rivarola-fanny.md
+  - id: casabianca-personne-rivarola-nicolo
+    route: /ressources/casabianca-personne-rivarola-nicolo.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-rivarola-nicolo.md
   - id: casabianca-personne-rob-jean-1903
     route: /ressources/casabianca-personne-rob-jean-1903.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-rob-jean-1903.md

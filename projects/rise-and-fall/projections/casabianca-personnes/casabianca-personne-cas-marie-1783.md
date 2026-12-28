@@ -39,4 +39,4 @@ Identifiant : `CAS-MARIE-1783`.
 
 ## Conjoints
 
-- [Dominique-Charles de Rivarola](casabianca-personne-rivarola-dominique-charles.md) — p.154.
+- [Dominique-Charles (Rivarola-Barbaggi) de Rivarola](casabianca-personne-rivarola-dominique-charles.md) — p.154.

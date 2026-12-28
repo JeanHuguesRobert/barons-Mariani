@@ -18,7 +18,7 @@ Identifiant : `DONATI-ETIENNE`.
 - **Naissance / baptême :** 1862-11-23
 - **Décès :** 1913-09-14
 - **Lieux :** Corte ; Angoulême
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.155; p.128 ; Corte, Angoulême.
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.155; p.128 ; Corte, Angoulême; décès le 14 septembre 1913 p.128, le 13 selon p.132.
 - **Statut :** rapporte.
 
 ## Biographie d’après Moussia

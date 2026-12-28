@@ -18,6 +18,12 @@ Identifiant : `BERNEAU-I`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.155; p.127.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Isabelle Berneau, épouse Charles-François de Vidau ; un fils unique Louis.
+
+*Source : Moussia (2010), p. 127.*
+
 ## Enfants
 
 - [Louis](casabianca-personne-vidau-louis-fils.md) — p.155.

@@ -20,6 +20,12 @@ Identifiant : `BENIGNI-JEANNE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.158; p.135.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse le médecin Ange-Philippe Donati ; quatre enfants.
+
+*Source : Moussia (2010), p. 135.*
+
 ## Enfants
 
 - [Fanny Donati](casabianca-personne-donati-fanny-1927.md) — p.158.

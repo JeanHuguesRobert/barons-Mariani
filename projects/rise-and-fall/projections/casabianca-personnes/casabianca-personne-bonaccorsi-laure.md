@@ -20,6 +20,12 @@ Identifiant : `BONACCORSI-LAURE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.158; p.134 ; Bonacorsi au tableau.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Frediano Donati, professeur d'agriculture ; mère d'Angèle, Fanny et Ange-Philippe. Variante Bonacorsi au tableau 15.
+
+*Source : Moussia (2010), p. 134.*
+
 ## Enfants
 
 - [Angèle Donati](casabianca-personne-donati-angele.md) — p.158.

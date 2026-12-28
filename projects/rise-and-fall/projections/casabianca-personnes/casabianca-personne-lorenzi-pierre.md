@@ -20,6 +20,12 @@ Identifiant : `LORENZI-PIERRE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.158; p.134.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Époux de Fanny de Mari ; deux enfants.
+
+*Source : Moussia (2010), p. 134.*
+
 ## Enfants
 
 - [Maurice Lorenzi](casabianca-personne-lorenzi-maurice.md) — p.158.

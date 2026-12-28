@@ -17,8 +17,14 @@ Identifiant : `VITTINI-RM`.
 
 - **Naissance / baptême :** 1861-06-27
 - **Décès :** 1905-02-18
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.155; p.128; p.128.
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.155; p.128; p.128; p.132 donne 1805 contre 1905 p.128.
 - **Statut :** rapporte.
+
+## Biographie d’après Moussia
+
+Épouse Étienne Donati en 1890 à Bastia, mère de Charles, Louis, Paule et Georges. Décès le 18 février 1905 selon p.128 ; p.132 donne 1805, coquille chronologiquement incompatible avec la naissance de Paule.
+
+*Source : Moussia (2010), p. 128, 132.*
 
 ## Enfants
 

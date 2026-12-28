@@ -20,6 +20,12 @@ Identifiant : `LANOIR-CLAUDE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.158.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Époux de Marie-Laure Donati ; trois enfants.
+
+*Source : Moussia (2010), p. 135.*
+
 ## Conjoints
 
 - [Marie-Laure Donati](casabianca-personne-donati-marie-laure.md) — p.158.

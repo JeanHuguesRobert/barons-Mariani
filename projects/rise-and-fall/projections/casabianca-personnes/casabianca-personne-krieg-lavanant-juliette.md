@@ -15,10 +15,16 @@ license: CC BY-SA 4.0
 
 Identifiant : `KRIEG-LAVANANT-JULIETTE`.
 
-- **Naissance / baptême :** 1906
-- **Décès :** 1985
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.157.
+- **Naissance / baptême :** 1906-07-06
+- **Décès :** 1985-03-18
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.157; dates précises p.131.
 - **Statut :** rapporte.
+
+## Biographie d’après Moussia
+
+Née le 6 juillet 1906 ; épouse Louis Donati le 18 février 1928, quatre enfants. Décède le 18 mars 1985. Surnoms familiaux Lilette et Zilette.
+
+*Source : Moussia (2010), p. 131.*
 
 ## Enfants
 

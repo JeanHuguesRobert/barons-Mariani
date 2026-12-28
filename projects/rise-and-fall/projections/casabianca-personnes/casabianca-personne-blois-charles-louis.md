@@ -15,10 +15,16 @@ license: CC BY-SA 4.0
 
 Identifiant : `BLOIS-CHARLES-LOUIS`.
 
-- **Naissance / baptême :** 1930
-- **Décès :** 1968
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.156; première union.
+- **Naissance / baptême :** 1930-10-03
+- **Décès :** 1968-03-11
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.156; première union; dates précises p.130.
 - **Statut :** rapporte.
+
+## Biographie d’après Moussia
+
+Premier époux de Paule Donati, née en 1925 ; né le 3 octobre 1930, décédé le 11 mars 1968.
+
+*Source : Moussia (2010), p. 130.*
 
 ## Conjoints
 

@@ -20,6 +20,12 @@ Identifiant : `THIEBAULT-J`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.155; p.135.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Louis Donati né en 1868, juge de paix puis fonctionnaire ; union sans enfant.
+
+*Source : Moussia (2010), p. 135.*
+
 ## Conjoints
 
 - [Louis Donati](casabianca-personne-donati-louis-1868.md) — p.155.

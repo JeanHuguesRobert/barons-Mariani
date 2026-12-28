@@ -18,6 +18,12 @@ Identifiant : `BAY-DELIA`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.155.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fille de Désirée et du colonel Bay ; le récit indique l'absence de postérité masculine à la deuxième génération.
+
+*Source : Moussia (2010), p. 127.*
+
 ## Parents
 
 - [Désirée de Rivarola](casabianca-personne-rivarola-desiree.md) — p.155.

@@ -35,7 +35,7 @@ Chaque page a été classée et rapprochée des localisateurs explicites des TSV
 | Index | 3 |
 | Sommaire | 2 |
 
-Sur 106 pages de récit, 102 portent au moins un renvoi biographique direct après la présente tranche. Avant celle-ci, 10 pages n’en avaient pas (9, 10, 11, 21, 23, 24, 25, 26, 108, 109). Il en reste 4 (9, 21, 23, 24). Les pages sans renvoi sont principalement du contexte historique, déjà partiellement exploité dans le récit ; elles ne sont pas assimilées à des pages ignorées. Le registre atteint 304 personnes enrichies et 345 entrées après la collation des tableaux 5–10 bis.
+Sur 106 pages de récit, 102 portent au moins un renvoi biographique direct après la présente tranche. Avant celle-ci, 10 pages n’en avaient pas (9, 10, 11, 21, 23, 24, 25, 26, 108, 109). Il en reste 4 (9, 21, 23, 24). Les pages sans renvoi sont principalement du contexte historique, déjà partiellement exploité dans le récit ; elles ne sont pas assimilées à des pages ignorées. Le registre atteint 338 personnes enrichies et 379 entrées après la collation Rivarola et Donati.
 
 ## Priorités de collation en largeur
 
@@ -180,15 +180,15 @@ B = notices biographiques ; P = personnes ; R = relations ; Bib = bibliographie 
 | 124 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
 | 125 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
 | 126 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
-| 127 | Récit | Donati et Rivarola | 11 | 8 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
-| 128 | Récit | Donati et Rivarola | 2 | 2 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
-| 129 | Récit | Donati et Rivarola | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
-| 130 | Récit | Donati et Rivarola | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
-| 131 | Récit | Donati et Rivarola | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
-| 132 | Récit | Donati et Rivarola | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
+| 127 | Récit | Donati et Rivarola | 21 | 12 | 5 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
+| 128 | Récit | Donati et Rivarola | 3 | 3 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
+| 129 | Récit | Donati et Rivarola | 4 | 1 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
+| 130 | Récit | Donati et Rivarola | 4 | 2 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
+| 131 | Récit | Donati et Rivarola | 4 | 2 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
+| 132 | Récit | Donati et Rivarola | 6 | 4 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
 | 133 | Récit | Donati et Rivarola | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
-| 134 | Récit | Donati et Rivarola | 7 | 12 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
-| 135 | Récit | Donati et Rivarola | 2 | 6 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
+| 134 | Récit | Donati et Rivarola | 14 | 12 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
+| 135 | Récit | Donati et Rivarola | 8 | 6 | 0 | 0 | 0 | Renvoi biographique | Carrières et lettres ; descendance à collationner |
 | 136 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
 | 137 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
 | 138 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
@@ -266,3 +266,24 @@ Pages 146–150 et 152–153 confrontées au récit pp.77–78, 81–84, 87–90
 ## Patrimoine et bibliographie — confrontation du contenu
 
 Relus pp.161–162, 167–176, 179–181, 185–187. Annexes enrichies par les blasonnements, 17 repères mémoriels, références supplémentaires hors bibliographie et corroborations indépendantes. Bibliographie originale : 59 références ; index : 100 entrées, trois ambiguïtés conservées. La p.163 (image) nécessite l'original. Les nombres du graphe et des notices restent inchangés. Cette passe clôt la première confrontation des sections patrimoniales et bibliographiques, non l'ensemble de la recherche documentaire.
+
+## Collation des derniers tableaux et lacunes biographiques
+
+Pages 154–158 et 127–135 rapprochées ; 34 entrées supplémentaires, quatre ascendants Rivarola-Barbaggi et cinq relations nouvelles. Les tableaux 11 à 15 ont fait l'objet d'une confrontation textuelle ciblée. Le registre comporte 425 fiches sélectionnées, dont 338 enrichies et 87 sans notice narrative. Ces dernières disposent déjà d'un enregistrement canonique ; leur répartition par premier tableau cité est la suivante.
+
+| Page du tableau | Fiches sans notice |
+|---:|---:|
+| 140 | 8 |
+| 141 | 5 |
+| 142 | 5 |
+| 143 | 9 |
+| 144 | 1 |
+| 146 | 19 |
+| 147 | 6 |
+| 148 | 4 |
+| 149 | 19 |
+| 150 | 4 |
+| 152 | 3 |
+| 153 | 4 |
+
+Ce décompte est un indicateur de travail, non une mesure d'exhaustivité familiale. Priorité aux groupes les plus nombreux : p.146 et p.149. Distinguer une information narrative encore inexploitéе d'une cellule ne donnant que le nom et les dates. Ne pas fabriquer une notice redondante à partir de ces seules données. Les rapprochements visuels et les générations contemporaines demeurent à traiter.

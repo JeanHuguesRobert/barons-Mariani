@@ -20,6 +20,12 @@ Identifiant : `MARI-FREDIANO`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.158; p.134.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fils d'Angèle Donati et Don Pierre de Mari ; célibataire selon Moussia.
+
+*Source : Moussia (2010), p. 134.*
+
 ## Parents
 
 - [Angèle Donati](casabianca-personne-donati-angele.md) — p.158.

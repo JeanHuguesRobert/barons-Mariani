@@ -101,3 +101,9 @@
 - Tableau 10 bis : mention 1809 à collationner visuellement entre Marie et Teresa. Pas de correction automatique.
 - P.83 note 1 : le pasteur L. H. de Cas, fils de Louis, offre une clé de recherche en Angleterre. Ne pas supposer l'existence actuelle de descendants ; retrouver les traces historiques.
 - P.78 : Roland Cousin, époux de Ghislaine de Bérenger, conseiller général de l'Orne. Notice enrichie ; prolongements généalogiques à traiter séparément.
+
+## Donati — collation des derniers tableaux
+
+- P.127 note 1 : implantation de Nicolò de Rivarola à Oletta, fonctions de Domenico et engagement d'Antonio ; ascendance historique ajoutée. Retrouver les actes de Chiavari et de Corse dans l'approfondissement documentaire.
+- P.128 : décès de Rose-Marie Vittini le 18 février 1905, contre 1805 p.132. Baccalauréat de Charles Donati en 1809 : incompatible avec 1891, 1909 probable. Décès d'Étienne le 14 septembre 1913 p.128 contre le 13 p.132.
+- Pp.131–132 et tableau 14 : orthographes divergentes et liens de parenté d'origine différente ; ne pas assimiler adoption, changement de nom ou enfant d'une union antérieure à une filiation biologique. Les nouvelles générations n'ont pas été ajoutées.

@@ -15,10 +15,16 @@ license: CC BY-SA 4.0
 
 Identifiant : `VELLY-ANNE-MARIE`.
 
-- **Naissance / baptême :** 1931
-- **Décès :** 2007
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.157.
+- **Naissance / baptême :** 1931-07-24
+- **Décès :** 2007-06-21
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.157; dates précises p.131.
 - **Statut :** rapporte.
+
+## Biographie d’après Moussia
+
+Née le 24 juillet 1931 ; épouse Jean-Louis Donati, trois enfants. Décès le 21 juin 2007.
+
+*Source : Moussia (2010), p. 131.*
 
 ## Conjoints
 

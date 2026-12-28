@@ -19,6 +19,12 @@ Identifiant : `DONATI-MARIE-LAURE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.158; p.135.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fille d'Ange-Philippe Donati et Jeanne Benigni ; épouse Claude Lanoir, trois enfants.
+
+*Source : Moussia (2010), p. 135.*
+
 ## Parents
 
 - [Ange-Philippe Donati](casabianca-personne-donati-ange-philippe.md) — p.158.

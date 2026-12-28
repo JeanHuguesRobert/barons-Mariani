@@ -196,3 +196,20 @@ Les pages 161–162 et 167–176 ont été relues. Blasonnements précisés, tra
 Les 59 références bibliographiques et les 100 entrées d'index ont été rapprochées des pp.179–181 et 185–187. Le relevé conserve les éditions et les libellés de Moussia : 47 entrées de personnes raccordées sans ambiguïté au graphe, trois signalées ambiguës, 21 personnes externes et 29 lieux, branches, thèmes ou contextes. Les compléments Meurgey, Cabon et Mémoires de François-Xavier sont intégrés aux notes de bibliographie. Les références hors liste finale restent séparées, afin de ne pas réécrire la bibliographie de Moussia.
 
 Ce contrôle ne vaut ni lecture intégrale des 59 références ni résolution des trois ambiguïtés de l'index. Les pistes spécialisées restent différées dans les paquets existants.
+
+### Rivarola, Vidau et Donati — confrontation des tableaux 11 à 15
+
+Pages 154–158 rapprochées des notices pp.120 et 127–135. Le tableau 11 avait déjà fait l'objet de la collation des sept filles de Raphaël. Les tableaux 12–15 prolongent Marie vers les familles Rivarola, Vidau et Donati.
+
+| Ensemble | Résultat et limites |
+|---|---|
+| Rivarola (tableau 12 et p.127, note 1) | Quatre ascendants historiques ajoutés : Nicolò, Domenico, Antonio et Anna-Porzia Barbaggi. Cinq relations nouvelles. Le colonel Bay, Jules, Delia, Pierre Vogin, Isabelle Berneau et Louis de Vidau (fils) reçoivent des notices. |
+| Étienne Donati (tableau 12, pp.128 et 132–134) | Notices Rose-Marie Vittini et Georges ; divergences 1805/1905 et 13/14 septembre 1913 explicitement conservées. |
+| Charles Donati (tableau 13, pp.129–130) | Notices d'Yvonne Colonna d'Istria, Jeannine Blonnex, Paule née en 1925 et de ses deux époux. |
+| Louis Donati, né en 1894 (tableau 14, pp.131–132) | Notices de Juliette Krieg-Lavanant, Anne-Marie Velly, Alain, Bernard et Liliane Mellot. |
+| Frediano Donati (tableau 15, pp.134–135) | Onze notices supplémentaires des familles Donati, de Mari, Lorenzi, de Sède et Lanoir ; Laure Bonaccorsi/Bonacorsi. |
+| Louis Donati, né en 1868 (p.135) | Notice de Jeanne Thiébault, son épouse ; union sans enfant. |
+
+Au total, 34 entrées biographiques nouvelles, dont quatre nouvelles fiches historiques ; sept dates de naissance et de décès précisées par le récit. Les dates de mariage contradictoires de Dominique-Charles (1792 et 1799 dans la même page) et de naissance (1771/1772) restent signalées. Les années 1805 pour le décès de Rose-Marie Vittini et 1809 pour le baccalauréat de Charles sont incompatibles avec les générations en question ; 1905 est attesté ailleurs dans le récit, 1909 reste une correction probable et non un acte vérifié.
+
+Le texte des tableaux récents distingue parfois mal les filiations biologiques, adoptives et les enfants d'une précédente union. La présente collation ne transforme pas ces situations en liens biologiques par défaut. Les générations contemporaines ne sont pas nouvellement transcrites dans cette tranche ; le lecteur public conserve le texte original. Les 87 fiches sans notice ne sont pas pour autant des personnes sans donnée : elles peuvent déjà avoir des dates, relations et localisateurs issus des tableaux.

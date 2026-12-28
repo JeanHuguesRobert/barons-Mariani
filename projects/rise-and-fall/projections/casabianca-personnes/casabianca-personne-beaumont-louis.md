@@ -18,6 +18,12 @@ Identifiant : `BEAUMONT-LOUIS`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.156; seconde union ; dates non indiquées.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Second époux de Paule Donati, née en 1925 ; né en 1919, union sans enfant selon Moussia.
+
+*Source : Moussia (2010), p. 130.*
+
 ## Conjoints
 
 - [Paule Donati](casabianca-personne-donati-paule-1925.md) — p.156.

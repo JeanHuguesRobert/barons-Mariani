@@ -18,6 +18,12 @@ Identifiant : `BAY-COLONEL`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.155; première union.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Premier époux de Désirée de Rivarola ; père de Jules et Delia.
+
+*Source : Moussia (2010), p. 127.*
+
 ## Enfants
 
 - [Jules](casabianca-personne-bay-jules.md) — p.155.

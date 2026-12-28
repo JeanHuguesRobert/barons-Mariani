@@ -15,10 +15,16 @@ license: CC BY-SA 4.0
 
 Identifiant : `COLONNA-DISTRIA-YVONNE`.
 
-- **Naissance / baptême :** 1890
-- **Décès :** 1957
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.156.
+- **Naissance / baptême :** 1890-11-22
+- **Décès :** 1957-12-12
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.156; dates précises p.129.
 - **Statut :** rapporte.
+
+## Biographie d’après Moussia
+
+Née le 22 novembre 1890, dernière d'une fratrie de douze ; épouse Charles Donati à Nice en 1919. Quatre enfants. Décès le 12 décembre 1957.
+
+*Source : Moussia (2010), p. 129.*
 
 ## Enfants
 

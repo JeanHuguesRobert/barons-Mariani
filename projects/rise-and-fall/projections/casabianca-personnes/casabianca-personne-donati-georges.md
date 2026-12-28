@@ -20,6 +20,12 @@ Identifiant : `DONATI-GEORGES`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.155; p.134.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Quatrième enfant d'Étienne Donati et Rose-Marie Vittini, né le 12 avril 1899 et mort le 11 août suivant.
+
+*Source : Moussia (2010), p. 134.*
+
 ## Parents
 
 - [Étienne Donati](casabianca-personne-donati-etienne.md) — p.155.
