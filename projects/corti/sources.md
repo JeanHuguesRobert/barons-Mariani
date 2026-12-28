@@ -128,6 +128,14 @@ Les chiffres du RP2023 (POP T2, FOR T1, LOG T5) sont des données de recensement
 - [Insee — Évolution et structure de la population en 2023, Corte](https://www.insee.fr/fr/statistiques/8999101?geo=COM-2B096).
 - [Service public — Inscription électorale et justificatif de domicile](https://www.service-public.gouv.fr/particuliers/vosdroits/F1965).
 
+- [Le Monde, 5 mai 1970 — Annulation des élections de Corte](https://www.lemonde.fr/archives/article/1970/05/05/l-annulation-des-elections-de-corte-est-definitive_2667862_1819218.html).
+- [Le Monde, 8 mars 1994 — Municipales partielles de Corte et rappel de 1989](https://www.lemonde.fr/archives/article/1994/03/08/election-municipale-partielle-le-maire-de-corte-manque-de-peu-sa-reelection-au-premier-tour_3793978_1819218.html).
+- [Le Monde, 13 juin 1995 — Résultats municipaux en Haute-Corse](https://www.lemonde.fr/archives/article/1995/06/13/haute-corse_3863739_1819218.html).
+- [Loi du 13 mai 1991, article 85 — Refonte des listes électorales corses](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006385804).
+- [Corse Net Infos, municipales 2026 à Corte — Inscrits et résultats](https://www.corsenetinfos.corsica/Municipales-a-Corte-Xavier-Poli-reelu-avec-6833-des-suffrages_a89696.html).
+
+La refonte des listes de 1991 est une rupture de série. Les chiffres historiques du scrutin annulé de 1970 et les observations antérieures à la refonte sont conservés comme repères, sans extrapolation démographique.
+
 Conserver distincts la population municipale (résidence habituelle), les effectifs universitaires, le REU sur liste principale et les inscrits des résultats électoraux. L’hypothèse de difficulté de fixation des jeunes est proposée par Jean Hugues Noël Robert ; les séries disponibles ne mesurent pas encore les trajectoires des diplômés.
 
 ## Extrait consulté : tome I, édition FeniXX
