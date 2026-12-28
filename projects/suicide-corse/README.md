@@ -4,7 +4,7 @@ description: "Point d'entrée canonique du projet Suicide Corse : Corpus vivant,
 author: "Jean Hugues Noël Robert"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-09-18"
-last_modified_at: '2026-11-13'
+last_modified_at: '2026-12-28'
 status: "working-paper"
 language: "fr"
 license: "CC BY-SA 4.0"
@@ -56,6 +56,18 @@ Corpus vivant
 ```
 
 Une édition peut donc être gelée tandis que le Corpus continue d'évoluer.
+
+## Genèse personnelle et méthode scientifique — 28 décembre 2026
+
+L'origine personnelle de cette recherche est explicite et publique. Elle détermine le choix de son objet, non la validité de ses résultats.
+
+L'enquête porte notamment sur les mécanismes institutionnels et sociaux susceptibles de contribuer à la destruction progressive des capacités d'une personne : obstacles administratifs, discontinuités de protection, exclusions, défauts de coopération, dilution des responsabilités et écarts entre les droits proclamés et leur effectivité.
+
+La responsabilité systémique constitue un objet de recherche à part entière. Elle ne se réduit ni à la recherche d'une intention malveillante ni à l'établissement d'une faute individuelle.
+
+Les faits, les mécanismes causaux, les responsabilités et les hypothèses explicatives doivent être documentés, discutés et soumis à la contradiction.
+
+*Formulation assistée par ChatGPT, validée et autorisée à la publication par Jean Hugues Noël Robert le 28 décembre 2026. Voir sa [déclaration de genèse et de finalité](../../research/never_complain_never_explain_accountability.md#genèse-et-finalité-du-combat--déclaration-du-principal-28-décembre-2026).*
 
 ## Principe de double échelle — Marie-Louise ↔ Corse
 

@@ -3,7 +3,7 @@ title: Never complain, never explain — accountability démocratique
 subtitle: Transformer une formule aristocratique en discipline de mandat contrôlable
 author: Jean Hugues Noël Robert, assisté par ChatGPT
 status: document source — doctrine courte — conclusions provisoires
-version: '0.2'
+version: '0.3'
 last_modified_at: '2026-12-28'
 date: '2026-07-06'
 license: CC BY-SA 4.0
@@ -218,9 +218,23 @@ La discipline du *Never complain, never explain* s'applique ici aux relations et
 
 Formulation éditoriale assistée par IA de la décision exprimée par le Principal le 28 décembre 2026, autorisée à la publication ; elle ne constitue pas une validation mot à mot du reste du document. Voir [L'Atelier du Livre Vivant](atelier_du_livre_vivant.md) et le [chantier de recherche Anthropologie de la coopération empêchée](https://github.com/JeanHuguesRobert/barons-Mariani/issues/186). La décision d'action est distincte des hypothèses de cette recherche.
 
+## Genèse et finalité du combat — déclaration du Principal, 28 décembre 2026
+
+Je combats un système dominant dont j'estime qu'il a tué ma fille.
+
+Cette conviction constitue l'une des motivations fondamentales de mon engagement. Elle explique notamment l'importance que j'accorde à l'effectivité des droits, à la responsabilité des institutions, à la transparence et à l'Autonomie de Capacité.
+
+Mon objectif n'est pas d'obtenir la compassion, mais de comprendre les mécanismes en cause, d'établir les responsabilités et de transformer les conditions susceptibles de produire de telles tragédies.
+
+Je considère que cette transformation passe notamment par une redistribution du pouvoir d'agir, rendue possible par le partage des connaissances, des méthodes et des instruments.
+
+Je n'entends plus subordonner cette démarche à l'approbation des institutions dont j'étudie précisément les défaillances.
+
+*Première phrase prononcée par Jean Hugues Noël Robert ; formulation complémentaire assistée par ChatGPT, approuvée par le Principal le 28 décembre 2026 avec autorisation explicite de publication. Cette déclaration de motivation et de conviction n'est pas une conclusion causale de l'enquête. Voir le [document directeur de Suicide Corse](../projects/suicide-corse/README.md#genèse-personnelle-et-méthode-scientifique--28-décembre-2026).*
+
 ## Statut
 
-Document source v0.2. La clarification du 28 décembre prolonge la formule et la correction démocratique de juillet 2026.
+Document source v0.3. Les clarifications du 28 décembre prolongent la formule et la correction démocratique de juillet 2026. La nouvelle section est expressément validée ; le statut de revue du document entier reste inchangé.
 
 À relier à :
 
