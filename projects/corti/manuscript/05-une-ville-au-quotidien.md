@@ -71,7 +71,11 @@ Le 17 mai, le calendrier catholique célèbre saint Pascal Baylon, franciscain e
 
 Le fonds Corti d'Eri recense deux photographies de courses d'ânes sur le cours en mai 1948 ([notice 4693](http://cortideri.fr/?p=4693)). La légende ne précise pas le jour ni la fête. Un autre jalon est certain : le dimanche 17 mai 2015, à l'occasion de l'inauguration de la place Paoli rénovée par la municipalité de Tony Sindali, la presse rapporte la reprise de la tradition de la Saint-Pascal ([article du 21 mai 2015](https://www.corsicainfurmazione.org/77973/corse-inauguration-de-la-place-paoli-a-corte/2015/)). Cela atteste une interruption antérieure, sans en dater le début.
 
+Le 17 mai 1868, Corte inaugurait déjà un monument, celui du duc de Padoue. Un compte rendu imprimé à Bastia la même année décrit les réjouissances à partir du 16 mai ; son texte reste à retrouver. La coïncidence des dates ne suffit pas à établir l'existence de la Saint-Pascal en 1868.
+
 La présence du monument de Pascal Paoli invite à rechercher une éventuelle dimension civique de la fête, distincte du culte de saint Pascal Baylon ; le programme de la fête ancienne est à retrouver. Le mât de cocagne reste un élément de tradition orale à documenter. Une fête de ce type permettait de partager des jeux, de se retrouver et de faire vivre les espaces publics. Le [dossier d'enquête](https://corti.acorsica.org/ressources/saint-pascal.html) recueille ces pistes et les questions à poser aux habitants.
+
+La mémoire de ces fêtes se transmet aussi par les archives orales : en 2023, le rapprochement de Corti d'Eri et de CortiNUM est annoncé, avec près de 4 000 photographies recueillies et une centaine d'heures d'entretiens réalisés pour *Tandu in Corti* avec des habitants nés avant 1945. Ces témoignages éclairent également l'histoire des commerces et des quartiers, notamment des Lubbiacce à la place Paoli ([Corse Net Infos, décembre 2023](https://www.corsenetinfos.corsica/Corti-d-Eri--pour-remonter-le-temps_a75403.html)).
 
 ### Sources
 

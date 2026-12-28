@@ -270,3 +270,7 @@ Chaque notice de document doit conserver son auteur, son titre, sa date (ou inte
 - [Palissy PM2B000846 — tribune d’orgue de Sainte-Croix](https://pop.culture.gouv.fr/notice/palissy/PM2B000846)
 
 - [La Saint-Pascal à Corte — enquête](https://corti.acorsica.org/ressources/saint-pascal.html) ; [reprise de 2015](https://www.corsicainfurmazione.org/77973/corse-inauguration-de-la-place-paoli-a-corte/2015/), Nominis et Corti d’Eri 4693.
+
+- [Musée d'Orsay — monument à Paoli](https://anosgrandshommes.musee-orsay.fr/index.php/Detail/objects/4031) : inauguration le 11 juin 1854.
+- [De Baecque — lot 16, compte rendu des fêtes de Corte en mai 1868](https://www.debaecque.fr/lot/80150/8045437-lot-bonaparte-napoleon-prince-inauguration-du-monument-eleve) : notice bibliographique, texte non consulté.
+- [CPIE — Corti d'Eri](https://www.cpie-centrecorse.fr/cpie/presentation/%7BId%7D/%7BName%7D?ID=217606) et [Corse Net Infos — coopération CortiNUM, décembre 2023](https://www.corsenetinfos.corsica/Corti-d-Eri--pour-remonter-le-temps_a75403.html) : fonds photographique et archives orales, pistes de coopération.

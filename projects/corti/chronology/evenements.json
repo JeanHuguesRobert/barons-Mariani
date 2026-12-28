@@ -1031,6 +1031,16 @@
       "url": "https://corti.acorsica.org/ressources/saint-pascal.html",
       "label": "Corti — enquête sur la fête de la Saint-Pascal",
       "kind": "historical-reference"
+    },
+    "orsay-paoli": {
+      "url": "https://anosgrandshommes.musee-orsay.fr/index.php/Detail/objects/4031",
+      "kind": "institutional-synthesis",
+      "label": "Musée d’Orsay — Monument au général Pasquale Paoli"
+    },
+    "padoue-fetes-1868-catalogue": {
+      "url": "https://www.debaecque.fr/lot/80150/8045437-lot-bonaparte-napoleon-prince-inauguration-du-monument-eleve",
+      "kind": "documentary-notice",
+      "label": "Catalogue de vente, lot 16 — compte rendu des fêtes de Corte en mai 1868"
     }
   },
   "events": [
@@ -1451,14 +1461,15 @@
     },
     {
       "id": "corti:event:paoli-statue-1854",
-      "start": "1854",
+      "start": "1854-06-11",
       "end": null,
-      "precision": "year",
-      "label": "Érection du monument de Paoli",
+      "precision": "day",
+      "label": "Inauguration du monument de Paoli",
       "evidence": "institutional-synthesis",
       "sources": [
         "merimee-statue-paoli",
-        "cortideri:9941"
+        "cortideri:9941",
+        "orsay-paoli"
       ],
       "places": [
         "corti:place:place-paoli",
@@ -1468,7 +1479,7 @@
         14,
         23
       ],
-      "note": "La notice Mérimée confirme l'implantation sur la place Paoli, la date 1854 et la souscription publique.",
+      "note": "La notice Mérimée confirme l'implantation sur la place Paoli, la date 1854 et la souscription publique. Le musée d’Orsay précise le 11 juin 1854.",
       "manuscript_chapters": [
         "manuscript/03c-une-ville-qui-se-transforme.md"
       ]
@@ -1526,7 +1537,8 @@
       "label": "Inauguration du monument du duc de Padoue",
       "evidence": "historical-reference",
       "sources": [
-        "padoue-inventaire"
+        "padoue-inventaire",
+        "padoue-fetes-1868-catalogue"
       ],
       "places": [
         "corti:place:monument-padoue",
@@ -1536,7 +1548,7 @@
         14,
         23
       ],
-      "note": "Date de cérémonie, distincte de l’inscription 1867.",
+      "note": "Date de cérémonie, distincte de l’inscription 1867. La cérémonie coïncide avec la Saint-Pascal ; un compte rendu imprimé des fêtes à partir du 16 mai est signalé, mais son texte et le lien avec la fête annuelle restent à établir.",
       "manuscript_chapters": [
         "manuscript/03c-une-ville-qui-se-transforme.md"
       ]

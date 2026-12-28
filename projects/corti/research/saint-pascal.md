@@ -5,7 +5,7 @@ affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 date: "2026-12-28"
 last_modified_at: "2026-12-28"
-version: "0.1"
+version: "0.2"
 status: working-paper
 document_role: source
 document_kind: research-note
@@ -46,6 +46,16 @@ Le rapprochement des jeux populaires et des fêtes de mai est plausible : les co
 
 La fête de saint Théophile, le 19 mai, est toujours documentée par l'[Agence du tourisme de la Corse](https://www.visit-corsica.com/fr/Mon-sejour/Manifestations/Toutes-les-manifestations/SAINT-THEOPHILE-DE-CORTE). Elle est très proche dans le calendrier. Il serait intéressant d'établir la relation entre les deux fêtes, sans postuler que l'une a remplacé l'autre.
 
+## Une piste au XIXe siècle : les fêtes des 16 et 17 mai 1868
+
+La [notice de l'Inventaire général IA2B001768](https://pop.culture.gouv.fr/notice/merimee/IA2B001768) indique que le conseil municipal vote 2 500 francs le 16 février 1868 pour l'inauguration du monument du duc de Padoue, le **17 mai 1868**. La coïncidence avec la Saint-Pascal appelle une recherche : était-ce déjà une journée de réjouissances publiques traditionnelle ? Le monument de Paoli, en revanche, avait été inauguré le 11 juin 1854, selon le [musée d'Orsay](https://anosgrandshommes.musee-orsay.fr/index.php/Detail/objects/4031), ce qui exclut de confondre son inauguration avec la fête du 17 mai.
+
+Une source contemporaine particulièrement prometteuse est signalée dans le [catalogue De Baecque, lot 16](https://www.debaecque.fr/lot/80150/8045437-lot-bonaparte-napoleon-prince-inauguration-du-monument-eleve) : *Inauguration du monument élevé au général de division Arrighi de Casanova, duc de Padoue*, compte rendu des fêtes de Corte à partir du 16 mai 1868, Bastia, Ollagnier, 1868, 85 pages. L'attribution à de Forville est donnée entre crochets par le catalogue. Le lot collectif a été vendu 128 euros frais compris ; aucun exemplaire n'a été acquis pour cette enquête. Le texte intégral reste à localiser et à lire, notamment pour le programme des jeux, les lieux, les participants et une éventuelle mention de la Saint-Pascal. La seule coïncidence des dates n'établit ni l'origine ni l'ancienneté de la fête annuelle.
+
+## Des archives orales et des amis de la mémoire cortenaise
+
+Le [CPIE A Rinascita](https://www.cpie-centrecorse.fr/cpie/presentation/%7BId%7D/%7BName%7D?ID=217606) a lancé Corti d'Eri en 2013. Le [reportage du 14 décembre 2023](https://www.corsenetinfos.corsica/Corti-d-Eri--pour-remonter-le-temps_a75403.html) annonce sa coopération avec CortiNUM : environ 4 000 photographies recueillies et une centaine d'heures d'entretiens avec des Cortenais nés avant 1945 dans le cadre de *Tandu in Corti*. Il évoque aussi des parcours mémoriels par QR codes et un projet d'exposition sur les commerces. Ces fonds constituent une piste concrète pour dater les dernières fêtes, retrouver les emplacements et identifier les animations ; leur contenu précis sur la Saint-Pascal n'a pas encore été examiné. Le Livre Vivant peut contribuer en reliant les notices, les témoignages et les lieux de l'atlas, sans dupliquer les fonds.
+
 ## Questions à résoudre
 
 - Quelle est la plus ancienne attestation de la Saint-Pascal à Corte ? Quelle est la dernière édition régulière connue avant la reprise de 2015 ?
@@ -53,7 +63,7 @@ La fête de saint Théophile, le 19 mai, est toujours documentée par l'[Agence 
 - Où dressait-on le mât de cocagne ? Quel était le parcours des courses d'ânes ? Quels autres jeux ou spectacles y étaient associés ?
 - La reprise de 2015 a-t-elle eu des suites ? Retrouver l'article intégral de Corse-Matin, les programmes municipaux et les témoignages des organisateurs et participants.
 
-Les recherches web n'ont pas fourni la date de cessation ni de preuve indépendante du mât. Priorités : examiner les deux photographies de 1948, les numéros de la presse locale de mi-mai, les comptes et délibérations du comité des fêtes et de la commune, et recueillir des souvenirs datés auprès des anciens Cortenais.
+Les recherches web n'ont pas fourni la date de cessation ni de preuve indépendante du mât. Priorités : retrouver le compte rendu de 1868 et le programme des fêtes, rechercher les témoignages de Tandu in Corti, examiner les deux photographies de 1948, les numéros de la presse locale de mi-mai, les comptes et délibérations du comité des fêtes et de la commune, et recueillir des souvenirs datés auprès des anciens Cortenais.
 
 Le récit rejoint le chapitre « Une ville au quotidien », les fiches [cours Paoli](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-cours-paoli) et [place Paoli](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-place-paoli). La tradition des ânes constitue aussi une piste de coopération avec le [Livre Vivant Rossignol](https://rossignol.baronsmariani.org/). Aucun nouveau point de carte n'est nécessaire tant que le lieu exact du mât n'est pas connu.
 
