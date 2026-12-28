@@ -169,3 +169,14 @@ La plaquette de l'aspirant Pimor de 1984, les deux ouvrages du commandant L'Herm
 | Successeur de type Suffren | [Cols bleus](https://www.colsbleus.defense.gouv.fr/fr/un-nouveau-commandant-pour-le-sous-marin-nucleaire-dattaque-casabianca) confirme le choix du nom Casabianca pour le dernier de la série. | Confirmation du nom, non preuve de mise en service. |
 
 Ces références étendent le champ au patrimoine bâti et artistique, sans lancer les enquêtes #194 et #196 en profondeur. Les catalogues et notices sont les objets effectivement consultés ; état physique et dossiers complets restent à examiner.
+
+### Implantation territoriale : repères complémentaires
+
+Deux références de l'Inventaire général déjà recensées au dossier des sources sont rapprochées ici pour la lecture patrimoniale :
+
+| Localité | Référence | Datation et éléments |
+|---|---|---|
+| Venzolasca | [IA2B000529, palazzu Casabianca](https://pop.culture.gouv.fr/notice/merimee/IA2B000529) | Figurant au Plan Terrier de 1774, pouvant dater de la première moitié du XVIIIe siècle ; moulin à huile à manège au soubassement. |
+| Vescovato | [IA2B000288, maison de notable de la famille de Casabianca](https://pop.culture.gouv.fr/notice/merimee/IA2B000288) | Figurant au Plan Terrier de 1774, pouvant dater du XVIe siècle. |
+
+Le [dictionnaire ADECEC](https://www.adecec.net/parutions/el%C3%A9ments-pour-un-dictionnaire-des-noms-propres.html), entrée Ampugnani, signale le lieu habité la Casabianca vers 1520. Ce repère toponymique complète la géographie historique sans établir une filiation particulière avec la branche demeurée en Ampugnani. Les deux notices bâties ne prouvent ni une occupation continue par la famille ni la propriété actuelle ; les datations proposées restent celles de l'Inventaire.

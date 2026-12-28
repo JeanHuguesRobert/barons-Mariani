@@ -256,3 +256,7 @@ L'intervention du 28 nivôse an IV a été retrouvée dans la réimpression du M
 - **#196 :** portrait de Raphaël à Bayeux, architecture de Louis, chapelles de Merzana et Pastinu, date d'effet du retrait du SNA ; références dans l'annexe patrimoine.
 
 Cette passe est volontairement bornée. Aucun de ces ensembles n'est traité comme exhaustif ; aucune nouvelle fiche ou filiation n'a été ajoutée.
+
+### Deuxième balayage transversal
+
+Graziani (2013) : parentés anciennes et cote génoise de 1530 ; nécrologie de Pierre (1946) : activités judiciaires et protection de l'enfance ; Bulletin de la Société des sciences (1913) : affiliation savante. Notices territoriales de Venzolasca et Vescovato rapprochées au dossier patrimoine ; repère toponymique Ampugnani vers 1520. Aucun acte ancien lu ni nouveau lien généalogique admis.

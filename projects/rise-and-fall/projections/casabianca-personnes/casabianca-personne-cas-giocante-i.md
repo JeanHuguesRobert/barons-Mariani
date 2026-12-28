@@ -26,6 +26,12 @@ Officier au service de la France, de Venise puis de Gênes ; participe aux guerr
 
 *Source : Moussia (2010), p. 40–41.*
 
+## Sources indépendantes et confrontation
+
+Antoine-Marie Graziani situe Giocante dans les réseaux de parenté de Ceccaldi et des da Pino et parmi les notables recensés en 1530. Il renvoie aux Archives d’État de Gênes, Banco di San Giorgio, Cancellieri di San Giorgio, n°40, Giacomo Terrile. Le rapprochement avec Giocante I est cohérent ; les alliances précises demandent une collation des actes.
+
+*Source : [GRAZIANI-2013-CECCALDI — Atti della Società Ligure di Storia Patria, LIII/2, pp.63, 65–66](https://memoriedigitaliliguri.it/Docs/Biblioteca_Digitale/SB/396b22c37e8bbc6c44c30828fc127900/Estratti/ee9ebbcbc127e4006f31e8f79931e3f8.pdf).*
+
 ## Parents
 
 - [Giudice de Casabianca](casabianca-personne-cas-giudice.md) — p.140.

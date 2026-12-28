@@ -36,6 +36,10 @@ Une transcription publique de l'introduction de Pierre est accessible. Elle exam
 
 *Source : [LE-DROIT-CRIMINEL — Introduction au Code pénal du Royaume d'Italie de 1930](https://www.ledroitcriminel.fr/la_science_criminelle/penalistes/introduction/code_rocco.htm).*
 
+La revue confirme sa naissance le 14 juin 1859 à Bastia, ses nominations à Besançon en 1924 puis à la Cour de cassation en 1925. Spécialiste des accidents du travail et du droit pénal italien, il est vice-président du congrès international de droit pénal à Palerme en 1933. Il préside l’Union des sociétés de patronage de France et contribue au Comité de défense des enfants traduits en justice.
+
+*Source : [REVUE-SCIENCE-CRIMINELLE-1946 — Nécrologie : Henri Berthelemy, Pierre de Casabianca, p.315](https://data.decalog.net/enap1/Liens/fonds/REVUE_SCIENCE_CRIMINELLE_2_3_1946.pdf#page=75).*
+
 ## Parents
 
 - [François-Marie II Jean de Casabianca](casabianca-personne-cas-francois-marie-ii.md) — Moussia, relevé antérieur.
