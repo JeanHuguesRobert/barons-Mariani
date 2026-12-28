@@ -5,8 +5,8 @@ description: "Une méthode de création évolutive et multimédia, de l'intentio
 author: "Agent John — proposition éditoriale issue des orientations de Jean Hugues Noël Robert, baron Mariani"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-24"
-last_modified_at: "2026-12-24"
-version: "0.1.5"
+last_modified_at: "2026-12-28"
+version: "0.1.6"
 status: working-paper
 language: fr
 license: CC BY-SA 4.0
@@ -22,6 +22,7 @@ target_audience:
   - contributeurs et concepteurs d'outils
 provenance:
   origin_type: conversation
+  origin_repository: "JeanHuguesRobert/barons-Mariani"
   origin_ref: "https://github.com/JeanHuguesRobert/barons-Mariani/issues/185"
   origin_date: "2026-12-24"
   derived_from:
@@ -60,6 +61,16 @@ La CAO littéraire est la conception assistée par ordinateur appliquée aux œu
 Pour une personne, les paragraphes de ce guide expliquent le sens des opérations. Pour un agent, les contrats de la section 6 en précisent les entrées, les transformations et les résultats attendus. Les exemples structurés sont des conventions de travail lisibles, pas un format logiciel obligatoire ni une autorisation d'agir.
 
 L'éditeur fixe les décisions de publication et les responsabilités de l'œuvre. Un auteur, un éditeur, un documentaliste, un illustrateur et un lecteur peuvent être des personnes distinctes. Les agents peuvent assister ces fonctions sans se les attribuer automatiquement.
+
+### Rendre l'assistance visible
+
+Application de la [décision du Principal du 28 décembre 2026](livre_vivant.md#102-rendre-visible-lassistance--décision-du-28-décembre-2026) : dans ses Livres Vivants, la part substantielle, parfois prépondérante, de recherche et de rédaction effectuée par les agents doit être visible comme composante de la démonstration de l'Autonomie de Capacité. Ne pas présenter une direction éditoriale humaine comme une rédaction intégralement humaine.
+
+En préparant une présentation, un ours ou un dossier de méthode, distinguer les intentions et décisions humaines, la production des agents, les opérations automatiques, la voix exprimée, les vérifications et la responsabilité éditoriale. Utiliser les traces effectivement disponibles, sans pourcentage inventé ni validation implicite. Adapter le détail à la compréhension du lecteur, et renvoyer au Corpus pour les traces de production. Une formulation possible, à adapter aux faits de chaque livre :
+
+> Ce Livre Vivant est réalisé sous la direction éditoriale de Jean Hugues Noël Robert avec une contribution substantielle d'agents d'intelligence artificielle à la recherche, à la rédaction et à la réalisation. Cette coopération fait partie de la démarche : rendre accessibles aux individus des capacités de production intellectuelle augmentées.
+
+Cet exemple n'est ni une mention juridique obligatoire ni l'affirmation que toutes ces contributions existent pour chaque livre. La première personne d'un témoignage ou d'un texte rédigé sur mandat ne dispense pas de rendre visible la contribution réelle des agents. La règle des possessifs de l'interface concerne la voix du service, non la voix authentiquement attribuée à une personne.
 
 ## 3. Le Quoi et le Comment
 

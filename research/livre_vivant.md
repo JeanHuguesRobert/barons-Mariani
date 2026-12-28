@@ -5,8 +5,8 @@ description: "Définition source du concept de Livre Vivant : cinq faces complé
 author: "Jean Hugues Noël Robert, baron Mariani"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-10-02"
-last_modified_at: "2026-12-27"
-version: "0.6"
+last_modified_at: "2026-12-28"
+version: "0.7"
 status: "working-paper"
 license: "CC BY-SA 4.0"
 language: "fr"
@@ -824,6 +824,20 @@ Le Principal précise que, pour les Livres Vivants dont il assume la responsabil
 La responsabilité éditoriale ne se confond ni avec la production des mots, ni avec l'hébergement, ni avec l'autorité technique de publier. La traçabilité Git et les sources éditoriales suffisent ordinairement pour une variante de présentation ; les décisions sensibles, changements de doctrine, engagements et validations formelles restent régis par leurs mandats propres. L'ours identifie les fonctions effectivement assumées. La qualification juridique de l'éditeur et du directeur de publication dépend du support et de la structure : notamment [articles 93-2 et 93-3 de la loi du 29 juillet 1982](https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006089720) pour les services de communication électronique, et [article 6 de la loi du 29 juillet 1881](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033971718) pour les journaux et écrits périodiques. Cette distinction ne constitue pas une nouvelle désignation juridique pour tous les supports.
 
 Application aux campagnes partagées : chaque Livre peut adapter l'intitulé de présentation et l'invitation contextualisée d'une campagne ou mission, sans modifier son identité, sa finalité et ses instructions communes. Le lecteur voit le contexte local et la définition commune. La liaison éditoriale versionnée est modifiable indépendamment du registre contributif. Une même contribution ne devient pas automatiquement un acquis éditorial de tous les Livres associés. Première rédaction de cette formalisation par l'agent, fidèle à la décision du Principal ; pas de relecture humaine du libellé présumée.
+
+### 10.2. Rendre visible l'assistance — décision du 28 décembre 2026
+
+Jean Hugues Noël Robert précise que, dans bien des productions dont il prend l'initiative et assume la direction éditoriale, la rédaction effective est considérablement plus le fait d'agents IA que de lui-même. Il ne s'agit surtout pas de dissimuler cette contribution : démontrer la puissance de l'assistance par l'IA au service des individus est l'une des finalités de son travail.
+
+**La souveraineté intellectuelle n'exige pas une production intellectuelle exclusivement humaine. Rendre visible l'assistance plutôt que simuler l'autosuffisance.**
+
+Distinguer l'intention et la direction éditoriale, la production effective (recherche, raisonnement, rédaction, réalisation), l'énonciation, le jugement et la revue, les contributions et la responsabilité de publier. La parole peut être celle du Principal, de l'assistant, du Jumeau Numérique parlant en son propre nom ou parlant au nom du Principal dans le cadre d'un mandat, ou du service s'adressant au lecteur. Le choix de la voix ne doit pas effacer l'identité du producteur effectif ni laisser supposer un acte ou une validation humaine qui n'a pas eu lieu.
+
+Pour les Livres Vivants qui participent à cette démarche démonstrative, rendre la contribution substantielle des agents IA intelligible dans une présentation accessible au lecteur, notamment l'ours, la présentation du projet ou un dossier de méthode lié. Identifier les rôles effectivement assumés, avec les agents et décisions humaines lorsque leur identification est connue et utile. Ne pas inventer de proportions de rédaction, d'identités de modèles, de relectures ou d'approbations. Le niveau de détail est proportionné au produit ; l'ours peut renvoyer aux traces et dossiers de méthode sans multiplier les étiquettes dans chaque passage.
+
+Ces Livres Vivants démontrent ainsi l'Autonomie de Capacité par leur réalisation même, indépendamment des sujets qu'ils traitent. L'assistance est une composante de la démonstration, et non une circonstance à minimiser. Ce principe complète la responsabilité éditoriale autonome, sans imposer aux éditeurs tiers de partager les finalités démonstratives propres au Principal.
+
+Voir [Derived Products — Positive transparency of assistance](https://github.com/JeanHuguesRobert/cogentia/blob/7e4bce0cf449e3f473cdbbb94768e4033ba25fd0/research/derived_products.md#positive-transparency-of-assistance--principal-clarification-2026-12-28) et sa déclinaison dans [l'Atelier](atelier_du_livre_vivant.md#rendre-lassistance-visible). Formalisation rédigée par l'agent sur instruction explicite du Principal le 28 décembre 2026 ; pas de relecture humaine du libellé présumée.
 
 ## 11. L'ours éditorial
 
