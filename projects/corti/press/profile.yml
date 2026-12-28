@@ -1,0 +1,24 @@
+schema: living-book-press.profile/v1
+book_id: corti
+prefix: CORTI
+title: "Corti"
+subtitle: "Histoire et mémoire d’une ville"
+repository: "JeanHuguesRobert/barons-Mariani"
+# Le registre de Presse ne propose aucun exemplaire certifié avant le gel.
+editions: {}
+material_profiles:
+  accessible:
+    name: "Accessible"
+    description: "Livre de lecture, intérieur noir et blanc, couverture souple ; format A5 proposé."
+  luxe:
+    name: "Patrimonial"
+    description: "Papier et reliure soignés, finitions et personnalisation à qualifier avec la Boutique."
+supported_formats: [A4, A5]
+singularization_default: singulier
+print:
+  carrier: "Institut Mariani / C.O.R.S.I.C.A."
+  signatory: "Jean Hugues Noël Robert, baron Mariani"
+  format: A5
+  binding: stitched-paperback
+  inscription_area: true
+  qr_target: "https://corti.acorsica.org/contribuer.html"
