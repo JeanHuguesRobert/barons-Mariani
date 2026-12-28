@@ -6,7 +6,7 @@ author: "Jean Hugues Noël Robert, baron Mariani"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-10-02"
 last_modified_at: "2026-12-28"
-version: "0.7"
+version: "0.8"
 status: "working-paper"
 license: "CC BY-SA 4.0"
 language: "fr"
@@ -441,18 +441,49 @@ Le delta contraint l'attention et la couverture, non la forme. Une nouvelle édi
 
 > **Continuité épistémique ; liberté esthétique.**
 
-### 4.1 Travaux futurs et priorités agiles
+### 4.1 Enquêtes ouvertes — forme éditoriale par défaut, non obligatoire
 
-**Orientation du Principal, 28 décembre 2026.** Généraliser à tous les Livres Vivants une rubrique du Magazine consacrée aux travaux futurs envisagés, assortis de priorités agiles. Elle complète le delta rétrospectif par une perspective sur la suite de l'Œuvre et rend visibles des possibilités de coopération avant même leur réalisation.
+**Orientation du Principal, 28 décembre 2026.** Lorsqu'un Magazine contient des questions encore ouvertes susceptibles de recevoir des réponses extérieures, l'**enquête ouverte** constitue sa forme éditoriale par défaut. Elle rend publique une question non résolue, l'état des connaissances, les hypothèses, les lacunes, les pistes de vérification et les moyens concrets de contribuer.
 
-Le Magazine répond donc aussi à la question : **que cherchons-nous à faire ensuite, et pourquoi ?** Il présente les questions ouvertes, les travaux envisagés, leur intérêt pour le lecteur et, lorsque c'est pertinent, les contributions susceptibles de les faire progresser. Il distingue les recherches que l'équipe peut poursuivre par elle-même de celles qui dépendent d'un document, d'un témoignage ou d'une réponse extérieure.
+Cette forme est particulièrement adaptée lorsque le Livre cherche à comprendre un passé incomplet, documenter un phénomène observable, tester une proposition, retrouver une trace, recueillir une mémoire distribuée ou confronter plusieurs hypothèses. Elle transforme le lecteur en contributeur potentiel sans lui demander d'adhérer à l'hypothèse initiale.
+
+Une enquête n'est toutefois **pas une obligation constitutive du Magazine**. Certains Livres Vivants ont principalement besoin de chroniques d'actualité, de journaux d'activités, de corrections, de controverses, de comptes rendus d'expériences ou de publications de résultats déjà obtenus. Un Magazine peut donc ne contenir aucune enquête ouverte pendant une période donnée, voire n'en avoir pratiquement aucune lorsque son objet ne s'y prête pas.
+
+Le bon défaut est ainsi :
+
+```text
+Magazine
+→ delta daté
+→ enquête ouverte lorsque le delta contient une question réellement ouverte
+→ autre forme éditoriale lorsque l'enquête n'apporte rien
+```
+
+Ne pas fabriquer une « enquête » artificielle simplement pour remplir une rubrique. La forme doit suivre la fonction éditoriale.
+
+Une enquête ouverte peut apparaître comme :
+
+- une **annonce** d'une question à instruire ;
+- une **étape** après une découverte ou une contribution ;
+- un **résultat** provisoire ou suffisamment établi ;
+- une **réouverture** après contradiction ou nouvelle preuve.
+
+Elle peut alimenter des missions contributives ciblées, et une même enquête peut recevoir des contributions indépendantes de natures différentes.
+
+Pour chaque enquête, le Magazine devrait rendre aisément lisibles, dans la mesure utile à son objet : la question, pourquoi elle compte, ce qui est établi, ce qui est hypothétique, ce qui manque, ce que le lecteur peut faire, l'état courant et les traces des progrès. Ce n'est pas un formulaire obligatoire ni un schéma de données imposé.
+
+Le succès d'une enquête ne se mesure pas au nombre de contributions. Une contribution peut confirmer, corriger, réfuter, déplacer ou simplement mieux qualifier une question. Une absence de réponse ou une impasse documentée peut elle-même constituer un résultat.
+
+### 4.2 Travaux futurs et priorités agiles
+
+Cette rubrique complète les enquêtes lorsque le Magazine doit aussi rendre visibles les travaux envisagés, même lorsqu'ils ne constituent pas encore des questions contributives.
+
+Le Magazine répond donc aussi à la question : **que cherchons-nous à faire ensuite, et pourquoi ?** Il présente les travaux envisagés, leur intérêt pour le lecteur et, lorsque c'est pertinent, les contributions susceptibles de les faire progresser. Il distingue les recherches que l'équipe peut poursuivre par elle-même de celles qui dépendent d'un document, d'un témoignage ou d'une réponse extérieure.
 
 Les priorités expriment un jugement éditorial situé et révisable, non un ordre d'exécution obligatoire, une échéance implicite ou une promesse de résultat. Une découverte, une contribution, une opportunité, un changement de faisabilité ou une meilleure appréciation de la valeur attendue peut les modifier. Ne pas suspendre les travaux autonomes du seul fait qu'une autre piste dépend d'une réponse extérieure. Une chronique ultérieure peut expliciter les changements significatifs de priorité et les résultats obtenus, tandis que les éditions gelées conservent leurs perspectives d'alors.
 
 Les paquets cognitifs et les sources de recherche restent le support opérationnel des travaux, dépendances, preuves et reprises. La rubrique publique en propose une sélection intelligible et située, sans reproduire une file de tâches interne. Réutiliser les missions contributives lorsqu'elles existent. Le titre, la forme et la granularité des priorités restent libres ; ne pas imposer un barème numérique ou une nouvelle infrastructure pour cette seule fonction.
 
-Première application : [Corti, les enquêtes ouvertes — décembre 2026](../projects/corti/magazine/2026-12-28-enquetes-ouvertes.md).
-
+Première application concrète de la forme « enquête ouverte » : [Corti, les enquêtes ouvertes — décembre 2026](../projects/corti/magazine/2026-12-28-enquetes-ouvertes.md).
 ---
 
 ## 5. Face Site Web : présence et espace composable
