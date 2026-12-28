@@ -1,0 +1,132 @@
+---
+title: "Talkinon / Talcinum — enquête géohistorique et hypothèse Minesteggio"
+author: "Institut Mariani / C.O.R.S.I.C.A."
+date: "2026-12-28"
+last_modified_at: "2026-12-28"
+version: "0.1"
+status: "working hypothesis"
+document_role: "research-note"
+document_kind: "geohistorical-investigation"
+visibility: public
+lifecycle_state: working
+language: fr
+license: CC BY-SA 4.0
+update_policy: UP-DEFAULT-REVIEWED
+canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/research/talkinon-geohistory.md
+provenance:
+  origin_type: conversation
+  origin_repository: JeanHuguesRobert/barons-Mariani
+  origin_ref: "https://github.com/JeanHuguesRobert/cogentia/issues/395"
+  origin_date: "2026-12-28"
+  derived_from:
+    - https://www.persee.fr/doc/mefr_0223-5110_1979_num_91_1_5176
+    - https://www.persee.fr/doc/mefr_1123-9883_1991_num_103_2_3204
+    - https://www.corsicaoggi.com/sito/avivavoce/wp-content/uploads/2019/09/stretti-testo.pdf
+    - https://www.corsicaoggi.com/sito/avivavoce/wp-content/uploads/2019/09/stretti-intro.pdf
+    - https://www.corsicatheque.com/Histoire/Moyen-Age/Corte-au-moyen-age
+review:
+  status: unreviewed
+  reviewed_by: []
+---
+
+# Talkinon / Talcinum — enquête géohistorique
+
+## Question
+
+Le nom de **Talkinon**, transmis par Ptolémée et rapproché de *Talcinum / Talcini*, désigne-t-il nécessairement le site de Corte ou de Santa Mariona / I Bagni ?
+
+Une hypothèse locale plus précise mérite d'être testée : l'établissement antique pourrait avoir été situé **au nord de Corte, à l'aplomb de Minesteggio, dans le secteur d'une crête appelée par le Principal « Serra di l'Avvene » ou « crête de l'Avoine »**.
+
+Cette note n'établit pas cette hypothèse. Elle organise son test.
+
+## État des sources
+
+Une source secondaire reprenant la tradition historique de Corte indique que la ville figure sous le vocable de **Talkinon** sur la carte de Ptolémée, avec Talcini associé au secteur de Santa Mariona. ([Corsicathèque](https://www.corsicatheque.com/Histoire/Moyen-Age/Corte-au-moyen-age))
+
+Un texte consacré aux églises biabsidées et fondé sur la bibliographie archéologique situe les ruines de **Santa Mariona sur un col au nord-est de Corte** et rapporte des vestiges d'un petit complexe thermal à caractère rural au lieu-dit **I Bagni** ; ces vestiges sont considérés comme correspondant **probablement** au centre de *Talkinon / Talcinum* mentionné par Ptolémée. ([Pergola, corpus repris dans l'étude archéologique](https://www.corsicaoggi.com/sito/avivavoce/wp-content/uploads/2019/09/stretti-testo.pdf))
+
+Une autre source de synthèse précise que Pergola considère comme philologiquement solides les rapprochements `Ouenikion → Venaco` et `Talkinon → Talcinum → Talcini`. Cela renforce le lien linguistique et territorial avec Talcini, mais ne suffit pas à lui seul à établir les coordonnées exactes du site antique. ([synthèse sur la toponymie antique corse](https://www.corsicaoggi.com/sito/avivavoce/wp-content/uploads/2019/09/stretti-intro.pdf))
+
+Les travaux directs de Pergola sur **Santa Mariona di Talcini** portent précisément sur l'archéologie et la topographie de cette pieve rurale. ([Pergola, 1979](https://www.persee.fr/doc/mefr_0223-5110_1979_num_91_1_5176))
+
+## Hypothèse Minesteggio
+
+L'hypothèse étudiée ici ne conteste pas le rapprochement `Talkinon / Talcinum / Talcini`. Elle déplace la question d'une étape : **où se trouvait exactement le centre antique correspondant au nom ?**
+
+Le modèle à tester est :
+
+```text
+Ptolémée : TALKINON
+        ↓
+Talcinum / Talcini
+        ↓
+Pieve de Talcini
+        ↓
+       ?
+  ┌─────┴───────────────┐
+  │                     │
+Santa Mariona / I Bagni  Minesteggio / crête nord
+        (hypothèse       (hypothèse locale à tester)
+        historiographique)
+```
+
+La variante Minesteggio n'a pas encore reçu ici de preuve archéologique directe. Elle devient intéressante seulement si la topographie, les toponymes anciens, les voies, les points d'eau, les vestiges connus et la géométrie du territoire la rendent meilleure ou au moins compétitive avec l'hypothèse Santa Mariona / I Bagni.
+
+## Indices à rechercher
+
+### 1. Toponymie
+
+Identifier toutes les formes historiques et modernes autour de Minesteggio et des crêtes septentrionales : `Avvene`, `Avèna`, `Avena`, `Avoine`, `Avène`, formes corses ou formes cadastrales voisines.
+
+La graphie **« Serra di l'Avvene » n'est pas encore confirmée par une source publique consultée le 28 décembre 2026**. Elle doit donc être traitée comme toponyme de travail jusqu'à localisation sur une carte ou dans une source cadastrale / toponymique.
+
+### 2. Topographie de Ptolémée
+
+Rassembler les coordonnées ou indications géographiques associées à Talkinon et aux autres stations corses chez Ptolémée. Comparer les distances et directions relatives plutôt que de partir du seul nom moderne.
+
+### 3. Archéologie
+
+Relever les sites connus dans un rayon pertinent autour de Minesteggio, de l'Orta et de la crête supposée : murs anciens, céramiques, établissements ruraux, points de production, lieux funéraires, sanctuaires, voies et ouvrages hydrauliques.
+
+### 4. Réseau des pievi
+
+Tester si Santa Mariona, Venaco, San Ghjuvanni, Talcini et les lieux autour de Minesteggio forment une organisation territoriale compatible avec une centralité antique à l'endroit proposé.
+
+### 5. Eau et circulation
+
+L'Orta et ses sources doivent être considérées comme données historiques, pas seulement hydrographiques. Une implantation antique peut être évaluée selon l'accès à l'eau, aux passages, aux versants habitables et aux liaisons avec le Tavignano.
+
+### 6. Intervisibilité
+
+Comparer les lignes de vue entre la crête supposée, Minesteggio, Santa Mariona, la citadelle de Corte, Venaco et les principaux passages. Une centralité ancienne doit être compatible avec le relief réel.
+
+## Règles d'évidence
+
+- **E0** : souvenir ou intuition locale, utile pour orienter la recherche ;
+- **E1** : toponymie ou carte ancienne non encore reliée à l'archéologie ;
+- **E2** : convergence de plusieurs sources topographiques ou historiques ;
+- **E3** : vestiges archéologiques compatibles, avec provenance ;
+- **E4** : convergence archéologique, topographique et documentaire suffisante pour proposer une localisation argumentée.
+
+L'hypothèse « Serra di l'Avvene / Minesteggio » est actuellement **E0–E1**. Le rapprochement Talkinon / Talcini est beaucoup mieux documenté, mais la localisation précise de Talkinon reste une question distincte.
+
+## Ce qui pourrait falsifier l'hypothèse
+
+L'hypothèse Minesteggio doit être abandonnée ou fortement révisée si :
+
+- la topographie de Ptolémée impose une autre position ;
+- les coordonnées historiques convergent nettement vers Santa Mariona / I Bagni ;
+- aucune trace archéologique ou viaire compatible n'existe dans la zone proposée ;
+- le toponyme supposé « Serra di l'Avvene » est démontré étranger au secteur ou beaucoup plus récent ;
+- ou une autre localisation produit une convergence de preuves nettement supérieure.
+
+## Prochaine collecte
+
+1. Cartes IGN et cartes d'état-major du secteur Corte–Minesteggio–Venaco.
+2. Cadastre napoléonien et matrices/toponymie des lieux-dits.
+3. Bases archéologiques et notices Mérimée / Patriarche autour de Minesteggio et de l'Orta.
+4. Publications de Pergola et des équipes universitaires sur Talcini, Santa Mariona et Venaco.
+5. Coordonnées et distances de Ptolémée, avec reconstruction cartographique indépendante.
+6. Comparaison avec les toponymes corses anciens et les formes modernes de la crête supposée.
+
+**Conclusion provisoire :** Talkinon ne doit pas être ajouté à l'atlas de Corti comme lieu définitivement localisé. Il doit y figurer comme **nœud problématique** relié à Talcini, Santa Mariona, I Bagni et à l'hypothèse Minesteggio, jusqu'à résolution de l'enquête.
