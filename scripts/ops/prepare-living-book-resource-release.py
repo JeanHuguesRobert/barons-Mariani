@@ -451,6 +451,31 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
         changes[name]=content
         expected[name]={"sha256":digest(content),"size":len(content)}
     tract_meta=add_tract_layer(repo,revision,book,host,base,build,inherited,expected,changes,previous,home_page,navigation_container,source_sitemap="sitemap.xml" in site_changes)
+    # Explicitly selected, committed public atlas data; compose before navigation.
+    atlas_meta = None
+    atlas_cfg = f"projects/{book}/projections/atlas-working.json"
+    if git(repo,"ls-tree",revision,"--",atlas_cfg):
+        cfg_raw=git_bytes(repo,revision,atlas_cfg); cfg=json.loads(cfg_raw)
+        if set(cfg)!={"schema","visibility","atlas_page","chronology_page","places","chronology"}:
+            raise ValueError("Invalid atlas projection declaration")
+        selected={x["source"]:x["route"] for x in receipt["resources"]}
+        if not working_meta or any(cfg[k] not in selected for k in ("atlas_page","chronology_page")):
+            raise ValueError("Atlas requires selected public pages and verified working reader")
+        inputs={atlas_cfg:digest(cfg_raw)}
+        vals=[]
+        for k in ("places","chronology"):
+            path=cfg[k]
+            if not isinstance(path,str) or not path.startswith(f"projects/{book}/") or not path.endswith(".json"):
+                raise ValueError("Atlas input must be local committed JSON")
+            b=git_bytes(repo,revision,path);inputs[path]=digest(b);vals.append(json.loads(b))
+        name=selected[cfg["atlas_page"]][1:]
+        raw=(build/"site"/name).read_bytes()
+        atlas_spec=importlib.util.spec_from_file_location("atlas_layer",Path(__file__).with_name("living-book-atlas-layer.py"))
+        atlas=importlib.util.module_from_spec(atlas_spec);atlas_spec.loader.exec_module(atlas)
+        data,stats=atlas.render(raw,cfg,*vals,changes["book.html"].decode(),wr,book,selected)
+        info={"sha256":digest(data),"size":len(data)}
+        expected[name]=resource_files[name]=info;changes[name]=data
+        atlas_meta={"inputs":inputs,"route":"/"+name,"input_sha256":digest(raw),"projected":info,**stats,"implementation_sha256":digest(Path(atlas_spec.origin).read_bytes())}
     # Project shared navigation only over freshly verified working HTML.
     # Record both source artifact identity and served presentation identity.
     shell_meta = None
@@ -500,6 +525,9 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
     if site_changes:
         result["managed_site_inputs"] = {name: {"sha256": digest(data), "size": len(data)} for name,data in site_changes.items()}
     result.update(tract_meta)
+    if atlas_meta is not None:
+        atlas_meta["served"]=resource_files[atlas_meta["route"][1:]]
+        result["atlas_projection"]=atlas_meta
     if shell_meta is not None: result["site_shell"]=shell_meta
     if preview_inputs:
         result.update(legacy_preview_inputs=preview_inputs,legacy_preview_files=preview_meta)

@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+"""Contract tests for the reusable, public-only static atlas layer."""
+import importlib.util
+import copy
+from pathlib import Path
+
+spec=importlib.util.spec_from_file_location('atlas',Path(__file__).with_name('living-book-atlas-layer.py'))
+m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+cfg={'schema':'living-book.atlas-projection/v1','visibility':'public','chronology_page':'projects/test/chronology.md'}
+path='manuscript/chapter.md'
+anchor='source-'+m.sha(('projects/test/'+path).encode())[:12]
+places={'status':'working','places':[
+ {'id':'place:one','name':'A & B','type':'monument','geometry':{'type':'Point','coordinates':[9.15,42.3]},'geometry_provenance':{'source':'s','observed_at':'2026-12-28'},'events':['e'],'sources':['s'],'manuscript_chapters':[path]},
+ {'id':'place:unknown','name':'Hypothèse <script>','type':'site','geometry':None,'sources':['s'],'manuscript_chapters':[]}
+]}
+chrono={'status':'working','sources':{'s':{'label':'Source & preuve','url':'https://example.org/source'}},'events':[{'id':'e','start':'1755','label':'Un événement'}]}
+raw='<!doctype html><html><meta charset="utf-8"><body><nav aria-label="Navigation">A</nav><main><h1>Atlas</h1><p>Texte source</p></main><footer>Crédits</footer></body></html>'.encode()
+reader='<span id="'+anchor+'"></span><h2>Chapitre &amp; preuve</h2>'
+def render(cfg=cfg,places=places,chrono=chrono,raw=raw):
+    return m.render(raw,cfg,places,chrono,reader,{'sources':[{'path':path}]},'test',{cfg['chronology_page']:'/ressources/chronologie.html'})
+out,stats=render()
+assert stats=={'places':2,'points':1,'chapter_links':1}
+assert b'Texte source' in out and b'Cr\xc3\xa9dits' in out
+assert b'data-place="atlas-place-one"' in out and b'data-place="atlas-place-unknown"' not in out
+assert b'Hypoth\xc3\xa8se &lt;script&gt;' in out
+assert b'/book.html#'+anchor.encode() in out and b'/ressources/chronologie.html' in out
+assert b'Chapitre &amp; preuve' in out and b'https://example.org/source' in out
+assert out==render()[0]
+def reject(fn,msg):
+    try:fn()
+    except ValueError as ex:assert msg in str(ex),str(ex)
+    else:raise AssertionError(msg)
+reject(lambda:render(cfg={**cfg,'visibility':'private'}),'explicitly public')
+p=copy.deepcopy(places);p['places'][0].pop('geometry_provenance')
+reject(lambda:render(places=p),'Missing point provenance')
+p=copy.deepcopy(places);p['places'][0]['geometry']['coordinates']=[181,42]
+reject(lambda:render(places=p),'Invalid WGS84')
+p=copy.deepcopy(places);p['places'][1]['id']='place:one'
+reject(lambda:render(places=p),'duplicate place')
+c=copy.deepcopy(chrono);c['sources']['s']['url']='javascript:alert(1)'
+reject(lambda:render(chrono=c),'Unsafe atlas source URL')
+reject(lambda:render(raw=out),'Unexpected atlas resource layout')
+print('LIVING_BOOK_ATLAS_LAYER_TEST_PASS')

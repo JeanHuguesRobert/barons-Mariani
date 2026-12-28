@@ -1,0 +1,8 @@
+{
+  "schema": "living-book.atlas-projection/v1",
+  "visibility": "public",
+  "atlas_page": "projects/corti/atlas/README.md",
+  "chronology_page": "projects/corti/chronology/README.md",
+  "places": "projects/corti/atlas/lieux.json",
+  "chronology": "projects/corti/chronology/evenements.json"
+}

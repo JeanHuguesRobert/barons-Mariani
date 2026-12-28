@@ -61,6 +61,7 @@ jobs:
           python3 corpus/scripts/ops/check-living-book-ci-freshness.py
           python3 corpus/scripts/ops/check-prepare-living-book-resource-release.py
           python3 corpus/scripts/ops/check-living-book-site-shell.py
+          python3 corpus/scripts/ops/check-living-book-atlas-layer.py
           python3 corpus/scripts/ops/check-living-book-tract-layer.py
       - name: Checkout pinned Living Book Factory
         uses: actions/checkout@v4
