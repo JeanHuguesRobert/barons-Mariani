@@ -3,7 +3,7 @@ title: "Talkinon / Talcinum — enquête géohistorique et hypothèse Minesteggi
 author: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-28"
 last_modified_at: "2026-12-28"
-version: "0.2"
+version: "0.3"
 status: "working hypothesis"
 document_role: "research-note"
 document_kind: "geohistorical-investigation"
@@ -111,6 +111,27 @@ Une source publique décrit précisément Santa Mariona comme isolée sur le **f
 La source officielle patrimoniale de Corte décrit de son côté Santa Mariona comme située après le franchissement de l'Orta, à environ 1 km de Corte. ([Mairie de Corte, *Corti — Storia è Patrimoniu*](https://www.mairie-corte.fr/catalog_repository/uploads/7/Patrimoine_definitif2020.pdf#page=29))
 
 Le point candidat ne doit pas être qualifié de garnison, tour ou fortification avant identification d'une structure, d'un microtoponyme, d'une trace bâtie ou d'une source historique. Pour l'instant, sa valeur est **topographique** : c'est un point précis à examiner dans la reconstruction du dispositif spatial de Talcini.
+
+## Du Tavignano au Golo : une autre géographie à tester
+
+L'hypothèse du point candidat de Minesteggio prend une portée plus large si l'on considère Corte non comme l'extrémité d'un axe venant d'Aléria, mais comme un nœud entre deux bassins.
+
+Une boucle géographique à tester relie conceptuellement :
+
+```
+Aléria → vallée du Tavignano → Corte / Minesteggio
+       → passage vers Ponte Leccia → vallée du Golo → mer
+```
+
+Cette formulation ne prétend pas reconstituer une route romaine continue. Elle identifie un **système de corridors et de seuils**. Aléria domine le Tavignano et son débouché maritime ; le relief entre Venaco et Ponte Leccia est structuré par les gorges du Tavignano, du Golo et de leurs affluents ; Ponte Leccia constitue un carrefour de plusieurs vallées et axes de communication. ([Jehasse, 1961](https://www.persee.fr/doc/crai_0065-0536_1961_num_105_2_11359); [Grelou, 1972](https://www.persee.fr/doc/medit_0025-8296_1972_num_10_2_1427); [Atlas des paysages — vallée du Golu](https://www.corse.developpement-durable.gouv.fr/IMG/pdf/3-13-Vallee_du_Golu.pdf))
+
+Le contexte romain de la moyenne vallée du Tavignano comporte déjà le dossier d'un *praesidium* situé vers Poggio di Venaco / Riventosa et interprété comme lié au contrôle des voies de pénétration vers l'intérieur. Cela justifie de rechercher, autour de ces corridors, non pas une série uniforme de « tours », mais d'éventuels postes de surveillance, relais ou points élevés intervisibles. ([Zucca, Corse romaine](https://iris.uniss.it/bitstream/11388/261445/1/Zucca_R_Corsica_romana.pdf))
+
+La comparaison avec le réseau des tours génoises reste heuristique : même fonction possible de surveillance et de transmission par le relief, mais sans supposer de filiation historique ou de forme architecturale identique.
+
+La question nouvelle pour Minesteggio devient donc : **le point candidat 42.323699, 9.155066 possède-t-il une valeur exceptionnelle de visibilité entre le bassin du Tavignano, le secteur cortenais et le seuil conduisant vers Ponte Leccia et le Golo ?**
+
+Voir la [note dédiée au réseau romain Tavignano–Corte–Golo](../research/reseau-romain-tavignano-golo.md).
 
 ## Hypothèse Minesteggio
 
