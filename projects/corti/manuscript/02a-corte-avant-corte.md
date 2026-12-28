@@ -66,6 +66,10 @@ L'introduction de la même planche est encore plus explicite pour la Corse : fau
 
 Cette formulation donne au lecteur de Corti la bonne échelle de confiance : **Talkinon/Talcini est une reconstruction historiographique solide comme piste, mais sa localisation fine reste ouverte.**
 
+Cette incertitude est justement compatible avec une enquête sur le relief. L'ouvrage de Moracchini-Mazel et Boinard consacré à Ptolémée est présenté comme une reconstruction de la géographie corse à partir notamment d'un **réseau de feux de signalisation** et de vestiges ; le catalogue documentaire de la M3C associe à l'ouvrage les thèmes de toponymie, repères géographiques, **tours**, vestiges et territoires. ([M3C, *La Corse selon Ptolémée*](https://m3c.universita.corsica/s/en/item/8721)) Cela ne démontre aucunement la présence d'une tour à Minesteggio. En revanche, cela rend pertinente la recherche d'éventuels postes de signalisation ou de contrôle sur les reliefs autour de Talcini, notamment dans les secteurs offrant une visibilité sur le Tavignano et les accès de l'intérieur.
+
+Le point `42.324110, 9.153963` doit donc rester dans l'atlas comme **point candidat à vérifier**, avec la question « structure de contrôle ou de signalisation ? » séparée de la question « centre de Talkinon ? ». Cette séparation évite de faire dépendre toute l'hypothèse Talkinon d'une seule structure hypothétique.
+
 ### Talkinon : une localisation moins certaine qu'il n'y paraît
 
 Les gazetteers antiques permettent aujourd'hui de documenter non seulement le nom de **Talkinon**, mais aussi les incertitudes de sa localisation. Le *Digital Atlas of the Roman Empire* (DARE 31232) associe Talkinon/Talcini à Corte et propose les coordonnées **42.3218, 9.15729**, avec une précision annoncée de **2 km**. Le RDF indique explicitement une correspondance avec Pleiades 472133, tout en rapprochant le lieu de Santa Mariona di Talcini et de Wikidata.
