@@ -16,3 +16,6 @@ resources:
   - id: perspectives-2026-12-28
     route: /ressources/perspectives-2026-12-28.html
     source: projects/diaspora/magazine/2026-12-28-perspectives.md
+  - id: reenracinement
+    route: /ressources/reenracinement.html
+    source: projects/diaspora/annexes/reenracinement.md

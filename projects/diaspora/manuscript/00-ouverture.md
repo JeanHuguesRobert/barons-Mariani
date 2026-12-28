@@ -24,6 +24,8 @@ L'Annuaire rend visibles les capacités distribuées ; le Rayonnement transmet d
 
 U Brucciu illustre cette intention : internationaliser la recette, localiser les productions. Le Figatellu et le patrimoine constitutionnel de 1755 constituent d'autres domaines de transmission. Voir [les campagnes](../web/campaigns.html) et [le dossier Rayonnement](../annexes/rayonnement.md).
 
+L'anthropologie de la diaspora éclaire une autre dimension de ces deux missions : la possibilité de renouer avec le territoire d'origine, même après plusieurs générations. Le [dossier sur le déracinement et le réenracinement](https://diaspora.acorsica.org/ressources/reenracinement.html), en dialogue avec le chapitre des Casabianca de *Rise & Fall*, ouvre une recherche comparative sur la parenté, les lieux de mémoire, les migrations de retour et les capacités qui rendent ces liens effectifs.
+
 La règle de lecture est plus précise : passer de « qui est où ? » à « qui peut aider qui à faire quoi ? ». Un annuaire qui ne sait pas distinguer un lieu, une compétence, une offre et un besoin reste un carnet d'adresses. Un annuaire qui confond ces plans raconte plus que ses sources.
 
 ## 1995
