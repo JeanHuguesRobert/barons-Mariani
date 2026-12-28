@@ -7,7 +7,7 @@
   "contribution_source": "contribuer.md",
   "contribution_intro": {
     "title": "Apportez votre fragment d'histoire",
-    "lead": "Une photographie, un souvenir ou une correction peuvent enrichir la mémoire de Corte."
+    "lead": "Une photographie, un souvenir ou une correction peuvent enrichir la mémoire de Corte. Choisissez une des huit missions proposées dans la liste des cibles, ou une contribution libre."
   },
   "groups": [
     {
@@ -32,6 +32,43 @@
         {
           "value": "correction",
           "label": "Proposer une correction"
+        }
+      ]
+    },
+    {
+      "label": "Huit missions pour Corte",
+      "options": [
+        {
+          "value": "commerces-paoli",
+          "label": "Les commerces du cours Paoli"
+        },
+        {
+          "value": "fontaines",
+          "label": "Les fontaines de Corte"
+        },
+        {
+          "value": "maisons",
+          "label": "Les maisons de Corte"
+        },
+        {
+          "value": "ecoles",
+          "label": "Nos années d’école"
+        },
+        {
+          "value": "cortenais-monde",
+          "label": "Les Cortenais du monde"
+        },
+        {
+          "value": "universite",
+          "label": "L’Université retrouvée"
+        },
+        {
+          "value": "identification",
+          "label": "Qui reconnaissez-vous ?"
+        },
+        {
+          "value": "lieux-disparus",
+          "label": "Les lieux disparus"
         }
       ]
     }

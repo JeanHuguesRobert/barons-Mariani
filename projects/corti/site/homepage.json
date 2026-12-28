@@ -98,6 +98,12 @@
       "description": "Identifier une photo, signaler un document, raconter un souvenir ou corriger un fait.",
       "label": "Apporter ma contribution",
       "href": "contribuer.html"
+    },
+    {
+      "title": "Huit missions pour écrire ensemble",
+      "description": "Commerces, fontaines, maisons, écoles, diaspora, université, photographies et lieux disparus. Choisissez une action concrète.",
+      "label": "Choisir une mission",
+      "href": "ressources/missions.html"
     }
   ],
   "principles_heading": {
