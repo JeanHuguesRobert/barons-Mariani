@@ -166,6 +166,12 @@ Extraction de la ligne dep_code=2B, com_code=096 : campagne 2017, puis 2023, pro
 
 Série primaire de statut d’occupation 2012–2023. Chiffres 1999 et 2007 repris de publications secondaires, archive XLS Insee identifiée et téléchargée en mémoire, non décodée faute de lecteur. Distinguer propriété occupante et identité des bailleurs, ménages et communautés.
 
+## Ancrage résidentiel et mobilité annuelle (28 décembre 2026)
+
+- [Insee — Évolution et structure de la population de Corte en 2023](https://www.insee.fr/fr/statistiques/8999101?geo=COM-2B096), POP T6 : résidence un an auparavant, RP2012, RP2017, RP2023.
+- [Insee — Dossier communal](https://www.insee.fr/fr/statistiques/2011101?geo=COM-2B096), LOG T9 : ancienneté dans le logement en 2023, distincte de l’ancienneté dans la commune.
+- [Insee — Définition de l’ancienneté d’emménagement](https://www.insee.fr/fr/metadonnees/definition/c1830).
+
 ## Extrait consulté : tome I, édition FeniXX
 
 [Extrait PDF de 37 pages, ISBN numérique 9782307352044](https://excerpts.numilog.com/books/9782307352044.pdf), vérifié le 9 décembre 2026. Original de 1989, ISBN 2-86523-025-2 ; exemplaire numérisé issu des collections de la BnF selon la notice de fin d'extrait.

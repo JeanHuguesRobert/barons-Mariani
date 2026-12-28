@@ -5,7 +5,7 @@ affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 date: "2026-12-28"
 last_modified_at: "2026-12-28"
-version: "0.6"
+version: "0.7"
 status: working-paper
 document_role: source
 document_kind: manuscript-chapter
@@ -245,6 +245,16 @@ Un autre rapprochement mérite une enquête : la population des ménages (FAM T1
 L'enquête sur la fixation durable des jeunes doit donc tenir compte de la structure du logement : accès à la propriété, stabilité locative, disponibilité des logements familiaux et occupation effective. Des logements supplémentaires ne signifient pas nécessairement davantage de familles ou une augmentation proportionnelle des habitants. L'identification des propriétaires bailleurs résidant ou non dans la commune, le suivi des transactions et des locations de courte durée, et la distinction entre logements individuels et communautés sont des pistes à approfondir.
 
 La progression du nombre de logements, la conservation du bâti ancien et la transformation des quartiers doivent être étudiées ensemble. Le recensement communal ne donne pas à lui seul l’histoire d’une rue. Des plans successifs, les permis de construire et les souvenirs d’habitants permettront d’établir à quels moments les changements du centre ancien, de Porette et de Grossetti ont pris forme.
+
+### Une ville de séjour ou d’installation durable ?
+
+Jean Hugues Noël Robert formule, le 28 décembre 2026, la conclusion interprétative suivante : diminution des résidents à long terme, augmentation des résidents de passage. Cette hypothèse de transformation du peuplement relie la contraction récente du corps électoral, la baisse de la part de propriétaires occupants, l’essor des locations et des petits logements, la croissance des résidences secondaires et occasionnelles et le recul des couples avec enfants. Elle désigne les résidents présents pour une période limitée de leur trajectoire, et non les seuls touristes ni les seuls étudiants.
+
+Un premier indicateur direct est l’ancienneté d’emménagement dans le logement : en 2023, 60,8 % des ménages y sont installés depuis moins de cinq ans, dont 35,4 % depuis moins de deux ans ; 26,8 % y sont installés depuis dix ans ou plus (Insee, LOG T9). Cette ancienneté porte sur le logement et non sur la commune : un déménagement à l’intérieur de Corte n’est pas une perte d’ancrage territorial.
+
+Le tableau POP T6 (lieu de résidence un an auparavant) nuance l’idée d’une augmentation continue de la mobilité : les habitants qui résidaient dans une autre commune un an plus tôt représentent 12,3 % en 2012 (885 personnes), 15,9 % en 2017 (1 173) et 7,3 % en 2023 (565). La part habitant le même logement passe de 74,0 % en 2017 à 84,6 % en 2023. Cette baisse des arrivées récentes ne mesure ni les sorties, ni les départs après les études, ni la durée finale du séjour. Elle doit néanmoins être conservée comme un résultat susceptible de nuancer l’hypothèse.
+
+Pour établir une diminution absolue du noyau de résidents durables, il faut disposer de séries comparables d’ancienneté de résidence dans la commune, idéalement par âge et sur dix ans ou davantage, ou suivre des cohortes de résidents. L’évolution de leur part relative et celle de leur nombre absolu doivent être distinguées. L’objectif est de mesurer la capacité de Corte à retenir ceux qu’elle accueille et à renouveler les générations qui y vivent durablement, et non d’opposer les habitants selon leur origine ou leur statut d’occupation.
 
 ## Les nouveaux lieux du savoir
 
