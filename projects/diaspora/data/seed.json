@@ -1924,10 +1924,15 @@
           "platform": "Facebook",
           "kind": "existing_public_comment_observed",
           "direction": "outbound",
-          "status": "published_by_principal",
+          "status": "published",
           "publication_url": "https://www.facebook.com/philippe.pergola/posts/pfbid0PRPNyUrFs17p6AhMLcXKQbjpq5vH4eTZhVh8MxqyCwxU6tdgwA2WBR1KLuF4mRBal?comment_id=3313270435534966",
           "summary": "Interaction publique du Principal avec une publication de Philippe Pergola ; relation personnelle signalée par le Principal, sans extrapolation de contenu privé.",
-          "evidence": "browser_observed_public_comment_url"
+          "evidence": "browser_observed_public_comment_url",
+          "published_at": "2026-12-28T04:07:00+01:00",
+          "comment_id": "3313270435534966",
+          "comment_permalink": "https://www.facebook.com/philippe.pergola/posts/pfbid0PRPNyUrFs17p6AhMLcXKQbjpq5vH4eTZhVh8MxqyCwxU6tdgwA2WBRK1LuF4mRBal?comment_id=3313270435534966",
+          "text": "J'ai \"lancé\" mon jumeau numérique sur le sujet. C'est embryonaire. Voici ce qu'il en dit :\n\nJ’ai entrepris la réalisation d’un « Livre Vivant » consacré à l’histoire de Corte et de ses habitants, des origines à nos jours.\n\nUn Livre Vivant est un ouvrage qui s’enrichit continuellement, au fil des recherches, des découvertes et des contributions de ses lecteurs. Accessible gratuitement sur Internet, il a également vocation à être publié sur papier, dans des éditions successives.\n\nCe travail entend notamment prolonger et faire connaître ceux de Jean Suberbielle et de Corti d’Eri, la belle initiative d’A Rinascita.\n\nChacun peut apporter sa pierre à l’édifice : une photographie ancienne, un souvenir familial, une anecdote, un document ou une connaissance particulière de notre ville.\n\nLes premiers chapitres, une chronologie et un atlas historique sont déjà consultables.\n\nÉcrivons ensemble l’histoire de Corte !\n\nhttps://corti.acorsica.org\n#Capable #Suvranu",
+          "verification": "facebook_dom_observation_author_datetime_content"
         }
       ],
       "provenance": {
