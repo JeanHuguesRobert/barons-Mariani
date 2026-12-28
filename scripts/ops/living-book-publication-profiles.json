@@ -219,6 +219,9 @@
       "canonical_host": "corti.acorsica.org",
       "bootstrap_site": "projects/corti/site",
       "working_projection": true,
+      "editorial_readers": [
+        "/book.html"
+      ],
       "managed_site_files": [
         "index.html",
         "homepage.json",
