@@ -148,6 +148,14 @@ Conserver distincts la population municipale (résidence habituelle), les effect
 
 Atlas : com_id=2B096, regroupement=UNIV, group_by=annee_universitaire, sum(effectif_atlas), extraction API du 28 décembre 2026. La série historique universitaire et l’OTLE ne partagent pas nécessairement ce périmètre. Insee historique 1968–2025 : cellule PMUN du code 2B096 de chaque millésime ; pas de millésime 2024.
 
+## Collectes de recensement et extrapolation (28 décembre 2026)
+
+- [Insee — Présentation du recensement et calendrier des collectes](https://www.insee.fr/fr/information/2383265).
+- [Insee — Fichier historique des campagnes de collecte 2015–2027](https://www.insee.fr/fr/statistiques/fichier/2383265/Fichier_historique_2015_2027.xlsx).
+- [Insee — Avancement du calendrier de diffusion, 17 décembre 2026](https://www.insee.fr/fr/information/9208717).
+
+Extraction de la ligne dep_code=2B, com_code=096 : campagne 2017, puis 2023, prochaine prévue 2028 (groupe 5). Le millésime 2023 repose sur une collecte locale, tandis que 2025 est une extrapolation.
+
 ## Extrait consulté : tome I, édition FeniXX
 
 [Extrait PDF de 37 pages, ISBN numérique 9782307352044](https://excerpts.numilog.com/books/9782307352044.pdf), vérifié le 9 décembre 2026. Original de 1989, ISBN 2-86523-025-2 ; exemplaire numérisé issu des collections de la BnF selon la notice de fin d'extrait.

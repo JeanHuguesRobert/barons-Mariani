@@ -5,7 +5,7 @@ affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 date: "2026-12-28"
 last_modified_at: "2026-12-28"
-version: "0.4"
+version: "0.5"
 status: working-paper
 document_role: source
 document_kind: manuscript-chapter
@@ -44,6 +44,9 @@ provenance:
     - "https://d-nb.info/1122646852/34#page=105"
     - "https://aue.corsica/wp-content/uploads/2026/08/rapport_otle_2024.pdf#page=7"
     - "https://www.insee.fr/fr/statistiques/1405599?geo=COM-2B096"
+    - "https://www.insee.fr/fr/information/2383265"
+    - "https://www.insee.fr/fr/statistiques/fichier/2383265/Fichier_historique_2015_2027.xlsx"
+    - "https://www.insee.fr/fr/information/9208717"
 review:
   status: unreviewed
   reviewed_by: []
@@ -155,6 +158,12 @@ Une autre divergence, relevée par l'OTLE, tient au parc de petits logements : 8
 
 Il ne faut pas soustraire l'ensemble des inscrits universitaires de la population municipale pour fabriquer un effectif de résidents permanents. La vérification devra porter sur les dates des enquêtes exhaustives, les effectifs d'étudiants domiciliés à Corte, l'occupation réelle des logements, les trajectoires des jeunes et les inscrits électoraux. L'état civil fournit un autre signal indépendant : en 2025, l'Insee compte 35 naissances et 72 décès domiciliés à Corte (solde naturel −37). Ce constat ne suffit pas à identifier le solde migratoire des résidents durables.
 
+### Les dates de collecte à Corte : une distinction décisive
+
+Le calendrier officiel des collectes 2015–2027 de l'Insee, extrait pour dep_code=2B et com_code=096, confirme des enquêtes exhaustives en 2017 et en 2023 ; le prochain millésime prévu est 2028 (groupe 5). Le fichier indique encore 2022 dans l'onglet 2020, puis 2023 à partir de l'onglet 2022 : le report lié à la crise sanitaire a décalé le cycle. Il faut distinguer le millésime de collecte du millésime de population publié.
+
+La référence 2023 s'appuie donc sur une enquête réalisée avant la rentrée universitaire 2023–2024, au cours de l'année universitaire 2022–2023 (4 130 inscrits localisés, non 3 872). L'augmentation 2017–2023 ne peut être écartée comme un simple artefact d'extrapolation : elle repose sur deux collectes, même si les chiffres publiés sont traités statistiquement. En revanche, la référence 2025 est extrapolée depuis 2023. Le communiqué Insee du 17 décembre 2026 précise que le nouveau calendrier de diffusion, qui saute le millésime 2024, utilise plus tôt les informations sur le parc de logements et prolonge d'un an la tendance de décohabitation. L'éventuel décalage entre croissance immobilière et occupation effective concerne donc particulièrement la période postérieure à la collecte 2023. La prochaine collecte de 2028 constituera un test important ; des données locales d'occupation et de domiciliation permettraient de tester l'hypothèse avant cette échéance.
+
 La structure par âge apporte une seconde indication indépendante :
 
 | Âge | 2012 | 2017 | 2023 |
@@ -169,6 +178,8 @@ La structure par âge apporte une seconde indication indépendante :
 | Ensemble | 7 280 | 7 446 | 7 819 |
 
 Source : Insee, POP T1, RP2012, RP2017 et RP2023, géographie 2026. Entre 2012 et 2023, le nombre des moins de 15 ans baisse de 82 (−10,4 %), celui des 15–24 ans augmente de 342 (+13,6 %) et celui des 65 ans ou plus de 284 (+26,9 %). Les 25–39 ans sont un peu plus nombreux en 2023 qu'en 2012 (+29), malgré une diminution de leur part relative. Le solde naturel est négatif sur la période 2017–2023. Ces constats invitent à étudier les conditions d'installation des jeunes ménages plutôt qu'à confondre jeunesse étudiante et renouvellement des générations.
+
+Entre les deux millésimes de collecte 2017 et 2023, la hausse totale de 373 habitants se décompose en −67 pour les moins de 15 ans, +172 pour les 15–24 ans, +78 pour les 25–64 ans et +190 pour les 65 ans ou plus. Les deux groupes d'âge 15–24 et 65+ expliquent arithmétiquement 362 des 373 habitants supplémentaires, soit 97 % de la hausse nette. Ce constat décrit une modification de structure et ne permet pas de déduire le nombre de nouveaux étudiants ou retraités installés : le vieillissement des cohortes y contribue aussi. Le solde apparent des entrées-sorties est positif sur 2017–2023 (+1,1 % par an contre −0,3 % de solde naturel), mais c'est un résidu calculé à partir de la variation de population, non une mesure autonome des migrations. Les différences de domiciliation, d'éligibilité et d'inscription électorale peuvent également expliquer une partie de la divergence.
 
 L'hypothèse à éprouver est que Corte ne fixe plus suffisamment ses jeunes après les études. Il faudra suivre, par cohortes et sur plusieurs années, les trajectoires résidentielles des diplômés et des jeunes originaires de la ville, les naissances et décès domiciliés, les inscriptions scolaires et électorales par âge, ainsi que l'emploi et l'accès au logement. Les données agrégées et les témoignages volontaires devront permettre de distinguer départs, retours et nouvelles installations. Une hausse de la population municipale n'est pas à elle seule une preuve de réussite en matière de fixation durable.
 
@@ -213,3 +224,6 @@ L’histoire récente ne saurait être écrite depuis les seules statistiques. E
 - [Ulrich Farrenkopf, thèse (2010), tableau 10, p. 105](https://d-nb.info/1122646852/34#page=105).
 - [OTLE Corse — rapport 2024, données Université 2025, p. 2–3](https://aue.corsica/wp-content/uploads/2026/08/rapport_otle_2024.pdf#page=7).
 - [Insee — Comparateur de territoires, Corte, état civil 2025](https://www.insee.fr/fr/statistiques/1405599?geo=COM-2B096).
+- [Insee — Présentation du recensement et calendrier des collectes](https://www.insee.fr/fr/information/2383265).
+- [Insee — Fichier historique des campagnes de collecte 2015–2027](https://www.insee.fr/fr/statistiques/fichier/2383265/Fichier_historique_2015_2027.xlsx).
+- [Insee — Avancement du calendrier de diffusion, 17 décembre 2026](https://www.insee.fr/fr/information/9208717).
