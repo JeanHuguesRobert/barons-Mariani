@@ -10,7 +10,7 @@ document_role: source
 document_kind: blogpost
 visibility: public
 lifecycle_state: active
-status: "Article publié — complément éditorial préparé, validation Substack à venir"
+status: "Article publié — complément éditorial validé par le Principal et révision publique vérifiée"
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/double_paradoxe_delegation_blogpost.md
 ai_assisted_by:
   - ChatGPT
@@ -28,6 +28,11 @@ publication:
   published: true
   published_at: "2026-12-27T20:10:06.778Z"
   post_id: "231162851"
+  last_observed_update:
+    remote_updated_at: "2026-12-28T05:38:16.742Z"
+    source_commit: "870bfbc092d22016f7ff3f1a7c187bcb50ee6999"
+    body_html_sha256: "1840069258d1ad746a0286e297cfc4f286c2df3d663e02ad52b629a24f479476"
+    evidence: https://github.com/JeanHuguesRobert/ubikia/commit/61f8279ab84972abce1f3ac32267034785af87b3
   url: "https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation"
   tags:
     - autonomie
