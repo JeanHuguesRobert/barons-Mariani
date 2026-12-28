@@ -168,3 +168,12 @@ La poursuite de l'enquête ne doit pas être bloquée en attendant cette récup�
 **Destination prévue :** fonds documentaire patrimonial du futur **Musée Mariani des Possibles** (inventaire et conservation des objets physiques) ; transcriptions et analyses dérivées dans le Corpus ; exploitation éditoriale par projection dans *Rise & Fall*. Ce signalement ne vaut ni acquisition, ni transfert de propriété, ni numérisation réalisée.
 
 **Prochaine action sans solliciter JHR :** maintenir cette référence comme source potentielle et croiser ultérieurement les pages 3–6 de Meurgey avec les manuscrits. **Lorsqu'ils seront accessibles :** photographier l'ordre matériel et chaque pièce avant toute réorganisation ; inventaire minimal et conservation appropriée ; numérisation sans détérioration ; établissement des empreintes et comparaisons textuelles. Aucun délai ni livraison humaine exigé à ce stade.
+
+
+### Confirmation du témoignage sur Louis-Hugues — 2026-12-28
+
+Jean Hugues Noël Robert précise que, pour la branche Mariani, Louis-Hugues, le grand-père de sa grand-mère Marie-Louise, a effectué un énorme travail de recherche, largement repris par Meurgey ; il conserve quelques originaux. Ce témoignage confirme le signalement du 9 octobre 2026 et distingue cette tradition de celle de Guite et Moussia dans la branche Casabianca.
+
+Les localisateurs de comparaison sont déjà disponibles : p.3, citation et note « Papiers de la famille Mariani » ; p.4, généalogie, copies d'actes paroissiaux ; p.5, mention de ses livres ou annales de famille, note de Meurgey situant l'écrit vers 1850, distinction entre preuves et suppositions ; p.6, dispersion des vieux papiers. L'existence des manuscrits conservés est attestée par leur détenteur ; le rapprochement matériel et textuel avec ces passages reste à effectuer lors de leur numérisation.
+
+Aucun nouvel inventaire d'objets, transfert, numérisation ou attribution paléographique n'est effectué dans cette passe. Conserver cette piste pour approfondissement différé dans #97, sans bloquer la recherche en largeur.

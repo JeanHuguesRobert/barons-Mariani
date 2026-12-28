@@ -17,6 +17,14 @@ Comment une famille corse entre-t-elle dans l'histoire de France et de l'Europe,
 
 Telle est l'interrogation centrale de *Rise & Fall of the Mariani Family*.
 
+### Les deux traditions de recherche familiale
+
+Ce Livre Vivant prolonge deux entreprises de mémoire distinctes et complémentaires. Dans la branche Mariani, Louis-Hugues Ferdinand Mariani, grand-père de Marie-Louise Mariani (1901–1983), accomplit un important travail historique et généalogique dont Jacques Meurgey reprend largement les résultats dans *Les Barons Mariani et leurs alliances* (1933), selon le témoignage de son descendant Jean Hugues Noël Robert du 28 décembre 2026. Celui-ci conserve encore quelques manuscrits originaux de Louis-Hugues, déjà signalés en octobre 2026.
+
+Meurgey cite longuement un « baron Louis Mariani » aux [pages 3 à 6 de son ouvrage](https://github.com/JeanHuguesRobert/barons-Mariani/tree/main/musee-mariani/sources/meurgey-1933/transcription), sous la référence des papiers de famille. La note de la page 5 situe cet écrit vers 1850 ; l'auteur évoque ses propres livres ou annales, les actes paroissiaux dont il a obtenu copie légalisée, les limites de ses preuves et la dispersion d'archives qu'il avait vues dans son enfance. La collation des manuscrits conservés permettra de préciser l'étendue et les modalités exactes de leur reprise par Meurgey, ainsi que l'attribution de chaque passage.
+
+Dans la branche Casabianca, Marguerite de Casabianca, dite Guite, sœur Maria-Ancilla, entreprend en 1973 une enquête collective, poursuivie par sa nièce Rose-Marie, dite Moussia, qui achève en 2010 *La famille de Casabianca de 1400 à nos jours*. Le [chapitre consacré aux Casabianca](https://riseandfall.baronsmariani.org/ressources/casabianca.html) présente leurs travaux. Nous héritons ainsi, de part et d'autre, d'une histoire familiale déjà étudiée par ses propres membres, et non d'un terrain documentaire vierge.
+
 L'histoire insulaire a trop souvent oscillé entre deux écueils jumeaux :
 1. **Le roman familial complaisant**, qui réinvente des gloires mythiques, efface les compromissions et transforme chaque revers en complot extérieur.
 2. **Le fatalisme sociologique**, qui réduit les destins individuels et familiaux à des rivalités claniques immuables ou à une inéluctable décadence provinciale.

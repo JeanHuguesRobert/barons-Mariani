@@ -261,6 +261,8 @@ Dans son article de 1968 sur le développement social de l'enfant, elle oppose �
 
 En 2010, elle rassemble les résultats dans un livre de 192 pages. [Consulter la transcription de son ouvrage](https://riseandfall.baronsmariani.org/ressources/moussia-2010.html). Sa démarche est explicitement familiale, mais inscrit l'histoire de ses ancêtres dans celle de la Corse et de la France. La nouvelle enquête doit honorer cette ambition par la précision des références, l'ouverture aux contributions et la possibilité de corriger les filiations ou les récits au fur et à mesure des découvertes.
 
+Guite et Moussia sont les figures fondatrices de cette entreprise de recherche dans la branche Casabianca. Il convient de reconnaître, parallèlement, l'œuvre de Louis-Hugues Mariani dans la branche Mariani, largement reprise par Meurgey en 1933 selon le témoignage de Jean Hugues Noël Robert, qui conserve quelques-uns de ses manuscrits originaux. Les deux traditions convergent dans le présent Livre Vivant, sans effacer leurs auteurs ni leurs chronologies propres.
+
 Le cadeau que constitue ce chapitre n'est pas seulement un récit consacré aux ancêtres. C'est aussi une invitation à reprendre ensemble le travail de Guite et Moussia, à retrouver les pièces qu'elles avaient vues, à confronter leurs hypothèses à de nouvelles sources et à transmettre aux générations suivantes une mémoire qu'elles pourront continuer d'enrichir.
 
 Pour le Livre Vivant, chaque personne compte, y compris celle qui n'a laissé ni titre, ni discours, ni carrière publique. Un arbre n'est véritablement vivant que lorsqu'il donne à ses membres les moyens de retrouver leurs liens, de documenter leurs lieux et de transmettre à leur tour ce qu'ils savent.
