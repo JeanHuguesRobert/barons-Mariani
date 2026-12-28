@@ -58,5 +58,5 @@ La citadelle change encore de fonction au XXe siècle. Le Musée situe son ouver
 
 - [Musée de la Corse, La Citadelle](https://www.museudiacorsica.corsica/fr/la-citadelle/).
 - [Christian Corvisier, La place forte de Corte, notice Corti d'Eri](http://cortideri.fr/?p=574).
-- [Chronologie de la séquence constitutionnelle, Livre Vivant 1755](../../1755/chronology/README.md).
-- [Atlas historique de Corti](../atlas/README.md) : repères Castellacce, Casa di i trecenti patroni et caserne Padoue.
+- [Chronologie de la séquence constitutionnelle, Livre Vivant 1755](https://1755.acorsica.org/chronologie.html).
+- [Atlas historique de Corti](https://corti.acorsica.org/ressources/atlas.html) : repères Castellacce, Casa di i trecenti patroni et caserne Padoue.

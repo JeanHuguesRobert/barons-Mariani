@@ -37,4 +37,4 @@ Les armoiries sont un autre objet d'histoire. Suberbielle signale plusieurs repr
 
 Ces trois questions invitent à associer la carte au récit. Les lecteurs peuvent aider à identifier les noms de lieux, les formes anciennes et les emblèmes conservés sur des bâtiments ou dans des documents.
 
-Source de départ : Jean Suberbielle, *Histoire de Corte et des Cortenais*, tome I, introduction, La Marge, 1989 ; [extrait FeniXX](https://excerpts.numilog.com/books/9782307352044.pdf). Voir le [registre des sources](../sources.md) pour l'état de consultation.
+Source de départ : Jean Suberbielle, *Histoire de Corte et des Cortenais*, tome I, introduction, La Marge, 1989 ; [extrait FeniXX](https://excerpts.numilog.com/books/9782307352044.pdf). Voir le [registre des sources](https://corti.acorsica.org/ressources/sources.html) pour l'état de consultation.

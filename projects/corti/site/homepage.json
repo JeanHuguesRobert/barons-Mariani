@@ -395,6 +395,10 @@
             "href": "ressources/revue.html"
           },
           {
+            "label": "Bibliographie et sources",
+            "href": "ressources/sources.html"
+          },
+          {
             "label": "Mentions et responsabilité éditoriale",
             "href": "mentions.html"
           },

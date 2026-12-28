@@ -41,7 +41,7 @@ SHA-256 de l'index : `2fa4e04348fc9e92afa0a4e92a9dda35bbbef169c9d58eb55ca20f8c75
 
 ## Correspondance avec le plan de Corti
 
-Les numéros de chapitres renvoient à [plan.md](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/plan.md). Ils indiquent une orientation de recherche, non une affectation vérifiée article par article. Les catégories d'époque sont souvent transversales.
+Les numéros de chapitres renvoient à [plan du livre](https://corti.acorsica.org/ressources/plan.html). Ils indiquent une orientation de recherche, non une affectation vérifiée article par article. Les catégories d'époque sont souvent transversales.
 
 | ID source | Catégorie originale | Notices collectées | Chapitres candidats |
 |---:|---|---:|---|

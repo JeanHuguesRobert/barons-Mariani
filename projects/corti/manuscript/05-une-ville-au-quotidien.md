@@ -56,4 +56,4 @@ Une histoire du quotidien ne remplace pas l'histoire politique. Elle la complèt
 
 - [CFD, histoire du réseau ferré corse](https://www.cfd.fr/documents/lexploitation-du-reseau-de-corse-par-les-compagnies-de-chemin-de-fer).
 - Corti d'Eri : [gare et départs de guerre](http://cortideri.fr/?p=5713), [Sainte-Croix, 1911](http://cortideri.fr/?p=673), [cours Paoli, mai 1948](http://cortideri.fr/?p=4693), [Baliri, juillet 1948](http://cortideri.fr/?p=5233), [place Paoli, 1950](http://cortideri.fr/?p=5690).
-- [Inventaire documentaire](../annexes/inventaire-cortideri.md) et [atlas](../atlas/README.md).
+- [Inventaire documentaire](https://corti.acorsica.org/ressources/inventaire-cortideri.html) et [atlas](https://corti.acorsica.org/ressources/atlas.html).

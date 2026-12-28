@@ -56,5 +56,5 @@ Une photographie de rentrée au campus Grossetti, datée de 1998 dans Corti d'Er
 
 - [Université de Corse, historique institutionnel](https://www.universita.corsica/fr/universita/historique/).
 - [Jean-André Cancellieri, documents inédits sur l'Université paolienne](https://m3c.universita.corsica/s/fr/page/documents-inedits-universite-pasquale-paoli).
-- [Livre Vivant 1755, chronologie](../../1755/chronology/README.md).
+- [Livre Vivant 1755, chronologie](https://1755.acorsica.org/chronologie.html).
 - Corti d'Eri : [mobilisation de 1974](http://cortideri.fr/?p=2276), [chantier de 1980](http://cortideri.fr/?p=10536), [campus en 1981](http://cortideri.fr/?p=2280), [rentrée de 1998](http://cortideri.fr/?p=6704).

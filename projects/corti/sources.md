@@ -42,12 +42,12 @@ review:
 - [Université de Corse, Historique](https://www.universita.corsica/fr/universita/historique/) : création et réouverture de l'Université.
 - [CFD, histoire du réseau ferroviaire corse](https://www.cfd.fr/documents/lexploitation-du-reseau-de-corse-par-les-compagnies-de-chemin-de-fer) : mise en exploitation de Bastia–Corte en 1888.
 - [Ministère des Armées, Libération de la Corse](https://www.defense.gouv.fr/80-ans-liberation-corse-recit-trois-actes) : contexte insulaire de 1943.
-- [Chronologie du Livre Vivant 1755](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/1755/chronology/README.md) : sources et débats de la période constitutionnelle.
+- [Chronologie du Livre Vivant 1755](https://1755.acorsica.org/chronologie.html) : sources et débats de la période constitutionnelle.
 
 - [Mérimée PA00099195, Palais National](https://pop.culture.gouv.fr/notice/merimee/PA00099195) : usage institutionnel de l'édifice.
 - [Mérimée IA2B001774, monument de Paoli](https://pop.culture.gouv.fr/notice/merimee/IA2B001774) : souscription, dénomination de la place et érection en 1854.
 
-Les dates et les références sont reliées dans la [chronologie de Corti](chronology/README.md).
+Les dates et les références sont reliées dans la [chronologie de Corti](https://corti.acorsica.org/ressources/chronologie.html).
 
 ## Archéologie du territoire antérieur à 1419 (28 décembre 2026)
 

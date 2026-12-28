@@ -24,3 +24,6 @@ resources:
 - id: revue
   route: /ressources/revue.html
   source: projects/corti/press/review-a5.md
+- id: sources
+  route: /ressources/sources.html
+  source: projects/corti/sources.md

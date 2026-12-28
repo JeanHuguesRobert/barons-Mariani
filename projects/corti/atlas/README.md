@@ -31,7 +31,7 @@ review:
 
 L'atlas relie le récit aux lieux, aux événements, aux personnes et aux documents, selon l'approche GIS de [Survey](https://github.com/JeanHuguesRobert/survey/blob/main/docs/GIS_IMPACT_ANALYSIS.md) et les travaux cartographiques de [L'Orta](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/orta/atlas/README.md). Il constitue une extension éditoriale ; aucun moteur cartographique particulier n'est introduit ici.
 
-Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 41 entrées documentaires, reliées à des références de [Corti d'Eri](../annexes/inventaire-cortideri.md) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Les géométries restent nulles tant qu'une localisation et sa source n'ont pas été vérifiées.
+Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 41 entrées documentaires, reliées à des références de [Corti d'Eri](https://corti.acorsica.org/ressources/inventaire-cortideri.html) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Les géométries restent nulles tant qu'une localisation et sa source n'ont pas été vérifiées.
 
 | Lieu | Nature proposée | Articles de repérage |
 |---|---|---|
@@ -84,7 +84,7 @@ Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blo
 
 Le « campus Grossetti » de la notice photographique de 1998 et le campus Grimaldi, situé dans le quartier Grossetti selon le plan universitaire actuel, restent deux repères documentaires reliés à une possible continuité de lieu. Leur identité et les changements de dénomination restent à établir avant fusion des notices.
 
-Les entrées sont reliées aux chapitres du manuscrit déjà rédigés et aux identifiants d'événements de la [chronologie](../chronology/README.md). Le registre des sources est partagé par les fichiers JSON de la chronologie et de l'atlas.
+Les entrées sont reliées aux chapitres du manuscrit déjà rédigés et aux identifiants d'événements de la [chronologie](https://corti.acorsica.org/ressources/chronologie.html). Le registre des sources est partagé par les fichiers JSON de la chronologie et de l'atlas.
 
 Une notice de lieu peut recevoir des variantes de nom, géométries datées et sourcées, états successifs, événements, documents et liens vers d'autres lieux. Une source n'est pas un lieu : plusieurs photos peuvent documenter un même lieu et un même document peut porter sur plusieurs lieux. Une carte future distinguera les localisations attestées et celles qui restent à identifier.
 
