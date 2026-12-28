@@ -11,7 +11,8 @@
       "status": "documentary-seed",
       "sources": [
         "cortideri:574",
-        "corte-3d"
+        "corte-3d",
+        "citadelle-actuelle"
       ],
       "events": [
         "corti:event:castellu-1419",
@@ -19,11 +20,14 @@
         "corti:event:caserne-padoue-1776",
         "corti:event:castellacce-1830",
         "corti:event:citadelle-public-1984",
-        "corti:event:reprise-genoise-1438"
+        "corti:event:reprise-genoise-1438",
+        "corti:event:legion-1962",
+        "corti:event:musee-1997"
       ],
       "manuscript_chapters": [
         "manuscript/03-du-castellu-aux-castellacce.md",
-        "manuscript/03a-la-formation-de-la-cite.md"
+        "manuscript/03a-la-formation-de-la-cite.md",
+        "manuscript/06-de-la-garnison-a-la-ville-universitaire.md"
       ]
     },
     {
@@ -104,14 +108,19 @@
       "sources": [
         "cortideri:4693",
         "cortideri:3958",
-        "cortideri:10489"
+        "cortideri:10489",
+        "cortideri:10470",
+        "cortideri:5780"
       ],
       "events": [
-        "corti:event:courses-anes-1948"
+        "corti:event:courses-anes-1948",
+        "corti:event:cours-paoli-juillet-1948",
+        "corti:event:benediction-cours-1956"
       ],
       "manuscript_chapters": [
         "manuscript/05-une-ville-au-quotidien.md",
-        "manuscript/03c-une-ville-qui-se-transforme.md"
+        "manuscript/03c-une-ville-qui-se-transforme.md",
+        "manuscript/06-de-la-garnison-a-la-ville-universitaire.md"
       ]
     },
     {
@@ -324,13 +333,16 @@
       "status": "documentary-seed",
       "sources": [
         "musee-citadelle",
-        "cortideri:574"
+        "cortideri:574",
+        "universite-campus"
       ],
       "events": [
-        "corti:event:caserne-padoue-1776"
+        "corti:event:caserne-padoue-1776",
+        "corti:event:silex-2025"
       ],
       "manuscript_chapters": [
-        "manuscript/03-du-castellu-aux-castellacce.md"
+        "manuscript/03-du-castellu-aux-castellacce.md",
+        "manuscript/07-habiter-corti-au-vingt-et-unieme-siecle.md"
       ]
     },
     {
@@ -341,13 +353,15 @@
       "status": "documentary-seed",
       "sources": [
         "merimee-palais-national",
-        "livre-1755"
+        "livre-1755",
+        "universite-campus"
       ],
       "events": [
         "corti:event:corte-capitale-1755"
       ],
       "manuscript_chapters": [
-        "manuscript/03-du-castellu-aux-castellacce.md"
+        "manuscript/03-du-castellu-aux-castellacce.md",
+        "manuscript/07-habiter-corti-au-vingt-et-unieme-siecle.md"
       ]
     },
     {
@@ -575,6 +589,106 @@
       ],
       "manuscript_chapters": [
         "manuscript/03d-deux-guerres-et-leurs-memoires.md"
+      ]
+    },
+    {
+      "id": "corti:place:campus-mariani",
+      "name": "Campus Mariani",
+      "type": "campus",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "universite-campus",
+        "universite-reouverture"
+      ],
+      "events": [
+        "corti:event:universite-1981"
+      ],
+      "manuscript_chapters": [
+        "manuscript/06-de-la-garnison-a-la-ville-universitaire.md"
+      ]
+    },
+    {
+      "id": "corti:place:campus-grimaldi",
+      "name": "Campus Grimaldi",
+      "type": "campus",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "universite-campus"
+      ],
+      "events": [
+        "corti:event:desanti-2016",
+        "corti:event:centre-examen-2024"
+      ],
+      "manuscript_chapters": [
+        "manuscript/07-habiter-corti-au-vingt-et-unieme-siecle.md"
+      ]
+    },
+    {
+      "id": "corti:place:batiment-desanti",
+      "name": "Bâtiment Desanti",
+      "type": "équipement universitaire",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "universite-campus"
+      ],
+      "events": [
+        "corti:event:desanti-2016"
+      ],
+      "manuscript_chapters": [
+        "manuscript/07-habiter-corti-au-vingt-et-unieme-siecle.md"
+      ]
+    },
+    {
+      "id": "corti:place:batiment-edmond-simeoni",
+      "name": "Bâtiment Docteur Edmond Simeoni",
+      "type": "équipement universitaire",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "universite-campus"
+      ],
+      "events": [
+        "corti:event:simeoni-2019"
+      ],
+      "manuscript_chapters": [
+        "manuscript/07-habiter-corti-au-vingt-et-unieme-siecle.md"
+      ]
+    },
+    {
+      "id": "corti:place:musee-corse",
+      "name": "Musée de la Corse",
+      "type": "musée",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "musee-histoire",
+        "musee-1997"
+      ],
+      "events": [
+        "corti:event:musee-1997"
+      ],
+      "manuscript_chapters": [
+        "manuscript/06-de-la-garnison-a-la-ville-universitaire.md"
+      ]
+    },
+    {
+      "id": "corti:place:ecole-porette",
+      "name": "École Porette",
+      "type": "école",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "cortideri:3987",
+        "cortideri:6947"
+      ],
+      "events": [
+        "corti:event:porette-1975-1979"
+      ],
+      "manuscript_chapters": [
+        "manuscript/06-de-la-garnison-a-la-ville-universitaire.md"
       ]
     }
   ],

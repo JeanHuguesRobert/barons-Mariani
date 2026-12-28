@@ -34,6 +34,7 @@ provenance:
     - "http://cortideri.fr/?p=7026"
     - "http://cortideri.fr/?p=7005"
     - "https://pop.culture.gouv.fr/notice/merimee/IA2B001774"
+    - "https://www.museudiacorsica.corsica/fr/le-musee/"
 review:
   status: unreviewed
   reviewed_by: []
@@ -45,7 +46,7 @@ review:
 
 Corte perd sa fonction de capitale politique avec la fin de l’expérience paolienne. Elle ne perd ni sa position géographique ni ses habitants. Pendant le siècle suivant, une partie importante de son histoire se joue dans les rapports entre l’administration militaire, les propriétaires et la population civile. Les travaux entrepris à partir de 1769 ne se bornent pas à entourer le vieux château d’une enceinte : ils changent les usages de l’espace et déplacent un quartier entier.
 
-Le quartier des Castellacce comptait, selon la présentation scientifique de Patrimoine Corse 3D, soixante-seize maisons et une chapelle. L’ingénieur Fourcroy de Ramecourt expose dès 1773 les difficultés que pose leur présence à l’aménagement de la citadelle. L’ordonnance de 1830 n’achève pas immédiatement le processus : la même source situe les démolitions entre 1835 et 1848. Des décennies séparent donc l’intention militaire de la transformation matérielle. Le relogement des habitants, notamment dans la Casa di i trecenti patroni évoquée au chapitre précédent, est une composante de l’histoire urbaine, et non une simple note de l’histoire des fortifications.
+Le quartier des Castellacce comptait, selon la présentation scientifique de Patrimoine Corse 3D, soixante-seize maisons et une chapelle. L’ingénieur Fourcroy de Ramecourt expose dès 1773 les difficultés que pose leur présence à l’aménagement de la citadelle. L’ordonnance de 1830 n’achève pas immédiatement le processus : la même source situe les démolitions entre 1835 et 1848, tandis que le Musée de la Corse date de 1843 la destruction des dernières maisons. Les archives des travaux devront préciser le périmètre de ces deux datations. Des décennies séparent donc l’intention militaire de la transformation matérielle. Le relogement des habitants, notamment dans la Casa di i trecenti patroni évoquée au chapitre précédent, est une composante de l’histoire urbaine, et non une simple note de l’histoire des fortifications.
 
 La ville ne se résume pourtant pas à ce conflit. Les soldats, les fonctionnaires, les artisans, les commerçants et les familles forment des communautés dont les activités et les relations évoluent. Les rapports du Conseil général signalés par Corti d’Eri pour 1860, 1869 et 1894 offrent une piste pour retrouver les décisions et les investissements qui affectent la ville. Leur texte intégral devra être lu avant d’attribuer un projet précis à une date ou à un élu.
 
@@ -82,3 +83,4 @@ Le second tome de Jean Suberbielle couvre précisément les années 1769–1945.
 - [Corti d’Eri — Rapport et délibérations – Corse, Conseil général – 1869](http://cortideri.fr/?p=7026).
 - [Corti d’Eri — Rapports et délibérations – Corse, Conseil général – 1894](http://cortideri.fr/?p=7005).
 - [Inventaire — monument Paoli](https://pop.culture.gouv.fr/notice/merimee/IA2B001774).
+- [Musée de la Corse — Le musée](https://www.museudiacorsica.corsica/fr/le-musee/).

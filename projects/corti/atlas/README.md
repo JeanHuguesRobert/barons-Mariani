@@ -31,7 +31,7 @@ review:
 
 L'atlas relie le récit aux lieux, aux événements, aux personnes et aux documents, selon l'approche GIS de [Survey](https://github.com/JeanHuguesRobert/survey/blob/main/docs/GIS_IMPACT_ANALYSIS.md) et les travaux cartographiques de [L'Orta](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/orta/atlas/README.md). Il constitue une extension éditoriale ; aucun moteur cartographique particulier n'est introduit ici.
 
-Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 35 entrées documentaires, reliées à des références de [Corti d'Eri](../annexes/inventaire-cortideri.md) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Les géométries restent nulles tant qu'une localisation et sa source n'ont pas été vérifiées.
+Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 41 entrées documentaires, reliées à des références de [Corti d'Eri](../annexes/inventaire-cortideri.md) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Les géométries restent nulles tant qu'une localisation et sa source n'ont pas été vérifiées.
 
 | Lieu | Nature proposée | Articles de repérage |
 |---|---|---|
@@ -73,6 +73,15 @@ Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blo
 | Monument du duc de Padoue | monument commémoratif | [Inventaire — monument du duc de Padoue](https://pop.culture.gouv.fr/notice/merimee/IA2B001768) |
 | Jardin de l’hôtel de ville | jardin historique | [Inventaire — jardin de l’hôtel de ville](https://pop.culture.gouv.fr/notice/merimee/IA2B001289) |
 | Monument aux morts | monument commémoratif | [Corsicathèque — monument aux morts de Corte](https://www.corsicatheque.com/Histoire-patrimoine/Monuments-aux-morts/Monument-aux-morts-de-Corte), [Corti d’Eri — Monument aux morts](http://cortideri.fr/?p=5718) |
+
+| Campus Mariani | campus | [Université de Corse — Plan des campus](https://www.universita.corsica/fr/universita/plan-des-campus/), [Université de Corse — Réouverture de l’Université](https://www.universita.corsica/timeline/reouverture-de-luniversite-de-corse/) |
+| Campus Grimaldi | campus | [Université de Corse — Plan des campus](https://www.universita.corsica/fr/universita/plan-des-campus/) |
+| Bâtiment Desanti | équipement universitaire | [Université de Corse — Plan des campus](https://www.universita.corsica/fr/universita/plan-des-campus/) |
+| Bâtiment Docteur Edmond Simeoni | équipement universitaire | [Université de Corse — Plan des campus](https://www.universita.corsica/fr/universita/plan-des-campus/) |
+| Musée de la Corse | musée | [Musée de la Corse — Le musée](https://www.museudiacorsica.corsica/fr/le-musee/), [Le Journal des Arts, 4 juillet 1997 — Le nouveau Musée de la Corse](https://www.lejournaldesarts.fr/patrimoine/museu-di-corsica-le-nouveau-musee-de-la-corse-98808) |
+| École Porette | école | [Corti d’Eri — Le livre de notre vie à l’école Porette de 1975 à 1979](http://cortideri.fr/?p=3987), [Corti d’Eri — L’école Porette dans les années 70](http://cortideri.fr/?p=6947) |
+
+Le « campus Grossetti » de la notice photographique de 1998 et le campus Grimaldi, situé dans le quartier Grossetti selon le plan universitaire actuel, restent deux repères documentaires reliés à une possible continuité de lieu. Leur identité et les changements de dénomination restent à établir avant fusion des notices.
 
 Les entrées sont reliées aux chapitres du manuscrit déjà rédigés et aux identifiants d'événements de la [chronologie](../chronology/README.md). Le registre des sources est partagé par les fichiers JSON de la chronologie et de l'atlas.
 

@@ -96,6 +96,27 @@ Les Mémoires de Costa sont repérés par le compte rendu de Galliani, non lus i
 
 Les notices de Corti d’Eri sont ici des repères d’inventaire, non des transcriptions intégrales ni des identifications photographiques. La notice Corsicathèque sur le monument aux morts rapporte une donation historique de terrain ; rechercher la délibération et l’acte. Le tome II de Suberbielle reste à consulter intégralement.
 
+## Corte depuis 1945 (28 décembre 2026)
+
+- [Insee — Dossier complet de la commune de Corte, RP2023, géographie 2026](https://www.insee.fr/fr/statistiques/2011101?geo=COM-2B096).
+- [Université de Corse — Réouverture de l’Université](https://www.universita.corsica/timeline/reouverture-de-luniversite-de-corse/).
+- [Université de Corse — Plan des campus](https://www.universita.corsica/fr/universita/plan-des-campus/).
+- [Musée de la Corse — Le musée](https://www.museudiacorsica.corsica/fr/le-musee/).
+- [Musée de la Corse — Collection Doazan](https://www.museudiacorsica.corsica/fr/acquisition/collection-doazan/).
+- [Le Journal des Arts, 4 juillet 1997 — Le nouveau Musée de la Corse](https://www.lejournaldesarts.fr/patrimoine/museu-di-corsica-le-nouveau-musee-de-la-corse-98808).
+- [Musée de la Corse — histoire et usages de la citadelle](https://www.museudiacorsica.corsica/la-citadelle/).
+- [Corti d’Eri — Une journée de Juillet 1948, Cours Paoli](http://cortideri.fr/?p=10470).
+- [Corti d’Eri — Ecole Paoli, Classe de CE2 de Madame Mariani en 1950](http://cortideri.fr/?p=10529).
+- [Corti d’Eri — Bénédiction du cours Paoli par l’archiprêtre Antonetti en 1956](http://cortideri.fr/?p=5780).
+- [Corti d’Eri — Arrivée de la Légion à Corte été 1962](http://cortideri.fr/?p=2630).
+- [Corti d’Eri — Collège, Lycée Pascal Paoli 1961-1962, les enseignants](http://cortideri.fr/?p=1625).
+- [Corti d’Eri — Le livre de notre vie à l’école Porette de 1975 à 1979](http://cortideri.fr/?p=3987).
+- [Corti d’Eri — L’école Porette dans les années 70](http://cortideri.fr/?p=6947).
+- [Corti d’Eri — Visite du Président François Mitterrand à Corte en 1983](http://cortideri.fr/?p=3393).
+- [Corti d’Eri — KYRN Magazine Octobre 1991 : Université, La décennie prodigieuse ? 81/91](http://cortideri.fr/?p=10568).
+
+Les chiffres du RP2023 (POP T2, FOR T1, LOG T5) sont des données de recensement, non des effectifs universitaires. Les notices photographiques servent de pistes de recherche. Le Musée donne 1843 pour les dernières maisons des Castellacce, distinct de la période 1835–1848 indiquée par Patrimoine Corse 3D.
+
 ## Extrait consulté : tome I, édition FeniXX
 
 [Extrait PDF de 37 pages, ISBN numérique 9782307352044](https://excerpts.numilog.com/books/9782307352044.pdf), vérifié le 9 décembre 2026. Original de 1989, ISBN 2-86523-025-2 ; exemplaire numérisé issu des collections de la BnF selon la notice de fin d'extrait.

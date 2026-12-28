@@ -392,6 +392,86 @@
       "url": "http://cortideri.fr/?p=7026",
       "label": "Corti d’Eri — Rapport et délibérations – Corse, Conseil général – 1869",
       "kind": "documentary-notice"
+    },
+    "insee-rp2023": {
+      "url": "https://www.insee.fr/fr/statistiques/2011101?geo=COM-2B096",
+      "label": "Insee — Dossier complet de la commune de Corte, RP2023, géographie 2026",
+      "kind": "historical-reference"
+    },
+    "universite-reouverture": {
+      "url": "https://www.universita.corsica/timeline/reouverture-de-luniversite-de-corse/",
+      "label": "Université de Corse — Réouverture de l’Université",
+      "kind": "historical-reference"
+    },
+    "universite-campus": {
+      "url": "https://www.universita.corsica/fr/universita/plan-des-campus/",
+      "label": "Université de Corse — Plan des campus",
+      "kind": "historical-reference"
+    },
+    "musee-histoire": {
+      "url": "https://www.museudiacorsica.corsica/fr/le-musee/",
+      "label": "Musée de la Corse — Le musée",
+      "kind": "historical-reference"
+    },
+    "musee-doazan": {
+      "url": "https://www.museudiacorsica.corsica/fr/acquisition/collection-doazan/",
+      "label": "Musée de la Corse — Collection Doazan",
+      "kind": "historical-reference"
+    },
+    "musee-1997": {
+      "url": "https://www.lejournaldesarts.fr/patrimoine/museu-di-corsica-le-nouveau-musee-de-la-corse-98808",
+      "label": "Le Journal des Arts, 4 juillet 1997 — Le nouveau Musée de la Corse",
+      "kind": "historical-reference"
+    },
+    "citadelle-actuelle": {
+      "url": "https://www.museudiacorsica.corsica/la-citadelle/",
+      "label": "Musée de la Corse — histoire et usages de la citadelle",
+      "kind": "historical-reference"
+    },
+    "cortideri:10470": {
+      "url": "http://cortideri.fr/?p=10470",
+      "label": "Corti d’Eri — Une journée de Juillet 1948, Cours Paoli",
+      "kind": "documentary-notice"
+    },
+    "cortideri:10529": {
+      "url": "http://cortideri.fr/?p=10529",
+      "label": "Corti d’Eri — Ecole Paoli, Classe de CE2 de Madame Mariani en 1950",
+      "kind": "documentary-notice"
+    },
+    "cortideri:5780": {
+      "url": "http://cortideri.fr/?p=5780",
+      "label": "Corti d’Eri — Bénédiction du cours Paoli par l’archiprêtre Antonetti en 1956",
+      "kind": "documentary-notice"
+    },
+    "cortideri:2630": {
+      "url": "http://cortideri.fr/?p=2630",
+      "label": "Corti d’Eri — Arrivée de la Légion à Corte été 1962",
+      "kind": "documentary-notice"
+    },
+    "cortideri:1625": {
+      "url": "http://cortideri.fr/?p=1625",
+      "label": "Corti d’Eri — Collège, Lycée Pascal Paoli 1961-1962, les enseignants",
+      "kind": "documentary-notice"
+    },
+    "cortideri:3987": {
+      "url": "http://cortideri.fr/?p=3987",
+      "label": "Corti d’Eri — Le livre de notre vie à l’école Porette de 1975 à 1979",
+      "kind": "documentary-notice"
+    },
+    "cortideri:6947": {
+      "url": "http://cortideri.fr/?p=6947",
+      "label": "Corti d’Eri — L’école Porette dans les années 70",
+      "kind": "documentary-notice"
+    },
+    "cortideri:3393": {
+      "url": "http://cortideri.fr/?p=3393",
+      "label": "Corti d’Eri — Visite du Président François Mitterrand à Corte en 1983",
+      "kind": "documentary-notice"
+    },
+    "cortideri:10568": {
+      "url": "http://cortideri.fr/?p=10568",
+      "label": "Corti d’Eri — KYRN Magazine Octobre 1991 : Université, La décennie prodigieuse ? 81/91",
+      "kind": "documentary-notice"
     }
   },
   "events": [
@@ -750,7 +830,8 @@
       "label": "Démolitions progressives des Castellacce",
       "evidence": "historical-reference",
       "sources": [
-        "corte-3d"
+        "corte-3d",
+        "musee-histoire"
       ],
       "places": [
         "corti:place:castellacce"
@@ -759,7 +840,7 @@
         11,
         12
       ],
-      "note": "Intervalle des démolitions selon Patrimoine Corse 3D.",
+      "note": "Intervalle des démolitions selon Patrimoine Corse 3D. Le Musée de la Corse indique 1843 pour les dernières maisons ; périmètres et archives à confronter.",
       "manuscript_chapters": [
         "manuscript/03c-une-ville-qui-se-transforme.md"
       ]
@@ -1172,6 +1253,28 @@
       ]
     },
     {
+      "id": "corti:event:cours-paoli-juillet-1948",
+      "start": "1948-07",
+      "end": null,
+      "precision": "month",
+      "label": "Une journée sur le cours Paoli (notice)",
+      "evidence": "documentary-notice",
+      "sources": [
+        "cortideri:10470"
+      ],
+      "places": [
+        "corti:place:cours-paoli"
+      ],
+      "plan_chapters": [
+        17,
+        23
+      ],
+      "note": "Date de la légende.",
+      "manuscript_chapters": [
+        "manuscript/06-de-la-garnison-a-la-ville-universitaire.md"
+      ]
+    },
+    {
       "id": "corti:event:baliri-1948",
       "start": "1948-07-25",
       "end": null,
@@ -1238,6 +1341,71 @@
       ]
     },
     {
+      "id": "corti:event:classe-1950",
+      "start": "1950",
+      "end": null,
+      "precision": "year",
+      "label": "Classe de CE2 de Madame Mariani, école Paoli (notice)",
+      "evidence": "documentary-notice",
+      "sources": [
+        "cortideri:10529"
+      ],
+      "places": [],
+      "plan_chapters": [
+        17,
+        22
+      ],
+      "note": "Notice, noms des élèves à identifier.",
+      "manuscript_chapters": [
+        "manuscript/06-de-la-garnison-a-la-ville-universitaire.md"
+      ]
+    },
+    {
+      "id": "corti:event:benediction-cours-1956",
+      "start": "1956",
+      "end": null,
+      "precision": "year",
+      "label": "Bénédiction du cours Paoli (notice)",
+      "evidence": "documentary-notice",
+      "sources": [
+        "cortideri:5780"
+      ],
+      "places": [
+        "corti:place:cours-paoli"
+      ],
+      "plan_chapters": [
+        17,
+        23
+      ],
+      "note": "Légende du fonds Corti d’Eri.",
+      "manuscript_chapters": [
+        "manuscript/06-de-la-garnison-a-la-ville-universitaire.md"
+      ]
+    },
+    {
+      "id": "corti:event:legion-1962",
+      "start": "1962",
+      "end": null,
+      "precision": "year",
+      "label": "Arrivée de la Légion étrangère à Corte",
+      "evidence": "historical-reference",
+      "sources": [
+        "citadelle-actuelle",
+        "cortideri:2630"
+      ],
+      "places": [
+        "corti:place:citadelle"
+      ],
+      "plan_chapters": [
+        17,
+        19
+      ],
+      "note": "Arrivée située en été par la notice photographique.",
+      "manuscript_chapters": [
+        "manuscript/06-de-la-garnison-a-la-ville-universitaire.md"
+      ]
+    },
+    {
       "id": "corti:event:san-giovanni-recherche-1968",
       "start": "1968",
       "end": null,
@@ -1260,6 +1428,25 @@
       ]
     },
     {
+      "id": "corti:event:doazan-1973",
+      "start": "1973",
+      "end": null,
+      "precision": "year",
+      "label": "Cession de la collection Doazan à l’État",
+      "evidence": "historical-reference",
+      "sources": [
+        "musee-doazan"
+      ],
+      "places": [],
+      "plan_chapters": [
+        19
+      ],
+      "note": "Étape de préparation du futur musée, pas ouverture du musée.",
+      "manuscript_chapters": [
+        "manuscript/06-de-la-garnison-a-la-ville-universitaire.md"
+      ]
+    },
+    {
       "id": "corti:event:mobilisation-1974",
       "start": "1974",
       "end": null,
@@ -1278,6 +1465,28 @@
       "note": "",
       "manuscript_chapters": [
         "manuscript/04-deux-universites-une-ville.md"
+      ]
+    },
+    {
+      "id": "corti:event:porette-1975-1979",
+      "start": "1975",
+      "end": "1979",
+      "precision": "range",
+      "label": "Souvenirs de l’école Porette (notice)",
+      "evidence": "documentary-notice",
+      "sources": [
+        "cortideri:3987"
+      ],
+      "places": [
+        "corti:place:ecole-porette"
+      ],
+      "plan_chapters": [
+        17,
+        22
+      ],
+      "note": "Période indiquée dans le titre.",
+      "manuscript_chapters": [
+        "manuscript/06-de-la-garnison-a-la-ville-universitaire.md"
       ]
     },
     {
@@ -1330,15 +1539,20 @@
       "evidence": "institutional-synthesis",
       "sources": [
         "universite-historique",
-        "cortideri:2280"
+        "cortideri:2280",
+        "universite-reouverture",
+        "universite-campus"
       ],
-      "places": [],
+      "places": [
+        "corti:place:campus-mariani"
+      ],
       "plan_chapters": [
         18
       ],
       "note": "",
       "manuscript_chapters": [
-        "manuscript/04-deux-universites-une-ville.md"
+        "manuscript/04-deux-universites-une-ville.md",
+        "manuscript/06-de-la-garnison-a-la-ville-universitaire.md"
       ]
     },
     {
@@ -1386,6 +1600,29 @@
       ]
     },
     {
+      "id": "corti:event:musee-1997",
+      "start": "1997-06-21",
+      "end": null,
+      "precision": "day",
+      "label": "Inauguration du Musée de la Corse",
+      "evidence": "historical-reference",
+      "sources": [
+        "musee-histoire",
+        "musee-1997"
+      ],
+      "places": [
+        "corti:place:musee-corse",
+        "corti:place:citadelle"
+      ],
+      "plan_chapters": [
+        19
+      ],
+      "note": "Jour confirmé par compte rendu contemporain.",
+      "manuscript_chapters": [
+        "manuscript/06-de-la-garnison-a-la-ville-universitaire.md"
+      ]
+    },
+    {
       "id": "corti:event:rentree-1998",
       "start": "1998",
       "end": null,
@@ -1430,6 +1667,49 @@
       ]
     },
     {
+      "id": "corti:event:desanti-2016",
+      "start": "2016",
+      "end": null,
+      "precision": "year",
+      "label": "Inauguration du bâtiment Desanti",
+      "evidence": "historical-reference",
+      "sources": [
+        "universite-campus"
+      ],
+      "places": [
+        "corti:place:batiment-desanti",
+        "corti:place:campus-grimaldi"
+      ],
+      "plan_chapters": [
+        18
+      ],
+      "note": "Bibliothèque et services universitaires.",
+      "manuscript_chapters": [
+        "manuscript/07-habiter-corti-au-vingt-et-unieme-siecle.md"
+      ]
+    },
+    {
+      "id": "corti:event:simeoni-2019",
+      "start": "2019",
+      "end": null,
+      "precision": "year",
+      "label": "Inauguration du bâtiment Docteur Edmond Simeoni",
+      "evidence": "historical-reference",
+      "sources": [
+        "universite-campus"
+      ],
+      "places": [
+        "corti:place:batiment-edmond-simeoni"
+      ],
+      "plan_chapters": [
+        18
+      ],
+      "note": "Recherche et langues.",
+      "manuscript_chapters": [
+        "manuscript/07-habiter-corti-au-vingt-et-unieme-siecle.md"
+      ]
+    },
+    {
       "id": "corti:event:poggio-del-palazzo-recherche-2024",
       "start": "2024",
       "end": null,
@@ -1449,6 +1729,49 @@
       "note": "Occupation du site sur environ 3 500 ans, de l’âge du Bronze au Moyen Âge ; continuités en cours d’étude.",
       "manuscript_chapters": [
         "manuscript/02a-corte-avant-corte.md"
+      ]
+    },
+    {
+      "id": "corti:event:centre-examen-2024",
+      "start": "2024",
+      "end": null,
+      "precision": "year",
+      "label": "Inauguration du centre d’examen universitaire",
+      "evidence": "historical-reference",
+      "sources": [
+        "universite-campus"
+      ],
+      "places": [
+        "corti:place:campus-grimaldi"
+      ],
+      "plan_chapters": [
+        18
+      ],
+      "note": "Année donnée par le plan institutionnel.",
+      "manuscript_chapters": [
+        "manuscript/07-habiter-corti-au-vingt-et-unieme-siecle.md"
+      ]
+    },
+    {
+      "id": "corti:event:silex-2025",
+      "start": "2025",
+      "end": null,
+      "precision": "year",
+      "label": "Installation du SILEX à la caserne Padoue",
+      "evidence": "historical-reference",
+      "sources": [
+        "universite-campus"
+      ],
+      "places": [
+        "corti:place:caserne-padoue"
+      ],
+      "plan_chapters": [
+        18,
+        19
+      ],
+      "note": "Après rénovation.",
+      "manuscript_chapters": [
+        "manuscript/07-habiter-corti-au-vingt-et-unieme-siecle.md"
       ]
     }
   ],

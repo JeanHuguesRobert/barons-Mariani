@@ -34,7 +34,7 @@ review:
 
 # Chronologie historique de Corte
 
-Sélection de 49 repères : événements historiques et jalons de la recherche archéologique. Les périodes antérieures à 1419 sont abordées dans le chapitre « Corte avant Corte » ; les dates de fouilles et publications ci-dessous ne sont pas celles de l’occupation des sites.
+Sélection de 60 repères : événements historiques et jalons de la recherche archéologique. Les périodes antérieures à 1419 sont abordées dans le chapitre « Corte avant Corte » ; les dates de fouilles et publications ci-dessous ne sont pas celles de l’occupation des sites.
 
 Les synthèses institutionnelles ou historiques permettent de situer les grands événements. Une notice documentaire de Corti d'Eri permet de repérer une photographie ou un texte, sans établir à elle seule chaque détail de sa légende. La date d'un document ne doit pas être confondue avec celle de l'événement qu'il représente. Les dates au jour près sont conservées seulement lorsqu'elles figurent dans la source citée.
 
@@ -94,6 +94,22 @@ Les synthèses institutionnelles ou historiques permettent de situer les grands 
 | 1928 | Photographie d’école primaire (notice) | Corte | Notice documentaire | [Corti d’Eri — L’école primaire en 1928](http://cortideri.fr/?p=1636) |
 | 1931 – 1932 | Amicale des anciens élèves du collège (notice) | Corte | Notice documentaire | [Corti d’Eri — Association Amicale des Anciens Élèves du Collège de Corte (École Paoli) Année 1931-1932](http://cortideri.fr/?p=8765) |
 | 1948-11-11 | Commémoration au monument aux morts (notice) | Monument aux morts | Notice documentaire | [Corti d’Eri — Jeudi 11 novembre 1948: monument aux morts](http://cortideri.fr/?p=5409) |
+
+### La ville depuis 1945
+
+| Date | Repère | Lieu associé | Nature de preuve | Source |
+|---|---|---|---|---|
+| 1948-07 | Une journée sur le cours Paoli (notice) | Cours Paoli | Notice documentaire | [Corti d’Eri — Une journée de Juillet 1948, Cours Paoli](http://cortideri.fr/?p=10470) |
+| 1950 | Classe de CE2 de Madame Mariani, école Paoli (notice) | Corte | Notice documentaire | [Corti d’Eri — Ecole Paoli, Classe de CE2 de Madame Mariani en 1950](http://cortideri.fr/?p=10529) |
+| 1956 | Bénédiction du cours Paoli (notice) | Cours Paoli | Notice documentaire | [Corti d’Eri — Bénédiction du cours Paoli par l’archiprêtre Antonetti en 1956](http://cortideri.fr/?p=5780) |
+| 1962 | Arrivée de la Légion étrangère à Corte | Citadelle / place forte | Référence historique | [Musée de la Corse — histoire et usages de la citadelle](https://www.museudiacorsica.corsica/la-citadelle/), [Corti d’Eri — Arrivée de la Légion à Corte été 1962](http://cortideri.fr/?p=2630) |
+| 1973 | Cession de la collection Doazan à l’État | Corte | Référence historique | [Musée de la Corse — Collection Doazan](https://www.museudiacorsica.corsica/fr/acquisition/collection-doazan/) |
+| 1975 – 1979 | Souvenirs de l’école Porette (notice) | École Porette | Notice documentaire | [Corti d’Eri — Le livre de notre vie à l’école Porette de 1975 à 1979](http://cortideri.fr/?p=3987) |
+| 1997-06-21 | Inauguration du Musée de la Corse | Musée de la Corse, Citadelle / place forte | Référence historique | [Musée de la Corse — Le musée](https://www.museudiacorsica.corsica/fr/le-musee/), [Le Journal des Arts, 4 juillet 1997 — Le nouveau Musée de la Corse](https://www.lejournaldesarts.fr/patrimoine/museu-di-corsica-le-nouveau-musee-de-la-corse-98808) |
+| 2016 | Inauguration du bâtiment Desanti | Bâtiment Desanti, Campus Grimaldi | Référence historique | [Université de Corse — Plan des campus](https://www.universita.corsica/fr/universita/plan-des-campus/) |
+| 2019 | Inauguration du bâtiment Docteur Edmond Simeoni | Bâtiment Docteur Edmond Simeoni | Référence historique | [Université de Corse — Plan des campus](https://www.universita.corsica/fr/universita/plan-des-campus/) |
+| 2024 | Inauguration du centre d’examen universitaire | Campus Grimaldi | Référence historique | [Université de Corse — Plan des campus](https://www.universita.corsica/fr/universita/plan-des-campus/) |
+| 2025 | Installation du SILEX à la caserne Padoue | Caserne Padoue | Référence historique | [Université de Corse — Plan des campus](https://www.universita.corsica/fr/universita/plan-des-campus/) |
 
 ### Jalons de la recherche archéologique
 
