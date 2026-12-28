@@ -40,4 +40,15 @@ reject(lambda:render(places=p),'duplicate place')
 c=copy.deepcopy(chrono);c['sources']['s']['url']='javascript:alert(1)'
 reject(lambda:render(chrono=c),'Unsafe atlas source URL')
 reject(lambda:render(raw=out),'Unexpected atlas resource layout')
+base={"default":"ign-plan","layers":["ign-plan","ign-ortho","osm"],"cadastre":True}
+with_base=render(cfg={**cfg,"basemap":base})[0]
+assert b'data-base' in with_base and b'value="ign-plan" selected' in with_base
+assert b'data-cadastre' in with_base and b'data-leaflet' in with_base
+assert b'leaflet@1.9.4/dist/' in with_base and b'sha256-20nQCchB' in with_base
+reject(lambda:render(cfg={**cfg,"basemap":{**base,"default":"unknown"}}),'Invalid basemap layers')
+reject(lambda:render(cfg={**cfg,"basemap":{**base,"layers":["https://bad.example"]}}),'Invalid basemap layers')
+reject(lambda:render(cfg={**cfg,"basemap":{**base,"cadastre":"yes"}}),'Invalid basemap layers')
+p=copy.deepcopy(places);p['places'][0]['geometry_provenance'].update(precision='representative-area',license='ODbL-1.0')
+approx=render(places=p)[0]
+assert b'data-approx="yes"' in approx and b'data-osm="yes"' in approx and b'ODbL 1.0' in approx
 print('LIVING_BOOK_ATLAS_LAYER_TEST_PASS')

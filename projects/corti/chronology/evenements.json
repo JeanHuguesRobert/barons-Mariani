@@ -524,6 +524,206 @@
       "url": "https://pop.culture.gouv.fr/notice/merimee/PA00135325",
       "kind": "historical-reference",
       "label": "Mérimée — Immeuble du 11 rue Colonel-Feracci"
+    },
+    "osm:way:8079586": {
+      "url": "https://www.openstreetmap.org/way/8079586",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Rue Colonel Feracci",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:node:9104203245": {
+      "url": "https://www.openstreetmap.org/node/9104203245",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Baliri",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:relation:10187332": {
+      "url": "https://www.openstreetmap.org/relation/10187332",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Cours Paoli",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:node:12631406224": {
+      "url": "https://www.openstreetmap.org/node/12631406224",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Panate",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:way:666347488": {
+      "url": "https://www.openstreetmap.org/way/666347488",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Fontaine de Panate",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:way:804053767": {
+      "url": "https://www.openstreetmap.org/way/804053767",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Place Paoli",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:way:124703620": {
+      "url": "https://www.openstreetmap.org/way/124703620",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Gare de Corte",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:way:1134665747": {
+      "url": "https://www.openstreetmap.org/way/1134665747",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Place Duc de Padoue",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:node:1363936861": {
+      "url": "https://www.openstreetmap.org/node/1363936861",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — a Loghja",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:way:984752845": {
+      "url": "https://www.openstreetmap.org/way/984752845",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Faubourg Scaravaglie",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:node:9901703521": {
+      "url": "https://www.openstreetmap.org/node/9901703521",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Fontaine des 4 canons",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:way:973229072": {
+      "url": "https://www.openstreetmap.org/way/973229072",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Place d'Armes",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:way:121962262": {
+      "url": "https://www.openstreetmap.org/way/121962262",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Hôtel de Ville",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:way:222221156": {
+      "url": "https://www.openstreetmap.org/way/222221156",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Caserne de Padoue",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:node:9104203256": {
+      "url": "https://www.openstreetmap.org/node/9104203256",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Pieve Santa Mariona di Talcini",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:node:1357176186": {
+      "url": "https://www.openstreetmap.org/node/1357176186",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Général Jean-Pierre Gaffori",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:node:9008616608": {
+      "url": "https://www.openstreetmap.org/node/9008616608",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Pascal Paoli",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:node:5808778506": {
+      "url": "https://www.openstreetmap.org/node/5808778506",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Général Jean-Thomas Arrighi de Casanova, duc de Padoue",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:way:1134665746": {
+      "url": "https://www.openstreetmap.org/way/1134665746",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Parc de l'Hôtel de Ville",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:way:121635076": {
+      "url": "https://www.openstreetmap.org/way/121635076",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Università di Corsica Pasquale Paoli - Campus Mariani",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:way:350794804": {
+      "url": "https://www.openstreetmap.org/way/350794804",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Università di Corsica Pasquale Paoli - Campus Grimaldi",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:relation:9252042": {
+      "url": "https://www.openstreetmap.org/relation/9252042",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Bâtiment Jean-Toussaint Desanti",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:way:655478822": {
+      "url": "https://www.openstreetmap.org/way/655478822",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Bâtiment Docteur Edmond Simeoni",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:node:6234663071": {
+      "url": "https://www.openstreetmap.org/node/6234663071",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Museu di a Corsica",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:way:984752835": {
+      "url": "https://www.openstreetmap.org/way/984752835",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — École élémentaire Porette",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
     }
   },
   "events": [

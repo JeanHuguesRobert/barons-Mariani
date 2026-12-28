@@ -56,18 +56,34 @@
       "id": "corti:place:rue-colonel-feracci",
       "name": "Rue Colonel Feracci",
       "type": "rue",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14966,
+          42.3058386
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
         "cortideri:673",
-        "cortideri:3872"
+        "cortideri:3872",
+        "osm:way:8079586"
       ],
       "events": [
         "corti:event:sainte-croix-1911"
       ],
       "manuscript_chapters": [
         "manuscript/05-une-ville-au-quotidien.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "osm:way:8079586",
+        "reference": "way/8079586",
+        "observed_at": "2026-12-28",
+        "role": "segment de la rue actuelle",
+        "precision": "representative-area",
+        "coordinate_method": "Overpass out center (bounding box center)",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:chapelle-sainte-croix",
@@ -128,32 +144,55 @@
       "id": "corti:place:baliri",
       "name": "Baliri",
       "type": "lieu / toponyme",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1458231,
+          42.3045668
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
         "cortideri:3793",
         "cortideri:3798",
-        "cortideri:5233"
+        "cortideri:5233",
+        "osm:node:9104203245"
       ],
       "events": [
         "corti:event:baliri-1948"
       ],
       "manuscript_chapters": [
         "manuscript/05-une-ville-au-quotidien.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "osm:node:9104203245",
+        "reference": "node/9104203245",
+        "observed_at": "2026-12-28",
+        "role": "lieu-dit actuel nommé Baliri ; pas une délimitation",
+        "precision": "representative-area",
+        "coordinate_method": "OSM node",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:cours-paoli",
       "name": "Cours Paoli",
       "type": "voie",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1505205,
+          42.3072681
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
         "cortideri:4693",
         "cortideri:3958",
         "cortideri:10489",
         "cortideri:10470",
-        "cortideri:5780"
+        "cortideri:5780",
+        "osm:relation:10187332"
       ],
       "events": [
         "corti:event:courses-anes-1948",
@@ -164,44 +203,92 @@
         "manuscript/05-une-ville-au-quotidien.md",
         "manuscript/03c-une-ville-qui-se-transforme.md",
         "manuscript/06-de-la-garnison-a-la-ville-universitaire.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "osm:relation:10187332",
+        "reference": "relation/10187332",
+        "observed_at": "2026-12-28",
+        "role": "centre de l’objet cartographique de la voie ; pas son tracé",
+        "precision": "representative-area",
+        "coordinate_method": "Overpass out center (bounding box center)",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:panate",
       "name": "Panate",
       "type": "quartier / toponyme",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1501254,
+          42.3108746
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
         "cortideri:501",
         "cortideri:873",
-        "cortideri:3889"
+        "cortideri:3889",
+        "osm:node:12631406224"
       ],
       "events": [],
-      "manuscript_chapters": []
+      "manuscript_chapters": [],
+      "geometry_provenance": {
+        "source": "osm:node:12631406224",
+        "reference": "node/12631406224",
+        "observed_at": "2026-12-28",
+        "role": "point de quartier actuel ; pas une limite",
+        "precision": "representative-area",
+        "coordinate_method": "OSM node",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:fontaine-panate",
       "name": "Fontaine de Panate",
       "type": "fontaine",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1497944,
+          42.3110377
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
-        "cortideri:873"
+        "cortideri:873",
+        "osm:way:666347488"
       ],
       "events": [],
-      "manuscript_chapters": []
+      "manuscript_chapters": [],
+      "geometry_provenance": {
+        "source": "osm:way:666347488",
+        "reference": "way/666347488",
+        "observed_at": "2026-12-28",
+        "role": "centre de l’objet fontaine",
+        "precision": "mapped-object",
+        "coordinate_method": "Overpass out center (bounding box center)",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:place-paoli",
       "name": "Place Paoli",
       "type": "place",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1511914,
+          42.305287
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
         "cortideri:3935",
         "cortideri:5690",
-        "merimee-statue-paoli"
+        "merimee-statue-paoli",
+        "osm:way:804053767"
       ],
       "events": [
         "corti:event:paoli-statue-1854",
@@ -211,17 +298,33 @@
       "manuscript_chapters": [
         "manuscript/05-une-ville-au-quotidien.md",
         "manuscript/03c-une-ville-qui-se-transforme.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "osm:way:804053767",
+        "reference": "way/804053767",
+        "observed_at": "2026-12-28",
+        "role": "centre de la place actuelle",
+        "precision": "representative-area",
+        "coordinate_method": "Overpass out center (bounding box center)",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:gare",
       "name": "Gare de Corte",
       "type": "édifice",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1582746,
+          42.3037974
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
         "cortideri:3813",
-        "cortideri:5713"
+        "cortideri:5713",
+        "osm:way:124703620"
       ],
       "events": [
         "corti:event:rail-1888",
@@ -230,18 +333,34 @@
       "manuscript_chapters": [
         "manuscript/05-une-ville-au-quotidien.md",
         "manuscript/03d-deux-guerres-et-leurs-memoires.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "osm:way:124703620",
+        "reference": "way/124703620",
+        "observed_at": "2026-12-28",
+        "role": "centre du bâtiment voyageurs actuel",
+        "precision": "mapped-object",
+        "coordinate_method": "Overpass out center (bounding box center)",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:place-padoue",
       "name": "Place Padoue",
       "type": "place",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1505454,
+          42.3083255
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
         "cortideri:861",
         "padoue-inventaire",
-        "monument-morts-corte"
+        "monument-morts-corte",
+        "osm:way:1134665747"
       ],
       "events": [
         "corti:event:bartholdi-1865",
@@ -251,33 +370,74 @@
       ],
       "manuscript_chapters": [
         "manuscript/03c-une-ville-qui-se-transforme.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "osm:way:1134665747",
+        "reference": "way/1134665747",
+        "observed_at": "2026-12-28",
+        "role": "repère sur la place actuelle",
+        "precision": "representative-area",
+        "coordinate_method": "Overpass out center (bounding box center)",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:a-loghja",
       "name": "A Loghja",
       "type": "lieu / toponyme",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1494245,
+          42.3049573
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
-        "cortideri:3757"
+        "cortideri:3757",
+        "osm:node:1363936861"
       ],
       "events": [],
-      "manuscript_chapters": []
+      "manuscript_chapters": [],
+      "geometry_provenance": {
+        "source": "osm:node:1363936861",
+        "reference": "node/1363936861",
+        "observed_at": "2026-12-28",
+        "role": "toponyme cartographique actuel ; nature du lieu à préciser",
+        "precision": "representative-area",
+        "coordinate_method": "OSM node",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:e-scaravaglie",
       "name": "E Scaravaglie",
       "type": "lieu / toponyme",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.148658,
+          42.3007183
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
         "cortideri:867",
         "cortideri:3881",
-        "cortideri:7085"
+        "cortideri:7085",
+        "osm:way:984752845"
       ],
       "events": [],
-      "manuscript_chapters": []
+      "manuscript_chapters": [],
+      "geometry_provenance": {
+        "source": "osm:way:984752845",
+        "reference": "way/984752845",
+        "observed_at": "2026-12-28",
+        "role": "repère du faubourg actuel nommé E Scaravaglie en corse ; pas une limite",
+        "precision": "representative-area",
+        "coordinate_method": "Overpass out center (bounding box center)",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:a-sculiscia",
@@ -295,41 +455,89 @@
       "id": "corti:place:fontaine-quatre-canons",
       "name": "Fontaine des Quatre Canons",
       "type": "fontaine",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1500212,
+          42.3056663
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
         "cortideri:3820",
-        "cortideri:9419"
+        "cortideri:9419",
+        "osm:node:9901703521"
       ],
       "events": [],
-      "manuscript_chapters": []
+      "manuscript_chapters": [],
+      "geometry_provenance": {
+        "source": "osm:node:9901703521",
+        "reference": "node/9901703521",
+        "observed_at": "2026-12-28",
+        "role": "point de la fontaine",
+        "precision": "mapped-object",
+        "coordinate_method": "OSM node",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:place-d-arme",
       "name": "Place d’arme",
       "type": "place",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1491305,
+          42.3053763
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
-        "cortideri:3847"
+        "cortideri:3847",
+        "osm:way:973229072"
       ],
       "events": [],
-      "manuscript_chapters": []
+      "manuscript_chapters": [],
+      "geometry_provenance": {
+        "source": "osm:way:973229072",
+        "reference": "way/973229072",
+        "observed_at": "2026-12-28",
+        "role": "centre de Piazza a l’Arme dans la ville haute",
+        "precision": "representative-area",
+        "coordinate_method": "Overpass out center (bounding box center)",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:hotel-de-ville",
       "name": "Hôtel de ville (ancien usage à préciser)",
       "type": "édifice",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1492615,
+          42.3095447
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
         "cortideri:7221",
-        "jardin-mairie"
+        "jardin-mairie",
+        "osm:way:121962262"
       ],
       "events": [],
       "manuscript_chapters": [
         "manuscript/03d-deux-guerres-et-leurs-memoires.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "osm:way:121962262",
+        "reference": "way/121962262",
+        "observed_at": "2026-12-28",
+        "role": "centre de la mairie actuelle ; usage historique à documenter",
+        "precision": "mapped-object",
+        "coordinate_method": "Overpass out center (bounding box center)",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:castellacce",
@@ -372,12 +580,19 @@
       "id": "corti:place:caserne-padoue",
       "name": "Caserne Padoue",
       "type": "édifice historique",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1487995,
+          42.3060852
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
         "musee-citadelle",
         "cortideri:574",
-        "universite-campus"
+        "universite-campus",
+        "osm:way:222221156"
       ],
       "events": [
         "corti:event:caserne-padoue-1776",
@@ -386,7 +601,16 @@
       "manuscript_chapters": [
         "manuscript/03-du-castellu-aux-castellacce.md",
         "manuscript/07-habiter-corti-au-vingt-et-unieme-siecle.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "osm:way:222221156",
+        "reference": "way/222221156",
+        "observed_at": "2026-12-28",
+        "role": "centre du bâtiment cartographié",
+        "precision": "mapped-object",
+        "coordinate_method": "Overpass out center (bounding box center)",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:palais-national",
@@ -532,17 +756,33 @@
       "id": "corti:place:santa-mariona",
       "name": "Santa Mariona di Talcini",
       "type": "église piévane",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1576061,
+          42.3216897
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
-        "pergola-talcini"
+        "pergola-talcini",
+        "osm:node:9104203256"
       ],
       "events": [
         "corti:event:santa-mariona-recherche-1979"
       ],
       "manuscript_chapters": [
         "manuscript/02a-corte-avant-corte.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "osm:node:9104203256",
+        "reference": "node/9104203256",
+        "observed_at": "2026-12-28",
+        "role": "repère des ruines ecclésiales de Santa Mariona ; ne localise pas Talkinon",
+        "precision": "mapped-object",
+        "coordinate_method": "OSM node",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:annonciation",
@@ -602,17 +842,33 @@
       "id": "corti:place:monument-gaffori",
       "name": "Monument de Gaffori",
       "type": "monument commémoratif",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1496756,
+          42.305081
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
-        "gaffori-monument"
+        "gaffori-monument",
+        "osm:node:1357176186"
       ],
       "events": [
         "corti:event:gaffori-monument-1900"
       ],
       "manuscript_chapters": [
         "manuscript/03b-de-theodore-a-paoli.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "osm:node:1357176186",
+        "reference": "node/1357176186",
+        "observed_at": "2026-12-28",
+        "role": "point du monument Gaffori",
+        "precision": "mapped-object",
+        "coordinate_method": "OSM node",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:place-gaffori",
@@ -635,10 +891,17 @@
       "id": "corti:place:monument-paoli",
       "name": "Monument de Pascal Paoli",
       "type": "monument commémoratif",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1511527,
+          42.3052968
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
-        "merimee-statue-paoli"
+        "merimee-statue-paoli",
+        "osm:node:9008616608"
       ],
       "events": [
         "corti:event:commission-paoli-1851",
@@ -646,16 +909,32 @@
       ],
       "manuscript_chapters": [
         "manuscript/03c-une-ville-qui-se-transforme.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "osm:node:9008616608",
+        "reference": "node/9008616608",
+        "observed_at": "2026-12-28",
+        "role": "point du monument Paoli",
+        "precision": "mapped-object",
+        "coordinate_method": "OSM node",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:monument-padoue",
       "name": "Monument du duc de Padoue",
       "type": "monument commémoratif",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1505748,
+          42.3082874
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
-        "padoue-inventaire"
+        "padoue-inventaire",
+        "osm:node:5808778506"
       ],
       "events": [
         "corti:event:padoue-deliberation-1862",
@@ -664,21 +943,46 @@
       ],
       "manuscript_chapters": [
         "manuscript/03c-une-ville-qui-se-transforme.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "osm:node:5808778506",
+        "reference": "node/5808778506",
+        "observed_at": "2026-12-28",
+        "role": "point du monument du duc de Padoue",
+        "precision": "mapped-object",
+        "coordinate_method": "OSM node",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:jardin-mairie",
       "name": "Jardin de l’hôtel de ville",
       "type": "jardin historique",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1491826,
+          42.3092135
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
-        "jardin-mairie"
+        "jardin-mairie",
+        "osm:way:1134665746"
       ],
       "events": [],
       "manuscript_chapters": [
         "manuscript/03c-une-ville-qui-se-transforme.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "osm:way:1134665746",
+        "reference": "way/1134665746",
+        "observed_at": "2026-12-28",
+        "role": "centre du parc actuel",
+        "precision": "representative-area",
+        "coordinate_method": "Overpass out center (bounding box center)",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:monument-morts",
@@ -702,27 +1006,50 @@
       "id": "corti:place:campus-mariani",
       "name": "Campus Mariani",
       "type": "campus",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1551372,
+          42.3051335
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
         "universite-campus",
-        "universite-reouverture"
+        "universite-reouverture",
+        "osm:way:121635076"
       ],
       "events": [
         "corti:event:universite-1981"
       ],
       "manuscript_chapters": [
         "manuscript/06-de-la-garnison-a-la-ville-universitaire.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "osm:way:121635076",
+        "reference": "way/121635076",
+        "observed_at": "2026-12-28",
+        "role": "centre de l’emprise cartographiée du campus",
+        "precision": "representative-area",
+        "coordinate_method": "Overpass out center (bounding box center)",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:campus-grimaldi",
       "name": "Campus Grimaldi",
       "type": "campus",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1532608,
+          42.2989322
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
-        "universite-campus"
+        "universite-campus",
+        "osm:way:350794804"
       ],
       "events": [
         "corti:event:desanti-2016",
@@ -730,73 +1057,146 @@
       ],
       "manuscript_chapters": [
         "manuscript/07-habiter-corti-au-vingt-et-unieme-siecle.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "osm:way:350794804",
+        "reference": "way/350794804",
+        "observed_at": "2026-12-28",
+        "role": "centre de l’emprise cartographiée du campus actuel ; ne résout pas la question Grossetti",
+        "precision": "representative-area",
+        "coordinate_method": "Overpass out center (bounding box center)",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:batiment-desanti",
       "name": "Bâtiment Desanti",
       "type": "équipement universitaire",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1527719,
+          42.3004179
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
-        "universite-campus"
+        "universite-campus",
+        "osm:relation:9252042"
       ],
       "events": [
         "corti:event:desanti-2016"
       ],
       "manuscript_chapters": [
         "manuscript/07-habiter-corti-au-vingt-et-unieme-siecle.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "osm:relation:9252042",
+        "reference": "relation/9252042",
+        "observed_at": "2026-12-28",
+        "role": "centre du bâtiment cartographié",
+        "precision": "mapped-object",
+        "coordinate_method": "Overpass out center (bounding box center)",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:batiment-edmond-simeoni",
       "name": "Bâtiment Docteur Edmond Simeoni",
       "type": "équipement universitaire",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.153472,
+          42.3064933
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
-        "universite-campus"
+        "universite-campus",
+        "osm:way:655478822"
       ],
       "events": [
         "corti:event:simeoni-2019"
       ],
       "manuscript_chapters": [
         "manuscript/07-habiter-corti-au-vingt-et-unieme-siecle.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "osm:way:655478822",
+        "reference": "way/655478822",
+        "observed_at": "2026-12-28",
+        "role": "centre du bâtiment cartographié",
+        "precision": "mapped-object",
+        "coordinate_method": "Overpass out center (bounding box center)",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:musee-corse",
       "name": "Musée de la Corse",
       "type": "musée",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1483591,
+          42.3064191
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
         "musee-histoire",
-        "musee-1997"
+        "musee-1997",
+        "osm:node:6234663071"
       ],
       "events": [
         "corti:event:musee-1997"
       ],
       "manuscript_chapters": [
         "manuscript/06-de-la-garnison-a-la-ville-universitaire.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "osm:node:6234663071",
+        "reference": "node/6234663071",
+        "observed_at": "2026-12-28",
+        "role": "point d’intérêt Museu di a Corsica ; pas l’emprise du musée",
+        "precision": "mapped-object",
+        "coordinate_method": "OSM node",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:ecole-porette",
       "name": "École Porette",
       "type": "école",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1546204,
+          42.3032262
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
         "cortideri:3987",
-        "cortideri:6947"
+        "cortideri:6947",
+        "osm:way:984752835"
       ],
       "events": [
         "corti:event:porette-1975-1979"
       ],
       "manuscript_chapters": [
         "manuscript/06-de-la-garnison-a-la-ville-universitaire.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "osm:way:984752835",
+        "reference": "way/984752835",
+        "observed_at": "2026-12-28",
+        "role": "centre de l’emprise de l’école élémentaire actuelle ; continuité historique à documenter",
+        "precision": "representative-area",
+        "coordinate_method": "Overpass out center (bounding box center)",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:talkinon-problematic",
@@ -980,6 +1380,6 @@
       }
     }
   ],
-  "rule": "References locate topics in source documents. Published geometry is a sourced point of reference, not a surveyed location, historical boundary, protection perimeter or assertion of public access.",
+  "rule": "References locate topics in source documents. Published geometry is a sourced point of reference, not a surveyed location, historical boundary, protection perimeter or assertion of public access. OpenStreetMap-derived coordinates and object references retain ODbL 1.0 attribution and license; they describe contemporary cartographic reference points, not historical attestations.",
   "source_registry": "../chronology/evenements.json"
 }

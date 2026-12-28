@@ -4,7 +4,7 @@ author: unknown
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 date: "2026-12-09"
-version: "0.2"
+version: "0.3"
 last_modified_at: "2026-12-28"
 status: working-paper
 document_role: source
@@ -30,9 +30,9 @@ review:
 
 # Atlas historique de Corti
 
-L'atlas relie le récit aux lieux, aux événements, aux personnes et aux documents, selon l'approche GIS de [Survey](https://github.com/JeanHuguesRobert/survey/blob/main/docs/GIS_IMPACT_ANALYSIS.md) et les travaux cartographiques de [L'Orta](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/orta/atlas/README.md). Il constitue une extension éditoriale ; aucun moteur cartographique particulier n'est introduit ici.
+L'atlas relie le récit aux lieux, aux événements, aux personnes et aux documents, selon l'approche GIS de [Survey](https://github.com/JeanHuguesRobert/survey/blob/main/docs/GIS_IMPACT_ANALYSIS.md) et les travaux cartographiques de [L'Orta](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/orta/atlas/README.md). Il constitue une extension éditoriale dont la projection interactive utilise la brique cartographique générique des Livres Vivants.
 
-Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 46 entrées documentaires, reliées à des références de [Corti d'Eri](https://corti.acorsica.org/ressources/inventaire-cortideri.html) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Neuf entrées disposent d’un point de repérage publié dans les données ouvertes du ministère de la Culture ; les autres restent sans géométrie.
+Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 46 entrées documentaires, reliées à des références de [Corti d'Eri](https://corti.acorsica.org/ressources/inventaire-cortideri.html) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Trente-quatre entrées disposent d’un repère cartographique : neuf issus de Mérimée et vingt-cinq d’OpenStreetMap. Douze lieux restent sans géométrie qualifiée.
 
 | Lieu | Nature proposée | Articles de repérage |
 |---|---|---|
@@ -114,3 +114,37 @@ Le 28 décembre 2026, une [requête ciblée](https://tabular-api.data.gouv.fr/ap
 | Immeuble du 11 rue Colonel-Feracci | [PA00135325](https://pop.culture.gouv.fr/notice/merimee/PA00135325) | inscrit MH partiellement | 1995-01-24 | [Voir sur la carte](https://www.openstreetmap.org/?mlat=42.3061408&mlon=9.1498153#map=18/42.3061408/9.1498153) |
 
 Cette requête ne constitue pas un inventaire exhaustif du patrimoine de Corte ni des protections en vigueur. Les arrêtés récents et les autres bases patrimoniales constituent des sources complémentaires. Le 2 place Gaffori est inscrit sous le titre générique « Immeuble » ; son identité avec la demeure historique dite Gaffori reste à établir.
+
+## Complément cartographique OpenStreetMap — 28 décembre 2026
+
+Les vingt-cinq objets ci-dessous ont été identifiés dans OpenStreetMap par leur nom, leur type et leur contexte spatial, puis relus par identifiant. Les nœuds fournissent leur point ; pour les voies, surfaces ou relations, le centre de l’emprise renvoyé par Overpass est un repère approximatif, non un centroïde historique ni une limite. Une localisation actuelle ne prouve pas l’identité de toutes les mentions anciennes. Données cartographiques : © [les contributeurs d’OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL 1.0 ; les données et références issues d’OSM conservent cette licence distinctement du texte éditorial.
+
+| Lieu | Source cartographique | Nature du repère |
+|---|---|---|
+| Rue Colonel Feracci | [Objet OSM](https://www.openstreetmap.org/way/8079586) | segment de la rue actuelle |
+| Baliri | [Objet OSM](https://www.openstreetmap.org/node/9104203245) | lieu-dit actuel nommé Baliri ; pas une délimitation |
+| Cours Paoli | [Objet OSM](https://www.openstreetmap.org/relation/10187332) | centre de l’objet cartographique de la voie ; pas son tracé |
+| Panate | [Objet OSM](https://www.openstreetmap.org/node/12631406224) | point de quartier actuel ; pas une limite |
+| Fontaine de Panate | [Objet OSM](https://www.openstreetmap.org/way/666347488) | centre de l’objet fontaine |
+| Place Paoli | [Objet OSM](https://www.openstreetmap.org/way/804053767) | centre de la place actuelle |
+| Gare de Corte | [Objet OSM](https://www.openstreetmap.org/way/124703620) | centre du bâtiment voyageurs actuel |
+| Place Padoue | [Objet OSM](https://www.openstreetmap.org/way/1134665747) | repère sur la place actuelle |
+| A Loghja | [Objet OSM](https://www.openstreetmap.org/node/1363936861) | toponyme cartographique actuel ; nature du lieu à préciser |
+| E Scaravaglie | [Objet OSM](https://www.openstreetmap.org/way/984752845) | repère du faubourg actuel nommé E Scaravaglie en corse ; pas une limite |
+| Fontaine des Quatre Canons | [Objet OSM](https://www.openstreetmap.org/node/9901703521) | point de la fontaine |
+| Place d’arme | [Objet OSM](https://www.openstreetmap.org/way/973229072) | centre de Piazza a l’Arme dans la ville haute |
+| Hôtel de ville (ancien usage à préciser) | [Objet OSM](https://www.openstreetmap.org/way/121962262) | centre de la mairie actuelle ; usage historique à documenter |
+| Caserne Padoue | [Objet OSM](https://www.openstreetmap.org/way/222221156) | centre du bâtiment cartographié |
+| Santa Mariona di Talcini | [Objet OSM](https://www.openstreetmap.org/node/9104203256) | repère des ruines ecclésiales de Santa Mariona ; ne localise pas Talkinon |
+| Monument de Gaffori | [Objet OSM](https://www.openstreetmap.org/node/1357176186) | point du monument Gaffori |
+| Monument de Pascal Paoli | [Objet OSM](https://www.openstreetmap.org/node/9008616608) | point du monument Paoli |
+| Monument du duc de Padoue | [Objet OSM](https://www.openstreetmap.org/node/5808778506) | point du monument du duc de Padoue |
+| Jardin de l’hôtel de ville | [Objet OSM](https://www.openstreetmap.org/way/1134665746) | centre du parc actuel |
+| Campus Mariani | [Objet OSM](https://www.openstreetmap.org/way/121635076) | centre de l’emprise cartographiée du campus |
+| Campus Grimaldi | [Objet OSM](https://www.openstreetmap.org/way/350794804) | centre de l’emprise cartographiée du campus actuel ; ne résout pas la question Grossetti |
+| Bâtiment Desanti | [Objet OSM](https://www.openstreetmap.org/relation/9252042) | centre du bâtiment cartographié |
+| Bâtiment Docteur Edmond Simeoni | [Objet OSM](https://www.openstreetmap.org/way/655478822) | centre du bâtiment cartographié |
+| Musée de la Corse | [Objet OSM](https://www.openstreetmap.org/node/6234663071) | point d’intérêt Museu di a Corsica ; pas l’emprise du musée |
+| École Porette | [Objet OSM](https://www.openstreetmap.org/way/984752835) | centre de l’emprise de l’école élémentaire actuelle ; continuité historique à documenter |
+
+Les douze notices encore non localisées sont consultables par le filtre correspondant. Les rapprochements Grossetti/Grimaldi, maison Gaffori/2 place Gaffori et Talkinon/Santa Mariona ne sont pas assimilés.

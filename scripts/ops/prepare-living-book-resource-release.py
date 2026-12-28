@@ -456,7 +456,7 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
     atlas_cfg = f"projects/{book}/projections/atlas-working.json"
     if git(repo,"ls-tree",revision,"--",atlas_cfg):
         cfg_raw=git_bytes(repo,revision,atlas_cfg); cfg=json.loads(cfg_raw)
-        if set(cfg)!={"schema","visibility","atlas_page","chronology_page","places","chronology"}:
+        if set(cfg)-{"basemap"}!={"schema","visibility","atlas_page","chronology_page","places","chronology"}:
             raise ValueError("Invalid atlas projection declaration")
         selected={x["source"]:x["route"] for x in receipt["resources"]}
         if not working_meta or any(cfg[k] not in selected for k in ("atlas_page","chronology_page")):

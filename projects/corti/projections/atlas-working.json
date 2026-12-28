@@ -4,5 +4,14 @@
   "atlas_page": "projects/corti/atlas/README.md",
   "chronology_page": "projects/corti/chronology/README.md",
   "places": "projects/corti/atlas/lieux.json",
-  "chronology": "projects/corti/chronology/evenements.json"
+  "chronology": "projects/corti/chronology/evenements.json",
+  "basemap": {
+    "default": "ign-plan",
+    "layers": [
+      "ign-plan",
+      "ign-ortho",
+      "osm"
+    ],
+    "cadastre": true
+  }
 }
