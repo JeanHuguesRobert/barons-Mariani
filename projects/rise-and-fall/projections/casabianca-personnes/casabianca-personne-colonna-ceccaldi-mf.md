@@ -18,6 +18,12 @@ Identifiant : `COLONNA-CECCALDI-MF`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.153; p.105.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fille du général André Colonna-Ceccaldi. Épouse Jean-Quilico en 1760 ; mère de Luce et de Marie-Catherine-Dévote.
+
+*Source : Moussia (2010), p. 105.*
+
 ## Enfants
 
 - [Luce III de Casabianca](casabianca-personne-cas-luce-iii.md) — p.153.

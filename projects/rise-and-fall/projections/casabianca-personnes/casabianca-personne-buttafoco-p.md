@@ -20,6 +20,12 @@ Identifiant : `BUTTAFOCO-P`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.154; p.120.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Françoise (Cecca), fille de Raphaël III. Six enfants selon Moussia ; trois ont une descendance nombreuse.
+
+*Source : Moussia (2010), p. 120.*
+
 ## Conjoints
 
 - [Françoise de Casabianca](casabianca-personne-cas-francoise-1765.md) — p.154.

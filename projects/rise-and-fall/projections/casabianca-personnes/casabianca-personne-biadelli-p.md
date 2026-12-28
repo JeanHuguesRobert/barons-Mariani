@@ -20,6 +20,12 @@ Identifiant : `BIADELLI-P`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.154; p.120.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Thérèse, fille de Raphaël III. Trois fils et quatre filles ; Moussia précise que seul Antoine a un fils.
+
+*Source : Moussia (2010), p. 120.*
+
 ## Enfants
 
 - [Antoine Biadelli](casabianca-personne-biadelli-antoine.md) — p.146.

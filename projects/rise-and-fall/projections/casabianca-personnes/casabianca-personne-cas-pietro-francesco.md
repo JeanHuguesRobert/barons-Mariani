@@ -19,6 +19,12 @@ Identifiant : `CAS-PIETRO-FRANCESCO`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.153; p.97.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fils de Francesco IV et Françoise Agostini, baptisé le 5 août 1689. Épouse Rose Savini ; deux fils, Dom Giuseppe et Raphaël III.
+
+*Source : Moussia (2010), p. 97.*
+
 ## Parents
 
 - [Francesco IV de Casabianca](casabianca-personne-cas-francesco-iv.md) — p.153.

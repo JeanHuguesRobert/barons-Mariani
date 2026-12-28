@@ -18,6 +18,12 @@ Identifiant : `RAFFALI-ORSOLA`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.153; p.106.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Luce de Casabianca à Vescovato au début de 1784, pendant son congé de la Marine. Moussia décrit les longs séjours familiaux de Luce en Corse entre ses campagnes.
+
+*Source : Moussia (2010), p. 106.*
+
 ## Enfants
 
 - [Faustine de Casabianca](casabianca-personne-cas-faustine-1785.md) — p.153.

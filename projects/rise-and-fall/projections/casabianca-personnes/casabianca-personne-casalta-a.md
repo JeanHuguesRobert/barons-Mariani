@@ -18,6 +18,12 @@ Identifiant : `CASALTA-A`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.153; p.96.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse François-Marie IV ; mère de François II, membre du Conseil supérieur de Bastia.
+
+*Source : Moussia (2010), p. 96.*
+
 ## Enfants
 
 - [François II de Casabianca](casabianca-personne-cas-francois-ii-rossi.md) — p.153.

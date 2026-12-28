@@ -20,6 +20,12 @@ Identifiant : `CAS-FRANCOIS-MARIE-IV`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.153; p.96 : décès 1761 ou 1781; p.96.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fils de Quilico III et Teresa Giudicelli, baptisé le 15 août 1713 à La Casabianca ; épouse Antoinette de Casalta. Leur fils François II siège au Conseil supérieur de Bastia. Moussia hésite entre 1761 et 1781 pour son décès.
+
+*Source : Moussia (2010), p. 96.*
+
 ## Parents
 
 - [Quilico III de Casabianca](casabianca-personne-cas-quilico-iii.md) — p.153.

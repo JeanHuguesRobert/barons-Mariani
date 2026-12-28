@@ -18,6 +18,12 @@ Identifiant : `MARI-JE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.153; p.106.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+De Taglio ; épouse Marie-Catherine-Dévote, sœur de Luce. Leur fils Luce meurt également à Aboukir selon Moussia.
+
+*Source : Moussia (2010), p. 106.*
+
 ## Enfants
 
 - [Luce](casabianca-personne-mari-luce.md) — p.153.

@@ -20,6 +20,12 @@ Identifiant : `SUZZONI-P`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.154; p.120.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Marianne, fille de Raphaël III. Deux fils et trois filles ; leur fils Raphaël meurt pendant la guerre de 1870 sans postérité, tandis que la descendance de leur aîné Dom Jean se poursuit.
+
+*Source : Moussia (2010), p. 120.*
+
 ## Conjoints
 
 - [Marianne de Casabianca](casabianca-personne-cas-marianne-1777.md) — p.154.

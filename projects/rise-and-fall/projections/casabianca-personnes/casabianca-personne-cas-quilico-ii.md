@@ -19,6 +19,12 @@ Identifiant : `CAS-QUILICO-II`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.152; p.96.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fils cadet de Giocante II et Marcantonia Ceccaldi, baptisé le 11 novembre 1634. Épouse Anna Catalina ; leur fils Francesco IV poursuit la lignée.
+
+*Source : Moussia (2010), p. 96.*
+
 ## Parents
 
 - [Giocante II de Casabianca](casabianca-personne-cas-giocante-ii.md) — p.152.

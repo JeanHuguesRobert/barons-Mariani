@@ -19,6 +19,12 @@ Identifiant : `POLI-L`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.154; p.120.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Rose, fille de Raphaël III ; trois fils et trois filles. Moussia indique que seul Philippe-Marie a des fils et que le nom disparaît dans la génération suivante.
+
+*Source : Moussia (2010), p. 120.*
+
 ## Enfants
 
 - [Nina de Poli](casabianca-personne-poli-nina.md) — p.147.

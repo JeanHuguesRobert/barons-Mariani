@@ -85,3 +85,7 @@ Le registre [biographies.tsv](biographies.tsv) contient 82 entrées pour 75 pers
 ### Travail, ancrage corse et transmission
 
 Le chapitre enrichi relie les biographies à l’analyse de Moussia sur les migrations professionnelles, et développe les contributions de Guite, Moussia et Paule (pp.5–6, 29–35, 132–134). 208 personnes enrichies par 245 entrées ; aucun nouveau nom contemporain ajouté.
+
+### Rossi : alliances et transmission
+
+Relecture pp.95–106 et 120–123 ; 224 personnes enrichies, 261 entrées. Médiation de Jean-Quilico, parcours de Pierre-François, sept filles de Raphaël et distinction entre extinction du nom et continuité des lignées.

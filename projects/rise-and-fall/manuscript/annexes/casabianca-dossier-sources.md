@@ -46,7 +46,7 @@ Tous les ensembles du sommaire de 2010 (p. 191–192) sont recensés. « Synthè
 | 101–103 | Giacomo et fils | Notices Giacomo et fils ; chroniques #195 |
 | 104–105 | Jean-Quilico | Notice Jean-Quilico ; correspondance Paoli #195 |
 | 105–112 | Luce III et enfants | Notices Luce, Giocante, neveu Luce ; mémoire Fleur #193, sources navales #196 |
-| 112–123 | Raphaël III et enfants | Notices Raphaël, enfants, Prieuré ; pièces militaires #195 et patrimoine #194 |
+| 112–123 | Raphaël III et enfants | Notices Raphaël, enfants et alliances, Pierre-François et Jérôme Bonaparte, extinction du patronyme Rossi et descendance ; pièces militaires #195 et patrimoine #194 |
 | 127–128 | Marie de Casabianca, Dominique-Charles de Rivarola | Notices Rivarola–Vidau–Donati ; liens du graphe ; actes #195 |
 | 128–134 | Étienne Donati, descendants, Paule | Notices Étienne, Charles, Louis et Paule, récit de Paule enrichi ; correspondance 344 pages #193 |
 | 134–135 | Frediano Donati, descendants | Notices Frediano, Angèle, Fanny et Ange-Philippe ; descendants partiels |
@@ -123,3 +123,7 @@ Une entrée du sommaire n'est achevée que lorsque les personnes, événements, 
 ### Nouvelle tranche narrative — travail, ancrage et transmission
 
 Pages 5–6, 29–35, 52–54, 57–61 et 132–134 relues. Le récit met en relation les carrières judiciaires, industrielles et internationales avec la diminution de la présence insulaire observée par Moussia elle-même (pp.29, 31) ; le parcours de Guite, celui de Moussia et les contributions des proches sont davantage documentés. Les notices atteignent 208 personnes et 245 entrées. Les tableaux récents restent partiels. Les fonds et actes originaux demeurent dans les paquets différés.
+
+### Rossi : médiation, alliances et continuité des lignées
+
+Pages 95–106 et 120–123 relues ; 224 personnes enrichies par 261 entrées. Seize notices nouvelles, sur des personnes déjà recensées. Le récit distingue désormais les engagements successifs et la médiation de Jean-Quilico, le parcours de Pierre-François et la continuité des Rossi par les sept filles de Raphaël. Les Notices de François-Xavier et la biographie anonyme de Vincennes restent à retrouver dans #193/#195 ; aucun approfondissement externe entrepris ici. Les descendants récents restent partiellement recensés.

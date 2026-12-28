@@ -18,6 +18,12 @@ Identifiant : `SAVINI-R`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.153; p.97.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Pietro-Francesco ; mère de Dom Giuseppe et de Raphaël III.
+
+*Source : Moussia (2010), p. 97.*
+
 ## Enfants
 
 - [Dom Giuseppe de Casabianca](casabianca-personne-cas-dom-giuseppe.md) — p.153.

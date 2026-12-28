@@ -18,6 +18,12 @@ Identifiant : `CECCALDI-M-GIOCANTE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.152; p.96.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Giocante II en 1627 ; mère de Giovano-Quilico, prêtre, et de Quilico II.
+
+*Source : Moussia (2010), p. 96.*
+
 ## Enfants
 
 - [Giovano-Quilico de Casabianca](casabianca-personne-cas-giovano-quilico.md) — p.152.

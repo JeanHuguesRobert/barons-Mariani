@@ -18,6 +18,12 @@ Identifiant : `CARDI-V`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.153; p.96.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse François II, dont elle a quatre filles selon le récit. Le texte donne Véronique Tardi, le tableau p.153 Cardi ; conserver les deux leçons jusqu'à vérification.
+
+*Source : Moussia (2010), p. 96.*
+
 ## Enfants
 
 - [Marie-Jeanne de Casabianca](casabianca-personne-cas-marie-jeanne-rossi.md) — p.153.
