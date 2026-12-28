@@ -411,6 +411,27 @@
             "href": "https://corpus.fractavolta.com/"
           }
         ]
+      },
+      {
+        "title": "Livres Vivants associés",
+        "links": [
+          {
+            "label": "1755 — La Corse constitutionnelle",
+            "href": "https://1755.acorsica.org/"
+          },
+          {
+            "label": "Rise & Fall — Histoire familiale",
+            "href": "https://riseandfall.baronsmariani.org/"
+          },
+          {
+            "label": "Musée Mariani des Possibles",
+            "href": "https://museum.baronsmariani.org/"
+          },
+          {
+            "label": "U Pertitellu — Vie civique",
+            "href": "https://pertitellu.baronsmariani.org/"
+          }
+        ]
       }
     ]
   }

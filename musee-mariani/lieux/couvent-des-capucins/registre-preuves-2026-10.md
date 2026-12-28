@@ -21,9 +21,9 @@ document_role: evidence-ledger
 |---|---|---|---|
 | CAP-001 | Fondation du couvent en 1620 | SEC | [Guide municipal de Corte](https://www.mairie-corte.fr/catalog_repository/uploads/7/Patrimoine_definitif2020.pdf), p. 25 ; vérifier actes fondateurs |
 | CAP-002 | Gaffori décédé le 2 octobre 1753 ; tradition de sépulture aux Capucins | SEC | Guide municipal, [enquête Meurgey](../../sources/meurgey-1933/apparatus/gaffori-mariani-capucins-enquete-2026-10.md) ; **pas de localisation moderne des restes** |
-| CAP-003 | Vente du couvent le 28 février 1845 au duc de Padoue | SEC | Guide municipal ; minute, vendeur et périmètre manquants |
+| CAP-003 | Version municipale : vente au duc le 28 février 1845 ; sens rectifié par CAP-018 | SEC | Guide municipal, p. 25 ; minute et périmètre manquants |
 | CAP-004 | La famille Bertrand aurait acquis le couvent au début du XXe siècle | SEC | [Entretien de Marc-Antoine Campana, Corse Net Infos, 26/02/2025](https://www.corsenetinfos.corsica/Corte-L-ancien-cinema-l-Aiglon-sauve-de-la-ruine_a83162.html) ; acquéreur, date et prix non identifiés |
-| CAP-005 | Pierre Mariani aurait vendu aux Bertrand vers 1920 | TEM / HYP | Souvenir communiqué en octobre 2026 ; **aucun acte vérifié** ; contradiction chronologique apparente avec CAP-003 à résoudre |
+| CAP-005 | Pierre Mariani a vendu le couvent selon la clarification familiale du 28/12/2026 | TEM | Vendeur confirmé par JHNR ; date vers 1920 et acquéreur direct Bertrand restent à préciser |
 | CAP-006 | Trois sœurs Bertrand (Lucie, Pierra veuve Ordioni, Marie-Françoise veuve Soliva) apparaissent dans la chaîne de propriété ; testament de Lucie du 09/01/1978, formalités en 1992 et 2013 | DOC / À COLLAT. | [Rapport 2020/254](https://www.isula.corsica/assemblea/docs/RapportCP/RAPPORT-254-CP.pdf), annexes et origine de propriété ; références signalées : Bastia 1992P n° 2845, 2847, 2850 et 2013P n° 4950 ; vérifier pages exactes et désignation des lots avant attribution définitive |
 | CAP-007 | Projet d'acquisition par la Collectivité de Corse, 746 m² / 16 lots, 530 000 € en 2020, vendeurs IM2 et Campi et Cie 2 | DOC | Rapport 2020/254 ; **projet, pas preuve de cession effective** ; abandon rapporté dans l'entretien de 2025 |
 | CAP-008 | Guérin aurait acheté en 2013 pour environ 450 000 € | TEM | Ordre de grandeur communiqué en octobre 2026 ; aucun prix d'acte confirmé |
@@ -36,6 +36,8 @@ document_role: evidence-ledger
 | CAP-015 | Document récent de la famille Orenga de Gaffori relatif à l'inhumation | TEM — diffusion réservée | **Aucun contenu reproduit ni inféré** ; attendre l'autorisation explicite de la personne détentrice |
 | CAP-016 | Cinq lignes de mutation DVF au 30 ter (06/2024 : 80 000 et 98 000 € ; 09/2025 : 71 761 € ; 11/2025 : 95 000 € ; 12/2025 : 105 771 €) | SEC / À COLLAT. | [GeoRegistry, cours Paoli](https://georegistry.fr/ventes-dvf/corte/crs-paoli) ; **pas de rattachement démontré à CORALEX**, ni certitude sur le nombre d'actes distincts |
 | CAP-017 | Donation de terrain pour monument aux morts, place Padoue, par un baron Mariani avant 1924 | SEC | [Guide municipal](https://www.mairie-corte.fr/catalog_repository/uploads/7/Patrimoine_definitif2020.pdf) ; [RC-02](../../../projects/rise-and-fall/manuscript/book/04-reality-case-rc02-1924.md) propose identification Pierre ; acte manquant |
+
+| CAP-018 | Mariani acquéreur ; son cousin le duc lui confie la gestion de ses biens corses. Pierre Mariani vend ensuite et donne une partie des jardins à la ville | TEM | Clarification de Jean Hugues Noël Robert, 28/12/2026 ; voir [dossier source](README.md) |
 
 ## Distinguer les emprises
 - **AB 118 / AB 122 / AB 123** : emprises principales historiquement rattachées au 30 ter ; vérifier périmètres, copropriétés et états descriptifs.

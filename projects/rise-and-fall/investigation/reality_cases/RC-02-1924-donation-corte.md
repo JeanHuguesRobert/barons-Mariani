@@ -140,3 +140,7 @@ Ce cas pilote prouve que la réduction du domaine foncier des familles notables 
 ### 8.3. Déclinaison Annexes
 - Fiche de synthèse de la notice municipale de Corte (*Corti — Storia è Patrimoniu*, p. 31).
 - Cadre d'interrogation pour les archives notariales de Haute-Corse (série 3 E).
+
+## Rectification familiale du 28 décembre 2026
+
+Jean Hugues Noël Robert identifie le donateur comme Pierre Mariani, son ancêtre, et précise que la donation portait sur une partie des jardins du couvent des Capucins. Cette identification se substitue à l'alternative généalogique de la section 3 en tant que témoignage familial ; l'acte permettra de préciser la date et les emprises. Voir le [dossier des Capucins](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/musee-mariani/lieux/couvent-des-capucins/README.md).

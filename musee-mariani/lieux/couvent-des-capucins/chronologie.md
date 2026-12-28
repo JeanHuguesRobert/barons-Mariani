@@ -14,12 +14,12 @@ document_role: "source-chronology"
 | Après 1753 | Inhumation de Gaffori au couvent selon une tradition patrimoniale | [SEC][TEM] | Document familial nouvellement découvert annoncé ; emplacement et conservation non établis |
 | XVIIIe siècle | Autres inhumations traditionnellement associées au couvent, notamment entourage Bonaparte | [SEC] | Vérifier les personnes, actes et périodes ; ne pas confondre les homonymes |
 | Période révolutionnaire | Aliénation / confiscation de l'établissement religieux | [SEC] | Titres de nationalisation à retrouver |
-| Après Révolution, avant 1845 | Propriété du couvent attribuée à un baron Mariani | [SEC] | Sources patrimoniales concordantes, mais chaîne d'actes absente ; identifier le propriétaire |
-| 28 février 1845 | Vente au duc de Padoue | [SEC] | Date rapportée par la mairie ; minute notariale, vendeur, lots et dépendances non vérifiés |
+| Après Révolution | Acquisition du couvent par Mariani | [TEM] | Clarification familiale du 28/12/2026 : Mariani acquéreur, gérant des biens corses de son cousin le duc de Padoue. |
+| 28 février 1845 | Transaction rapportée par la mairie ; qualité de l’acquéreur rectifiée | [SEC][TEM] | Date municipale ; confusion entre propriétaire et mandat de gestion selon JHNR. Minute à retrouver. |
 | XIXe siècle | Réaffectations et transformations du bâti | [SEC] | Écoles, activités militaires et autres usages à dater séparément |
 | 1895 | Vue photographique du couvent et de ses transformations | [SEC] | Image reproduite dans la presse en 2025 ; origine et droits iconographiques à préciser |
-| Début XXe siècle | Propriété attribuée à la famille Bertrand | [SEC] | Date et périmètre à établir par actes |
-| Avant / en 1924 | Donation à Corte d'un terrain pour le monument aux morts par « le baron Mariani » ; Pierre Mariani identifié dans RC-02 | [DOC][SEC] | La notice municipale atteste le don, le document RC-02 identifie Pierre ; l'acte de donation manque. Ne pas confondre ce terrain avec l'emprise du couvent |
+| Début XXe siècle | Vente par Pierre Mariani et passage rapporté aux Bertrand | [TEM][SEC] | Vendeur précisé par JHNR le 28/12/2026 ; date et acquéreur direct à préciser |
+| Avant / en 1924 | Donation à Corte d'un terrain pour le monument aux morts par « le baron Mariani » ; Pierre Mariani identifié dans RC-02 | [DOC][SEC] | La notice municipale atteste le don ; JHNR identifie Pierre et précise l'origine dans les jardins des Capucins le 28/12/2026. Acte et emprise exacte à retrouver |
 | 1924 | Inauguration du monument aux morts place Padoue | [SEC] | Brochure municipale |
 | XXe siècle – 1985 | Chapelle convertie en cinéma / salle l'Aiglon, fermeture rapportée en 1985 | [SEC] | Corse Net Infos (2025) ; dates des transformations à confirmer |
 | 2013 et 2016 | Mutations privées évoquées par les pièces du projet d'acquisition publique | [SEC] | Consulter les actes, les vendeurs et les périmètres exacts |

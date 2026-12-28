@@ -44,9 +44,9 @@ Ce chantier est au cœur de [Looking for Gaffory](https://riseandfall.baronsmari
 
 ## De la Révolution à L'Aiglon
 
-Après l'aliénation révolutionnaire, des sources patrimoniales attribuent le couvent à un baron Mariani. La brochure municipale indique une vente au duc de Padoue le 28 février 1845. Le vendeur exact, les emprises et la chaîne des titres demeurent à établir. La presse situe le passage à la famille Bertrand au début du XXe siècle. La chapelle devient ensuite le cinéma L'Aiglon, dont la fermeture est rapportée en 1985.
+Selon la clarification familiale donnée par Jean Hugues Noël Robert le 28 décembre 2026, Mariani a acheté le couvent. Son cousin le duc de Padoue lui avait confié la gestion de ses biens en Corse : cette situation explique la confusion de la brochure municipale, qui présente le duc comme acquéreur le 28 février 1845. Pierre Mariani a ensuite vendu le couvent et donné une partie de ses jardins à la ville. La presse situe le passage aux Bertrand au début du XXe siècle. La date de la vente et l'acquéreur direct restent à préciser. La chapelle devient ensuite le cinéma L'Aiglon, dont la fermeture est rapportée en 1985.
 
-L'histoire des propriétés du couvent ne doit pas être confondue avec celle du terrain offert par Pierre Mariani pour le monument aux morts inauguré en 1924, étudiée dans [Rise & Fall](https://riseandfall.baronsmariani.org/book.html).
+Le terrain donné à la ville pour le monument aux morts inauguré en 1924 appartenait donc, d'après cette mémoire familiale, aux jardins de l'ancien couvent. [Rise & Fall](https://riseandfall.baronsmariani.org/book.html) étudie cette libéralité et ses conséquences pour le patrimoine familial.
 
 ## Le patrimoine au XXIe siècle
 

@@ -32,7 +32,7 @@ review:
 
 L'atlas relie le récit aux lieux, aux événements, aux personnes et aux documents, selon l'approche GIS de [Survey](https://github.com/JeanHuguesRobert/survey/blob/main/docs/GIS_IMPACT_ANALYSIS.md) et les travaux cartographiques de [L'Orta](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/orta/atlas/README.md). Il constitue une extension éditoriale dont la projection interactive utilise la brique cartographique générique des Livres Vivants.
 
-Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 51 entrées documentaires, reliées à des références de [Corti d'Eri](https://corti.acorsica.org/ressources/inventaire-cortideri.html) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Trente-huit entrées disposent d’un repère cartographique, dont 37 repères documentaires et un point hypothétique : neuf issus de Mérimée, vingt-six d’OpenStreetMap, un d’une notice mémorielle et un fourni par le Principal pour la maison de Minesteggio, et le point candidat de la tour de guet (hypothèse personnelle). Treize lieux restent sans géométrie qualifiée.
+Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 51 entrées documentaires, reliées à des références de [Corti d'Eri](https://corti.acorsica.org/ressources/inventaire-cortideri.html) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Trente-neuf entrées disposent d’un repère cartographique, dont 38 repères documentaires et un point hypothétique : neuf issus de Mérimée, vingt-six d’OpenStreetMap, un d’une notice mémorielle et deux fournis par le Principal pour Minesteggio et U Casinu, et le point candidat de la tour de guet (hypothèse personnelle). Douze lieux restent sans géométrie qualifiée.
 
 | Lieu | Nature proposée | Articles de repérage |
 |---|---|---|
@@ -147,7 +147,7 @@ Les vingt-cinq objets ci-dessous ont été identifiés dans OpenStreetMap par le
 | Musée de la Corse | [Objet OSM](https://www.openstreetmap.org/node/6234663071) | point d’intérêt Museu di a Corsica ; pas l’emprise du musée |
 | École Porette | [Objet OSM](https://www.openstreetmap.org/way/984752835) | centre de l’emprise de l’école élémentaire actuelle ; continuité historique à documenter |
 
-Les dix notices encore non localisées sont consultables par le filtre correspondant. Les rapprochements Grossetti/Grimaldi, maison Gaffori/2 place Gaffori et Talkinon/Santa Mariona ne sont pas assimilés.
+Les notices encore non localisées sont consultables par le filtre correspondant. Les rapprochements Grossetti/Grimaldi, maison Gaffori/2 place Gaffori et Talkinon/Santa Mariona ne sont pas assimilés.
 
 ## Deux nouveaux repères et fonds historiques — 28 décembre 2026
 
@@ -173,4 +173,4 @@ Le [point 38](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place
 
 ## Trois lieux documentaires supplémentaires
 
-Le couvent des Capucins, U Casinu et le siège historique de La Sincère Amitié sont désormais reliés aux nouveaux chapitres et à la chronologie. Leurs coordonnées ne sont pas inventées : les emprises et adresses doivent être documentées. Minesteggio conserve son point 37 et Talkinon son point candidat 38.
+Le couvent des Capucins, U Casinu et le siège historique de La Sincère Amitié sont désormais reliés aux nouveaux chapitres et à la chronologie. Les Capucins et le siège de la loge restent sans coordonnées. U Casinu est désormais le [point 39](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-u-casinu-gaffory), à 42.312069, 9.147867, coordonnées fournies par Jean Hugues Noël Robert le 28 décembre 2026. Minesteggio conserve son point 37 et Talkinon son point candidat 38.

@@ -28,7 +28,7 @@ La Constitution corse de 1755 est notre première passerelle vers [*Autonomia*](
 
 ## 1830–1930 : propriétaires, transmissions, usages
 
-Les sources municipales situent une vente du couvent au duc de Padoue le 28 février 1845. La presse évoque son acquisition par la famille Bertrand au début du XXe siècle. Une éventuelle vente par Pierre Mariani autour de 1920 reste **une hypothèse non démontrée** : la chaîne d'actes manque. Vers 1930, la chapelle devient cinéma. L'histoire des murs ne remplace pas celle de la sépulture, mais elle explique les conditions de préservation et d'oubli des traces.
+Selon la clarification familiale donnée par Jean Hugues Noël Robert le 28 décembre 2026, Mariani a acheté le couvent. Son cousin le duc de Padoue lui avait confié la gestion de ses biens en Corse : cette situation explique la confusion de la brochure municipale, qui présente le duc comme acquéreur le 28 février 1845. Pierre Mariani a ensuite vendu le couvent et donné une partie de ses jardins à la ville. La presse situe l'acquisition Bertrand au début du XXe siècle ; la date et l'acquéreur direct restent à préciser. Voir [Corti](https://corti.acorsica.org/book.html) et le [dossier source](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/musee-mariani/lieux/couvent-des-capucins/README.md). Vers 1930, la chapelle devient cinéma. L'histoire des murs ne remplace pas celle de la sépulture, mais elle explique les conditions de préservation et d'oubli des traces.
 
 ## 1930–aujourd'hui : chercher sans conclure
 

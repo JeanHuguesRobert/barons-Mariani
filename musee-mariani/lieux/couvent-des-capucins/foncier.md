@@ -16,9 +16,9 @@ status: "working"
 
 ## Chaîne de mutations à instruire
 1. Domaine conventuel religieux et nationalisation révolutionnaire.
-2. Acquisition Mariani, date / identité / superficie inconnues.
-3. Vente **28 février 1845** au duc de Padoue ; rechercher vendeur et servitudes.
-4. Transformations et mutations XIXe–XXe siècles, notamment famille Bertrand.
+2. Acquisition par Mariani, également gérant des biens corses de son cousin le duc de Padoue (clarification familiale du 28/12/2026).
+3. Date du **28 février 1845** rapportée par la mairie, qui confond selon cette clarification l'acquéreur et le mandant ; rechercher la minute et les servitudes.
+4. Pierre Mariani vend ensuite le couvent et donne à la ville une partie de ses jardins. Le passage aux Bertrand au début du XXe siècle est rapporté par la presse ; actes et emprises à préciser.
 5. Mutations privées autour de 2013–2016.
 6. **2020 : projet de cession à la Collectivité de Corse pour 530 000 €**, puis abandon/annulation rapporté ; ne pas supposer le transfert des droits réels.
 7. Morcellement et transactions privées 2024–2026 : distinguer les lots d'AB 118 de la parcelle AB 120.

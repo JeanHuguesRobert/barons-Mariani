@@ -36,3 +36,7 @@ Les mentions **[DOC]** (document lu), **[SEC]** (source secondaire), **[TEM]** (
 - [Projet historique Mariani Village](https://github.com/JeanHuguesRobert/FractaVolta/blob/main/research/mariani_village.md)
 
 Créé le 19 octobre 2026. Registre complémentaire publié le 19 octobre 2026. Les pièces administratives, titres et rapports archéologiques signalés comme manquants n'ont pas tous été consultés. Les pièces contractuelles privées et le document familial soumis à autorisation ne sont pas publiés.
+
+## Rectification familiale du 28 décembre 2026
+
+Selon la clarification familiale donnée par Jean Hugues Noël Robert le 28 décembre 2026, Mariani a acheté le couvent. Son cousin le duc de Padoue lui avait confié la gestion de ses biens en Corse : cette situation explique la confusion de la brochure municipale, qui présente le duc comme acquéreur le 28 février 1845. Pierre Mariani a ensuite vendu le couvent et donné une partie de ses jardins à la ville. La date de 1845 est celle rapportée par la mairie ; les minutes préciseront les parties et les emprises. Voir [chronologie](chronologie.md) et [registre](registre-preuves-2026-10.md).

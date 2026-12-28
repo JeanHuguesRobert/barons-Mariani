@@ -1486,7 +1486,8 @@
       "label": "Inauguration du monument aux morts",
       "evidence": "historical-reference",
       "sources": [
-        "monument-morts-corte"
+        "monument-morts-corte",
+        "capucins-dossier"
       ],
       "places": [
         "corti:place:monument-morts",
@@ -1496,7 +1497,7 @@
         16,
         23
       ],
-      "note": "Notice patrimoniale locale ; acte municipal à retrouver.",
+      "note": "Notice patrimoniale locale ; acte municipal à retrouver. JHNR précise le 28/12/2026 que Pierre Mariani a donné une partie des jardins du couvent à la ville.",
       "manuscript_chapters": [
         "manuscript/03d-deux-guerres-et-leurs-memoires.md"
       ]
@@ -2540,7 +2541,7 @@
       "start": "1845-02-28",
       "end": null,
       "precision": "day",
-      "label": "Vente du couvent au duc de Padoue selon la mairie",
+      "label": "Transaction des Capucins (date municipale) : Mariani acquéreur selon clarification familiale",
       "evidence": "historical-reference",
       "sources": [
         "capucins-dossier"
@@ -2552,7 +2553,7 @@
         14,
         15
       ],
-      "note": "Minute et périmètre à retrouver.",
+      "note": "Selon la clarification familiale donnée par Jean Hugues Noël Robert le 28 décembre 2026, Mariani a acheté le couvent. Son cousin le duc de Padoue lui avait confié la gestion de ses biens en Corse : cette situation explique la confusion de la brochure municipale, qui présente le duc comme acquéreur le 28 février 1845. Pierre Mariani a ensuite vendu le couvent et donné une partie de ses jardins à la ville.",
       "manuscript_chapters": [
         "manuscript/03e-les-capucins.md"
       ]

@@ -1516,7 +1516,7 @@
       "manuscript_chapters": [
         "manuscript/03e-les-capucins.md"
       ],
-      "note": "Ensemble historique dont les emprises successives restent à établir. Tradition d’inhumation de Gaffori, sépulture non identifiée.",
+      "note": "Ensemble historique dont les emprises successives restent à établir. Tradition d’inhumation de Gaffori, sépulture non identifiée. Selon la clarification familiale donnée par Jean Hugues Noël Robert le 28 décembre 2026, Mariani a acheté le couvent. Son cousin le duc de Padoue lui avait confié la gestion de ses biens en Corse : cette situation explique la confusion de la brochure municipale, qui présente le duc comme acquéreur le 28 février 1845. Pierre Mariani a ensuite vendu le couvent et donné une partie de ses jardins à la ville.",
       "related_links": [
         {
           "label": "Looking for Gaffory",
@@ -1528,7 +1528,13 @@
       "id": "corti:place:u-casinu-gaffory",
       "name": "U Casinu / Casino Gaffory",
       "type": "domaine historique",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.147867,
+          42.312069
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
         "gaffori-descendance"
@@ -1537,13 +1543,20 @@
       "manuscript_chapters": [
         "manuscript/03f-les-gaffori-et-la-sincere-amitie.md"
       ],
-      "note": "Domaine distinct de la maison de la place de l’Annonciation ; parcelle de travail AB 347, position à vérifier sur plan officiel.",
+      "note": "Domaine distinct de la maison de la place de l’Annonciation. Repère fourni par Jean Hugues Noël Robert le 28 décembre 2026 ; parcelle de travail AB 347, emprise à confronter au plan cadastral.",
       "related_links": [
         {
           "label": "Enquête Gaffori",
           "url": "https://1755.acorsica.org/ressources/gaffori-enquete-2026-11-18.html"
         }
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "gaffori-descendance",
+        "reference": "Coordonnées communiquées par Jean Hugues Noël Robert le 28 décembre 2026",
+        "observed_at": "2026-12-28",
+        "role": "Repère actuel du Casinu fourni par le Principal ; non délimitation cadastrale",
+        "precision": "mapped-object"
+      }
     },
     {
       "id": "corti:place:loge-sincere-amitie",

@@ -29,9 +29,9 @@ visibility: public
 
 - [Couvent des Capucins — dossier source](../../../../musee-mariani/lieux/couvent-des-capucins/README.md).
 - [Foncier](../../../../musee-mariani/lieux/couvent-des-capucins/foncier.md), [chronologie](../../../../musee-mariani/lieux/couvent-des-capucins/chronologie.md), [archéologie](../../../../musee-mariani/lieux/couvent-des-capucins/archeologie.md).
-- Vente datée du 28 février 1845 au duc de Padoue [SEC] : https://www.mairie-corte.fr/catalog_repository/uploads/7/Patrimoine_definitif2020.pdf
+- Version municipale du 28 février 1845 [SEC] : https://www.mairie-corte.fr/catalog_repository/uploads/7/Patrimoine_definitif2020.pdf ; rectification familiale [TEM] du 28/12/2026 : Mariani acquéreur et gérant des biens de son cousin le duc.
 - Acquisition Bertrand au début du XXe siècle [SEC] : https://www.corsenetinfos.corsica/Corte-L-ancien-cinema-l-Aiglon-sauve-de-la-ruine_a83162.html
-- Pierre Mariani vendeur direct vers 1920 [HYP] : aucun acte connu.
+- Pierre Mariani vendeur et donateur d'une partie des jardins à Corte [TEM], clarification de JHNR du 28/12/2026. Date et acquéreur direct à préciser.
 - Rapport de la Collectivité de Corse 2020 : https://www.isula.corsica/assemblea/docs/RapportCP/RAPPORT-254-CP.pdf ; projet à 530 000 € [DOC] mais **achat public non réalisé**, selon sources secondaires ultérieures.
 - Famille Bertrand : actes successoraux cités de 1992 et 2013 [DOC indirect] ; à contrôler sur pièces.
 - Copropriétés AB 118, 122 et 123, plus AB 127 ; les parcelles ne correspondent pas nécessairement chacune à un syndicat de copropriété [OUVERT].

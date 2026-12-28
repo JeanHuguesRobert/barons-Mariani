@@ -37,3 +37,7 @@ Corti s'inscrit dans la continuité de ces travaux. Nous souhaitons relier les f
 Le livre n'est donc pas destiné à être achevé une fois pour toutes. Chaque édition conservera l'état de nos connaissances à un moment donné. Les contributions permettront aux éditions suivantes de mieux raconter Corte, sans effacer la trace des recherches qui les ont précédées.
 
 Chacun possède peut-être un fragment de cette histoire. Ne le laissons pas disparaître.
+
+## Trois regards complémentaires
+
+Corti raconte la ville et ses habitants. Le [Livre Vivant 1755](https://1755.acorsica.org/) approfondit la révolution, les institutions et les textes constitutionnels corses. [Rise & Fall](https://riseandfall.baronsmariani.org/) suit les trajectoires familiales, leurs alliances, leurs engagements et leurs patrimoines. Le [Musée Mariani des Possibles](https://museum.baronsmariani.org/) prolonge cette histoire par la transmission et l'expérimentation sur le territoire. Les chapitres de Corti réemploient leurs résultats utiles à l'histoire locale et renvoient à leurs enquêtes spécialisées.

@@ -67,7 +67,7 @@ Antoine Dominique est né le **19 septembre 1776** et baptisé le **26 septembre
 
 **Mémoire funéraire.** Le relevé de Meurgey p. 13 signale un caveau ou cercueil attribué au premier général Gaffori. Le relevé de la p. 17 évoque un dépôt provisoire du cercueil d'Antoine-Dominique Mariani dans le jardin des Capucins avant transfert à Minesteggio. Ces épisodes sont distincts ; les relevés restent à relire littéralement sur les images.
 
-**Chaîne foncière.** Des notices patrimoniales rapportent la présence des Gaffori sur le terrain de l'actuelle mairie de Corte, une possession Mariani du couvent, et une vente du couvent le 28 février 1845 au duc de Padoue. Ce sont **trois assertions de sources différentes**, pas une chaîne de titres établie. Il faudra obtenir ou consulter les actes de vente, mutations cadastrales et états parcellaires, sans supposer le vendeur de 1845.
+**Chaîne foncière.** Des notices patrimoniales rapportent la présence des Gaffori sur le terrain de l'actuelle mairie de Corte, une possession Mariani du couvent, et une vente du couvent le 28 février 1845 au duc de Padoue. Ce sont **trois assertions de sources différentes**, pas une chaîne de titres établie. **Rectification du 28 décembre 2026 :** Jean Hugues Noël Robert précise que Mariani était l'acquéreur du couvent et gérait les biens corses de son cousin le duc de Padoue, d'où la confusion municipale. Pierre Mariani a vendu ensuite le couvent et donné une partie des jardins à la ville. Voir le [dossier source actualisé](../../../lieux/couvent-des-capucins/README.md). Il faudra obtenir ou consulter les actes de vente, mutations cadastrales et états parcellaires, sans supposer le vendeur de 1845.
 
 ### Sources accessibles et repères
 

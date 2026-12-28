@@ -237,3 +237,9 @@ Chaque notice de document doit conserver son auteur, son titre, sa date (ou inte
 - [Catherine Ruggeri — Corte de 1815 à 1848](https://m3c.universita.corsica/s/en/item/124888)
 - [Francis Pomponi — Structure de clan et structure de classe en Corse](https://www.persee.fr/doc/camed_0395-9317_1978_hos_3_1_1517)
 - [Enquête historique Partitellu et Partitone](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/notice_candidature_senatoriales_2026_medias.md)
+
+## Lectures complémentaires
+
+- [1755](https://1755.acorsica.org/) — textes, institutions et histoire révolutionnaire.
+- [Rise & Fall](https://riseandfall.baronsmariani.org/) — trajectoires familiales, foncier, donation et enquête Gaffory.
+- [Musée Mariani des Possibles](https://museum.baronsmariani.org/) — patrimoine et transmission.
