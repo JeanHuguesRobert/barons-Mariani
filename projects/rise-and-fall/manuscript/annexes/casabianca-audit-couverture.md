@@ -35,7 +35,7 @@ Chaque page a été classée et rapprochée des localisateurs explicites des TSV
 | Index | 3 |
 | Sommaire | 2 |
 
-Sur 106 pages de récit, 102 portent au moins un renvoi biographique direct après la présente tranche. Avant celle-ci, 10 pages n’en avaient pas (9, 10, 11, 21, 23, 24, 25, 26, 108, 109). Il en reste 4 (9, 21, 23, 24). Les pages sans renvoi sont principalement du contexte historique, déjà partiellement exploité dans le récit ; elles ne sont pas assimilées à des pages ignorées. Le registre atteint 232 personnes enrichies et 273 entrées après la collation des rameaux.
+Sur 106 pages de récit, 102 portent au moins un renvoi biographique direct après la présente tranche. Avant celle-ci, 10 pages n’en avaient pas (9, 10, 11, 21, 23, 24, 25, 26, 108, 109). Il en reste 4 (9, 21, 23, 24). Les pages sans renvoi sont principalement du contexte historique, déjà partiellement exploité dans le récit ; elles ne sont pas assimilées à des pages ignorées. Le registre atteint 258 personnes enrichies et 299 entrées après la collation des premiers tableaux Neri.
 
 ## Priorités de collation en largeur
 
@@ -73,15 +73,15 @@ B = notices biographiques ; P = personnes ; R = relations ; Bib = bibliographie 
 | 17 | Récit | Neri anciens | 3 | 1 | 0 | 0 | 0 | Renvoi biographique | Filiations ; contexte socio-économique p.21 |
 | 18 | Récit | Neri anciens | 4 | 2 | 0 | 0 | 0 | Renvoi biographique | Filiations ; contexte socio-économique p.21 |
 | 19 | Récit | Neri anciens | 3 | 2 | 0 | 0 | 0 | Renvoi biographique | Filiations ; contexte socio-économique p.21 |
-| 20 | Récit | Neri anciens | 5 | 7 | 0 | 0 | 0 | Renvoi biographique | Filiations ; contexte socio-économique p.21 |
+| 20 | Récit | Neri anciens | 6 | 7 | 0 | 0 | 0 | Renvoi biographique | Filiations ; contexte socio-économique p.21 |
 | 21 | Récit | Neri anciens | 0 | 0 | 0 | 0 | 0 | Pas de renvoi bio direct | Filiations ; contexte socio-économique p.21 |
 | 22 | Récit | Pietro III et Révolution | 1 | 1 | 0 | 0 | 0 | Renvoi biographique | Contexte pp.23–26 ; actes et fratries #195 |
 | 23 | Récit | Pietro III et Révolution | 0 | 0 | 0 | 0 | 0 | Pas de renvoi bio direct | Contexte pp.23–26 ; actes et fratries #195 |
 | 24 | Récit | Pietro III et Révolution | 0 | 0 | 0 | 0 | 0 | Pas de renvoi bio direct | Contexte pp.23–26 ; actes et fratries #195 |
 | 25 | Récit | Pietro III et Révolution | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Contexte pp.23–26 ; actes et fratries #195 |
 | 26 | Récit | Pietro III et Révolution | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Contexte pp.23–26 ; actes et fratries #195 |
-| 27 | Récit | Pietro III et Révolution | 3 | 1 | 0 | 0 | 0 | Renvoi biographique | Contexte pp.23–26 ; actes et fratries #195 |
-| 28 | Récit | Pietro III et Révolution | 6 | 1 | 0 | 0 | 0 | Renvoi biographique | Contexte pp.23–26 ; actes et fratries #195 |
+| 27 | Récit | Pietro III et Révolution | 11 | 8 | 0 | 0 | 0 | Renvoi biographique | Contexte pp.23–26 ; actes et fratries #195 |
+| 28 | Récit | Pietro III et Révolution | 10 | 3 | 0 | 0 | 0 | Renvoi biographique | Contexte pp.23–26 ; actes et fratries #195 |
 | 29 | Récit | Lignée directe récente | 5 | 4 | 0 | 0 | 0 | Renvoi biographique | Carrières, migrations ; descendants récents à collationner |
 | 30 | Récit | Lignée directe récente | 3 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières, migrations ; descendants récents à collationner |
 | 31 | Récit | Lignée directe récente | 2 | 1 | 0 | 0 | 0 | Renvoi biographique | Carrières, migrations ; descendants récents à collationner |
@@ -92,13 +92,13 @@ B = notices biographiques ; P = personnes ; R = relations ; Bib = bibliographie 
 | 36 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
 | 37 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
 | 38 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
-| 39 | Récit | Collatéraux Neri | 4 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
-| 40 | Récit | Collatéraux Neri | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
-| 41 | Récit | Collatéraux Neri | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
-| 42 | Récit | Collatéraux Neri | 5 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
-| 43 | Récit | Collatéraux Neri | 8 | 4 | 0 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
-| 44 | Récit | Collatéraux Neri | 8 | 3 | 0 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
-| 45 | Récit | Joseph-Marie | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Décomposer la longue notice et contrôler actes #195 |
+| 39 | Récit | Collatéraux Neri | 9 | 2 | 0 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
+| 40 | Récit | Collatéraux Neri | 4 | 2 | 2 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
+| 41 | Récit | Collatéraux Neri | 6 | 3 | 2 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
+| 42 | Récit | Collatéraux Neri | 6 | 1 | 1 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
+| 43 | Récit | Collatéraux Neri | 8 | 5 | 0 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
+| 44 | Récit | Collatéraux Neri | 8 | 3 | 2 | 0 | 0 | Renvoi biographique | Carrières et alliances ; actes #195 |
+| 45 | Récit | Joseph-Marie | 4 | 2 | 3 | 0 | 0 | Renvoi biographique | Décomposer la longue notice et contrôler actes #195 |
 | 46 | Récit | Joseph-Marie | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Décomposer la longue notice et contrôler actes #195 |
 | 47 | Récit | Joseph-Marie | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Décomposer la longue notice et contrôler actes #195 |
 | 48 | Récit | Joseph-Marie | 4 | 0 | 0 | 0 | 0 | Renvoi biographique | Décomposer la longue notice et contrôler actes #195 |
@@ -106,7 +106,7 @@ B = notices biographiques ; P = personnes ; R = relations ; Bib = bibliographie 
 | 50 | Récit | Neri et Mariani | 3 | 0 | 0 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
 | 51 | Récit | Neri et Mariani | 8 | 5 | 2 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
 | 52 | Récit | Neri et Mariani | 6 | 0 | 0 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
-| 53 | Récit | Neri et Mariani | 4 | 4 | 0 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
+| 53 | Récit | Neri et Mariani | 5 | 4 | 0 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
 | 54 | Récit | Neri et Mariani | 5 | 5 | 0 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
 | 55 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
 | 56 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
@@ -254,3 +254,7 @@ La première passe sur les longues notices (pp.45–49, 62–76, 113–118) a pr
 ## Collation des sept rameaux
 
 Tableaux 5, 6, 11, 12 et pp.73–74, 120, 123, 127, 179 rapprochés. Sept personnes historiques individualisées, douze relations ajoutées, dont deux arêtes pour une même filiation hypothétique. Voir le dossier des sources : 13 enfants nommés reliés sur 33 positions, dont un rattachement à confirmer. Les tableaux ne sont pas considérés comme exhaustifs.
+
+## Collation des premiers tableaux Neri
+
+Pages 139–143 confrontées à pp.20, 27–28, 39–45 et 53. Quatre personnes ajoutées, six relations dont deux hypothétiques, 26 entrées biographiques. Les données textuelles nouvelles et les contradictions figurent au dossier des sources. Cette passe ne vaut pas collation visuelle exhaustive.

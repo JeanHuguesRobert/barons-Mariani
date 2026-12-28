@@ -1,5 +1,5 @@
 ---
-title: "Cambia de Casabianca"
+title: "Cambia (Candida) de Casabianca"
 date: "2026-12-28"
 status: working-draft
 language: fr
@@ -9,14 +9,20 @@ visibility: public
 license: CC BY-SA 4.0
 ---
 
-# Cambia de Casabianca
+# Cambia (Candida) de Casabianca
 
 [Retour à l’annuaire](casabianca-annuaire.md)
 
 Identifiant : `CAS-CAMBIA`.
 
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.140.
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.140; p.39.
 - **Statut :** rapporte.
+
+## Biographie d’après Moussia
+
+Également appelée Candida ; épouse Antoine Filippi, dont trois fils : Bastiano, Théodore et Alessandro.
+
+*Source : Moussia (2010), p. 39.*
 
 ## Parents
 
@@ -30,4 +36,4 @@ Identifiant : `CAS-CAMBIA`.
 
 ## Conjoints
 
-- [A. Filippi](casabianca-personne-filippi-a-cambia.md) — p.140.
+- [Antoine Filippi](casabianca-personne-filippi-a-cambia.md) — p.140.

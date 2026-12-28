@@ -21,4 +21,4 @@ Identifiant : `CAS-CATARINA-ANDREA`.
 ## Parents
 
 - [Andrea de Casabianca](casabianca-personne-cas-andrea-valerio-i.md) — p.140.
-- [A. Salicetti](casabianca-personne-salicetti-a-andrea.md) — p.140.
+- [Antonia Salicetti](casabianca-personne-salicetti-a-andrea.md) — p.140.

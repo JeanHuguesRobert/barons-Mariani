@@ -17,7 +17,7 @@ Identifiant : `CAS-GIOCANTE-I`.
 
 - **Naissance / baptême :** 1479
 - **Décès :** 1560
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.140.
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.140; p.40 donne 1558 ; p.41 épitaphe lue 1560 ; tableau p.140 donne 1560 ; date à contrôler.
 - **Statut :** rapporte.
 
 ## Biographie d’après Moussia
@@ -33,3 +33,7 @@ Officier au service de la France, de Venise puis de Gênes ; participe aux guerr
 ## Enfants
 
 - [Felice de Casabianca](casabianca-personne-cas-felice-giocante-i.md) — p.140.
+
+## Conjoints
+
+- [Calidonia (Caledonia) Doria](casabianca-personne-doria-calidonia.md) — pp.40–41.

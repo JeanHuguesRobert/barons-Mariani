@@ -18,6 +18,12 @@ Identifiant : `DORIA-JACQUES`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.140.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Époux de Felice ; Moussia lui attribue avec son épouse l'édification du monument funéraire de Giocante.
+
+*Source : Moussia (2010), p. 40.*
+
 ## Conjoints
 
 - [Felice de Casabianca](casabianca-personne-cas-felice-giocante-i.md) — p.140.

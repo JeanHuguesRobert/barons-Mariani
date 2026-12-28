@@ -16,8 +16,14 @@ license: CC BY-SA 4.0
 Identifiant : `CAS-JEAN-FRANCOIS-1746`.
 
 - **Naissance / baptême :** 1746
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.142.
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.142; p.27 : 27 décembre 1745 et sans postérité ; tableau p.142 : 1746.
 - **Statut :** rapporte.
+
+## Biographie d’après Moussia
+
+Sans postérité selon Moussia. Le récit le donne né le 27 décembre 1745, le tableau 2 en 1746 ; dates à contrôler.
+
+*Source : Moussia (2010), p. 27.*
 
 ## Parents
 

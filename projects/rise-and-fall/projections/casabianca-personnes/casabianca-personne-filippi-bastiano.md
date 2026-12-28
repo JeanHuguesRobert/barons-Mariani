@@ -18,7 +18,13 @@ Identifiant : `FILIPPI-BASTIANO`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.140; patronyme non indiqué dans le tableau.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fils d'Antoine Filippi et Cambia ; Moussia indique ne disposer d'aucun autre renseignement.
+
+*Source : Moussia (2010), p. 39.*
+
 ## Parents
 
-- [Cambia de Casabianca](casabianca-personne-cas-cambia.md) — p.140.
-- [A. Filippi](casabianca-personne-filippi-a-cambia.md) — p.140.
+- [Cambia (Candida) de Casabianca](casabianca-personne-cas-cambia.md) — p.140.
+- [Antoine Filippi](casabianca-personne-filippi-a-cambia.md) — p.140.

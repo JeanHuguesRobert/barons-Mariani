@@ -34,6 +34,6 @@ Figurait en 1498 parmi les caporaux élus ou candidats ; participe aux combats c
 
 ## Enfants
 
-- [Cambia de Casabianca](casabianca-personne-cas-cambia.md) — p.140.
+- [Cambia (Candida) de Casabianca](casabianca-personne-cas-cambia.md) — p.140.
 - [Pietro-Paolo II de Casabianca](casabianca-personne-cas-pietro-paolo-ii.md) — p.140.
 - [Giorgio de Casabianca](casabianca-personne-cas-giorgio.md) — p.140.

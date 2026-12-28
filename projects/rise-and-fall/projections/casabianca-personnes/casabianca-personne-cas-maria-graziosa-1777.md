@@ -20,6 +20,12 @@ Identifiant : `CAS-MARIA-GRAZIOSA-1777`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.143.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Le récit mentionne quatre filles mortes en bas âge, nées en 1777, 1779, 1786 et 1788 ; celle de 1777 correspond vraisemblablement à Maria-Graziosa du tableau 3. Les trois autres ne sont pas nommées.
+
+*Source : Moussia (2010), p. 28.*
+
 ## Parents
 
 - [François-Marie I de Casabianca](casabianca-personne-cas-francois-marie-i.md) — p.143.

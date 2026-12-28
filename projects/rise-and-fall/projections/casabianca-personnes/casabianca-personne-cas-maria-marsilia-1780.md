@@ -16,8 +16,14 @@ license: CC BY-SA 4.0
 Identifiant : `CAS-MARIA-MARSILIA-1780`.
 
 - **Naissance / baptême :** 1780
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.143.
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.143; p.28 : 7 mars 1780 à Venzolasca.
 - **Statut :** rapporte.
+
+## Biographie d’après Moussia
+
+Née le 7 mars 1780 à Venzolasca ; épouse Ange-Michel Philippi, propriétaire à Venzolasca. Le tableau 3 donne six enfants.
+
+*Source : Moussia (2010), p. 28.*
 
 ## Parents
 
@@ -26,4 +32,4 @@ Identifiant : `CAS-MARIA-MARSILIA-1780`.
 
 ## Conjoints
 
-- [A. M. Filippi](casabianca-personne-filippi-am.md) — p.143.
+- [Ange-Michel Filippi](casabianca-personne-filippi-am.md) — p.143.

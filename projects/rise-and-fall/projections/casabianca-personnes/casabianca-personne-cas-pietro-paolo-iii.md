@@ -27,3 +27,7 @@ Identifiant : `CAS-PIETRO-PAOLO-III`.
 ## Parents
 
 - [Camillo I de Casabianca](casabianca-personne-cas-camillo-i.md) — p.140.
+
+## Conjoints
+
+- [Cecilia de Zerbi](casabianca-personne-zerbi-cecilia.md) — p.42.

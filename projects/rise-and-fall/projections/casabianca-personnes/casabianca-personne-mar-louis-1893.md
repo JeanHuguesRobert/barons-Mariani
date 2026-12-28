@@ -20,6 +20,12 @@ Identifiant : `MAR-LOUIS-1893`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.143; p.53 évoque une attente de cinq ans après le mariage de 1893 ; chronologie à vérifier.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fils de Pierre Mariani et Marguerite de Casabianca. Le tableau 3 indique 1893–1895 ; le récit place sa naissance après une attente de cinq ans suivant le mariage de 1893. Chronologie à établir par les actes.
+
+*Source : Moussia (2010), p. 53.*
+
 ## Parents
 
 - [Marguerite de Casabianca](casabianca-personne-cas-marguerite-1861.md) — p.143.

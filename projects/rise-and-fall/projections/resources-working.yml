@@ -239,6 +239,9 @@ resources:
   - id: casabianca-personne-cas-etienne-1926
     route: /ressources/casabianca-personne-cas-etienne-1926.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-etienne-1926.md
+  - id: casabianca-personne-cas-etienne-epoux-marie-comtesse
+    route: /ressources/casabianca-personne-cas-etienne-epoux-marie-comtesse.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-etienne-epoux-marie-comtesse.md
   - id: casabianca-personne-cas-etienne-sebastien
     route: /ressources/casabianca-personne-cas-etienne-sebastien.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-etienne-sebastien.md
@@ -485,6 +488,9 @@ resources:
   - id: casabianca-personne-cas-maria-marsilia-1780
     route: /ressources/casabianca-personne-cas-maria-marsilia-1780.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-maria-marsilia-1780.md
+  - id: casabianca-personne-cas-maria-santa-1781
+    route: /ressources/casabianca-personne-cas-maria-santa-1781.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-maria-santa-1781.md
   - id: casabianca-personne-cas-marianne-1777
     route: /ressources/casabianca-personne-cas-marianne-1777.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-marianne-1777.md
@@ -752,6 +758,9 @@ resources:
   - id: casabianca-personne-casella-anna
     route: /ressources/casabianca-personne-casella-anna.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-casella-anna.md
+  - id: casabianca-personne-casella-xavier
+    route: /ressources/casabianca-personne-casella-xavier.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-casella-xavier.md
   - id: casabianca-personne-ceccaldi-m-giocante
     route: /ressources/casabianca-personne-ceccaldi-m-giocante.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-ceccaldi-m-giocante.md
@@ -911,6 +920,9 @@ resources:
   - id: casabianca-personne-donati-paule-1925
     route: /ressources/casabianca-personne-donati-paule-1925.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-donati-paule-1925.md
+  - id: casabianca-personne-doria-calidonia
+    route: /ressources/casabianca-personne-doria-calidonia.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-doria-calidonia.md
   - id: casabianca-personne-doria-epouse-angelo
     route: /ressources/casabianca-personne-doria-epouse-angelo.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-doria-epouse-angelo.md
@@ -1247,6 +1259,9 @@ resources:
   - id: casabianca-personne-weith-c
     route: /ressources/casabianca-personne-weith-c.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-weith-c.md
+  - id: casabianca-personne-zerbi-cecilia
+    route: /ressources/casabianca-personne-zerbi-cecilia.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-zerbi-cecilia.md
   # END generated Casabianca directory
   - id: casabianca-chapitre
     route: /ressources/casabianca.html

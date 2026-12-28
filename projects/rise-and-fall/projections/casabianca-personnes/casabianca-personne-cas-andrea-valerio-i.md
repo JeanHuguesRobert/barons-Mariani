@@ -31,4 +31,4 @@ Identifiant : `CAS-ANDREA-VALERIO-I`.
 
 ## Conjoints
 
-- [A. Salicetti](casabianca-personne-salicetti-a-andrea.md) — p.140.
+- [Antonia Salicetti](casabianca-personne-salicetti-a-andrea.md) — p.140.

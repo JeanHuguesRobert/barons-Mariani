@@ -89,3 +89,7 @@ Le chapitre enrichi relie les biographies à l’analyse de Moussia sur les migr
 ### Rossi : alliances et transmission
 
 Relecture pp.95–106 et 120–123 ; 224 personnes enrichies, 261 entrées. Médiation de Jean-Quilico, parcours de Pierre-François, sept filles de Raphaël et distinction entre extinction du nom et continuité des lignées.
+
+### Neri : collation des premiers tableaux
+
+420 personnes, 659 relations, 258 personnes enrichies par 299 entrées. Quatre personnes nommées dans le récit mais absentes des tableaux ajoutées ; variantes et dates contradictoires conservées. Voir le dossier des sources.

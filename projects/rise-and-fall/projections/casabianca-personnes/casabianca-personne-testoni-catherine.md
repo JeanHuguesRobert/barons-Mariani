@@ -18,6 +18,12 @@ Identifiant : `TESTONI-CATHERINE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.141; p.20 propose aussi de la Casabianca d’Ampugnani.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse de Francesco-Saverio I, mère de trois fils et d'une fille. Moussia propose une autre identification, une Casabianca d'Ampugnani ; aucun choix définitif.
+
+*Source : Moussia (2010), p. 20.*
+
 ## Enfants
 
 - [François-Louis de Casabianca](casabianca-personne-cas-francois-louis-fs-i.md) — p.141.

@@ -20,6 +20,12 @@ Identifiant : `CAS-FRANCOIS-XAVIER-1742`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.142.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Né le 22 janvier 1742, mort le 5 février suivant selon Moussia.
+
+*Source : Moussia (2010), p. 27.*
+
 ## Parents
 
 - [Pietro III de Casabianca](casabianca-personne-cas-pietro-iii.md) — p.142.

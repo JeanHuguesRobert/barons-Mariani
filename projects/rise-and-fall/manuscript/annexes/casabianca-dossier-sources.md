@@ -157,3 +157,18 @@ Confrontation des pp.120 et 123 avec les tableaux 5, 6, 11 et 12 (pp.146–147, 
 Au total, 33 enfants annoncés ou dénombrés, dont 13 nommés et reliés (une filiation hypothétique). Les 20 autres positions demeurent des lacunes, non des fiches fictives. Antoine Rivarola, mort en 1821, ne figure pas dans l'énumération des deux filles p.120, mais est nommé p.127 et dans le tableau 12 ; il figurait déjà dans le graphe.
 
 Sept personnes historiques ont été individualisées, dont Lucien Biadelli, sans lui attribuer de parents non explicitement établis. Son rôle de copiste des Mémoires manuscrits (p.179) explique une partie de la conservation des sources utilisées par Moussia. Les branches Buttafoco, Suzzoni, Poli, Rigo et Biadelli constituent un prolongement concret de la limite qu'elle formule p.123.
+
+### Neri — confrontation des tableaux 1, 1 bis, 2 et 3 au récit
+
+Les tableaux pp.139–143 ont été rapprochés des notices pp.20, 27–28, 39–45 et 53. Quatre personnes historiques absentes des tableaux mais nommées dans le récit sont ajoutées : Calidonia Doria (épouse de Giocante I), Cecilia de Zerbi (épouse de Pietro-Paolo III), Maria-Santa de Casabianca (née en 1781, fille de François-Xavier II) et Xavier Casella (son époux). Deux filiations maternelles déduites des unions et de la composition familiale sont conservées comme hypothèses. Une fiche supplémentaire déjà présente dans le graphe, celle d'Étienne, époux de Marie-Comtesse, est sélectionnée explicitement.
+
+| Tableau | Résultat et limites de la confrontation |
+|---|---|
+| 1 (p.140) | Cambia/Candida et Antoine Filippi, Antonia Salicetti, Valerio prêtre, alliance Doria et épouse de Pietro-Paolo III ; date de décès de Giocante I divergente (1558/1560). |
+| 1 bis (p.141) | Variante Testoni ou Casabianca d'Ampugnani pour Catherine ; identité de Marie-Jéronime mentionnée p.44 et de l'époux de Marie-Comtesse non résolue. |
+| 2 (p.142) | Dates et alliances précisées p.27 ; Jean-François 1745/1746 ; Felice née en octobre 1772 ; deux filles de François-Xavier II signalées p.45, dont seule Maria-Santa est nommée. |
+| 3 (p.143) | Ora/Oria-Maria, Maria-Marsilia et Ange-Michel Philippi ; quatre décès infantiles rapportés p.28 dont un nom au tableau ; chronologie de Louis Mariani encore contradictoire. |
+
+Les quatre décès infantiles ne sont pas assimilés à quatre nouvelles personnes nommées : le rapprochement de Maria-Graziosa avec la naissance de 1777 est seulement vraisemblable, les autres prénoms restent inconnus. Le récit présente Étienne, époux de Marie-Comtesse et père de Felice, comme frère de Saveria (p.27), mais Étienne-Sébastien est dit sans postérité (p.43). Les deux identifiants restent distincts.
+
+Cette passe est une collation textuelle ciblée, non une nouvelle validation visuelle exhaustive des tableaux. Les actes et les relevés épigraphiques restent à rechercher dans les paquets différés. Les générations contemporaines ne sont pas complétées ici.

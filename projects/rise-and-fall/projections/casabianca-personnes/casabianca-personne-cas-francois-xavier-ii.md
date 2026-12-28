@@ -41,6 +41,7 @@ Confirme le 4 janvier 1743 à Venzolasca, le décès en 1794, le grade de lieute
 
 - [François-Louis Camille Joyeux de Casabianca](casabianca-personne-cas-joyeux.md) — p.142.
 - [Pierre-Paul Rinuccio de Casabianca](casabianca-personne-cas-pierre-paul-rinuccio.md) — p.142.
+- [Maria-Santa de Casabianca](casabianca-personne-cas-maria-santa-1781.md) — pp.44–45.
 
 ## Conjoints
 

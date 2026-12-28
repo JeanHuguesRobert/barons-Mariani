@@ -1,5 +1,5 @@
 ---
-title: "A. Salicetti"
+title: "Antonia Salicetti"
 date: "2026-12-28"
 status: working-draft
 language: fr
@@ -9,14 +9,20 @@ visibility: public
 license: CC BY-SA 4.0
 ---
 
-# A. Salicetti
+# Antonia Salicetti
 
 [Retour à l’annuaire](casabianca-annuaire.md)
 
 Identifiant : `SALICETTI-A-ANDREA`.
 
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.140.
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.140; p.41.
 - **Statut :** rapporte.
+
+## Biographie d’après Moussia
+
+Antonia Salicetti, épouse d'Andrea, mère de Valerio, Martino, Catarina et Maria.
+
+*Source : Moussia (2010), p. 41.*
 
 ## Enfants
 

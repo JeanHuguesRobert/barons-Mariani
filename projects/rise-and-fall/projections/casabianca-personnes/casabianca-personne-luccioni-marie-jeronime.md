@@ -22,6 +22,7 @@ Identifiant : `LUCCIONI-MARIE-JERONIME`.
 
 - [François-Louis Camille Joyeux de Casabianca](casabianca-personne-cas-joyeux.md) — p.142.
 - [Pierre-Paul Rinuccio de Casabianca](casabianca-personne-cas-pierre-paul-rinuccio.md) — p.142.
+- **Filiation hypothétique** — [Maria-Santa de Casabianca](casabianca-personne-cas-maria-santa-1781.md) — pp.44–45 ; mère déduite de l’union.
 
 ## Conjoints
 

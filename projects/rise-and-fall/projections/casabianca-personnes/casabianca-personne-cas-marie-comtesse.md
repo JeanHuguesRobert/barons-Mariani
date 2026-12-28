@@ -16,8 +16,14 @@ license: CC BY-SA 4.0
 Identifiant : `CAS-MARIE-COMTESSE`.
 
 - **Naissance / baptême :** 1748
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.142; époux Étienne Casabianca, identification à vérifier dans récit.
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.142; époux Étienne Casabianca, identification à vérifier dans récit; p.27 désigne Étienne comme frère de Saveria ; contradiction p.43.
 - **Statut :** rapporte.
+
+## Biographie d’après Moussia
+
+Épouse Étienne de Casabianca, présenté comme frère de Saveria ; mère de Felice, née en octobre 1772. Le rapprochement avec Étienne-Sébastien est contradictoire avec la mention sans postérité p.43.
+
+*Source : Moussia (2010), p. 27.*
 
 ## Parents
 
@@ -27,3 +33,7 @@ Identifiant : `CAS-MARIE-COMTESSE`.
 ## Enfants
 
 - [Felice de Casabianca](casabianca-personne-cas-felice-1772.md) — p.142.
+
+## Conjoints
+
+- [Étienne de Casabianca](casabianca-personne-cas-etienne-epoux-marie-comtesse.md) — p.142.

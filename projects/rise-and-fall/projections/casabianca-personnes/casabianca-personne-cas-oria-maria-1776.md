@@ -16,8 +16,14 @@ license: CC BY-SA 4.0
 Identifiant : `CAS-ORIA-MARIA-1776`.
 
 - **Naissance / baptême :** 1776
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.143.
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.143; p.27 : 5 janvier 1776.
 - **Statut :** rapporte.
+
+## Biographie d’après Moussia
+
+Née le 5 janvier 1776 ; le tableau 3 indique son mariage avec J. F. Taddei et une fille.
+
+*Source : Moussia (2010), p. 27–28.*
 
 ## Parents
 

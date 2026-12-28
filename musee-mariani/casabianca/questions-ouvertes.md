@@ -87,3 +87,10 @@
 - Françoise : six enfants sans noms dans ce passage. Marianne : trois filles non identifiées. Rose : quatre autres positions non résolues ; François de Poli, filleul de Pierre-François p.123, ne doit pas être fusionné automatiquement avec Philippe-Marie.
 - Félicité : deux filles non identifiées ; la fille d'Alexandre n'est pas nommée. Thérèse : cinq enfants non identifiés hors Antoine et Raphaël (filiation commune déduite de leur fraternité, à vérifier). Lucien Biadelli, petit-fils de François-Xavier et copiste de ses Mémoires, reste sans rattachement parental explicite.
 - Marie : p.120 mentionne deux filles, p.127 et tableau 12 ajoutent Antoine ; le graphe le contenait déjà. Pas de doublon.
+
+## Neri — collation des tableaux 1 à 3
+
+- Giocante I : décès 1558 p.40, 1560 selon tableau et lecture de l'épitaphe p.41 ; rechercher les relevés manuscrits de Sainte-Catherine à Gênes.
+- Étienne, époux de Marie-Comtesse et père de Felice : p.27 le dit frère de Saveria, mais p.43 dit Étienne-Sébastien sans postérité. Garder les deux identités distinctes jusqu'à l'examen des actes.
+- François-Xavier II : deux fils et deux filles pp.44–45 ; Maria-Santa, épouse de Xavier Casella, désormais identifiée ; l'autre fille demeure sans nom. Ne pas fusionner automatiquement avec la pensionnaire p.113.
+- Jean-François : 27 décembre 1745 selon p.27, 1746 selon le tableau 2. Louis Mariani : 1893–1895 au tableau 3 contre chronologie de p.53. Catherine Testoni : variante d'identification p.20 non résolue.
