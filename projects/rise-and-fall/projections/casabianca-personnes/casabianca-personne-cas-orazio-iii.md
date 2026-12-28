@@ -18,6 +18,12 @@ Identifiant : `CAS-ORAZIO-III`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.141.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fils de Sébastien, sans postérité selon Moussia.
+
+*Source : Moussia (2010), p. 43.*
+
 ## Parents
 
 - [Sébastien de Casabianca](casabianca-personne-cas-sebastien-1710.md) — p.141.

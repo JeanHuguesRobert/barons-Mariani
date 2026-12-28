@@ -20,6 +20,12 @@ Identifiant : `DONATI-FANNY-1894`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.158; p.134.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fille de Frediano et Laure Bonaccorsi, morte célibataire le 20 juillet 1919.
+
+*Source : Moussia (2010), p. 134.*
+
 ## Parents
 
 - [Frediano (Frédien) Donati](casabianca-personne-donati-fredien.md) — p.158.

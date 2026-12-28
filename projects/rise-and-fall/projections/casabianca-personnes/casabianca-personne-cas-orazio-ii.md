@@ -19,6 +19,12 @@ Identifiant : `CAS-ORAZIO-II`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.141; p.43; baptisé le 10 juillet 1643.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Baptisé le 10 juillet 1643 ; fils de Francesco II et Laura Buttafoco, père de Sébastien.
+
+*Source : Moussia (2010), p. 43.*
+
 ## Parents
 
 - [Francesco II de Casabianca](casabianca-personne-cas-francesco-ii.md) — p.141.

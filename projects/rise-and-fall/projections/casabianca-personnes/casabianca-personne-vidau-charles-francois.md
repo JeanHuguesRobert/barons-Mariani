@@ -20,6 +20,12 @@ Identifiant : `VIDAU-CHARLES-FRANCOIS`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.155.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Isabelle Berneau ; un fils unique Louis, sans postérité selon Moussia.
+
+*Source : Moussia (2010), p. 127.*
+
 ## Parents
 
 - [Fanny de Rivarola](casabianca-personne-rivarola-fanny.md) — p.155.

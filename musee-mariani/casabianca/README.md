@@ -73,3 +73,7 @@ Le registre [biographies.tsv](biographies.tsv) contient 82 entrées pour 75 pers
 - [Bibliographie structurée](bibliographie-moussia.tsv) : 59 références des pp.179–181, état documentaire et liens retrouvés.
 - [Index structuré](index-moussia.tsv) : 100 entrées des pp.185–187 ; 47 identités du graphe rapprochées sans ambiguïté dans ce relevé, 3 entrées ambiguës, autres entrées contextuelles ou personnes externes. Le lien vers une identité ne constitue pas une preuve d’état civil.
 - [Projection lisible](../../projects/rise-and-fall/manuscript/annexes/casabianca-bibliographie-index.md).
+
+### Nouvelle tranche : collatéraux Neri, Pierre et Donati
+
+177 personnes enrichies par 203 entrées biographiques. Pages 34–54 et 127–135 exploitées : carrières, transmissions et corrections de filiation. Les enquêtes longues sont différées dans les paquets #193–196 ; le relevé en largeur reste piloté par #64.

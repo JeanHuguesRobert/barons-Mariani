@@ -19,6 +19,12 @@ Identifiant : `CAS-SEBASTIEN-1710`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.141; p.43; baptisé le 10 juillet 1710.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Baptisé le 10 juillet 1710 ; père d’Orazio III et Giuseppe.
+
+*Source : Moussia (2010), p. 43.*
+
 ## Parents
 
 - [Orazio II de Casabianca](casabianca-personne-cas-orazio-ii.md) — p.141.

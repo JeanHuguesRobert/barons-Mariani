@@ -19,6 +19,12 @@ Identifiant : `CAS-ANTOINE-FRANCOIS-1677`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.141; p.44; baptisé le 11 décembre 1677.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Baptisé le 11 décembre 1677 ; père de Jean-Baptiste.
+
+*Source : Moussia (2010), p. 44.*
+
 ## Parents
 
 - [Francesco II de Casabianca](casabianca-personne-cas-francesco-ii.md) — p.141.

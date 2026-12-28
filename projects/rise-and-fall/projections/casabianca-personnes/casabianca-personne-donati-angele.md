@@ -20,6 +20,12 @@ Identifiant : `DONATI-ANGELE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.158; p.134.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Don Pierre de Mari, magistrat et poète, six enfants.
+
+*Source : Moussia (2010), p. 134.*
+
 ## Parents
 
 - [Frediano (Frédien) Donati](casabianca-personne-donati-fredien.md) — p.158.

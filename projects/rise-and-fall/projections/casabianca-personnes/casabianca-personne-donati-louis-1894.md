@@ -15,9 +15,9 @@ license: CC BY-SA 4.0
 
 Identifiant : `DONATI-LOUIS-1894`.
 
-- **Naissance / baptême :** 1894
-- **Décès :** 1971
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.155.
+- **Naissance / baptême :** 1894-03-13
+- **Décès :** 1971-09-20
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.155; dates précises du récit, voir biographies.tsv.
 - **Statut :** rapporte.
 
 ## Biographie d’après Moussia
@@ -25,6 +25,10 @@ Identifiant : `DONATI-LOUIS-1894`.
 Engagé dans l'artillerie en 1913 ; plusieurs citations pendant la Grande Guerre, instructeur à Fontainebleau, observateur aérien en 1926, poursuit sa formation militaire après un accident en 1930.
 
 *Source : Moussia (2010), p. 130.*
+
+Attaché militaire adjoint à Rome en 1937, participe aux commissions d’armistice de 1940, puis aux négociations de l’après-guerre concernant Tende et La Brigue. Commandeur de la Légion d’honneur en 1949 selon Moussia ; travaille ensuite dans les caisses de retraite bancaires. Mort à Nice le 20 septembre 1971. Ses Notes de campagne 1914–1915 ont été utilisées par Pierre Miquel.
+
+*Source : Moussia (2010), p. 131.*
 
 ## Parents
 

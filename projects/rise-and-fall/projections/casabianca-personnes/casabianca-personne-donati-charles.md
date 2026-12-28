@@ -15,10 +15,16 @@ license: CC BY-SA 4.0
 
 Identifiant : `DONATI-CHARLES`.
 
-- **Naissance / baptême :** 1891
-- **Décès :** 1945
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.155.
+- **Naissance / baptême :** 1891-12-08
+- **Décès :** 1945-11-07
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.155; dates précises du récit, voir biographies.tsv.
 - **Statut :** rapporte.
+
+## Biographie d’après Moussia
+
+Né le 8 décembre 1891 à Belley, licencié en droit en 1912. Blessé pendant la Grande Guerre, reçu premier au concours de l’Inspection des finances en 1917 ; entre dans le secteur bancaire en 1931. Préfet à Chartres, puis préfet régional à Dijon et Angers sous Vichy (1940–1944). Révoqué en mars 1945 ; témoigne en faveur de Pétain lors de son procès. Mort le 7 novembre 1945. Le récit familial décrit ces événements ; corroboration institutionnelle à poursuivre dans le paquet spécialisé.
+
+*Source : Moussia (2010), p. 128–129.*
 
 ## Parents
 

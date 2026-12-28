@@ -15,7 +15,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 
 **407 personnes disposant d’une fiche.**
 
-**140 fiches enrichies de notices biographiques**, avec distinction entre le récit familial et les sources indépendantes.
+**177 fiches enrichies de notices biographiques**, avec distinction entre le récit familial et les sources indépendantes.
 
 [Lire le chapitre Les Casabianca](https://riseandfall.baronsmariani.org/ressources/casabianca.html) · [Dossier de sources](https://riseandfall.baronsmariani.org/ressources/casabianca-dossier-sources.html) · [Bibliographie et index](https://riseandfall.baronsmariani.org/ressources/casabianca-bibliographie-index.html)
 
@@ -29,8 +29,6 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Armand](casabianca-personne-landevoisin-armand-fils.md) | — | — |
 | [Auguste](casabianca-personne-cervoni-auguste.md) | — | — |
 | [Bastiano](casabianca-personne-filippi-bastiano.md) | — | — |
-| [Charles](casabianca-personne-lepidi-charles.md) | — | — |
-| [Charlotte](casabianca-personne-lepidi-charlotte.md) | — | — |
 | [Claude](casabianca-personne-fontane-claude.md) | — | — |
 | [Davittina](casabianca-personne-rossi-davittina.md) | — | — |
 | [Delia](casabianca-personne-bay-delia.md) | — | — |
@@ -54,12 +52,10 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Marie-Adélaïde](casabianca-personne-cervoni-marie-adelaide.md) | — | — |
 | [Paulette](casabianca-personne-flach-paulette.md) | — | 2003 |
 | [Pauline](casabianca-personne-luri-pauline.md) | — | — |
-| [Pierre](casabianca-personne-lepidi-pierre.md) | — | — |
 | [Pierre](casabianca-personne-virgitti-pierre.md) | — | — |
 | [René](casabianca-personne-landevoisin-rene.md) | — | 1981 |
 | [Solange](casabianca-personne-arquinvilliers-solange.md) | 1891 | 1968 |
 | [Théodore](casabianca-personne-filippi-theodore.md) | — | — |
-| [Étienne](casabianca-personne-lepidi-etienne.md) | — | — |
 | [Françoise Agostini](casabianca-personne-agostini-francoise.md) | — | — |
 | [J. Ajaccio](casabianca-personne-ajaccio-j.md) | — | — |
 | [K. Alexieff](casabianca-personne-alexieff-k.md) | — | — |
@@ -85,6 +81,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Hippolyte Camagna](casabianca-personne-camagna-h.md) | — | — |
 | [Véronique Cardi (tableau) / Tardi (récit)](casabianca-personne-cardi-v.md) | — | — |
 | [Carrega](casabianca-personne-carrega-epoux-mariquita.md) | — | — |
+| [Charlotte Carrega](casabianca-personne-lepidi-charlotte.md) | — | — |
 | [Dona Cascia](casabianca-personne-cascia-dona.md) | — | — |
 | [Anna Casella](casabianca-personne-casella-anna.md) | — | — |
 | [Marcantonia Ceccaldi](casabianca-personne-ceccaldi-m-giocante.md) | — | — |
@@ -109,7 +106,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Charles-Louis de Blois](casabianca-personne-blois-charles-louis.md) | 1930 | 1968 |
 | [Pierre de Buttafoco](casabianca-personne-buttafoco-p.md) | 1753 | 1803 |
 | [Louis de Béranger](casabianca-personne-beranger-l.md) | 1888 | 1964 |
-| [Achille de Casabianca](casabianca-personne-cas-achille-1802.md) | 1802 | 1877 |
+| [Achille de Casabianca](casabianca-personne-cas-achille-1802.md) | 1802-06 | 1877-03-19 |
 | [Adrien de Casabianca](casabianca-personne-cas-adrien.md) | 1854 | 1920 |
 | [Alain de Casabianca](casabianca-personne-cas-alain-1946.md) | 1946 | 1996 |
 | [Alphonse de Casabianca](casabianca-personne-cas-alphonse-1884.md) | 1884 | 1953 |
@@ -168,7 +165,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [François-Louis Camille Joyeux de Casabianca](casabianca-personne-cas-joyeux.md) | 1776 | 1837 |
 | [François-Marie de Casabianca](casabianca-personne-cas-francois-marie-1779.md) | bapt. 1779-12-10 | — |
 | [François-Marie de Casabianca](casabianca-personne-cas-francois-marie-1879.md) | — | 1879 |
-| [François-Marie de Casabianca](casabianca-personne-cas-francois-marie-1950.md) | 1950 | 1992 |
+| [François-Marie de Casabianca](casabianca-personne-cas-francois-marie-1950.md) | 1950-08-17 | 1992-04-18 |
 | [François-Marie de Casabianca](casabianca-personne-cas-francois-marie-ampu-a.md) | — | — |
 | [François-Marie I de Casabianca](casabianca-personne-cas-francois-marie-i.md) | 1739-12-26 | — |
 | [François-Marie II Jean de Casabianca](casabianca-personne-cas-francois-marie-ii.md) | 1816-05-14 | 1896 |
@@ -196,7 +193,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Giuseppe; capitaine Giuseppe de Casabianca](casabianca-personne-cas-giuseppe.md) | — | — |
 | [Grimaldo de Casabianca](casabianca-personne-cas-grimaldo.md) | — | — |
 | [Gugliemo de Casabianca](casabianca-personne-cas-gugliemo.md) | — | — |
-| [Hortense de Casabianca](casabianca-personne-cas-hortense-1913.md) | — | 1913 |
+| [Hortense de Casabianca](casabianca-personne-cas-hortense-1913.md) | — | 1913-03-11 |
 | [Jean-Baptiste de Casabianca](casabianca-personne-cas-jean-baptiste-1709.md) | bapt. 1709-03-07 | — |
 | [Jean-François de Casabianca](casabianca-personne-cas-jean-francois-1746.md) | 1746 | — |
 | [Jean-Quilico de Casabianca](casabianca-personne-cas-jean-quilico.md) | 1718-08-01 / 04 | 1793 |
@@ -259,7 +256,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Oria-Maria de Casabianca](casabianca-personne-cas-oria-maria-1776.md) | 1776 | — |
 | [Philippe-André de Casabianca](casabianca-personne-cas-philippe-andre.md) | 1922 | 2003 |
 | [Pierre de Casabianca](casabianca-personne-cas-pierre-1916.md) | 1916 | 1986 |
-| [Pierre de Casabianca](casabianca-personne-cas-pierre-1924.md) | 1924 | 2014-04-23 |
+| [Pierre de Casabianca](casabianca-personne-cas-pierre-1924.md) | 1924-01-29 | 2014-04-23 |
 | [Pierre de Casabianca](casabianca-personne-cas-pierre-bastia.md) | — | — |
 | [Pierre Joseph Jacques Antoine de Casabianca](casabianca-personne-cas-pierre-1859.md) | 1859-06-14 | 1944 |
 | [Pierre Joseph Vincent de Casabianca](casabianca-personne-cas-pierre-joseph-vincent.md) | 1784-11-28 | 1840 |
@@ -292,7 +289,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Rutilio de Casabianca](casabianca-personne-cas-rutilio.md) | — | — |
 | [Santo de Casabianca](casabianca-personne-cas-santo.md) | — | — |
 | [Saveria de Casabianca](casabianca-personne-cas-saveria-1792.md) | — | 1792-11-26 |
-| [Saveria de Casabianca](casabianca-personne-cas-saveria-1825.md) | 1825 | 1908 |
+| [Saveria de Casabianca](casabianca-personne-cas-saveria-1825.md) | 1825-07-04 | 1908-04-02 |
 | [Scipione I de Casabianca](casabianca-personne-cas-scipione-i.md) | — | — |
 | [Scipione II de Casabianca](casabianca-personne-cas-scipione-ii.md) | — | — |
 | [Simone de Casabianca](casabianca-personne-cas-simone.md) | bapt. 1630-11-01 | — |
@@ -355,16 +352,16 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Ange-Philippe Donati](casabianca-personne-donati-ange-philippe.md) | 1900-05-18 | 1956-11-25 |
 | [Angèle Donati](casabianca-personne-donati-angele.md) | 1892-12-04 | 1955-08-25 |
 | [Bernard Donati](casabianca-personne-donati-bernard-1935.md) | 1935 | 2003 |
-| [Charles Donati](casabianca-personne-donati-charles.md) | 1891 | 1945 |
+| [Charles Donati](casabianca-personne-donati-charles.md) | 1891-12-08 | 1945-11-07 |
 | [Fanny Donati](casabianca-personne-donati-fanny-1894.md) | 1894-12-09 | 1919-07-20 |
 | [Fanny Donati](casabianca-personne-donati-fanny-1927.md) | 1927-05-24 | — |
 | [François Donati](casabianca-personne-donati-francois-1921.md) | 1921 | 1985 |
 | [François-Louis Donati](casabianca-personne-donati-fl.md) | 1818-07-19 | 1867-11-09 |
 | [Frediano (Frédien) Donati](casabianca-personne-donati-fredien.md) | 1864-07-26 | 1952-07-03 |
 | [Georges Donati](casabianca-personne-donati-georges.md) | 1899-04-12 | 1899-08-11 |
-| [Jean-Louis Donati](casabianca-personne-donati-jean-louis.md) | 1929 | 1999 |
+| [Jean-Louis Donati](casabianca-personne-donati-jean-louis.md) | 1929-04-05 | 1999-08-06 |
 | [Louis Donati](casabianca-personne-donati-louis-1868.md) | 1868-02-23 | 1936-10-17 |
-| [Louis Donati](casabianca-personne-donati-louis-1894.md) | 1894 | 1971 |
+| [Louis Donati](casabianca-personne-donati-louis-1894.md) | 1894-03-13 | 1971-09-20 |
 | [Marie-Laure Donati](casabianca-personne-donati-marie-laure.md) | 1929-12-21 | — |
 | [Paule Donati](casabianca-personne-donati-paule.md) | 1896 | 1973 |
 | [Paule Donati](casabianca-personne-donati-paule-1925.md) | 1925 | 2007 |
@@ -390,7 +387,10 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Claude Lanoir](casabianca-personne-lanoir-claude.md) | 1932 | 1992 |
 | [Andrée Legay](casabianca-personne-legay-andree.md) | — | — |
 | [Alphonsine Lemoine](casabianca-personne-lemoine-alphonsine.md) | — | — |
-| [I. Lepidi](casabianca-personne-lepidi-i.md) | — | — |
+| [Charles Lepidi](casabianca-personne-lepidi-charles.md) | — | — |
+| [Ignace Lepidi](casabianca-personne-lepidi-i.md) | — | — |
+| [Pierre Lepidi](casabianca-personne-lepidi-pierre.md) | — | — |
+| [Étienne Lepidi](casabianca-personne-lepidi-etienne.md) | — | — |
 | [Maurice Lorenzi](casabianca-personne-lorenzi-maurice.md) | 1950-09-23 | 2003-01-09 |
 | [Pierre Lorenzi](casabianca-personne-lorenzi-pierre.md) | 1922-10-20 | 1995-10-11 |
 | [Marie-Jéronime Luccioni](casabianca-personne-luccioni-marie-jeronime.md) | — | — |

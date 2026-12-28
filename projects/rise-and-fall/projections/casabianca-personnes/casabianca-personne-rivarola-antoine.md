@@ -19,6 +19,12 @@ Identifiant : `RIVAROLA-ANTOINE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.155.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fils de Marie de Casabianca et Dominique-Charles de Rivarola ; décès en 1821, autres dates inconnues de Moussia.
+
+*Source : Moussia (2010), p. 127.*
+
 ## Parents
 
 - [Marie de Casabianca](casabianca-personne-cas-marie-1783.md) — p.155.

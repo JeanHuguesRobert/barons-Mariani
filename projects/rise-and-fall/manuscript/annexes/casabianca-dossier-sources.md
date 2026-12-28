@@ -111,3 +111,7 @@ Une entrée du sommaire n'est achevée que lorsque les personnes, événements, 
 ### Bibliographie et index
 
 [Relevé navigable de la bibliographie et de l’index](casabianca-bibliographie-index.md), dérivé des TSV canoniques. Neuf nouvelles confrontations à la notice François-Xavier de la Cour des comptes, notamment sur ses enfants et leurs alliances. Les divergences sont conservées sans arbitrage fictif.
+
+### Nouvelle tranche : collatéraux Neri, Pierre et Donati
+
+177 personnes enrichies par 203 entrées biographiques. Pages 34–54 et 127–135 exploitées : carrières, transmissions et corrections de filiation. Les enquêtes longues sont différées dans les paquets #193–196 ; le relevé en largeur reste piloté par #64.

@@ -18,6 +18,10 @@ Identifiant : `CARREGA-EPOUX-MARIQUITA`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.143.
 - **Statut :** rapporte.
 
+## Enfants
+
+- [Charlotte Carrega](casabianca-personne-lepidi-charlotte.md) — p.51 ; correction de la lecture du tableau p.143.
+
 ## Conjoints
 
 - [Mariquita de Casabianca](casabianca-personne-cas-mariquita.md) — p.143.

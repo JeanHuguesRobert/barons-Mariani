@@ -18,6 +18,12 @@ Identifiant : `CAS-ELODIE-ACHILLE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.142.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fille d’Achille, religieuse.
+
+*Source : Moussia (2010), p. 48.*
+
 ## Parents
 
 - [Achille de Casabianca](casabianca-personne-cas-achille-1802.md) — p.142.

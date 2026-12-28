@@ -19,6 +19,12 @@ Identifiant : `CAS-GIUSEPPE-1732`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.141.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Né le 11 août 1732 ; père d’Étienne-Sébastien et Saveria.
+
+*Source : Moussia (2010), p. 43.*
+
 ## Parents
 
 - [Sébastien de Casabianca](casabianca-personne-cas-sebastien-1710.md) — p.141.

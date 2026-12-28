@@ -20,6 +20,12 @@ Identifiant : `RIVAROLA-FANNY`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.155; p.127.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Frédien de Vidau le 26 juin 1833 à Bastia, quatre enfants dont Adélaïde, future épouse de François-Louis Donati.
+
+*Source : Moussia (2010), p. 127.*
+
 ## Parents
 
 - [Marie de Casabianca](casabianca-personne-cas-marie-1783.md) — p.155.

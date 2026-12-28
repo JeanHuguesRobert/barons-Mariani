@@ -18,6 +18,12 @@ Identifiant : `CAS-SOPHIE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.143.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Ignace Lepidi ; trois fils, Pierre, Étienne et Charles, sans descendance connue de Moussia.
+
+*Source : Moussia (2010), p. 51.*
+
 ## Parents
 
 - [Pierre Joseph Vincent de Casabianca](casabianca-personne-cas-pierre-joseph-vincent.md) — p.143.
@@ -25,11 +31,10 @@ Identifiant : `CAS-SOPHIE`.
 
 ## Enfants
 
-- [Charlotte](casabianca-personne-lepidi-charlotte.md) — p.143.
-- [Pierre](casabianca-personne-lepidi-pierre.md) — p.143.
-- [Étienne](casabianca-personne-lepidi-etienne.md) — p.143.
-- [Charles](casabianca-personne-lepidi-charles.md) — p.143.
+- [Pierre Lepidi](casabianca-personne-lepidi-pierre.md) — p.143.
+- [Étienne Lepidi](casabianca-personne-lepidi-etienne.md) — p.143.
+- [Charles Lepidi](casabianca-personne-lepidi-charles.md) — p.143.
 
 ## Conjoints
 
-- [I. Lepidi](casabianca-personne-lepidi-i.md) — p.143.
+- [Ignace Lepidi](casabianca-personne-lepidi-i.md) — p.143.

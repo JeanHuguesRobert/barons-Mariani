@@ -15,10 +15,16 @@ license: CC BY-SA 4.0
 
 Identifiant : `CAS-PIERRE-1924`.
 
-- **Naissance / baptême :** 1924
+- **Naissance / baptême :** 1924-01-29
 - **Décès :** 2014-04-23
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.144; père de Claire (1949), distinct de Clairette ; décès non renseigné en 2010; décès attesté par faire-part 2014 déjà indexé au Musée.
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.144; père de Claire (1949), distinct de Clairette ; décès non renseigné en 2010; décès attesté par faire-part 2014 déjà indexé au Musée; dates précises du récit, voir biographies.tsv.
 - **Statut :** rapporte.
+
+## Biographie d’après Moussia
+
+Né le 29 janvier 1924 à Dillingen (Sarre). Diplômé de HEC en 1945, volontaire dans la Marine, sert en Extrême-Orient à l’état-major de l’amiral Auboyneau. Directeur commercial dans le textile en Alsace puis directeur de plusieurs usines cotonnières à Dakar et de la compagnie Optorg en Afrique, retraité en 1985. Grand officier de l’ordre national du Mérite et chevalier de l’ordre souverain de Malte selon Moussia. Épouse Monique Commentry en 1948.
+
+*Source : Moussia (2010), p. 34–35.*
 
 ## Sources indépendantes et confrontation
 

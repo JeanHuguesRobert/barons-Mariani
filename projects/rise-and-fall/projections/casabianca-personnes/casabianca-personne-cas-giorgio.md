@@ -19,6 +19,12 @@ Identifiant : `CAS-GIORGIO`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.140.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Capitaine au service de Gênes, blessé en mer en 1537 ; revenu en Corse en 1538, tué par Giacomo pendant la messe selon Ceccaldi cité par Moussia. La mort de Fabrizio, frère de Giacomo, est rapportée comme une représaille. Père de Valerio I.
+
+*Source : Moussia (2010), p. 39.*
+
 ## Parents
 
 - [Vincenzo I de Casabianca](casabianca-personne-cas-vincenzo-i.md) — p.140.

@@ -26,6 +26,10 @@ Identifiant : `DONATI-PAULE`.
 
 *Source : Moussia (2010), p. 32, 134.*
 
+Pendant la Seconde Guerre mondiale, contribue au ravitaillement de sa famille par la culture de son jardin à Sceaux. Assume des responsabilités paroissiales et participe à la collecte de vêtements répondant à l’appel de l’abbé Pierre en 1954. Le portrait de Moussia documente ces formes de travail et d’engagement souvent peu visibles dans les archives officielles.
+
+*Source : Moussia (2010), p. 133–134.*
+
 ## Parents
 
 - [Étienne Donati](casabianca-personne-donati-etienne.md) — p.155.

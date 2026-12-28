@@ -15,10 +15,16 @@ license: CC BY-SA 4.0
 
 Identifiant : `CAS-FRANCOIS-MARIE-1950`.
 
-- **Naissance / baptême :** 1950
-- **Décès :** 1992
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.144.
+- **Naissance / baptême :** 1950-08-17
+- **Décès :** 1992-04-18
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.144; dates précises du récit, voir biographies.tsv.
 - **Statut :** rapporte.
+
+## Biographie d’après Moussia
+
+Né le 17 août 1950, diplômé de l’École supérieure de commerce de Paris. Mort le 18 avril 1992. Le récit le distingue de son grand-père François-Marie III.
+
+*Source : Moussia (2010), p. 35.*
 
 ## Parents
 

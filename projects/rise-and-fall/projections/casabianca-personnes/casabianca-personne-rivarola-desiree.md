@@ -20,6 +20,12 @@ Identifiant : `RIVAROLA-DESIREE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.155; patronyme non écrit dans le tableau.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse le colonel Bay, dont elle a deux enfants, puis Pierre Vogin, sans postérité de cette seconde union.
+
+*Source : Moussia (2010), p. 127.*
+
 ## Parents
 
 - [Marie de Casabianca](casabianca-personne-cas-marie-1783.md) — p.155.

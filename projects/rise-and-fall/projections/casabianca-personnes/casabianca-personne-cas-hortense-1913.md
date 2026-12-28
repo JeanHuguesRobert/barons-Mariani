@@ -15,9 +15,15 @@ license: CC BY-SA 4.0
 
 Identifiant : `CAS-HORTENSE-1913`.
 
-- **Décès :** 1913
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.142.
+- **Décès :** 1913-03-11
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.142; dates précises du récit, voir biographies.tsv.
 - **Statut :** rapporte.
+
+## Biographie d’après Moussia
+
+Épouse le marquis Ciccolini de Guardiagrella ; morte à Naples le 11 mars 1913. Moussia mentionne une image funéraire conservée par la famille.
+
+*Source : Moussia (2010), p. 49.*
 
 ## Parents
 

@@ -84,7 +84,9 @@ def generate():
             items=[(other,r) for other,r in items if other in ids]
             if items:
                 body+=f'## {title}\n\n'
-                for other,r in items:body+=f'- {link(other)} — {r["note"] or "Moussia, relevé antérieur"}.\n'
+                for other,r in items:
+                    qualifier='**Filiation hypothétique** — ' if r['statut']=='hypothese' else ''
+                    body+=f'- {qualifier}{link(other)} — {r["note"] or "Moussia, relevé antérieur"}.\n'
                 body+='\n'
         result[file(i)]=body.rstrip()+"\n"
     selection=SEL.read_text()

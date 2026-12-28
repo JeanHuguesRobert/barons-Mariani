@@ -62,3 +62,10 @@
 - Index pp.185–187 : Antoine-André I renvoie à deux personnes distinctes (aïeul et médecin de Bastia) ; Giocante II mêle le personnage du XVIIe siècle et le fils de Luce ; Giocante IV est marqué N alors que les pages citées le rattachent aux Rossi. Ces entrées sont classées ambiguës.
 - Bibliographie pp.179–181 : 59 références individualisées, dont quatre manuscrits ou thèses à retrouver, 9 notices retrouvées, 2 mentions indépendantes et 1 texte partiellement consulté. Le reste est cité par Moussia sans localisation nouvelle ; ne pas confondre citation et consultation.
 - Cour des comptes, notice François-Xavier : divergences concernant les dates de Raphaël II, Minangoy, Joséphine, son époux, Marie-Henriette et le mariage Féry. Les neuf nouvelles confrontations figurent dans biographies.tsv, sans écrasement des données de Moussia. L’année 1856 de Joséphine est vraisemblablement une date de mariage plutôt que de naissance (acte parisien à rechercher).
+
+## Collation des pages 34–54 et 127–135
+
+- Correction de notre lecture du tableau 3 : Charlotte est fille de Mariquita et du marquis Carrega (p.51), non de Sophie et Ignace Lepidi. Identifiant historique LEPIDI-CHARLOTTE conservé pour ne pas briser les références.
+- Joseph-Achille : la p.49 discute expressément sa filiation, ne pas la tenir pour prouvée. Octave : dates 1839/1841 et 1863/1865 à contrôler.
+- Charles Donati : p.128 place son baccalauréat en 1809, impossible au regard de sa naissance en 1891 ; ne pas inventer une date corrigée.
+- Archives nouvelles à retrouver : Moussia p.133 indique 344 pages de lettres Donati de 1914–1916 transcrites par Philippe Donati ; p.131, Notes de campagne de Louis Donati citées par Pierre Miquel. Pistes différées #193 et #195.

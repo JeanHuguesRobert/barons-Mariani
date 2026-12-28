@@ -18,6 +18,12 @@ Identifiant : `VIDAU-CONSTANTIN`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.155.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fils de Fanny et Frédien ; sans postérité selon Moussia.
+
+*Source : Moussia (2010), p. 127.*
+
 ## Parents
 
 - [Fanny de Rivarola](casabianca-personne-rivarola-fanny.md) — p.155.

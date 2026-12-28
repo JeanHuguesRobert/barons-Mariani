@@ -19,6 +19,12 @@ Identifiant : `CAS-JEAN-BAPTISTE-1709`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.141; p.44; baptisé le 7 mars 1709.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Baptisé le 7 mars 1709, père de Francesco III.
+
+*Source : Moussia (2010), p. 44.*
+
 ## Parents
 
 - [Antoine-François de Casabianca](casabianca-personne-cas-antoine-francois-1677.md) — p.141.

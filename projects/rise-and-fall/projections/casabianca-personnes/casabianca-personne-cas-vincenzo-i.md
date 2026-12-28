@@ -24,6 +24,10 @@ Caporale, nommé notaire et chancelier du Syndicat en Corse par acte des Protect
 
 *Source : Moussia (2010), p. 87.*
 
+Figurait en 1498 parmi les caporaux élus ou candidats ; participe aux combats contre Gênes, notamment près de Bastia.
+
+*Source : Moussia (2010), p. 39.*
+
 ## Parents
 
 - [Pietro I de Casabianca](casabianca-personne-cas-pietro-i.md) — p.140.
