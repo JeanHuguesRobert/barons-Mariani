@@ -3,7 +3,7 @@ title: "L'enquête comme forme du Magazine des Livres Vivants"
 author: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-28"
 last_modified_at: "2026-12-28"
-version: "0.1"
+version: "0.2"
 status: "working proposal"
 document_role: "research-note"
 document_kind: "editorial-pattern"
@@ -23,9 +23,9 @@ review:
   reviewed_by: []
 ---
 
-# L’enquête comme forme du Magazine des Livres Vivants
+# Trois formes simples pour le Magazine des Livres Vivants
 
-Cette note propose un motif éditorial à éprouver, sans encore le poser comme invariant de tous les Livres Vivants.
+Cette note propose une petite grammaire éditoriale à éprouver : **chronique**, **enquête** et **résultat**. Elle complète la définition du Magazine comme face consacrée au delta temporel, sans prétendre couvrir tous les genres possibles.
 
 ## L’idée
 
@@ -48,6 +48,55 @@ question ouverte
 → progression / réfutation / bifurcation
 → nouvelle entrée du Magazine
 ```
+
+## La grammaire minimale
+
+Le Magazine n'a pas besoin d'une taxonomie lourde. Trois formes couvrent une grande partie des situations courantes :
+
+### Chronique — raconter ce qui vient de se passer
+
+La **chronique** rapporte un changement daté : événement, activité, décision, réaction, correction, publication, rencontre, expérience ou évolution d'un projet.
+
+Question directrice :
+
+> **Qu'est-ce qui vient de se passer ou de changer ?**
+
+Elle n'exige pas qu'une question ouverte existe. C'est la forme naturelle d'un journal d'activité ou d'un delta factuel.
+
+### Enquête — ouvrir une question
+
+L'**enquête** rend publique une question encore non résolue, avec les éléments connus, les hypothèses, les lacunes et les manières de contribuer.
+
+Question directrice :
+
+> **Qu'essayons-nous encore de comprendre, de vérifier ou de retrouver ?**
+
+Elle est la forme contributive privilégiée du Magazine, mais reste optionnelle : il ne faut pas fabriquer une question artificielle lorsqu'il n'y en a pas.
+
+### Résultat — montrer ce que l'enquête ou l'expérience a produit
+
+Le **résultat** expose ce que l'on peut désormais établir après une enquête, une expérience, une comparaison, une consultation ou une accumulation de nouvelles traces.
+
+Question directrice :
+
+> **Qu'avons-nous désormais appris ou établi ?**
+
+Un résultat n'implique pas que toute la question soit définitivement close. Il peut stabiliser un point et ouvrir immédiatement une nouvelle enquête.
+
+### Une même histoire peut parcourir les trois formes
+
+```text
+CHRONIQUE
+→ un événement ou une découverte ouvre une question
+→ ENQUÊTE
+→ des contributions, observations ou recherches font progresser la question
+→ RÉSULTAT
+→ un nouvel événement ou une contradiction peut relancer une ENQUÊTE
+```
+
+La séquence n'est pas obligatoire. Une chronique peut rester une chronique ; une enquête peut rester ouverte longtemps ; un résultat peut venir d'un travail interne sans enquête publique préalable.
+
+Une entrée du Magazine peut aussi être hybride dans son contenu. Pour garder la lecture simple, il est utile de lui attribuer **une forme principale**, les autres pouvant apparaître comme fonctions secondaires du même texte.
 
 ## Une enquête n’est pas une conclusion différée
 
