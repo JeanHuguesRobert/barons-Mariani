@@ -18,7 +18,7 @@ with tempfile.TemporaryDirectory(prefix='lbf-tract-release-') as td:
     def git(*args):return subprocess.check_output(['git','-C',str(repo),*args],stderr=subprocess.DEVNULL).decode().strip()
     git('init','-q')
     project=repo/'projects/fixture';(project/'projections').mkdir(parents=True)
-    (project/'manifest.yml').write_text('schema: living-book/v1\nbook: {id: fixture, canonical_host: fixture.example}\n')
+    (project/'living-book.yml').write_text('schema: living-book/v1\nbook: {id: fixture, canonical_host: fixture.example}\n')
     selection=project/'projections/resources-working.yml';selection.write_text('resources: []\n')
     source=project/'source.md';source.write_text('public')
     git('add','.');git('-c','user.name=Test','-c','user.email=test@example.invalid','commit','-qm','fixture')

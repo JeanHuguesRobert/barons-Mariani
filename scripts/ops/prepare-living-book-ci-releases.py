@@ -177,10 +177,7 @@ def prove_equivalent_inputs(repo, built, revision, projections):
     for path in (WORKFLOW, CI_ADAPTER):
         equal(path)
     for book, pr in projections.items():
-        for manifest in ("living-book.yml", "manifest.yml"):
-            equal(f"projects/{book}/{manifest}", optional=True)
-        if not any(f"projects/{book}/{m}" in before for m in ("living-book.yml", "manifest.yml")):
-            raise ValueError("Book manifest missing: " + book)
+        equal(f"projects/{book}/living-book.yml")
         provenance(f"projects/{book}/{SELECTION}", pr["selection_revision"])
         for src in pr["resources"]:
             provenance(src["source"], src["source_revision"])

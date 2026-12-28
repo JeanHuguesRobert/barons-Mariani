@@ -37,7 +37,7 @@ def check(root):
     git("config", "user.email", "fixture@example.invalid")
     git("config", "user.name", "Freshness fixture")
     select = "projects/book/" + m.SELECTION
-    manifest = "projects/book/manifest.yml"
+    manifest = "projects/book/living-book.yml"
     source = "research/shared.md"
     write(select, "resources: []\n")
     write(manifest, "book: {id: book, title: Book}\n")

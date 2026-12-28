@@ -2,7 +2,7 @@
   "schema": "living-book.participation/v1",
   "source_repository": "https://github.com/JeanHuguesRobert/barons-Mariani",
   "source_path": "projects/capable",
-  "source_manifest": "manifest.yml",
+  "source_manifest": "living-book.yml",
   "source_issue": 98,
   "institutional_notes": [
     {

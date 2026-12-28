@@ -62,11 +62,11 @@ def verify(repo,revision,book,host,directory,record=None):
         if 'Biographie contributive' not in files['biographie.html'].decode():
             raise ValueError('Missing biography surface')
     inputs={}
-    for name in ('living-book.yml','manifest.yml','projections/back-cover.json','projections/edition-identity.json','projections/biography-references.json','projections/contributive-bindings.json','projections/contributive-observation.json'):
+    for name in ('living-book.yml','projections/back-cover.json','projections/edition-identity.json','projections/biography-references.json','projections/contributive-bindings.json','projections/contributive-observation.json'):
         p=f'projects/{book}/{name}'
         try: inputs[p]=digest(git(repo,revision,p))
         except subprocess.CalledProcessError: pass
-    if not any(n.endswith(('/living-book.yml','/manifest.yml')) for n in inputs):raise ValueError('Tract manifest missing')
+    if f'projects/{book}/living-book.yml' not in inputs:raise ValueError('Tract manifest missing')
     if 'biographie.json' in files:
         name=f'projects/{book}/projections/biography-references.json'
         references=json.loads(git(repo,revision,name))['events'] if name in inputs else []

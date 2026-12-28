@@ -42,6 +42,6 @@ Il reconnaît deux filiations majeures : l'œuvre de Jean Suberbielle, *Histoire
 - [Chronologie historique](chronology/README.md)
 - [Contribuer — huit missions documentaires](contribuer.md)
 - [Épreuve de lecture et préparation de la couverture](press/epreuve-et-couverture.md)
-- [Manifeste](manifest.yml) et [corpus](corpus.yml)
+- [Manifeste](living-book.yml) et [corpus](corpus.yml)
 
 Le modèle éditorial commun est celui du [Livre Vivant](../../research/livre_vivant.md). L'instance doit réutiliser la Living Book Factory, sans générateur particulier. Les sources historiques, les témoignages et leurs interprétations doivent rester distingués. Le chantier est suivi dans [#165](https://github.com/JeanHuguesRobert/barons-Mariani/issues/165).

@@ -80,8 +80,6 @@ def selection_identity(repo, revision, book):
         if not isinstance(data, dict): raise ValueError('Expected YAML mapping: '+path)
         return data, digest(raw)
     manifest_path = prefix+'living-book.yml'
-    if not git(repo, 'ls-tree', revision, '--', manifest_path):
-        manifest_path = prefix+'manifest.yml'
     manifest, manifest_sha = read(manifest_path)
     if manifest.get('schema') != 'living-book/v1' or manifest.get('book', {}).get('id') != book:
         raise ValueError('Working manifest identity mismatch: '+book)
@@ -113,7 +111,7 @@ def verify(repo, revision, book, host, date, directory):
     if date != expected_date: raise ValueError('Working date differs from canonical selection')
     prefix = f'projects/{book}/'
     inputs = d.get('inputs')
-    if not isinstance(inputs, dict) or not inputs or not any(prefix+x in inputs for x in ('living-book.yml','manifest.yml')) or prefix+'site/index.html' not in inputs:
+    if not isinstance(inputs, dict) or not inputs or prefix+'living-book.yml' not in inputs or prefix+'site/index.html' not in inputs:
         raise ValueError('Incomplete working input provenance')
     if any(inputs.get(path) != sha for path, sha in selection_inputs.items()):
         raise ValueError('Working receipt lacks canonical selection provenance')

@@ -3,7 +3,7 @@
   "name": "Capable",
   "canonical_base": "https://capable.acorsica.org",
   "audience": {
-    "source_manifest": "manifest.yml"
+    "source_manifest": "living-book.yml"
   },
   "kicker": "MOUVEMENT CIVIQUE ET POLITIQUE",
   "headline": "Liberté, Égalité, Fraternité. Pour de vrai.",

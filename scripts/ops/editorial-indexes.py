@@ -31,8 +31,6 @@ def project(repo, revision, book, pages, resources):
     mode = cfg.pop("source_selection", "reader")
     if mode == "reader":
         manifest_path = prefix+"living-book.yml"
-        if not exists(manifest_path):
-            manifest_path = prefix+"manifest.yml"
         manifest = yaml.safe_load(read(manifest_path))
         declared = manifest["projection"]["selection"]
         if not re.fullmatch(r"(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-]+\.ya?ml", declared):

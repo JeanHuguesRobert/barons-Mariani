@@ -253,7 +253,7 @@ accueil de lancement préservé et ses propres sections de participation.
 
 La sélection ordonnée de l'édition de travail est désormais
 `projects/capable/projections/reader-working.yml`, déclarée par
-`manifest.yml`. Le JSON (sous-ensemble de YAML) évite un second parseur
+`living-book.yml`. Le JSON (sous-ensemble de YAML) évite un second parseur
 dans l'adaptateur historique. Les 46 documents et leurs parties sont
 communs aux deux moteurs : Livre, Magazine, Cas du Réel, Annexes, Notes
 éditoriales. Les sources de recherche hors projet exigent une sélection

@@ -46,7 +46,7 @@ def main():
     args=parser.parse_args()
     repo=args.repo.resolve();factory=args.factory.resolve();out=args.out.resolve()
     out.mkdir()
-    projects=sorted({Path(p).parent for p in git(repo,'ls-files','projects/*/living-book.yml','projects/*/manifest.yml').splitlines()
+    projects=sorted({Path(p).parent for p in git(repo,'ls-files','projects/*/living-book.yml').splitlines()
                      if len(Path(p).parts)==3})
     if not projects:raise ValueError('No declared Living Books')
     models=[]
@@ -64,7 +64,7 @@ def main():
             f=dest/name
             assert meta=={'sha256':sha(f),'size':f.stat().st_size}
         inputs={}
-        for name in ('living-book.yml','manifest.yml','projections/back-cover.json','projections/edition-identity.json','projections/biography-references.json','projections/contributive-bindings.json','projections/contributive-observation.json'):
+        for name in ('living-book.yml','projections/back-cover.json','projections/edition-identity.json','projections/biography-references.json','projections/contributive-bindings.json','projections/contributive-observation.json'):
             f=project/name
             if f.is_file():inputs[f.relative_to(repo).as_posix()]=sha(f)
         models.append({'book_id':project.name,'model_sha256':model['model_sha256'],'receipt_sha256':sha(dest/'tract.json'),
