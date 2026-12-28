@@ -53,6 +53,8 @@ Santa Mariona di Talcini, au nord de Corte, possède deux absides. Les travaux d
 
 Les vallées du Golo et du Tavignano dessinent un corridor possible entre Mariana, Corte et Aléria, mais les bassins sont distincts et leur jonction réclame un trajet terrestre à documenter. Il ne s'agit pas d'une route romaine déjà prouvée.
 
+Une hypothèse plus précise, apparue le 28 décembre 2026 dans le Livre Vivant de Corte, consiste à tester une **boucle de circulation et de visibilité** : Aléria → Tavignano → Corte / Minesteggio → Ponte Leccia → Golo → mer. Ponte Leccia est documentée comme un carrefour de plusieurs vallées, tandis que le contexte romain de la moyenne vallée du Tavignano comprend le dossier d'un *praesidium* vers Poggio di Venaco / Riventosa. Cela justifie de rechercher, autour de ces corridors, d'éventuels points d'observation ou de signalisation intervisibles, sans présupposer un réseau de tours. Voir la [note dédiée du Livre Vivant de Corte](../../projects/corti/research/reseau-romain-tavignano-golo.md).
+
 ## Minesteggio, jardins nourriciers
 
 JHR témoigne que sa propriété de Minesteggio (variante Monesteggio), sur la rive droite de l'Orta sous le versant ouest de la Serra d'Avena, comportait des jardins maraîchers nourrissant Corte. Il rapporte une longue exploitation par les Castellani, puis le déclin du maraîchage avec les voies routières et l'aménagement de la plaine orientale, suivi d'une reconversion difficile vers l'élevage. L'ancienneté familiale et le détail de cette transition restent à vérifier. Un article de Corse Net Infos du 17 janvier 2019 atteste la vocation maraîchère ancienne et la relance agricole du domaine.
