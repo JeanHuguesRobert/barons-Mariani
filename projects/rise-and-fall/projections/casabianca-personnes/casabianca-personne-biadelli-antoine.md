@@ -32,6 +32,10 @@ Le dictionnaire précise Antoine Philippe Pierre François Xavier Biadelli, colo
 
 *Source : [COUR-DES-COMPTES — Notice François-Xavier : cinq enfants et alliances](https://www.ccomptes.fr/fr/biographies/casabianca-francois-xavier-baron-puis-comte-de).*
 
+Le répertoire des Archives diplomatiques de La Courneuve contient un dossier au nom d’Antoine Philippe Pierre François Xavier Biadelli, concordant avec les prénoms du colonel dans la notice de la Cour des comptes. Dossier non consulté ; ses fonctions et le contenu du dossier restent à déterminer.
+
+*Source : [ARCHIVES-DIPLOMATIQUES-393QO — Carton 399, Personnel 1re série](https://archivesdiplomatiques.diplomatie.gouv.fr/ark%3A/14366/4nfdqhx1z65s).*
+
 ## Parents
 
 - [Philippe-Louis-Mathieu Biadelli](casabianca-personne-biadelli-p.md) — p.146.

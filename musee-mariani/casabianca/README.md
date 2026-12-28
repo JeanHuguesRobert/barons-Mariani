@@ -117,3 +117,7 @@ Quatre entrées indépendantes ajoutées à Lucien Biadelli, dont deux passages 
 ### Deuxième passe de provenance Biadelli
 
 Quatre entrées indépendantes supplémentaires (427 au total), annuaires, sommaire de 1913 et notice CTHS. Graphe inchangé ; les descendants identifiés extérieurement sont documentés dans l’annexe avant extension de la provenance des fiches.
+
+### Provenance extérieure des fiches — Biadelli-Zubiaurre
+
+434 personnes, 677 relations, 433 fiches, 381 personnes enrichies, 435 notices. Trois fiches historiques hors Moussia, cinq liens dont trois hypothétiques. Le générateur résout les sources primaires extérieures dans les notices liées et indique la provenance des relations. Les nombres du bilan Moussia restent des instantanés de sa première exploration.

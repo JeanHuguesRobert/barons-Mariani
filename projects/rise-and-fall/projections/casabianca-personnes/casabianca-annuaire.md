@@ -11,11 +11,11 @@ license: CC BY-SA 4.0
 
 # Annuaire généalogique des Casabianca
 
-Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de Casabianca (2010), complétée par des renvois au récit. Couverture historique des Neri, Rossi, branche d’en haut, branche sénatoriale, Ampugnani, Normandie, Bastia et Donati. Les tableaux de descendance contemporaine sont encore partiels. Les parenthèses de la source indiquent une mention datée, et non une naissance. Les relations sont rapportées par Moussia ; elles ne constituent pas une vérification indépendante des actes.
+Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de Casabianca (2010), complétée par des renvois au récit. Couverture historique des Neri, Rossi, branche d’en haut, branche sénatoriale, Ampugnani, Normandie, Bastia et Donati. Les tableaux de descendance contemporaine sont encore partiels. Les parenthèses de la source indiquent une mention datée, et non une naissance. Les relations distinguent le récit de Moussia, les sources extérieures et les liens hypothétiques ; elles ne constituent pas toutes une vérification des actes.
 
-**430 personnes disposant d’une fiche.**
+**433 personnes disposant d’une fiche.**
 
-**378 fiches enrichies de notices biographiques**, avec distinction entre le récit familial et les sources indépendantes.
+**381 fiches enrichies de notices biographiques**, avec distinction entre le récit familial et les sources indépendantes.
 
 [Lire le chapitre Les Casabianca](https://riseandfall.baronsmariani.org/ressources/casabianca.html) · [Dossier de sources](https://riseandfall.baronsmariani.org/ressources/casabianca-dossier-sources.html) · [Bibliographie et index](https://riseandfall.baronsmariani.org/ressources/casabianca-bibliographie-index.html)
 
@@ -73,6 +73,8 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Jeanne Benigni](casabianca-personne-benigni-jeanne.md) | 1904-08-30 | 2001-05-05 |
 | [Isabelle Berneau](casabianca-personne-berneau-i.md) | — | — |
 | [Antoine Biadelli](casabianca-personne-biadelli-antoine.md) | 1821 | 1873 |
+| [Antoine Xavier Biadelli](casabianca-personne-biadelli-antoine-xavier-1895.md) | 1895-03-12 | — |
+| [Joseph Napoléon Benjamin Raphaël Biadelli](casabianca-personne-biadelli-joseph-napoleon-1893.md) | 1893-07-20 | 1916-07-27 |
 | [Lucien Biadelli](casabianca-personne-biadelli-lucien.md) | — | — |
 | [Philippe-Louis-Mathieu Biadelli](casabianca-personne-biadelli-p.md) | 1783 | 1847 |
 | [Raphaël Biadelli](casabianca-personne-biadelli-raphael.md) | — | 1870-08-06 |
@@ -451,3 +453,4 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Rose-Marie Vittini](casabianca-personne-vittini-rm.md) | 1861-06-27 | 1905-02-18 |
 | [Pierre (récit) / R. (tableau) Vogin](casabianca-personne-vogin-r.md) | — | — |
 | [Catherine Weith](casabianca-personne-weith-c.md) | — | — |
+| [Dolorès Zubiaurre](casabianca-personne-zubiaurre-dolores.md) | — | — |

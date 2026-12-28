@@ -74,6 +74,12 @@ resources:
   - id: casabianca-personne-biadelli-antoine
     route: /ressources/casabianca-personne-biadelli-antoine.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-biadelli-antoine.md
+  - id: casabianca-personne-biadelli-antoine-xavier-1895
+    route: /ressources/casabianca-personne-biadelli-antoine-xavier-1895.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-biadelli-antoine-xavier-1895.md
+  - id: casabianca-personne-biadelli-joseph-napoleon-1893
+    route: /ressources/casabianca-personne-biadelli-joseph-napoleon-1893.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-biadelli-joseph-napoleon-1893.md
   - id: casabianca-personne-biadelli-lucien
     route: /ressources/casabianca-personne-biadelli-lucien.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-biadelli-lucien.md
@@ -1295,6 +1301,9 @@ resources:
   - id: casabianca-personne-zerbi-cecilia
     route: /ressources/casabianca-personne-zerbi-cecilia.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-zerbi-cecilia.md
+  - id: casabianca-personne-zubiaurre-dolores
+    route: /ressources/casabianca-personne-zubiaurre-dolores.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-zubiaurre-dolores.md
   # END generated Casabianca directory
   - id: casabianca-chapitre
     route: /ressources/casabianca.html

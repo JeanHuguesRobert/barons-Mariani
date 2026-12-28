@@ -44,6 +44,20 @@ def generate():
         key=(b['personne'],b['source'],b['localisateur'])
         assert key not in seen,key
         seen.add(key);bios[b['personne']].append(b)
+    # A primary external source must resolve to a linked entry in that person's dossier.
+    source_urls={}
+    for entries in bios.values():
+        for b in entries:
+            if b['url']:source_urls.setdefault(b['source'],b['url'])
+    for p in people:
+        if p['source']!='CASABIANCA-2010-MOUSSIA':
+            assert any(b['source']==p['source'] and b['url'] for b in bios[p['id']]),p['id']
+    for r in rels:
+        assert r['source']=='CASABIANCA-2010-MOUSSIA' or r['source'] in source_urls,r
+    def source_label(p):
+        if p['source']=='CASABIANCA-2010-MOUSSIA':return 'Rose-Marie de Casabianca (2010)'
+        b=next(b for b in bios[p['id']] if b['source']==p['source'] and b['url'])
+        return f'[{p["source"]}]({b["url"]})'
     def name(i):
         p=by[i]
         return ' '.join(v for v in [p['prenoms_alias'],p['nom']] if v) or i
@@ -55,7 +69,7 @@ def generate():
     index='casabianca-annuaire'
     title='Annuaire généalogique des Casabianca'
     content=fm(title)+'\n# '+title+'\n\n'
-    content+='Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de Casabianca (2010), complétée par des renvois au récit. Couverture historique des Neri, Rossi, branche d’en haut, branche sénatoriale, Ampugnani, Normandie, Bastia et Donati. Les tableaux de descendance contemporaine sont encore partiels. Les parenthèses de la source indiquent une mention datée, et non une naissance. Les relations sont rapportées par Moussia ; elles ne constituent pas une vérification indépendante des actes.\n\n'
+    content+='Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de Casabianca (2010), complétée par des renvois au récit. Couverture historique des Neri, Rossi, branche d’en haut, branche sénatoriale, Ampugnani, Normandie, Bastia et Donati. Les tableaux de descendance contemporaine sont encore partiels. Les parenthèses de la source indiquent une mention datée, et non une naissance. Les relations distinguent le récit de Moussia, les sources extérieures et les liens hypothétiques ; elles ne constituent pas toutes une vérification des actes.\n\n'
     content+=f'**{len(ids)} personnes disposant d’une fiche.**\n\n'
     content+=f'**{len(ids & set(bios))} fiches enrichies de notices biographiques**, avec distinction entre le récit familial et les sources indépendantes.\n\n'
     content+='[Lire le chapitre Les Casabianca](https://riseandfall.baronsmariani.org/ressources/casabianca.html) · [Dossier de sources](https://riseandfall.baronsmariani.org/ressources/casabianca-dossier-sources.html) · [Bibliographie et index](https://riseandfall.baronsmariani.org/ressources/casabianca-bibliographie-index.html)\n\n'
@@ -70,7 +84,7 @@ def generate():
         body+=f'Identifiant : `{i}`.\n\n'
         for key,label in [('naissance','Naissance / baptême'),('deces','Décès'),('lieux','Lieux')]:
             if p[key]:body+=f'- **{label} :** {p[key]}\n'
-        body+=f'- **Source :** Rose-Marie de Casabianca (2010), {p["pages_notes"]}.\n- **Statut :** {p["statut_source"]}.\n\n'
+        body+=f'- **Source :** {source_label(p)}, {p["pages_notes"]}.\n- **Statut :** {p["statut_source"]}.\n\n'
         for status,title in [('rapporte','Biographie d’après Moussia'),('source_independante','Sources indépendantes et confrontation')]:
             entries=[b for b in bios[i] if b['statut']==status]
             if entries:
@@ -85,8 +99,9 @@ def generate():
             if items:
                 body+=f'## {title}\n\n'
                 for other,r in items:
-                    qualifier='**Filiation hypothétique** — ' if r['statut']=='hypothese' else ''
-                    body+=f'- {qualifier}{link(other)} — {r["note"] or "Moussia, relevé antérieur"}.\n'
+                    qualifier=('**Filiation hypothétique** — ' if r['relation']=='parent_de' else '**Alliance hypothétique** — ') if r['statut']=='hypothese' else ''
+                    provenance=f' ([{r["source"]}]({source_urls[r["source"]]}))' if r['source']!='CASABIANCA-2010-MOUSSIA' else ''
+                    body+=f'- {qualifier}{link(other)} — {r["note"] or "Moussia, relevé antérieur"}{provenance}.\n'
                 body+='\n'
         result[file(i)]=body.rstrip()+"\n"
     selection=SEL.read_text()

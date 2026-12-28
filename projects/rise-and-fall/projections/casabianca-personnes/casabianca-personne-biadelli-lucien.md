@@ -53,3 +53,12 @@ Le journal annonce les souvenirs du colonel Biadelli publiés par son fils dans 
 L’annuaire situe le comte Biadelli et la comtesse née de Zubiaurre au 42 rue Decamps (Paris 16e), et le comte Antoine à la même adresse. Cette piste historique peut orienter la recherche dans les archives fiscales et les recensements.
 
 *Source : [TOUT-PARIS-1923 — p.456, entrée Biadelli](https://brittlebooks.library.illinois.edu/brittlebooks_closed/Books2009-03/0001toupar/0001touparv01923/0001touparv01923.pdf#page=158).*
+
+## Enfants
+
+- **Filiation hypothétique** — [Joseph Napoléon Benjamin Raphaël Biadelli](casabianca-personne-biadelli-joseph-napoleon-1893.md) — p.232 ; identification du comte avec Lucien à confirmer ([ANNUAIRE-HERALDIQUE-1902](https://www.psbenlyonnais.fr/wp-content/uploads/2014/01/N6562428_PDF_201_300.pdf#page=34)).
+- **Filiation hypothétique** — [Antoine Xavier Biadelli](casabianca-personne-biadelli-antoine-xavier-1895.md) — p.232 ; identification du comte avec Lucien à confirmer ([ANNUAIRE-HERALDIQUE-1902](https://www.psbenlyonnais.fr/wp-content/uploads/2014/01/N6562428_PDF_201_300.pdf#page=34)).
+
+## Conjoints
+
+- **Alliance hypothétique** — [Dolorès Zubiaurre](casabianca-personne-zubiaurre-dolores.md) — p.232 ; identification du comte avec Lucien à confirmer ([ANNUAIRE-HERALDIQUE-1902](https://www.psbenlyonnais.fr/wp-content/uploads/2014/01/N6562428_PDF_201_300.pdf#page=34)).

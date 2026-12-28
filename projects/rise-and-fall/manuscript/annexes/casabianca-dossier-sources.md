@@ -235,3 +235,7 @@ L'audit présente maintenant un bilan de la première exploration en largeur, av
 ### Provenance Biadelli — deuxième recherche extérieure
 
 L’annexe [Manuscrits et provenance](casabianca-manuscrits-provenance.md) est complétée par les annuaires parisiens 1901–1923, la famille Biadelli-Zubiaurre, un sommaire contemporain du récit de 1913 et les pistes de collections Leclerc–Vicaire (1926, vente 2024) et Compiègne (don 1970). Les actes et le fascicule complet restent à consulter.
+
+### Provenance Biadelli — troisième recherche extérieure
+
+Les index consulaires de Buenos Aires (film P14637, actes 1893-57 et 1895-15) précisent l’identité des fils du comte Biadelli ; piste d’arrivée maritime en 1928. Trois fiches historiques nouvelles, cinq liens dont trois hypothétiques ; provenance extérieure explicite dans le générateur. Le dossier 393QO carton 399 et l’inventaire C.70.219 de Compiègne sont désormais des localisateurs précis. Voir [Manuscrits et provenance](casabianca-manuscrits-provenance.md).

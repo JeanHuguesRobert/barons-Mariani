@@ -671,3 +671,8 @@ CERVONI-JEAN-BAPTISTE	parent_de	CERVONI-IRENE	rapporte	CASABIANCA-2010-MOUSSIA	p
 CERVONI-IRENE	parent_de	MAUPOINT-L	rapporte	CASABIANCA-2010-MOUSSIA	p.61
 MAUPOINT-LOUIS-GENERAL	parent_de	MAUPOINT-L	rapporte	CASABIANCA-2010-MOUSSIA	p.61
 CERVONI-ERNEST	conjoint_de	MAGGI-MARIE	rapporte	CASABIANCA-2010-MOUSSIA	p.61
+ZUBIAURRE-DOLORES	parent_de	BIADELLI-JOSEPH-NAPOLEON-1893	rapporte	ANNUAIRE-HERALDIQUE-1902	p.232 ; dates concordantes avec index consulaire
+ZUBIAURRE-DOLORES	parent_de	BIADELLI-ANTOINE-XAVIER-1895	rapporte	ANNUAIRE-HERALDIQUE-1902	p.232 ; dates concordantes avec index consulaire
+BIADELLI-LUCIEN	conjoint_de	ZUBIAURRE-DOLORES	hypothese	ANNUAIRE-HERALDIQUE-1902	p.232 ; identification du comte avec Lucien à confirmer
+BIADELLI-LUCIEN	parent_de	BIADELLI-JOSEPH-NAPOLEON-1893	hypothese	ANNUAIRE-HERALDIQUE-1902	p.232 ; identification du comte avec Lucien à confirmer
+BIADELLI-LUCIEN	parent_de	BIADELLI-ANTOINE-XAVIER-1895	hypothese	ANNUAIRE-HERALDIQUE-1902	p.232 ; identification du comte avec Lucien à confirmer

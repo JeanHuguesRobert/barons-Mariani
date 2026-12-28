@@ -93,3 +93,35 @@ La [notice CTHS de Filippo Luiggi Matteo Biadelli](https://cths.fr/an/savant.php
 ### Suite
 
 Préserver les références des annuaires et du supplément illustré. Rechercher d'abord le mariage de 1890, la naissance des deux fils et l'acte de décès indexé en 1929, puis les fonds des libraires Leclerc et Vicaire et la provenance du don de 1970. Les registres des [successions de Paris](https://archives.paris.fr/archives-numerisees/archives-fiscales/successions) offrent un moyen complémentaire de rechercher la transmission des collections historiques, dans le respect des autorisations applicables. Aucune investigation de succession n'a été effectuée dans cette passe. Les captures des PDF par le moteur de consultation ont échoué ; les données ont été relevées dans les textes indexés, et le contrôle visuel reste à faire. Aucun achat ni contact.
+
+## Troisième passe — les registres consulaires et les collections
+
+### Les Biadelli en Argentine
+
+Le [relevé Gen Francesa des déclarations de naissance du consulat de France à Buenos Aires](https://genfrancesa.com/registros-de-inmigrantes/apellido/biadelli/) donne deux références précises, issues du même film P14637 :
+
+| Personne | Naissance déclarée | Localisateur |
+|---|---|---|
+| Joseph Napoléon Benjamin Raphaël Biadelli | 20 juillet 1893, Paris 16e | 1893, acte 57 |
+| Antoine Xavier Biadelli | 12 mars 1895, Paris 16e | 1895, acte 15 |
+
+Les dates concordent avec l'Annuaire héraldique de 1902. Le relevé indique que les registres originaux sont conservés aux Archives diplomatiques. Les images des actes n'ont pas encore été lues. L'[index de passagers du Hoedic, arrivée à Buenos Aires le 2 mars 1928](https://hebrewsurnames.com/arrival_HOEDIC_1928-03-02), donne Antonio Biadelli Zubiaurre, âgé de 33 ans. Les deux patronymes et l'âge rendent le rapprochement avec Antoine Xavier très plausible ; l'index ne démontre ni sa résidence permanente ni son identité de donateur à Compiègne.
+
+Trois nouvelles fiches historiques (Dolorès, Joseph et Antoine Xavier) sont intégrées avec leurs sources extérieures propres. Les cinq liens comprennent deux maternités rapportées et trois liens hypothétiques (alliance de Lucien et deux paternités) tant que l'identification du comte avec Lucien n'est pas confirmée par les actes. Le lien entre Lucien et le couple Antoine Biadelli–Marie-Henriette de Casabianca reste à vérifier. Les données précédemment signalées comme non intégrées le sont désormais avec cette qualification.
+
+### Un dossier aux Archives diplomatiques
+
+Le [répertoire de La Courneuve, série 393QO](https://archivesdiplomatiques.diplomatie.gouv.fr/ark%3A/14366/4nfdqhx1z65s), et son [inventaire des dossiers nominatifs, carton 399](https://www.diplomatie.gouv.fr/IMG/pdf/mn_393qo_persser1_cle01e725.pdf#page=12), donnent le nom d'Antoine Philippe Pierre François Xavier Biadelli. Les prénoms concordent avec ceux du colonel (1821–1873) dans le dictionnaire de la Cour des comptes, et non avec les seuls prénoms indexés d'Antoine Xavier né en 1895. Le dossier n'a pas été consulté ; ses dates, fonctions et contenu restent à confirmer.
+
+### Leclerc, Vicaire et les collections publiques
+
+- La [notice d'autorité BnF d'Henri Leclerc (1862–1941)](https://catalogue.bnf.fr/ark%3A/12148/cb15436679j) identifie le libraire et ses activités. Une [étude biographique](https://histoire-bibliophilie.blogspot.com/2018/05/essai-de-biographie-du-libraire.html), signalée par la BnF, situe son retrait à La Baule en 1924 ; la lettre de 1926 est donc postérieure à ce retrait. Les catalogues de vente et les correspondances conservées peuvent être interrogés sous ce nom d'autorité.
+- [La Tribune de l'Art, Carlo Marochetti et Napoléon](https://www.latribunedelart.com/carlo-marochetti-et-napoleon-un-rendez-vous-manque-i) identifie Jean Vicaire comme frère aîné de Marcel et fils du bibliophile Georges Vicaire. Elle signale un sonnet d'Eugène Asse offert à Jean en 1897 avec une statuette de Napoléon. La concordance avec le collectionneur de 1926 est plausible ; le lien avec les papiers Biadelli n'est pas établi au-delà du catalogue de 2024. Cette famille de bibliophiles et ses travaux sont une piste de coopération documentaire.
+- Le tableau de Pierre-Désiré Guillemet donné en 1970 au musée de Compiègne est précisément identifié : [La Victoire apportant au Conseil de régence la nouvelle de la bataille gagnée à Magenta](https://histoire-image.org/etudes/napoleon-iii-politique-nationalites), huile sur toile, 1859, 33,5 × 24,5 cm, inventaire **C.70.219**. Le [catalogue scientifique du musée](https://compiegne-peintures.fr/essais/musees_du_second_empire.php), note 91, identifie le donateur comme le comte Biadelli, sans prénom. L'acte de don et son dossier d'acquisition sont les cibles précises d'une future demande au musée. Aucun document ne permet encore de nommer Antoine Xavier comme donateur.
+- Le [catalogue Drouot, lot 52, album Bonaparte de Léonard de Saint-Germain](https://www.gazette-drouot.com/lots/22143091-saint-germain-leonard-de-----), signale une traduction de 1921 de l'acte de naissance de Joseph Bonaparte délivrée par la mairie de Corte et une annotation familiale évoquant Marie Biadelli. Un autre indice de circulation de documents familiaux, sans preuve que l'album ait appartenu au copiste.
+
+### Autres manuscrits : poursuite en largeur
+
+La BnF recense [Napoléon à l'île d'Elbe, Fernand Beaucour, 2000](https://catalogue.bnf.fr/ark%3A/12148/cb376462068), publication de dix feuillets du Centre d'études napoléoniennes. Ne pas l'assimiler à la thèse citée par Moussia. Le [Centre d'études napoléoniennes](https://www.c-e-n.net/publications) et la [notice d'auteur Persée](https://www.persee.fr/authority/279566) fournissent deux entrées pour identifier cette dernière. Le mémoire de Fleur et le manuscrit de Germiny restent à localiser.
+
+La priorité de la prochaine tranche est de retrouver les autres manuscrits (#193) en parallèle de ces références précises, sans répéter les accès bloqués aux mêmes registres. Les données de la présente passe proviennent de notices et d'index publics ; aucun acte original, dossier de don ou correspondance de Leclerc n'a été lu. Aucune demande envoyée, aucun achat.
