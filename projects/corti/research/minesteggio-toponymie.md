@@ -3,7 +3,7 @@ title: "Menasteggio, Menesteggio, Minesteggio — enquête sur un nom de lieu"
 author: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-28"
 last_modified_at: "2026-12-28"
-version: "0.1"
+version: "0.2"
 status: "working-paper"
 document_role: "research-note"
 document_kind: "toponymic-investigation"
@@ -46,6 +46,8 @@ Le dossier [hydro-toponymique et foncier de Minesteghju et Panate](https://githu
 | Menesteggio | inventaire de mai 2007 | [Inventaire des parcs et jardins de Haute-Corse](https://pdn-patrimonia.unicaen.fr/iejp/france/inventaires/Corse/Haute-Corse/FRIEJP_INVHaute-Corse.xml/info/archdesc.html), index ; notice détaillée à raccorder. |
 | Ministeghju | avril 2010 | [Université de Corse, Faculté mondiale de l'eau](https://studia.universita.corsica/article.php?id_art=692&id_rub=79), visite de la source. |
 | Minesteghju | bilan 2012 | [BRGM RP-62162-FR](https://infoterre.brgm.fr/rapports/RP-62162-FR.pdf#page=25), illustration 12, source 11106X0027/SOURCE ; index de recherche consulté. |
+| Minesteja | référence cadastrale 2016, relevée le 28/12/2026 | [OSM node 4141886566](https://www.openstreetmap.org/node/4141886566), place=locality, source DGFiP déclarée ; original cadastral à vérifier. |
+| Minesteghju | relevé OSM le 28/12/2026 | [OSM node 13323794164](https://www.openstreetmap.org/node/13323794164), natural=spring. |
 | Minesteggio | usage contemporain | Désignation patrimoniale et familiale ; [notice de la maison dans l'atlas](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-maison-minesteggio). |
 
 ## Reproduire la lecture du Terrier
@@ -57,3 +59,9 @@ Service WMS IGN : https://data.geopf.fr/wms-r/wms ; version 1.3.0, GetMap, couch
 La variation concerne les deux premières voyelles : Monest-, Menast-, Menest-, Minest-, Minist-. Ne pas imposer une chaîne linéaire de transformations : les graphies administratives, corses, cartographiques et lapidaires peuvent coexister, et désigner le domaine, la source ou le lieu-dit. L'attestation Menasteggio est plus ancienne que la plaque attribuée à Pierre Mariani et invite à reprendre la piste monastique, sans établir une dérivation de monasterium. Les filons ministérial, hydraulique/hospitalier et celui du petit terrain enclos proposé par Tony Toma restent à tester avec des formes historiques comparables et une dérivation phonétique documentée. La relecture lapidaire concerne l'usage moderne, non nécessairement l'origine.
 
 Priorités : identifier la planche et le registre du Terrier, relever l'acte d'acquisition familial et les matrices du cadastre ancien, contrôler la photographie de la plaque, lire les pièces SHD et rechercher les formes orales auprès de locuteurs locaux. Le travail de rapprochement hydrographique doit distinguer la source publique, la source du domaine et la maison : ne pas déduire leur identité du seul toponyme.
+
+## La graphie Minesteja et le repérage hydrographique
+
+Signalée par Jean Hugues Noël Robert le 28 décembre 2026, la forme Minesteja est vérifiée dans les données OSM (nœud 4141886566, 42.3218185, 9.1485314). Elle est située à environ 143 m à l’ouest de la maison. La provenance cadastrale DGFiP et la mise à jour 2016 sont déclarées par OSM, non encore contrôlées dans le cadastre original. La terminaison -eja constitue une piste philologique nouvelle, à confronter à la graphie orale et aux usages cadastraux plutôt que d’en déduire une prononciation ou une étymologie.
+
+Le nœud 13323794164, nommé Minesteghju, signale une source captée (42.3185828, 9.1505544), à environ 372 m au sud de la maison. Son descriptif reprend les débits et l’alimentation des fontaines évoqués dans le dossier hydro-toponymique ; ce rapprochement ne constitue pas une confirmation indépendante des débits. Sa position diverge d’environ 458 m du point donné en septembre (42°19′21″ N, 9°9′0″ E). Le captage exact, l’altitude et la correspondance avec le point BRGM doivent donc être contrôlés. Les trois objets — maison, lieu-dit et source cartographiée — ont chacun une notice distincte dans l’atlas.

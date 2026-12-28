@@ -1582,6 +1582,82 @@
           "url": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/rise-and-fall/manuscript/annexes/revolutions-lumineuses-dossier-sources.md#la-sincère-amitié-en-1778"
         }
       ]
+    },
+    {
+      "id": "corti:place:minesteja-lieu-dit",
+      "name": "Minesteja — lieu-dit",
+      "type": "lieu-dit",
+      "status": "documentary-seed",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1485314,
+          42.3218185
+        ]
+      },
+      "geometry_provenance": {
+        "source": "osm:node:4141886566",
+        "reference": "node/4141886566",
+        "observed_at": "2026-12-28",
+        "role": "Repère toponymique actuel, non délimitation du lieu-dit",
+        "precision": "representative-area",
+        "coordinate_method": "OSM node",
+        "license": "ODbL-1.0"
+      },
+      "sources": [
+        "osm:node:4141886566",
+        "minesteggio-toponymie",
+        "minesteggio-hydro"
+      ],
+      "events": [],
+      "manuscript_chapters": [
+        "manuscript/02b-menasteggio.md"
+      ],
+      "related_links": [
+        {
+          "label": "Enquête sur les graphies du toponyme",
+          "url": "https://corti.acorsica.org/ressources/minesteggio-toponymie.html"
+        }
+      ],
+      "note": "Graphie signalée par Jean Hugues Noël Robert le 28 décembre 2026 et vérifiée dans OSM. La balise source indique « cadastre-dgi-fr source : Direction Générale des Finances Publiques - Cadastre. Mise à jour : 2016 ». Le document cadastral original reste à retrouver. Environ 143 m à l’ouest de la maison de Minesteggio."
+    },
+    {
+      "id": "corti:place:source-minesteghju",
+      "name": "Minesteghju — source captée",
+      "type": "source",
+      "status": "documentary-seed",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1505544,
+          42.3185828
+        ]
+      },
+      "geometry_provenance": {
+        "source": "osm:node:13323794164",
+        "reference": "node/13323794164",
+        "observed_at": "2026-12-28",
+        "role": "Point de source cartographié dans OSM ; identité exacte avec le captage officiel à contrôler",
+        "precision": "mapped-object",
+        "coordinate_method": "OSM node",
+        "license": "ODbL-1.0"
+      },
+      "sources": [
+        "osm:node:13323794164",
+        "minesteggio-toponymie",
+        "minesteggio-hydro"
+      ],
+      "events": [],
+      "manuscript_chapters": [
+        "manuscript/02b-menasteggio.md"
+      ],
+      "related_links": [
+        {
+          "label": "Enquête sur les graphies du toponyme",
+          "url": "https://corti.acorsica.org/ressources/minesteggio-toponymie.html"
+        }
+      ],
+      "note": "OpenStreetMap identifie une source captée alimentant les fontaines de Panate et des Quatre Canons. Environ 372 m au sud de la maison. Le point OSM diffère d’environ 458 m du repère donné dans le dossier hydro-toponymique de septembre (42°19′21″ N, 9°9′0″ E) ; le rapprochement avec le captage officiel reste à vérifier. Il ne s’agit pas de la source privée du domaine."
     }
   ],
   "rule": "References locate topics in source documents. Published geometry is a sourced point of reference, not a surveyed location, historical boundary, protection perimeter or assertion of public access. OpenStreetMap-derived coordinates and object references retain ODbL 1.0 attribution and license; they describe contemporary cartographic reference points, not historical attestations.",

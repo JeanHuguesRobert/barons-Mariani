@@ -818,6 +818,22 @@
       "url": "https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/248078",
       "label": "Archives nationales — extraits du baptême de 1776",
       "kind": "historical-reference"
+    },
+    "osm:node:4141886566": {
+      "url": "https://www.openstreetmap.org/node/4141886566",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Minesteja — lieu-dit",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "osm:node:13323794164": {
+      "url": "https://www.openstreetmap.org/node/13323794164",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Minesteghju — source captée",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
     }
   },
   "events": [

@@ -243,3 +243,5 @@ Chaque notice de document doit conserver son auteur, son titre, sa date (ou inte
 - [1755](https://1755.acorsica.org/) — textes, institutions et histoire révolutionnaire.
 - [Rise & Fall](https://riseandfall.baronsmariani.org/) — trajectoires familiales, foncier, donation et enquête Gaffory.
 - [Musée Mariani des Possibles](https://museum.baronsmariani.org/) — patrimoine et transmission.
+
+- [OSM — Minesteja (lieu-dit)](https://www.openstreetmap.org/node/4141886566) et [OSM — Minesteghju (source)](https://www.openstreetmap.org/node/13323794164), objets relus le 28 décembre 2026, ODbL 1.0.

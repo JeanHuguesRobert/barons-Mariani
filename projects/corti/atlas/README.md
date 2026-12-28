@@ -32,7 +32,7 @@ review:
 
 L'atlas relie le récit aux lieux, aux événements, aux personnes et aux documents, selon l'approche GIS de [Survey](https://github.com/JeanHuguesRobert/survey/blob/main/docs/GIS_IMPACT_ANALYSIS.md) et les travaux cartographiques de [L'Orta](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/orta/atlas/README.md). Il constitue une extension éditoriale dont la projection interactive utilise la brique cartographique générique des Livres Vivants.
 
-Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 51 entrées documentaires, reliées à des références de [Corti d'Eri](https://corti.acorsica.org/ressources/inventaire-cortideri.html) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Trente-neuf entrées disposent d’un repère cartographique, dont 38 repères documentaires et un point hypothétique : neuf issus de Mérimée, vingt-six d’OpenStreetMap, un d’une notice mémorielle et deux fournis par le Principal pour Minesteggio et U Casinu, et le point candidat de la tour de guet (hypothèse personnelle). Douze lieux restent sans géométrie qualifiée.
+Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 53 entrées documentaires, reliées à des références de [Corti d'Eri](https://corti.acorsica.org/ressources/inventaire-cortideri.html) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Quarante et une entrées disposent d’un repère cartographique, dont 40 repères documentaires et un point hypothétique : neuf issus de Mérimée, vingt-huit d’OpenStreetMap, un d’une notice mémorielle et deux fournis par le Principal pour Minesteggio et U Casinu, et le point candidat de la tour de guet (hypothèse personnelle). Douze lieux restent sans géométrie qualifiée.
 
 | Lieu | Nature proposée | Articles de repérage |
 |---|---|---|
@@ -174,3 +174,7 @@ Le [point 38](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place
 ## Trois lieux documentaires supplémentaires
 
 Le couvent des Capucins, U Casinu et le siège historique de La Sincère Amitié sont désormais reliés aux nouveaux chapitres et à la chronologie. Les Capucins et le siège de la loge restent sans coordonnées. U Casinu est désormais le [point 39](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-u-casinu-gaffory), à 42.312069, 9.147867, coordonnées fournies par Jean Hugues Noël Robert le 28 décembre 2026. Minesteggio conserve son point 37 et Talkinon son point candidat 38.
+
+## Minesteja et Minesteghju — deux repères distincts
+
+Le [lieu-dit Minesteja (point 40)](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-minesteja-lieu-dit) et la [source Minesteghju (point 41)](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-source-minesteghju) figurent dans OpenStreetMap. Le premier objet indique une provenance cadastrale DGFiP, mise à jour 2016 ; la source cartographique originale reste à retrouver. Le second repère diffère de la localisation du captage donnée par le dossier de septembre. Voir l’[enquête toponymique](https://corti.acorsica.org/ressources/minesteggio-toponymie.html). Données OSM : ODbL 1.0, © contributeurs OpenStreetMap.
