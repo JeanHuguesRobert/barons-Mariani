@@ -738,6 +738,16 @@
       "kind": "documentary-notice",
       "label": "Corsicafan — Monument aux morts de Corti, lien de localisation",
       "observed_at": "2026-12-28"
+    },
+    "minesteggio-arrete-2026": {
+      "url": "https://politique.pappers.fr/commune/document/3c1b99a6fc76eb7aedbe9f3597d44e92",
+      "kind": "regulatory-document",
+      "label": "Arrêté R20-2026-09-21-00003 du 21 septembre 2026 — Minesteggio"
+    },
+    "terrier-geoplateforme": {
+      "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetCapabilities&VERSION=1.0.0",
+      "kind": "cartographic-source",
+      "label": "Géoplateforme IGN — Plan Terrier V1 et V2"
     }
   },
   "events": [

@@ -1410,6 +1410,36 @@
         "date": "1995-01-24",
         "source": "merimee-11-rue-feracci"
       }
+    },
+    {
+      "id": "corti:place:maison-minesteggio",
+      "name": "Maison de Minesteggio (Menasteggio)",
+      "type": "édifice patrimonial",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.150262,
+          42.32192
+        ]
+      },
+      "status": "documentary-seed",
+      "sources": [
+        "talkinon-geohistory",
+        "minesteggio-arrete-2026",
+        "terrier-geoplateforme"
+      ],
+      "events": [],
+      "manuscript_chapters": [
+        "manuscript/02a-corte-avant-corte.md"
+      ],
+      "geometry_provenance": {
+        "source": "talkinon-geohistory",
+        "reference": "Coordonnées de travail fournies par le Principal",
+        "observed_at": "2026-12-28",
+        "role": "Repère actuel de la maison patrimoniale, fourni par Jean Hugues Noël Robert ; non déduit du géoréférencement du Terrier",
+        "precision": "mapped-object"
+      },
+      "note": "Menasteggio : graphie relevée par Jean Hugues Noël Robert lors de la consultation du Plan Terrier le 28 décembre 2026 ; transcription à confronter à la planche originale. Le nom ancien ne date pas la construction de la maison actuelle. Le domaine agricole et les façades et toitures des éléments bâtis désignés sont inscrits au titre des monuments historiques par arrêté du 21 septembre 2026."
     }
   ],
   "rule": "References locate topics in source documents. Published geometry is a sourced point of reference, not a surveyed location, historical boundary, protection perimeter or assertion of public access. OpenStreetMap-derived coordinates and object references retain ODbL 1.0 attribution and license; they describe contemporary cartographic reference points, not historical attestations.",

@@ -98,7 +98,7 @@ Cette coexistence des formulations est précisément ce qui autorise notre enqu�
 
 Le 28 décembre 2026, le Principal a fourni quatre repères géographiques précis qui permettent pour la première fois de tester la géométrie locale de l'hypothèse :
 
-- **Maison de Minesteggio** : 42.321920, 9.150262 ; lieu patrimonial public et futur centre du Musée Mariani des Possibles ;
+- **Maison de Minesteggio** : 42.321920, 9.150262 ; lieu patrimonial public et futur centre du Musée Mariani des Possibles ; le Principal relève également la graphie « Menasteggio » sur le Plan Terrier le 28 décembre 2026 (lecture à confronter à la planche originale) ;
 - **ruisseau de l'Orta au droit de la maison** : 42.321963, 9.150743 ; repère hydrologique de l'enquête ;
 - **point candidat pour une petite garnison / tour de guet** : 42.324110, 9.153963 ; hypothèse personnelle, sans preuve archéologique à ce stade ;
 - **Santa Mariona**, coordonnées publiques proches : 42.321765, 9.157643.

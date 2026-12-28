@@ -4,7 +4,7 @@ author: unknown
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 date: "2026-12-09"
-version: "0.5"
+version: "0.6"
 last_modified_at: "2026-12-28"
 status: working-paper
 document_role: source
@@ -32,7 +32,7 @@ review:
 
 L'atlas relie le récit aux lieux, aux événements, aux personnes et aux documents, selon l'approche GIS de [Survey](https://github.com/JeanHuguesRobert/survey/blob/main/docs/GIS_IMPACT_ANALYSIS.md) et les travaux cartographiques de [L'Orta](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/orta/atlas/README.md). Il constitue une extension éditoriale dont la projection interactive utilise la brique cartographique générique des Livres Vivants.
 
-Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 46 entrées documentaires, reliées à des références de [Corti d'Eri](https://corti.acorsica.org/ressources/inventaire-cortideri.html) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Trente-six entrées disposent d’un repère cartographique : neuf issus de Mérimée, vingt-six d’OpenStreetMap et un d’une notice mémorielle. Dix lieux restent sans géométrie qualifiée.
+Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 47 entrées documentaires, reliées à des références de [Corti d'Eri](https://corti.acorsica.org/ressources/inventaire-cortideri.html) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Trente-sept entrées disposent d’un repère cartographique : neuf issus de Mérimée, vingt-six d’OpenStreetMap, un d’une notice mémorielle et un fourni par le Principal pour la maison de Minesteggio. Dix lieux restent sans géométrie qualifiée.
 
 | Lieu | Nature proposée | Articles de repérage |
 |---|---|---|
@@ -160,3 +160,7 @@ La projection cartographique permet de choisir trois fonds géoréférencés dif
 Les relevés du Terrier général, engagés après la conquête française, constituent une source sur les propriétés, les usages du sol, les chemins, les bâtiments et les lieux-dits de la fin du XVIIIe siècle. Les [Archives de Corse — données ouvertes](https://data.corsica/datasets/le-plan-terrier-de-la-corse-archive-de-corse-et-de-vincennes) diffusent deux ensembles : 39 rouleaux des Archives de Corse-du-Sud (143 à 181), 38 du ministère de la Défense (1 à 38). La [DRAAF](https://draaf.corse.agriculture.gouv.fr/le-plan-terrier-geo-reference-disponible-a648.html) a publié en 2017 une méthode de géoréférencement et indique des décalages de 50 à 100 m selon les secteurs. Cette indication n’est pas une mesure du décalage propre à Corte, ni de chacune des couches IGN.
 
 Les deux couches WMTS de la Géoplateforme, TERRIER_V1 et TERRIER_V2 (cette dernière identifiée comme numérisation des archives militaires dans les capacités WMS), sont accessibles dans le sélecteur. Les tuiles de la ville haute et du secteur de Minesteggio ont été effectivement chargées et inspectées pour les deux versions le 28 décembre 2026. La transparence permet la comparaison avec le plan actuel. Aucun bâtiment ni parcelle ne reçoit une identification historique sur le seul critère d’une superposition graphique. L’[index par commune de la DRAAF](https://draaf.corse.agriculture.gouv.fr/IMG/ods/quel_plan_pour_ma_commune_cle086657.ods), effectivement relu, associe Corte (Haute-Corse) aux plans 14, 15, 16 et 17. La correspondance avec les cotes des deux ensembles de rouleaux, la planche précise pour chaque lieu, sa date locale, les registres correspondants et le recalage par points homologues restent à établir.
+
+## Minesteggio / Menasteggio — 28 décembre 2026
+
+La [maison de Minesteggio](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-maison-minesteggio) rejoint le répertoire (repère actuel 42.321920, 9.150262, fourni par Jean Hugues Noël Robert et déjà consigné dans l’enquête géohistorique sur Talkinon). Le Principal relève la graphie « Menasteggio » en consultant le Plan Terrier ; cette observation est enregistrée comme variante à confronter à la planche originale, non comme datation de la maison actuelle. L’[arrêté du 21 septembre 2026](https://politique.pappers.fr/commune/document/3c1b99a6fc76eb7aedbe9f3597d44e92) inscrit le domaine agricole et les façades et toitures des éléments bâtis désignés.
