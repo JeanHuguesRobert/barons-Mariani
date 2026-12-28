@@ -24,3 +24,6 @@ resources:
 - id: oeuvres-et-archives
   route: /ressources/oeuvres-et-archives.html
   source: projects/une-vie-parmi-les-possibles/annexes/oeuvres-et-archives.md
+- id: perspectives-2026-12-28
+  route: /ressources/perspectives-2026-12-28.html
+  source: projects/une-vie-parmi-les-possibles/magazine/2026-12-28-perspectives.md

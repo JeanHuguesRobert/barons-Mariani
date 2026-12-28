@@ -3,7 +3,7 @@ id: n2-working
 status: working
 frozen: false
 language: fr
-updated: "2026-12-25"
+updated: "2026-12-28"
 edition_identity: projections/edition-identity.json
 title: "Musée Mariani des Possibles n°2 — Le Musée en train de se faire"
 subtitle: "Le Musée en train de se faire"
@@ -18,6 +18,7 @@ chapters:
 magazine:
   - magazine/2026-11-15-lancement-du-livre-vivant.md
   - magazine/2026-11-15-etat-initial-des-activites.md
+  - magazine/2026-12-28-perspectives.md
 boutique_catalogue: projects/musee/boutique/catalogue.yml
 boutique_public_page: projects/musee/site/boutique.html
 annexes: projects/musee/annexes/README.md

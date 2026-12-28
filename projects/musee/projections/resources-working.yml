@@ -47,3 +47,6 @@ resources:
   - id: activites-2026-11-15
     route: /ressources/activites-2026-11-15.html
     source: projects/musee/magazine/2026-11-15-etat-initial-des-activites.md
+  - id: perspectives-2026-12-28
+    route: /ressources/perspectives-2026-12-28.html
+    source: projects/musee/magazine/2026-12-28-perspectives.md

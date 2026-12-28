@@ -3,7 +3,7 @@ id: reader-working
 status: working
 frozen: false
 title: Mémoires — numéro 2 en préparation
-updated: '2026-12-25'
+updated: '2026-12-28'
 chapters:
 - manuscript/n1/00-ouverture.md
 - manuscript/n1/04-heritages.md
@@ -29,6 +29,7 @@ magazine:
 - magazine/2026-12-24-retrouver-un-lieu-de-debat.md
 - magazine/2026-12-24-premiere-publication.md
 - magazine/2026-12-25-apprendre-a-terminer.md
+- magazine/2026-12-28-perspectives.md
 annexes:
 - annexes/sources-et-questions.md
 - annexes/chronologie.md
