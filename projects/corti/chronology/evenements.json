@@ -1016,6 +1016,21 @@
       "url": "https://pop.culture.gouv.fr/notice/palissy/PM2B000846",
       "label": "Palissy PM2B000846 — tribune d’orgue de Sainte-Croix",
       "kind": "historical-reference"
+    },
+    "saint-pascal-2015": {
+      "url": "https://www.corsicainfurmazione.org/77973/corse-inauguration-de-la-place-paoli-a-corte/2015/",
+      "label": "Corsica Infurmazione, 21 mai 2015, reprise de Corse-Matin : inauguration de la place Paoli",
+      "kind": "historical-reference"
+    },
+    "saint-pascal-calendrier": {
+      "url": "https://nominis.cef.fr/contenus/jour/17-mai.html",
+      "label": "Nominis — Saint Pascal Baylon, 17 mai",
+      "kind": "historical-reference"
+    },
+    "saint-pascal-enquete": {
+      "url": "https://corti.acorsica.org/ressources/saint-pascal.html",
+      "label": "Corti — enquête sur la fête de la Saint-Pascal",
+      "kind": "historical-reference"
     }
   },
   "events": [
@@ -1784,7 +1799,8 @@
       "label": "Courses d'ânes sur le cours Paoli (notice)",
       "evidence": "documentary-notice",
       "sources": [
-        "cortideri:4693"
+        "cortideri:4693",
+        "saint-pascal-enquete"
       ],
       "places": [
         "corti:place:cours-paoli"
@@ -1793,7 +1809,7 @@
         17,
         22
       ],
-      "note": "",
+      "note": "Deux photographies recensées par Corti d’Eri. Le Principal rapporte une tradition de courses d’ânes à la Saint-Pascal en mai ; le rattachement de ces deux photographies au 17 mai 1948 reste à établir.",
       "manuscript_chapters": [
         "manuscript/05-une-ville-au-quotidien.md"
       ]
@@ -3062,6 +3078,28 @@
       "note": "Date de vente, non date de rédaction ; pièce non datée dans le catalogue.",
       "manuscript_chapters": [
         "manuscript/03c-une-ville-qui-se-transforme.md"
+      ]
+    },
+    {
+      "id": "corti:event:saint-pascal-reprise-2015",
+      "start": "2015-05-17",
+      "end": null,
+      "precision": "day",
+      "label": "Reprise de la Saint-Pascal lors de l’inauguration de la place Paoli rénovée",
+      "evidence": "historical-reference",
+      "sources": [
+        "saint-pascal-2015"
+      ],
+      "places": [
+        "corti:place:place-paoli"
+      ],
+      "plan_chapters": [
+        17,
+        22
+      ],
+      "note": "Article du jeudi 21 mai 2015 évoquant le dimanche précédent et la renaissance de la tradition. Nature du programme et date de la cessation antérieure à établir.",
+      "manuscript_chapters": [
+        "manuscript/05-une-ville-au-quotidien.md"
       ]
     }
   ],

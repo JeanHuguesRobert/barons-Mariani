@@ -268,3 +268,5 @@ Chaque notice de document doit conserver son auteur, son titre, sa date (ou inte
 - [Corse Net Infos — San Teofalu, mai 2025](https://www.corsenetinfos.corsica/San-Teofalu-Corte-celebre-son-saint-patron-avec-ferveur_a84697.html)
 - [Palissy PM2B000584 — tableau de saint Théophile](https://pop.culture.gouv.fr/notice/palissy/PM2B000584)
 - [Palissy PM2B000846 — tribune d’orgue de Sainte-Croix](https://pop.culture.gouv.fr/notice/palissy/PM2B000846)
+
+- [La Saint-Pascal à Corte — enquête](https://corti.acorsica.org/ressources/saint-pascal.html) ; [reprise de 2015](https://www.corsicainfurmazione.org/77973/corse-inauguration-de-la-place-paoli-a-corte/2015/), Nominis et Corti d’Eri 4693.

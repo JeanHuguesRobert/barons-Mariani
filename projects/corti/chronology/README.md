@@ -34,7 +34,7 @@ review:
 
 # Chronologie historique de Corte
 
-Sélection de 94 repères : événements historiques et jalons de la recherche archéologique. Les périodes antérieures à 1419 sont abordées dans le chapitre « Corte avant Corte » ; les dates de fouilles et publications ci-dessous ne sont pas celles de l’occupation des sites.
+Sélection de 95 repères : événements historiques et jalons de la recherche archéologique. Les périodes antérieures à 1419 sont abordées dans le chapitre « Corte avant Corte » ; les dates de fouilles et publications ci-dessous ne sont pas celles de l’occupation des sites.
 
 Les synthèses institutionnelles ou historiques permettent de situer les grands événements. Une notice documentaire de Corti d'Eri permet de repérer une photographie ou un texte, sans établir à elle seule chaque détail de sa légende. La date d'un document ne doit pas être confondue avec celle de l'événement qu'il représente. Les dates au jour près sont conservées seulement lorsqu'elles figurent dans la source citée.
 
@@ -181,3 +181,11 @@ La date d’une protection n’est pas celle de la construction. Ces jalons comp
 - 1826 : construction rapportée de Saint-Antoine.
 - 1974 : arrivée du tableau de saint Théophile à Corte.
 - 10 décembre 2026 : vente de l’adresse imprimée pour un monument à Paoli ; la date de l’imprimé reste à établir.
+
+### La Saint-Pascal
+
+| Date | Repère | Source |
+|---|---|---|
+| 2015-05-17 | Reprise de la Saint-Pascal lors de l’inauguration de la place Paoli rénovée | [Corse-Matin repris le 21 mai 2015](https://www.corsicainfurmazione.org/77973/corse-inauguration-de-la-place-paoli-a-corte/2015/) |
+
+La date de la fin de la fête ancienne reste à établir ; voir [l’enquête](https://corti.acorsica.org/ressources/saint-pascal.html).

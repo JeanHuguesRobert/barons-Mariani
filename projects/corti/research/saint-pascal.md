@@ -1,0 +1,59 @@
+---
+title: "La Saint-Pascal à Corte — une fête populaire à retrouver"
+author: "Institut Mariani / C.O.R.S.I.C.A."
+affiliation: "Institut Mariani / C.O.R.S.I.C.A."
+ai_assisted_by: ["ChatGPT GPT-6.2"]
+date: "2026-12-28"
+last_modified_at: "2026-12-28"
+version: "0.1"
+status: working-paper
+document_role: source
+document_kind: research-note
+visibility: public
+lifecycle_state: working
+language: fr
+license: CC BY-SA 4.0
+update_policy: UP-DEFAULT-REVIEWED
+canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/research/saint-pascal.md
+provenance:
+  origin_type: conversation
+  origin_repository: JeanHuguesRobert/barons-Mariani
+  origin_ref: "https://github.com/JeanHuguesRobert/barons-Mariani/issues/188"
+  origin_date: "2026-12-28"
+  derived_from:
+    - http://cortideri.fr/?p=4693
+    - https://www.corsicainfurmazione.org/77973/corse-inauguration-de-la-place-paoli-a-corte/2015/
+    - https://nominis.cef.fr/contenus/jour/17-mai.html
+review:
+  status: unreviewed
+  reviewed_by: []
+---
+
+# La Saint-Pascal à Corte
+
+Le 28 décembre 2026, Jean Hugues Noël Robert rapporte qu'on lui a parlé d'une ancienne fête de la Saint-Pascal à Corte, en mai, avec un mât de cocagne et des courses à dos d'ânes. Il cherche notamment la date à laquelle la tradition a cessé. Cette note conserve le témoignage indirect et les premiers résultats de l'enquête documentaire menée par l'agent.
+
+## Ce qui est établi
+
+- Le [calendrier Nominis](https://nominis.cef.fr/contenus/jour/17-mai.html) célèbre saint Pascal Baylon, franciscain espagnol mort en 1592, le 17 mai. Ne pas confondre le saint et Pascal Paoli, ni présumer que la fête cortenaise était exclusivement religieuse.
+- Le fonds Corti d'Eri recense, sous la [notice 4693](http://cortideri.fr/?p=4693), « Courses d’ânes en mai 1948 sur le cours Paoli », deux photographies. L'index de cette notice est conservé dans le Corpus ; les photographies et leur légende détaillée n'ont pas été relues lors de cette tranche. Le mois concorde avec le souvenir transmis ; il ne suffit pas à attribuer les images au 17 mai.
+- Le [21 mai 2015, Corsica Infurmazione reprend un article de Corse-Matin](https://www.corsicainfurmazione.org/77973/corse-inauguration-de-la-place-paoli-a-corte/2015/). Le dimanche précédent, le 17 mai, la place Paoli rénovée est inaugurée par le maire Tony Sindali ; le texte évoque explicitement la renaissance de la tradition de la Saint-Pascal. Il atteste cette reprise, pas le détail des animations ni la durée de l'interruption.
+- Le mât de cocagne est pour l'instant attesté à Corte par le souvenir transmis au Principal, et non par un document contemporain retrouvé.
+
+## Les fêtes de mai dans le contexte corse
+
+Le rapprochement des jeux populaires et des fêtes de mai est plausible : les courses de chevaux ou d'ânes et les mâts de cocagne sont documentés ailleurs en Corse, notamment dans le récit des réjouissances du 14 juillet 1880 à Bastia ([Cronica di a Corsica](https://www.cronicadiacorsica.ovh/Chronique/Dixneuvieme.html)), et dans un [catalogue de cartes postales anciennes](https://www.gazette-drouot.com/en/auctions/6736-collections--3a-philatelie-documents-cartes-postales-photographies-numismatique?modeDiapo=false&page=7) concernant les fêtes patronales de Sartène. Ces parallèles ne constituent pas une preuve de l'existence du mât à la Saint-Pascal de Corte.
+
+La fête de saint Théophile, le 19 mai, est toujours documentée par l'[Agence du tourisme de la Corse](https://www.visit-corsica.com/fr/Mon-sejour/Manifestations/Toutes-les-manifestations/SAINT-THEOPHILE-DE-CORTE). Elle est très proche dans le calendrier. Il serait intéressant d'établir la relation entre les deux fêtes, sans postuler que l'une a remplacé l'autre.
+
+## Questions à résoudre
+
+- Quelle est la plus ancienne attestation de la Saint-Pascal à Corte ? Quelle est la dernière édition régulière connue avant la reprise de 2015 ?
+- La fête honorait-elle le saint, Pascal Paoli à l'occasion de sa fête, ou les deux ? Quel était le programme religieux et civil ?
+- Où dressait-on le mât de cocagne ? Quel était le parcours des courses d'ânes ? Quels autres jeux ou spectacles y étaient associés ?
+- La reprise de 2015 a-t-elle eu des suites ? Retrouver l'article intégral de Corse-Matin, les programmes municipaux et les témoignages des organisateurs et participants.
+
+Les recherches web n'ont pas fourni la date de cessation ni de preuve indépendante du mât. Priorités : examiner les deux photographies de 1948, les numéros de la presse locale de mi-mai, les comptes et délibérations du comité des fêtes et de la commune, et recueillir des souvenirs datés auprès des anciens Cortenais.
+
+Le récit rejoint le chapitre « Une ville au quotidien », les fiches [cours Paoli](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-cours-paoli) et [place Paoli](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-place-paoli). La tradition des ânes constitue aussi une piste de coopération avec le [Livre Vivant Rossignol](https://rossignol.baronsmariani.org/). Aucun nouveau point de carte n'est nécessaire tant que le lieu exact du mât n'est pas connu.
+

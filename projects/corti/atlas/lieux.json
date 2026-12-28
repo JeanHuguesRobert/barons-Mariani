@@ -201,7 +201,9 @@
         "cortideri:10489",
         "cortideri:10470",
         "cortideri:5780",
-        "osm:relation:10187332"
+        "osm:relation:10187332",
+        "saint-pascal-enquete",
+        "saint-pascal-2015"
       ],
       "events": [
         "corti:event:courses-anes-1948",
@@ -221,7 +223,14 @@
         "precision": "representative-area",
         "coordinate_method": "Overpass out center (bounding box center)",
         "license": "ODbL-1.0"
-      }
+      },
+      "related_links": [
+        {
+          "label": "Enquête sur la Saint-Pascal",
+          "url": "https://corti.acorsica.org/ressources/saint-pascal.html"
+        }
+      ],
+      "note": "La Saint-Pascal (17 mai) est une ancienne tradition locale dont une reprise est attestée en 2015. Les courses d’ânes de mai 1948 et le mât de cocagne rapporté par le Principal font l’objet d’une enquête distincte."
     },
     {
       "id": "corti:place:panate",
@@ -314,12 +323,15 @@
         "cortideri:3935",
         "cortideri:5690",
         "merimee-statue-paoli",
-        "osm:way:804053767"
+        "osm:way:804053767",
+        "saint-pascal-enquete",
+        "saint-pascal-2015"
       ],
       "events": [
         "corti:event:paoli-statue-1854",
         "corti:event:marche-1950",
-        "corti:event:place-paoli-1853"
+        "corti:event:place-paoli-1853",
+        "corti:event:saint-pascal-reprise-2015"
       ],
       "manuscript_chapters": [
         "manuscript/05-une-ville-au-quotidien.md",
@@ -333,7 +345,14 @@
         "precision": "representative-area",
         "coordinate_method": "Overpass out center (bounding box center)",
         "license": "ODbL-1.0"
-      }
+      },
+      "related_links": [
+        {
+          "label": "Enquête sur la Saint-Pascal",
+          "url": "https://corti.acorsica.org/ressources/saint-pascal.html"
+        }
+      ],
+      "note": "La Saint-Pascal (17 mai) est une ancienne tradition locale dont une reprise est attestée en 2015. Les courses d’ânes de mai 1948 et le mât de cocagne rapporté par le Principal font l’objet d’une enquête distincte."
     },
     {
       "id": "corti:place:gare",

@@ -4,7 +4,7 @@ author: unknown
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 date: "2026-12-09"
-version: "0.2"
+version: "0.3"
 status: working-paper
 document_role: source
 document_kind: manuscript-chapter
@@ -64,6 +64,14 @@ Le 19 mai, la fête de saint Théophile conduit elle aussi les habitants à trav
 Une œuvre conservée dans l'Annonciation relie ces traditions à l'histoire politique : le tableau de saint Théophile intervenant auprès du duc de Wurtemberg en faveur de ses compatriotes lors de la révolte corse du XVIIIe siècle. La [notice Palissy PM2B000584](https://pop.culture.gouv.fr/notice/palissy/PM2B000584) indique que cette œuvre, réalisée pour la canonisation et donnée à la Corse par Pie XI, a rejoint Corte en 1974 après un séjour à la cathédrale d'Ajaccio. Elle rappelle que l'histoire des objets, des cérémonies et des images circule au-delà des limites de la ville.
 
 Les fêtes, les itinéraires de procession, les objets et les musiques constituent ainsi un patrimoine vivant, à rapprocher des [lieux de l'atlas](https://corti.acorsica.org/ressources/patrimoine-religieux.html).
+
+## La Saint-Pascal : une fête de mai à retrouver
+
+Le 17 mai, le calendrier catholique célèbre saint Pascal Baylon, franciscain espagnol mort en 1592. Jean Hugues Noël Robert rapporte qu'à Corte, la Saint-Pascal donnait lieu à des courses à dos d'ânes et à un mât de cocagne. Ce souvenir transmis invite à étudier les fêtes populaires qui animaient le cours Paoli.
+
+Le fonds Corti d'Eri recense deux photographies de courses d'ânes sur le cours en mai 1948 ([notice 4693](http://cortideri.fr/?p=4693)). La légende ne précise pas le jour ni la fête. Un autre jalon est certain : le dimanche 17 mai 2015, à l'occasion de l'inauguration de la place Paoli rénovée par la municipalité de Tony Sindali, la presse rapporte la reprise de la tradition de la Saint-Pascal ([article du 21 mai 2015](https://www.corsicainfurmazione.org/77973/corse-inauguration-de-la-place-paoli-a-corte/2015/)). Cela atteste une interruption antérieure, sans en dater le début.
+
+La présence du monument de Pascal Paoli invite à rechercher une éventuelle dimension civique de la fête, distincte du culte de saint Pascal Baylon ; le programme de la fête ancienne est à retrouver. Le mât de cocagne reste un élément de tradition orale à documenter. Une fête de ce type permettait de partager des jeux, de se retrouver et de faire vivre les espaces publics. Le [dossier d'enquête](https://corti.acorsica.org/ressources/saint-pascal.html) recueille ces pistes et les questions à poser aux habitants.
 
 ### Sources
 

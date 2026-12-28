@@ -82,3 +82,7 @@ La notice de Laurent Vidal et Roland Haurillon, [Furiani — San Pancraziu](http
 | [26](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-monument-morts) | Monument aux morts | 1924 |
 
 Les trois premières statues sont documentées par les notices de l'Inventaire général [IA2B001773](https://pop.culture.gouv.fr/notice/merimee/IA2B001773), [IA2B001774](https://pop.culture.gouv.fr/notice/merimee/IA2B001774), [IA2B001768](https://pop.culture.gouv.fr/notice/merimee/IA2B001768). Le monument aux morts, au fond de la place du duc de Padoue, est installé sur un terrain donné à la ville par Pierre Mariani, selon le témoignage familial et la documentation du don par un baron Mariani. Voir [Corsicathèque](https://www.corsicatheque.com/Histoire-patrimoine/Monuments-aux-morts/Monument-aux-morts-de-Corte) et [Rise & Fall](https://riseandfall.baronsmariani.org/). Les trois statues ont des coordonnées OSM contrôlées ; le point 26 est encore un repère approximatif publié, à préciser.
+
+## Une fête populaire à retrouver
+
+La [Saint-Pascal](https://corti.acorsica.org/ressources/saint-pascal.html) fait l’objet d’une enquête sur les réjouissances de mai, le souvenir des courses d’ânes et du mât de cocagne, et la reprise attestée lors de l’inauguration de la place Paoli en 2015.

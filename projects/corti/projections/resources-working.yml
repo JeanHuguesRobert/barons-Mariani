@@ -42,3 +42,6 @@ resources:
 - id: patrimoine-religieux
   route: /ressources/patrimoine-religieux.html
   source: projects/corti/research/patrimoine-religieux.md
+- id: saint-pascal
+  route: /ressources/saint-pascal.html
+  source: projects/corti/research/saint-pascal.md
