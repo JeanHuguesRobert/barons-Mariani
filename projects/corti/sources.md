@@ -226,6 +226,7 @@ Chaque notice de document doit conserver son auteur, son titre, sa date (ou inte
 
 - [Minesteggio — enquête sur les graphies](https://corti.acorsica.org/ressources/minesteggio-toponymie.html) : reprise documentaire du dossier hydro-toponymique, lecture du Terrier V1/V2, références administratives et scientifiques.
 - [Talkinon — enquête géohistorique](https://corti.acorsica.org/ressources/talkinon.html) : gazetteers, hypothèses de localisation et point candidat révisé.
+- [Réseau romain Tavignano–Corte–Golo — enquête](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/research/reseau-romain-tavignano-golo.md) : corridors, seuils, contexte romain et hypothèse de points d'observation intervisibles.
 
 ## Réemploi des enquêtes du Corpus : quatre nouveaux chapitres
 
