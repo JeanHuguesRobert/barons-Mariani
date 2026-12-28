@@ -194,3 +194,5 @@ Le [point 41](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place
 Les repères BD TOPO [Monte Cecu (42)](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-monte-cecu) et [Serra d’Avena (43)](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-serra-d-avena) sont ajoutés sans modifier le point 38. L’[analyse comparative](https://corti.acorsica.org/ressources/talkinon-relief.html) distingue le sommet, le repère GeoNames et les deux hypothèses personnelles.
 
 Le [point 44](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-talkinon-promontoire-sud) précise la recherche sur le promontoire méridional (644,74 m), suivant la description du Principal. Le point 38 est conservé.
+
+Le point 44 reprend les coordonnées affinées par le Principal en 3D : 42.3226416667, 9.1543833333. Le maximum calculé F (13,86 m de distance) reste conservé dans les données de l’étude.

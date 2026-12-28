@@ -1807,21 +1807,21 @@
       "id": "corti:place:talkinon-promontoire-sud",
       "name": "Talkinon — promontoire méridional à tester",
       "type": "hypothèse topographique",
-      "status": "computed-candidate",
+      "status": "principal-hypothesis",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.154457818235871,
-          42.3225298819123
+          9.154383333333334,
+          42.32264166666667
         ]
       },
       "geometry_provenance": {
         "source": "talkinon-relief",
-        "reference": "Maillage RGE ALTI au pas de 10 m, maximum local F",
+        "reference": "Jean Hugues Noël Robert — repérage Google Earth 3D le 28/12/2026",
         "observed_at": "2026-12-28",
-        "role": "Proposition calculée par l’agent à partir de la description du Principal ; emplacement hypothétique, non vestige attesté",
+        "role": "Point proposé par le Principal en 3D, à 13,86 m du maximum local F calculé par l’agent ; hypothèse topographique, non vestige attesté",
         "precision": "hypothesis",
-        "coordinate_method": "Maximum local échantillonné sur la crête, grille WGS84 locale"
+        "coordinate_method": "Conversion des coordonnées DMS communiquées par le Principal ; altitude contrôlée IGN RGE ALTI"
       },
       "sources": [
         "talkinon-relief"
@@ -1837,7 +1837,7 @@
       "manuscript_chapters": [
         "manuscript/02a-corte-avant-corte.md"
       ],
-      "note": "Petit sommet échantillonné à 644,74 m, 139 m au sud-ouest du point 38, avant une descente de 92 m sur 200 m suivant les maxima des coupes est-ouest. Lignes de vue estimées par interpolation sur les grilles 10 m et 50 m : centre de Corte favorable ; Santa Mariona limite négative (−1,02 m). Les profils directs supplémentaires n’ont pu être obtenus (HTTP 429 IGN). À confronter au terrain. Aucun vestige attesté.",
+      "note": "Le Principal situe le promontoire méridional en mode 3D dans Google Earth à 42°19′21,51″ N, 9°9′15,78″ E (644,25 m selon IGN), à 13,86 m du maximum local F calculé indépendamment (644,74 m). Les huit profils directs IGN au pas maximal de 5 m confirment la visibilité théorique du centre de Corte à hauteur d’homme. Santa Mariona : marge −2,87 m à 1,70 m, +0,21 m à 5 m, +1,70 m à 10 m ; la maison de Minesteggio devient visible à 10 m. Le maximum F reste documenté dans l’étude ; le point 38 n’est pas déplacé. Aucun vestige attesté.",
       "related_links": [
         {
           "label": "Étude du relief et méthode",

@@ -220,3 +220,5 @@ L'hypothèse Minesteggio doit être abandonnée ou fortement révisée si :
 L’[analyse mesurée](https://corti.acorsica.org/ressources/talkinon-relief.html) montre que le point 38 (613 m) est masqué vers Corte, contrairement au premier point (653 m) et au sommet effectif du Monte Cecu (754 m). Le point 38 conserve une ligne de vue vers Santa Mariona. La BD TOPO confirme par ailleurs le toponyme de crête Serra d’Avena. Ces résultats orientent les recherches de terrain, sans identifier une structure ancienne.
 
 Précision du Principal : l’emplacement recherché est le promontoire méridional avant la forte descente vers Corte, non le point 38 exact relevé en 2D. Le [test du promontoire sud](https://corti.acorsica.org/ressources/talkinon-relief.html) propose F à 644,74 m (point 44), à confirmer.
+
+Le repérage ultérieur du Principal dans Google Earth 3D (42°19′21,51″ N, 9°9′15,78″ E) converge à 13,86 m avec le promontoire F calculé par l’agent. Le point 44 a été ajusté à ces coordonnées ; les huit profils IGN directs sont documentés dans [l’étude du relief](https://corti.acorsica.org/ressources/talkinon-relief.html).

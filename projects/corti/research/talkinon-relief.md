@@ -4,7 +4,7 @@ author: "Institut Mariani / C.O.R.S.I.C.A."
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-28"
 last_modified_at: "2026-12-28"
-version: "0.2"
+version: "0.3"
 status: working-paper
 document_role: source
 document_kind: research-note
@@ -115,3 +115,22 @@ Les nouvelles requêtes de profils directs ont rencontré une limitation HTTP 42
 | Maison de Minesteggio | −2,50 | −11,16 |
 
 F constitue une proposition mieux située par rapport à la description ; le calcul ne prouve aucune structure. Le [point 44](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-talkinon-promontoire-sud) est ajouté pour permettre au Principal de vérifier sur le terrain. Le point 38 demeure inchangé. Les [échantillons et paramètres](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/research/relief/south-ridge.json) conservent les résultats. Prochaine vérification : profils directs F/G et voisinage, puis observation du rebord et des passages vers le Golo.
+
+## Convergence avec le repérage en 3D du Principal
+
+Le Principal communique le 28 décembre 2026 un point obtenu dans Google Earth en mode 3D : 42°19′21,51″ N, 9°9′15,78″ E, soit 42.3226416667, 9.1543833333. La distance à F est de 13,86 m et celle au point 38 de 130,28 m. L’API IGN donne une altitude de 644,25 m (contre 644,74 m à F). Les deux démarches convergent donc vers le même promontoire. Le point 44 reprend désormais les coordonnées du Principal ; F et G restent dans les données et le récit des calculs.
+
+Huit nouveaux profils directs IGN ont été obtenus, coordonnées explicites contrôlées et pas maximal de 5 m. Marges minimales en mètres, cible à 1,70 m au-dessus du terrain, observateur aux hauteurs indiquées :
+
+| Cible | 1,70 m | 5 m | 10 m |
+|---|---:|---:|---:|
+| Citadelle | +1,15 | +3,86 | +3,87 |
+| Santa Mariona | −2,87 | +0,21 | +1,70 |
+| Annonciation | +1,10 | +2,24 | +2,25 |
+| Place Paoli | +0,98 | +2,51 | +2,52 |
+| Gare | +0,41 | +2,28 | +2,29 |
+| U Casinu | +0,74 | +0,95 | +0,97 |
+| San Giovanni | +0,45 | +1,97 | +1,98 |
+| Maison de Minesteggio | −3,85 | −0,74 | +3,97 |
+
+Une marge positive signifie une ligne de vue théorique dégagée aux points échantillonnés. Les petites marges sont sensibles aux erreurs et à la végétation ; en particulier, Santa Mariona à 5 m reste limite. Ce résultat établit l'intérêt topographique de l'emplacement, non l'existence historique d'une tour. Les [profils numériques directs](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/research/relief/promontoire-3d.json) sont conservés. Le point 38 reste la proposition 2D initiale.
