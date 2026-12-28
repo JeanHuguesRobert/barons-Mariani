@@ -20,6 +20,12 @@ Identifiant : `BOISSONNIN-ML`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.147; p.82 ; mariage 1838 ; quatorze enfants.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse François-Xavier IV en 1838 ; quatorze enfants.
+
+*Source : Moussia (2010), p. 82.*
+
 ## Enfants
 
 - [Pierre-Paul Philippe de Casabianca](casabianca-personne-cas-paul-senateur.md) — p.147.

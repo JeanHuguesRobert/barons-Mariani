@@ -30,3 +30,7 @@ Employé de la télégraphie militaire en 1870 ; Moussia relate son évasion de 
 
 - [François-Xavier IV de Casabianca](casabianca-personne-cas-francois-xavier-iv.md) — p.147.
 - [Marie-Louise Caroline Boissonnin](casabianca-personne-boissonnin-ml.md) — p.147.
+
+## Enfants
+
+- [L. H. de Cas (nom d’usage)](casabianca-personne-cas-reverend-lh-de-cas.md) — p.83, note 1.

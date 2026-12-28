@@ -35,4 +35,4 @@ Identifiant : `CAS-CATHERINE-FXIV`.
 
 ## Conjoints
 
-- [H. Virgitti](casabianca-personne-virgitti-h.md) — p.147.
+- [Henri Virgitti](casabianca-personne-virgitti-h.md) — p.147.

@@ -19,6 +19,12 @@ Identifiant : `CAS-ROSE-EPOUSE-LUCE-IV`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.147; p.83.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fille d'un commandant, épouse Luce IV en 1879 ; union sans enfant.
+
+*Source : Moussia (2010), p. 83.*
+
 ## Conjoints
 
 - [Luce IV de Casabianca](casabianca-personne-cas-luce-iv.md) — p.147.

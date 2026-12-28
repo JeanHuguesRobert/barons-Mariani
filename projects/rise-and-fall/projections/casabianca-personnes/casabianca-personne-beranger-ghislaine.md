@@ -20,6 +20,12 @@ Identifiant : `BERANGER-GHISLAINE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.146.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Roland Cousin, conseiller général de l’Orne ; quatre enfants.
+
+*Source : Moussia (2010), p. 78.*
+
 ## Parents
 
 - [Solange](casabianca-personne-arquinvilliers-solange.md) — p.146.

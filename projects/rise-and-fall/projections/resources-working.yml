@@ -665,6 +665,9 @@ resources:
   - id: casabianca-personne-cas-raphael-iii
     route: /ressources/casabianca-personne-cas-raphael-iii.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-raphael-iii.md
+  - id: casabianca-personne-cas-reverend-lh-de-cas
+    route: /ressources/casabianca-personne-cas-reverend-lh-de-cas.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-reverend-lh-de-cas.md
   - id: casabianca-personne-cas-rinuccio
     route: /ressources/casabianca-personne-cas-rinuccio.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cas-rinuccio.md
@@ -932,6 +935,9 @@ resources:
   - id: casabianca-personne-farinole-a
     route: /ressources/casabianca-personne-farinole-a.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-farinole-a.md
+  - id: casabianca-personne-farinole-vincent
+    route: /ressources/casabianca-personne-farinole-vincent.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-farinole-vincent.md
   - id: casabianca-personne-ferrandi-j
     route: /ressources/casabianca-personne-ferrandi-j.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-ferrandi-j.md

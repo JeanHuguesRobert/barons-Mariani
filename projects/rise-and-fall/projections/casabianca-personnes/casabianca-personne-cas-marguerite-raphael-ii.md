@@ -19,6 +19,12 @@ Identifiant : `CAS-MARGUERITE-RAPHAEL-II`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.146.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Célibataire ; connue personnellement de Guite.
+
+*Source : Moussia (2010), p. 78.*
+
 ## Parents
 
 - [Raphaël II Joseph Marie de Casabianca](casabianca-personne-cas-raphael-ii.md) — p.146.

@@ -18,6 +18,12 @@ Identifiant : `THOMASI-MJ`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.148; p.88.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Pierre-Paul, juge de paix ; trois fils et une fille.
+
+*Source : Moussia (2010), p. 88.*
+
 ## Enfants
 
 - [François-Marie de Casabianca](casabianca-personne-cas-francois-marie-1879.md) — p.148.

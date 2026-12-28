@@ -20,6 +20,12 @@ Identifiant : `CAS-ANNE-1861`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.146.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fille de Raphaël II et Laure Minangoy ; célibataire.
+
+*Source : Moussia (2010), p. 78.*
+
 ## Parents
 
 - [Raphaël II Joseph Marie de Casabianca](casabianca-personne-cas-raphael-ii.md) — p.146.

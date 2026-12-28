@@ -94,3 +94,10 @@
 - Étienne, époux de Marie-Comtesse et père de Felice : p.27 le dit frère de Saveria, mais p.43 dit Étienne-Sébastien sans postérité. Garder les deux identités distinctes jusqu'à l'examen des actes.
 - François-Xavier II : deux fils et deux filles pp.44–45 ; Maria-Santa, épouse de Xavier Casella, désormais identifiée ; l'autre fille demeure sans nom. Ne pas fusionner automatiquement avec la pensionnaire p.113.
 - Jean-François : 27 décembre 1745 selon p.27, 1746 selon le tableau 2. Louis Mariani : 1893–1895 au tableau 3 contre chronologie de p.53. Catherine Testoni : variante d'identification p.20 non résolue.
+
+## Tableaux 5–10 bis — compléments
+
+- Rossi : pp.96–97 et tableau 10 bis donnent Francesco IV père de Quilico III et Pietro-Francesco, de deux unions distinctes. P.112 note 2 attribue les unions à Quilico III, baptisé trois ans avant Pietro-Francesco. Maintenir le graphe concordant ; vérifier actes et manuscrits.
+- Tableau 10 bis : mention 1809 à collationner visuellement entre Marie et Teresa. Pas de correction automatique.
+- P.83 note 1 : le pasteur L. H. de Cas, fils de Louis, offre une clé de recherche en Angleterre. Ne pas supposer l'existence actuelle de descendants ; retrouver les traces historiques.
+- P.78 : Roland Cousin, époux de Ghislaine de Bérenger, conseiller général de l'Orne. Notice enrichie ; prolongements généalogiques à traiter séparément.

@@ -19,6 +19,12 @@ Identifiant : `CAS-URSULE-FXIV`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.147.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Quatorzième enfant du couple François-Xavier IV–Boissonnin, célibataire ; distincte de la première Ursule morte bébé.
+
+*Source : Moussia (2010), p. 84.*
+
 ## Parents
 
 - [François-Xavier IV de Casabianca](casabianca-personne-cas-francois-xavier-iv.md) — p.147.

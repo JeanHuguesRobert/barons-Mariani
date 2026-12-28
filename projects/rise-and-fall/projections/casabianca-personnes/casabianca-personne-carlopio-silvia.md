@@ -18,6 +18,12 @@ Identifiant : `CARLOPIO-SILVIA`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.148; mariage 27 avril 1699 p.87.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Antoine-Simone le 27 avril 1699.
+
+*Source : Moussia (2010), p. 87.*
+
 ## Enfants
 
 - [François-Marie de Casabianca](casabianca-personne-cas-francois-marie-ampu-a.md) — p.148.

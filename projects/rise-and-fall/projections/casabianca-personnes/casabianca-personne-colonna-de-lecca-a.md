@@ -20,10 +20,16 @@ Identifiant : `COLONNA-DE-LECCA-A`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.143; voir tableau 6 pour rapprochement; tableau p.147, renvoi explicite au tableau 3.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse François d’Angelis, descendant des Neri par François-Marie Jean ; alliance entre rameaux de Venzolasca.
+
+*Source : Moussia (2010), p. 84.*
+
 ## Parents
 
 - [Louise de Casabianca](casabianca-personne-cas-louise-fxiv.md) — p.147.
-- [M. A. Colonna de Lecca](casabianca-personne-colonna-de-lecca-ma.md) — p.147.
+- [Marc-Antoine Colonna de Lecca](casabianca-personne-colonna-de-lecca-ma.md) — p.147.
 
 ## Enfants
 

@@ -18,6 +18,12 @@ Identifiant : `AGOSTINI-FRANCOISE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.153; second mariage.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Seconde épouse de Francesco IV ; mère de Pietro-Francesco. La note p.112 décale cette union d'une génération.
+
+*Source : Moussia (2010), p. 97.*
+
 ## Enfants
 
 - [Pietro Francesco de Casabianca](casabianca-personne-cas-pietro-francesco.md) — p.153.

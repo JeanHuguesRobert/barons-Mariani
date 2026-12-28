@@ -110,6 +110,12 @@ L'historien Michel Vergé-Franceschi lui a consacré une [étude substantielle](
 
 Le souvenir de sa mort et de celle de son fils a circulé dans la littérature européenne, notamment chez Felicia Hemans. Il s'est également inscrit dans la Marine française. Le nom d'une famille devient ainsi un bien symbolique collectif : sa transmission échappe désormais à la seule descendance biologique.
 
+### La parenté de Luce et de Raphaël
+
+L'ancêtre commun est Francesco IV (baptisé en 1661). Selon le récit de Moussia pp.96–97 et le tableau 10 bis, il eut Quilico III de sa première union avec Corscia, et Pietro-Francesco de sa seconde union avec Françoise Agostini. Jean-Quilico, père de Luce, et Raphaël sont donc cousins germains par leurs pères, qui sont demi-frères. Raphaël appartient à la génération précédant celle de Luce. La note p.112 attribue par erreur les deux unions de Francesco IV à Quilico III, ce qui contredit le récit et ferait naître Pietro-Francesco en 1689 d'un père baptisé en 1686. Notre graphe suit les deux passages concordants, sous réserve de la collation des actes.
+
+La descendance anglaise de Louis de Casabianca (1840–1915), dans la branche sénatoriale, invite également à nuancer les dates d'extinction des rameaux. Guite rapporte, dans sa note p.83, que le fils de Louis, pasteur anglican, rendit visite à son père à Paris après avoir retrouvé son nom dans un annuaire. Il utilisait la forme « L. H. de Cas ». Une correspondance s'ensuivit, puis les contacts cessèrent. Ce témoignage ouvre une piste de recherche sous un autre patronyme, sans établir l'existence de descendants actuels.
+
 ## Les retrouvailles des Neri et des Rossi
 
 Il serait incomplet de raconter les affrontements des deux branches sans étudier leur rapprochement. Moussia relève deux unions qui renouent les liens entre leurs descendants :

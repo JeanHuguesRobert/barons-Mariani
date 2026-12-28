@@ -20,6 +20,12 @@ Identifiant : `FERY-LOUISE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.146.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Armand de Landevoisin ; deux fils, René et Armand.
+
+*Source : Moussia (2010), p. 77.*
+
 ## Parents
 
 - [Eugénie Marianne Gélormine de Casabianca](casabianca-personne-cas-eugenie-1835.md) — p.146.

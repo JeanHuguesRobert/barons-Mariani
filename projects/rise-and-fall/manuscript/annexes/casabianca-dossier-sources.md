@@ -172,3 +172,19 @@ Les tableaux pp.139–143 ont été rapprochés des notices pp.20, 27–28, 39�
 Les quatre décès infantiles ne sont pas assimilés à quatre nouvelles personnes nommées : le rapprochement de Maria-Graziosa avec la naissance de 1777 est seulement vraisemblable, les autres prénoms restent inconnus. Le récit présente Étienne, époux de Marie-Comtesse et père de Felice, comme frère de Saveria (p.27), mais Étienne-Sébastien est dit sans postérité (p.43). Les deux identifiants restent distincts.
 
 Cette passe est une collation textuelle ciblée, non une nouvelle validation visuelle exhaustive des tableaux. Les actes et les relevés épigraphiques restent à rechercher dans les paquets différés. Les générations contemporaines ne sont pas complétées ici.
+
+### Tableaux 5 à 10 bis — confrontations narratives
+
+Pages 146–150 et 152–153 confrontées au récit pp.77–78, 81–84, 87–90, 95–97 et 112. Deux nouvelles personnes historiques individualisées : Vincent Farinole (1830–1903), père d'Angélique et sénateur selon Moussia, et le pasteur L. H. de Cas, fils de Louis de Casabianca, dont Guite a conservé le souvenir du nom d'usage. Deux liens de filiation ajoutés.
+
+| Ensemble | Résultat et limites |
+|---|---|
+| Branche d'en haut (tableau 5) | Les filiations existantes sont complétées par les notices Féry d'Esclands, Landevoisin, Baille de Coselbonne et d'Arquinvilliers ; le mariage de Ghislaine avec Roland Cousin est mentionné dans sa notice, sans reconstituer de nouvelles générations. |
+| Branche sénatoriale (tableau 6) | Alliances Tomasi, Boissonnin, Virgitti et Colonna de Lecca ; Henri et Marc-Antoine restitués. Le pasteur L. H. de Cas est une piste pour l'Angleterre, distincte d'une affirmation de descendance actuelle. |
+| Ampugnani et Normandie (tableaux 7–8) | Alliances Cascia, Carlopio, Thomasi, Luri, Decoularé-Delafontaine et autres notices rapprochées du récit ; les générations récentes restent partielles. |
+| Bastia (tableau 9) | Notices Camagna, Ferrandi et Benedetti ; Vincent Farinole identifié par le récit. |
+| Rossi (tableaux 10 et 10 bis) | La filiation de Pietro-Francesco et Quilico III comme demi-frères, fils de Francesco IV, est soutenue par pp.96–97 et le tableau 10 bis. La note p.112 est contradictoire et chronologiquement impossible si prise à la lettre. Aucun changement de filiation nécessaire : le graphe suivait déjà ces deux passages concordants. |
+
+La première occurrence Angelo du tableau 10 correspond à Angela dans le récit p.95 ; la seconde, Angelo époux Doria, est conservée séparément. La variante Tardi/Cardi est déjà enregistrée. L'alignement de la mention 1809 entre Marie et Teresa, filles de François II, exige un contrôle visuel de l'original : aucune réattribution conjecturale.
+
+Les notices ajoutées comprennent uniquement les éléments effectivement rapportés par Moussia. La collation textuelle n'est pas une validation visuelle exhaustive des arbres.

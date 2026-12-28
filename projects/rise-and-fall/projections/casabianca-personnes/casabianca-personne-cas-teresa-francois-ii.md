@@ -15,7 +15,7 @@ license: CC BY-SA 4.0
 
 Identifiant : `CAS-TERESA-FRANCOIS-II`.
 
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.153.
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.153; alignement de la mention 1809 à collationner visuellement.
 - **Statut :** rapporte.
 
 ## Parents

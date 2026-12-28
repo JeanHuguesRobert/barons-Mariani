@@ -18,6 +18,12 @@ Identifiant : `CAS-LAURE-BERNARDO`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.148; mariage 1618 p.87.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Bernardo en 1618 ; mère de Simone.
+
+*Source : Moussia (2010), p. 87.*
+
 ## Enfants
 
 - [Simone de Casabianca](casabianca-personne-cas-simone.md) — p.148.

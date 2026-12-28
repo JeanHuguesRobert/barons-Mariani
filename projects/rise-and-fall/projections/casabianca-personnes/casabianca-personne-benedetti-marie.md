@@ -18,6 +18,12 @@ Identifiant : `BENEDETTI-MARIE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.150; p.90.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Louis de Casabianca, chef de bataillon ; union sans enfant.
+
+*Source : Moussia (2010), p. 90.*
+
 ## Conjoints
 
 - [Louis de Casabianca](casabianca-personne-cas-louis-bastia.md) — p.150.

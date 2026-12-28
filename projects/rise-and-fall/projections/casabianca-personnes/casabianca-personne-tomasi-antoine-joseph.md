@@ -18,6 +18,12 @@ Identifiant : `TOMASI-ANTOINE-JOSEPH`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.147; p.82 ; trois enfants morts jeunes.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Originaire de Sorbo-Ocagnano, juge de paix.
+
+*Source : Moussia (2010), p. 82.*
+
 ## Conjoints
 
 - [Marie-Jéronime de Casabianca](casabianca-personne-cas-marie-jeronime-rinuccio.md) — p.147.

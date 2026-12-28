@@ -20,6 +20,12 @@ Identifiant : `COSELBONNE-ILARIA`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.146.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Célibataire ; inhumée à Passy dans la tombe familiale.
+
+*Source : Moussia (2010), p. 77.*
+
 ## Parents
 
 - [Joséphine de Casabianca](casabianca-personne-cas-josephine-1856.md) — p.146.

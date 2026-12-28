@@ -20,6 +20,12 @@ Identifiant : `DECOULARE-MM`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.149; p.88; p.88.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Issue d'une famille de Haute-Normandie ; épouse Antoine-André III, sept enfants.
+
+*Source : Moussia (2010), p. 88.*
+
 ## Enfants
 
 - [Bernard de Casabianca](casabianca-personne-cas-bernard-1915.md) — p.149.

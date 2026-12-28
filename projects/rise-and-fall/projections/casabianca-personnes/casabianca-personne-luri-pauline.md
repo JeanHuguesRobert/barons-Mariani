@@ -18,6 +18,12 @@ Identifiant : `LURI-PAULINE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.148.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse M. Colombani ; leur fille Marie épouse André de Casabianca, branche de Bastia.
+
+*Source : Moussia (2010), p. 88.*
+
 ## Parents
 
 - [Marie-Ludovica de Casabianca](casabianca-personne-cas-marie-ludovica.md) — p.148.

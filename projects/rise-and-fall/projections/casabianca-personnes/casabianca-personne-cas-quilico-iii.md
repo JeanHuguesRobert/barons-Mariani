@@ -17,7 +17,7 @@ Identifiant : `CAS-QUILICO-III`.
 
 - **Naissance / baptême :** bapt. 1686-11-01
 - **Décès :** avant 1771
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.153; p.96.
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.153; p.96; p.112 note 2 confond les unions de son père avec les siennes.
 - **Statut :** rapporte.
 
 ## Biographie d’après Moussia

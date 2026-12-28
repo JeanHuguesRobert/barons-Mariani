@@ -18,6 +18,12 @@ Identifiant : `LANDEVOISIN-ARMAND-FILS`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.146.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Elisabeth de Quatrebarbes ; trois filles.
+
+*Source : Moussia (2010), p. 77.*
+
 ## Parents
 
 - [Louise Féry d'Esclands](casabianca-personne-fery-louise.md) — p.146.

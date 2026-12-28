@@ -20,6 +20,12 @@ Identifiant : `CAS-SIMONE-1931`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.149.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Deux unions, avec Emile Pasquier puis Jacques de Dauskza ; sans postérité.
+
+*Source : Moussia (2010), p. 89.*
+
 ## Parents
 
 - [Antoine-André III de Casabianca](casabianca-personne-cas-antoine-andre-iii.md) — p.149.

@@ -18,6 +18,12 @@ Identifiant : `CORSCIA-EPOUSE-FRANCESCO`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.153; premier mariage.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Première épouse de Francesco IV ; mère de Quilico III d'après récit et tableau 10 bis.
+
+*Source : Moussia (2010), p. 96.*
+
 ## Enfants
 
 - [Quilico III de Casabianca](casabianca-personne-cas-quilico-iii.md) — p.153.

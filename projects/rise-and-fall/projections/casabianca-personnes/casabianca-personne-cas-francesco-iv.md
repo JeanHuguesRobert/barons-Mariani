@@ -17,7 +17,7 @@ Identifiant : `CAS-FRANCESCO-IV`.
 
 - **Naissance / baptême :** bapt. 1661-03-22
 - **Décès :** avant 1726
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.152; naissance tableau p.153; tableau p.153; p.96 : mort avant 1726 ; p.112 : 1661–1725; p.96.
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.152; naissance tableau p.153; tableau p.153; p.96 : mort avant 1726 ; p.112 : 1661–1725; p.96; pp.96–97 et tableau p.153 concordants ; note p.112 décale les mariages d’une génération.
 - **Statut :** rapporte.
 
 ## Biographie d’après Moussia

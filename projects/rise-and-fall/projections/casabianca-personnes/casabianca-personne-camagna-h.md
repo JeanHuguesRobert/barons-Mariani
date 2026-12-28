@@ -18,6 +18,12 @@ Identifiant : `CAMAGNA-H`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.150; p.89.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse du médecin Antoine-André de la branche de Bastia ; sept enfants.
+
+*Source : Moussia (2010), p. 89.*
+
 ## Enfants
 
 - [Denis de Casabianca](casabianca-personne-cas-denis-1852.md) — p.150.

@@ -35,7 +35,7 @@ Chaque page a été classée et rapprochée des localisateurs explicites des TSV
 | Index | 3 |
 | Sommaire | 2 |
 
-Sur 106 pages de récit, 102 portent au moins un renvoi biographique direct après la présente tranche. Avant celle-ci, 10 pages n’en avaient pas (9, 10, 11, 21, 23, 24, 25, 26, 108, 109). Il en reste 4 (9, 21, 23, 24). Les pages sans renvoi sont principalement du contexte historique, déjà partiellement exploité dans le récit ; elles ne sont pas assimilées à des pages ignorées. Le registre atteint 258 personnes enrichies et 299 entrées après la collation des premiers tableaux Neri.
+Sur 106 pages de récit, 102 portent au moins un renvoi biographique direct après la présente tranche. Avant celle-ci, 10 pages n’en avaient pas (9, 10, 11, 21, 23, 24, 25, 26, 108, 109). Il en reste 4 (9, 21, 23, 24). Les pages sans renvoi sont principalement du contexte historique, déjà partiellement exploité dans le récit ; elles ne sont pas assimilées à des pages ignorées. Le registre atteint 304 personnes enrichies et 345 entrées après la collation des tableaux 5–10 bis.
 
 ## Priorités de collation en largeur
 
@@ -130,27 +130,27 @@ B = notices biographiques ; P = personnes ; R = relations ; Bib = bibliographie 
 | 74 | Récit | François-Xavier III et Raphaël II | 4 | 3 | 2 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
 | 75 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
 | 76 | Récit | François-Xavier III et Raphaël II | 3 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
-| 77 | Récit | François-Xavier III et Raphaël II | 4 | 8 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
-| 78 | Récit | François-Xavier III et Raphaël II | 6 | 3 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
+| 77 | Récit | François-Xavier III et Raphaël II | 11 | 8 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
+| 78 | Récit | François-Xavier III et Raphaël II | 10 | 3 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
 | 79 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
 | 80 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
 | 81 | Récit | Branche sénatoriale | 1 | 1 | 0 | 0 | 0 | Renvoi biographique | Carrières, réforme et maison ; collation |
-| 82 | Récit | Branche sénatoriale | 4 | 6 | 0 | 0 | 0 | Renvoi biographique | Carrières, réforme et maison ; collation |
-| 83 | Récit | Branche sénatoriale | 4 | 2 | 0 | 0 | 0 | Renvoi biographique | Carrières, réforme et maison ; collation |
-| 84 | Récit | Branche sénatoriale | 5 | 5 | 8 | 0 | 0 | Renvoi biographique | Carrières, réforme et maison ; collation |
+| 82 | Récit | Branche sénatoriale | 7 | 6 | 0 | 0 | 0 | Renvoi biographique | Carrières, réforme et maison ; collation |
+| 83 | Récit | Branche sénatoriale | 6 | 3 | 1 | 0 | 0 | Renvoi biographique | Carrières, réforme et maison ; collation |
+| 84 | Récit | Branche sénatoriale | 12 | 7 | 8 | 0 | 0 | Renvoi biographique | Carrières, réforme et maison ; collation |
 | 85 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
 | 86 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
-| 87 | Récit | Ampugnani, Normandie, Bastia | 7 | 9 | 0 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
-| 88 | Récit | Ampugnani, Normandie, Bastia | 13 | 15 | 4 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
-| 89 | Récit | Ampugnani, Normandie, Bastia | 7 | 10 | 4 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
-| 90 | Récit | Ampugnani, Normandie, Bastia | 10 | 10 | 0 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
+| 87 | Récit | Ampugnani, Normandie, Bastia | 10 | 9 | 0 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
+| 88 | Récit | Ampugnani, Normandie, Bastia | 17 | 15 | 4 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
+| 89 | Récit | Ampugnani, Normandie, Bastia | 13 | 11 | 5 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
+| 90 | Récit | Ampugnani, Normandie, Bastia | 12 | 10 | 0 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
 | 91 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
 | 92 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
 | 93 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
 | 94 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
-| 95 | Récit | Rossi directs | 11 | 1 | 0 | 0 | 0 | Renvoi biographique | Filiations, variantes et actes #195 |
-| 96 | Récit | Rossi directs | 14 | 10 | 0 | 0 | 0 | Renvoi biographique | Filiations, variantes et actes #195 |
-| 97 | Récit | Rossi directs | 5 | 6 | 0 | 0 | 0 | Renvoi biographique | Filiations, variantes et actes #195 |
+| 95 | Récit | Rossi directs | 13 | 1 | 0 | 0 | 0 | Renvoi biographique | Filiations, variantes et actes #195 |
+| 96 | Récit | Rossi directs | 19 | 11 | 0 | 0 | 0 | Renvoi biographique | Filiations, variantes et actes #195 |
+| 97 | Récit | Rossi directs | 7 | 7 | 0 | 0 | 0 | Renvoi biographique | Filiations, variantes et actes #195 |
 | 98 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
 | 99 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
 | 100 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
@@ -165,7 +165,7 @@ B = notices biographiques ; P = personnes ; R = relations ; Bib = bibliographie 
 | 109 | Récit | Luce, Giocante et Faustine | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrière, mémoire et témoignages ; #193/#196 |
 | 110 | Récit | Luce, Giocante et Faustine | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrière, mémoire et témoignages ; #193/#196 |
 | 111 | Récit | Luce, Giocante et Faustine | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrière, mémoire et témoignages ; #193/#196 |
-| 112 | Récit | Luce, Giocante et Faustine | 1 | 1 | 0 | 0 | 0 | Renvoi biographique | Carrière, mémoire et témoignages ; #193/#196 |
+| 112 | Récit | Luce, Giocante et Faustine | 1 | 3 | 0 | 0 | 0 | Renvoi biographique | Carrière, mémoire et témoignages ; #193/#196 |
 | 113 | Récit | Raphaël III et descendants | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Actes, lettres et sept rameaux ; #194/#195 |
 | 114 | Récit | Raphaël III et descendants | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Actes, lettres et sept rameaux ; #194/#195 |
 | 115 | Récit | Raphaël III et descendants | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Actes, lettres et sept rameaux ; #194/#195 |
@@ -258,3 +258,7 @@ Tableaux 5, 6, 11, 12 et pp.73–74, 120, 123, 127, 179 rapprochés. Sept person
 ## Collation des premiers tableaux Neri
 
 Pages 139–143 confrontées à pp.20, 27–28, 39–45 et 53. Quatre personnes ajoutées, six relations dont deux hypothétiques, 26 entrées biographiques. Les données textuelles nouvelles et les contradictions figurent au dossier des sources. Cette passe ne vaut pas collation visuelle exhaustive.
+
+## Collation des tableaux 5–10 bis
+
+Pages 146–150 et 152–153 confrontées au récit pp.77–78, 81–84, 87–90, 95–97 et 112. Deux personnes et deux relations ajoutées ; 46 entrées biographiques. Contradiction de filiation p.112 explicitée sans modifier le graphe concordant. Voir dossier sources.

@@ -24,6 +24,10 @@ Fille de Vincent Farinole (1830–1903), avocat puis magistrat et sénateur, ép
 
 *Source : Moussia (2010), p. 89.*
 
+## Parents
+
+- [Vincent Farinole](casabianca-personne-farinole-vincent.md) — p.89.
+
 ## Enfants
 
 - [Elisabeth de Casabianca](casabianca-personne-cas-elisabeth-1896.md) — p.150.

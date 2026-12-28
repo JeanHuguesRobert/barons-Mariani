@@ -20,10 +20,16 @@ Identifiant : `COLONNA-DE-LECCA-CAROLINE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.147.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse François Stefanini, magistrat devenu conseiller à la Cour de cassation ; union sans enfant.
+
+*Source : Moussia (2010), p. 84.*
+
 ## Parents
 
 - [Louise de Casabianca](casabianca-personne-cas-louise-fxiv.md) — p.147.
-- [M. A. Colonna de Lecca](casabianca-personne-colonna-de-lecca-ma.md) — p.147.
+- [Marc-Antoine Colonna de Lecca](casabianca-personne-colonna-de-lecca-ma.md) — p.147.
 
 ## Conjoints
 

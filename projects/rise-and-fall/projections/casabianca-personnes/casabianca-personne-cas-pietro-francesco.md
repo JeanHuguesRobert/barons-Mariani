@@ -16,7 +16,7 @@ license: CC BY-SA 4.0
 Identifiant : `CAS-PIETRO-FRANCESCO`.
 
 - **Naissance / baptême :** bapt. 1689-08-05
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.153; p.97.
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.153; p.97; p.112 note 2 contradictoire ; fils de Francesco IV et Françoise Agostini selon pp.96–97 et tableau p.153.
 - **Statut :** rapporte.
 
 ## Biographie d’après Moussia

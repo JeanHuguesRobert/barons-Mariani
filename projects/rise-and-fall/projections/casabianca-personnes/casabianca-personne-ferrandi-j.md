@@ -18,6 +18,12 @@ Identifiant : `FERRANDI-J`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.150; p.90.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Commandant Joseph Ferrandi, époux de Joséphine ; union sans postérité.
+
+*Source : Moussia (2010), p. 90.*
+
 ## Conjoints
 
 - [Joséphine de Casabianca](casabianca-personne-cas-josephine-bastia.md) — p.150.

@@ -18,6 +18,12 @@ Identifiant : `CAS-JULIE-ALPHONSE-II`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.149.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fille d'Alphonse II et Alphonsine Lemoine ; pas d'autre renseignement chez Moussia.
+
+*Source : Moussia (2010), p. 88.*
+
 ## Parents
 
 - [Alphonse II de Casabianca](casabianca-personne-cas-alphonse-ii.md) — p.149.

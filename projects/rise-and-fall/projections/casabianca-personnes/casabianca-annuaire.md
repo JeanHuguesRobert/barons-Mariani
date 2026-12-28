@@ -13,9 +13,9 @@ license: CC BY-SA 4.0
 
 Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de Casabianca (2010), complétée par des renvois au récit. Couverture historique des Neri, Rossi, branche d’en haut, branche sénatoriale, Ampugnani, Normandie, Bastia et Donati. Les tableaux de descendance contemporaine sont encore partiels. Les parenthèses de la source indiquent une mention datée, et non une naissance. Les relations sont rapportées par Moussia ; elles ne constituent pas une vérification indépendante des actes.
 
-**419 personnes disposant d’une fiche.**
+**421 personnes disposant d’une fiche.**
 
-**258 fiches enrichies de notices biographiques**, avec distinction entre le récit familial et les sources indépendantes.
+**304 fiches enrichies de notices biographiques**, avec distinction entre le récit familial et les sources indépendantes.
 
 [Lire le chapitre Les Casabianca](https://riseandfall.baronsmariani.org/ressources/casabianca.html) · [Dossier de sources](https://riseandfall.baronsmariani.org/ressources/casabianca-dossier-sources.html) · [Bibliographie et index](https://riseandfall.baronsmariani.org/ressources/casabianca-bibliographie-index.html)
 
@@ -95,7 +95,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Yvonne Colonna d'Istria](casabianca-personne-colonna-distria-yvonne.md) | 1890 | 1957 |
 | [Angéline Colonna de Lecca](casabianca-personne-colonna-de-lecca-a.md) | 1895 | 1945 |
 | [Caroline Colonna de Lecca](casabianca-personne-colonna-de-lecca-caroline.md) | 1896 | 1970 |
-| [M. A. Colonna de Lecca](casabianca-personne-colonna-de-lecca-ma.md) | — | — |
+| [Marc-Antoine Colonna de Lecca](casabianca-personne-colonna-de-lecca-ma.md) | — | — |
 | [Marie-Françoise Colonna-Ceccaldi](casabianca-personne-colonna-ceccaldi-mf.md) | — | — |
 | [Monique Commentry](casabianca-personne-commentry-monique.md) | 1926 | — |
 | [Corscia](casabianca-personne-corscia-epouse-francesco.md) | — | — |
@@ -109,6 +109,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Charles-Louis de Blois](casabianca-personne-blois-charles-louis.md) | 1930 | 1968 |
 | [Pierre de Buttafoco](casabianca-personne-buttafoco-p.md) | 1753 | 1803 |
 | [Louis de Béranger](casabianca-personne-beranger-l.md) | 1888 | 1964 |
+| [L. H. de Cas (nom d’usage)](casabianca-personne-cas-reverend-lh-de-cas.md) | — | — |
 | [Achille de Casabianca](casabianca-personne-cas-achille-1802.md) | 1802-06 | 1877-03-19 |
 | [Adrien de Casabianca](casabianca-personne-cas-adrien.md) | 1854 | 1920 |
 | [Alain de Casabianca](casabianca-personne-cas-alain-1946.md) | 1946 | 1996 |
@@ -379,6 +380,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Calidonia (Caledonia) Doria](casabianca-personne-doria-calidonia.md) | — | — |
 | [Jacques Doria](casabianca-personne-doria-jacques.md) | — | — |
 | [Angélique Farinole](casabianca-personne-farinole-a.md) | — | — |
+| [Vincent Farinole](casabianca-personne-farinole-vincent.md) | 1830 | 1903 |
 | [Joseph Ferrandi](casabianca-personne-ferrandi-j.md) | — | — |
 | [Ange-Michel Filippi](casabianca-personne-filippi-am.md) | — | — |
 | [Antoine Filippi](casabianca-personne-filippi-a-cambia.md) | — | — |
@@ -436,7 +438,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Marie-Joséphine Thomasi](casabianca-personne-thomasi-mj.md) | — | — |
 | [Antoine-Joseph Tomasi](casabianca-personne-tomasi-antoine-joseph.md) | — | — |
 | [Anne-Marie Velly](casabianca-personne-velly-anne-marie.md) | 1931 | 2007 |
-| [H. Virgitti](casabianca-personne-virgitti-h.md) | — | — |
+| [Henri Virgitti](casabianca-personne-virgitti-h.md) | — | — |
 | [Rose-Marie Vittini](casabianca-personne-vittini-rm.md) | 1861-06-27 | 1905-02-18 |
 | [Pierre (récit) / R. (tableau) Vogin](casabianca-personne-vogin-r.md) | — | — |
 | [Catherine Weith](casabianca-personne-weith-c.md) | — | — |

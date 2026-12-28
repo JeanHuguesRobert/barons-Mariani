@@ -20,6 +20,12 @@ Identifiant : `CAS-PHILIPPE-ANDRE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.149.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Colette Mondet ; une fille.
+
+*Source : Moussia (2010), p. 89.*
+
 ## Parents
 
 - [Antoine-André III de Casabianca](casabianca-personne-cas-antoine-andre-iii.md) — p.149.

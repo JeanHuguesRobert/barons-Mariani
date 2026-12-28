@@ -36,4 +36,4 @@ Identifiant : `CAS-LOUISE-FXIV`.
 
 ## Conjoints
 
-- [M. A. Colonna de Lecca](casabianca-personne-colonna-de-lecca-ma.md) — p.147.
+- [Marc-Antoine Colonna de Lecca](casabianca-personne-colonna-de-lecca-ma.md) — p.147.

@@ -18,6 +18,12 @@ Identifiant : `GIUDICELLI-TERESA`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.153.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Quilico III ; cinq fils selon Moussia.
+
+*Source : Moussia (2010), p. 96–97.*
+
 ## Enfants
 
 - [Giocante IV de Casabianca](casabianca-personne-cas-giocante-iv.md) — p.153.

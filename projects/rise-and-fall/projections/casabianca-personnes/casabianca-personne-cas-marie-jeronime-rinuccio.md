@@ -18,6 +18,12 @@ Identifiant : `CAS-MARIE-JERONIME-RINUCCIO`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.147.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Antoine-Joseph Tomasi, juge de paix ; trois enfants morts jeunes.
+
+*Source : Moussia (2010), p. 82.*
+
 ## Parents
 
 - [Pierre-Paul Rinuccio de Casabianca](casabianca-personne-cas-pierre-paul-rinuccio.md) — p.147.
