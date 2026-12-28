@@ -81,3 +81,9 @@
 - P.65 : le témoignage de François-Xavier III sur ses démêlés avec le baron Mariani, sous-préfet de Corte, fournit une piste transversale pour Rise & Fall. Identifier le titulaire et dater les faits ; ne pas assimiler son attribution de motivations à un fait établi.
 - P.113 : une fille de Joyeux est donnée comme pensionnaire en 1784, alors que Joyeux est né en 1776. Vérifier l’identité et la filiation. P.116 : âge de 73 ans en 1801 incompatible avec la naissance de Raphaël en 1737/1738.
 - Pp.45–49 et 115–117 : les dates révolutionnaires et promotions présentent des divergences internes ; contrôler les pièces, sans correction conjecturale. Voir l’annexe des actes et correspondances.
+
+## Rameaux des sept filles — p.120
+
+- Françoise : six enfants sans noms dans ce passage. Marianne : trois filles non identifiées. Rose : quatre autres positions non résolues ; François de Poli, filleul de Pierre-François p.123, ne doit pas être fusionné automatiquement avec Philippe-Marie.
+- Félicité : deux filles non identifiées ; la fille d'Alexandre n'est pas nommée. Thérèse : cinq enfants non identifiés hors Antoine et Raphaël (filiation commune déduite de leur fraternité, à vérifier). Lucien Biadelli, petit-fils de François-Xavier et copiste de ses Mémoires, reste sans rattachement parental explicite.
+- Marie : p.120 mentionne deux filles, p.127 et tableau 12 ajoutent Antoine ; le graphe le contenait déjà. Pas de doublon.

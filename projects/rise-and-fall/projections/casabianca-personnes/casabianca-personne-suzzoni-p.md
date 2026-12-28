@@ -26,6 +26,11 @@ Identifiant : `SUZZONI-P`.
 
 *Source : Moussia (2010), p. 120.*
 
+## Enfants
+
+- [Dom Jean de Suzzoni](casabianca-personne-suzzoni-dom-jean.md) — p.120.
+- [Raphaël de Suzzoni](casabianca-personne-suzzoni-raphael.md) — p.120.
+
 ## Conjoints
 
 - [Marianne de Casabianca](casabianca-personne-cas-marianne-1777.md) — p.154.

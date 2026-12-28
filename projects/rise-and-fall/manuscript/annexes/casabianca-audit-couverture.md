@@ -35,7 +35,7 @@ Chaque page a été classée et rapprochée des localisateurs explicites des TSV
 | Index | 3 |
 | Sommaire | 2 |
 
-Sur 106 pages de récit, 102 portent au moins un renvoi biographique direct après la présente tranche. Avant celle-ci, 10 pages n’en avaient pas (9, 10, 11, 21, 23, 24, 25, 26, 108, 109). Il en reste 4 (9, 21, 23, 24). Les pages sans renvoi sont principalement du contexte historique, déjà partiellement exploité dans le récit ; elles ne sont pas assimilées à des pages ignorées. Le registre atteint 225 personnes enrichies et 266 entrées.
+Sur 106 pages de récit, 102 portent au moins un renvoi biographique direct après la présente tranche. Avant celle-ci, 10 pages n’en avaient pas (9, 10, 11, 21, 23, 24, 25, 26, 108, 109). Il en reste 4 (9, 21, 23, 24). Les pages sans renvoi sont principalement du contexte historique, déjà partiellement exploité dans le récit ; elles ne sont pas assimilées à des pages ignorées. Le registre atteint 232 personnes enrichies et 273 entrées après la collation des rameaux.
 
 ## Priorités de collation en largeur
 
@@ -126,8 +126,8 @@ B = notices biographiques ; P = personnes ; R = relations ; Bib = bibliographie 
 | 70 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
 | 71 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
 | 72 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
-| 73 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
-| 74 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
+| 73 | Récit | François-Xavier III et Raphaël II | 2 | 1 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
+| 74 | Récit | François-Xavier III et Raphaël II | 4 | 3 | 2 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
 | 75 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
 | 76 | Récit | François-Xavier III et Raphaël II | 3 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
 | 77 | Récit | François-Xavier III et Raphaël II | 4 | 8 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
@@ -173,7 +173,7 @@ B = notices biographiques ; P = personnes ; R = relations ; Bib = bibliographie 
 | 117 | Récit | Raphaël III et descendants | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Actes, lettres et sept rameaux ; #194/#195 |
 | 118 | Récit | Raphaël III et descendants | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Actes, lettres et sept rameaux ; #194/#195 |
 | 119 | Récit | Raphaël III et descendants | 8 | 0 | 0 | 0 | 0 | Renvoi biographique | Actes, lettres et sept rameaux ; #194/#195 |
-| 120 | Récit | Raphaël III et descendants | 13 | 9 | 0 | 0 | 0 | Renvoi biographique | Actes, lettres et sept rameaux ; #194/#195 |
+| 120 | Récit | Raphaël III et descendants | 19 | 15 | 12 | 0 | 0 | Renvoi biographique | Actes, lettres et sept rameaux ; #194/#195 |
 | 121 | Récit | Raphaël III et descendants | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Actes, lettres et sept rameaux ; #194/#195 |
 | 122 | Récit | Raphaël III et descendants | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Actes, lettres et sept rameaux ; #194/#195 |
 | 123 | Récit | Raphaël III et descendants | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Actes, lettres et sept rameaux ; #194/#195 |
@@ -232,7 +232,7 @@ B = notices biographiques ; P = personnes ; R = relations ; Bib = bibliographie 
 | 176 | Patrimoine | Mémoire navale | 0 | 0 | 0 | 0 | 0 | Annexe existante | Annexe patrimoniale ; archives et monuments #196 |
 | 177 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
 | 178 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
-| 179 | Bibliographie | Bibliographie | 0 | 0 | 0 | 22 | 0 | Relevé existant | Références structurées ; localisation différée |
+| 179 | Bibliographie | Bibliographie | 1 | 1 | 0 | 22 | 0 | Relevé existant | Références structurées ; localisation différée |
 | 180 | Bibliographie | Bibliographie | 0 | 0 | 0 | 21 | 0 | Relevé existant | Références structurées ; localisation différée |
 | 181 | Bibliographie | Bibliographie | 0 | 0 | 0 | 17 | 0 | Relevé existant | Références structurées ; localisation différée |
 | 182 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
@@ -250,3 +250,7 @@ B = notices biographiques ; P = personnes ; R = relations ; Bib = bibliographie 
 ## Suite de la collation : actes et correspondances
 
 La première passe sur les longues notices (pp.45–49, 62–76, 113–118) a produit [un inventaire de 67 unités documentaires](casabianca-actes-correspondances.md). La couverture du contexte pp.23–24 est enrichie dans le chapitre sans créer de notices artificielles. Les comptages des TSV ci-dessus demeurent inchangés. Cette étape ne constitue pas une collation de chaque assertion ni des originaux.
+
+## Collation des sept rameaux
+
+Tableaux 5, 6, 11, 12 et pp.73–74, 120, 123, 127, 179 rapprochés. Sept personnes historiques individualisées, douze relations ajoutées, dont deux arêtes pour une même filiation hypothétique. Voir le dossier des sources : 13 enfants nommés reliés sur 33 positions, dont un rattachement à confirmer. Les tableaux ne sont pas considérés comme exhaustifs.

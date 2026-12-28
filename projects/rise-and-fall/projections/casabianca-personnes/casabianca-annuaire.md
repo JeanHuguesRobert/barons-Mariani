@@ -13,9 +13,9 @@ license: CC BY-SA 4.0
 
 Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de Casabianca (2010), complétée par des renvois au récit. Couverture historique des Neri, Rossi, branche d’en haut, branche sénatoriale, Ampugnani, Normandie, Bastia et Donati. Les tableaux de descendance contemporaine sont encore partiels. Les parenthèses de la source indiquent une mention datée, et non une naissance. Les relations sont rapportées par Moussia ; elles ne constituent pas une vérification indépendante des actes.
 
-**407 personnes disposant d’une fiche.**
+**414 personnes disposant d’une fiche.**
 
-**225 fiches enrichies de notices biographiques**, avec distinction entre le récit familial et les sources indépendantes.
+**232 fiches enrichies de notices biographiques**, avec distinction entre le récit familial et les sources indépendantes.
 
 [Lire le chapitre Les Casabianca](https://riseandfall.baronsmariani.org/ressources/casabianca.html) · [Dossier de sources](https://riseandfall.baronsmariani.org/ressources/casabianca-dossier-sources.html) · [Bibliographie et index](https://riseandfall.baronsmariani.org/ressources/casabianca-bibliographie-index.html)
 
@@ -72,7 +72,9 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Jeanne Benigni](casabianca-personne-benigni-jeanne.md) | 1904-08-30 | 2001-05-05 |
 | [Isabelle Berneau](casabianca-personne-berneau-i.md) | — | — |
 | [Antoine Biadelli](casabianca-personne-biadelli-antoine.md) | 1821 | 1873 |
+| [Lucien Biadelli](casabianca-personne-biadelli-lucien.md) | — | — |
 | [Philippe-Louis-Mathieu Biadelli](casabianca-personne-biadelli-p.md) | 1783 | 1847 |
+| [Raphaël Biadelli](casabianca-personne-biadelli-raphael.md) | — | 1870-08-06 |
 | [Maria-Ursula Biguglia](casabianca-personne-biguglia-maria-ursula.md) | 1749 | 1826 |
 | [Jeannine Blonnex](casabianca-personne-blonnex-jeannine.md) | 1930 | 2009 |
 | [Marie-Louise Caroline Boissonnin](casabianca-personne-boissonnin-ml.md) | 1819 | 1906-01-22 |
@@ -333,12 +335,15 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [L. de Maupoint de Vandeuil](casabianca-personne-maupoint-l.md) | 1809 | 1870 |
 | [Louis de Poli](casabianca-personne-poli-l.md) | 1786 | — |
 | [Nina de Poli](casabianca-personne-poli-nina.md) | 1800-03-11 | 1866-11-16 |
+| [Philippe-Marie de Poli](casabianca-personne-poli-philippe-marie.md) | — | — |
 | [Elisabeth de Quatrebarbes](casabianca-personne-quatrebarbes-elisabeth.md) | — | — |
 | [Antoine de Rivarola](casabianca-personne-rivarola-antoine.md) | — | 1821 |
 | [Dominique-Charles de Rivarola](casabianca-personne-rivarola-dominique-charles.md) | 1772-10-04 | 1844-12-21 |
 | [Désirée de Rivarola](casabianca-personne-rivarola-desiree.md) | 1800 | 1875 |
 | [Fanny de Rivarola](casabianca-personne-rivarola-fanny.md) | 1809-10-17 | 1852-05-26 |
+| [Dom Jean de Suzzoni](casabianca-personne-suzzoni-dom-jean.md) | — | — |
 | [Philippe-Jean de Suzzoni](casabianca-personne-suzzoni-p.md) | 1769 | 1843 |
+| [Raphaël de Suzzoni](casabianca-personne-suzzoni-raphael.md) | — | 1870-08-06 |
 | [Guy de Sède](casabianca-personne-sede-guy.md) | 1927 | 1984 |
 | [S. de Valroger](casabianca-personne-valroger-s.md) | — | — |
 | [Adélaïde de Vidau](casabianca-personne-vidau-adelaide.md) | 1842-08-23 | 1913-05-26 |
@@ -410,6 +415,8 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Henri Piazza](casabianca-personne-piazza-h.md) | — | 1933-03-28 |
 | [Orsola-Felice Raffali](casabianca-personne-raffali-orsola.md) | — | — |
 | [M. Reymond](casabianca-personne-reymond-m.md) | — | — |
+| [Alexandre Rigo](casabianca-personne-rigo-alexandre.md) | — | — |
+| [Antoine-Vincent Rigo](casabianca-personne-rigo-antoine-vincent.md) | 1810 | 1887 |
 | [Henri Rigo](casabianca-personne-rigo-h.md) | — | — |
 | [Jean Robert](casabianca-personne-rob-jean-1903.md) | 1903 | 1969-12-27 |
 | [Marguerite Robert](casabianca-personne-rob-marguerite-1940.md) | 1940-12-12 | 1993-09-09 |

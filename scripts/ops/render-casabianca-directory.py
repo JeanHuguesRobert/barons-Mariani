@@ -33,8 +33,8 @@ def generate():
         assert a not in active,'cycle '+a
         for b in graph[a]:visit(b,active|{a})
     for a in by:visit(a,set())
-    # Selection of historical records from the collated tables; modern branches remain partial.
-    ids={p['id'] for p in people if re.search(r'tableau p\.(139|140|141|142|143|144|145|146|147|148|149|150|152|153|154|155|156|157|158)\b',p['pages_notes'],re.I)}-EXCLUDED
+    # Selection of historical records from tables or explicitly selected historical narrative; modern branches remain partial.
+    ids={p['id'] for p in people if re.search(r'tableau p\.(139|140|141|142|143|144|145|146|147|148|149|150|152|153|154|155|156|157|158)\b',p['pages_notes'],re.I) or 'sélection historique hors tableaux' in p['pages_notes']}-EXCLUDED
     bios=collections.defaultdict(list)
     seen=set()
     for b in rows('biographies.tsv'):

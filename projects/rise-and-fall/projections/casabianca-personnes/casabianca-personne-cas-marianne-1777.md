@@ -35,6 +35,11 @@ Marie-Anne (Marianne) bénéficie en 1784 d'une place à Saint-Cyr ; Moussia sig
 - [Raphaël III de Casabianca](casabianca-personne-cas-raphael-iii.md) — p.154.
 - [Maria-Ursula Biguglia](casabianca-personne-biguglia-maria-ursula.md) — p.154.
 
+## Enfants
+
+- [Dom Jean de Suzzoni](casabianca-personne-suzzoni-dom-jean.md) — p.120.
+- [Raphaël de Suzzoni](casabianca-personne-suzzoni-raphael.md) — p.120.
+
 ## Conjoints
 
 - [Philippe-Jean de Suzzoni](casabianca-personne-suzzoni-p.md) — p.154.

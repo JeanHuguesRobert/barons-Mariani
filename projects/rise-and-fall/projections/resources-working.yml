@@ -71,9 +71,15 @@ resources:
   - id: casabianca-personne-biadelli-antoine
     route: /ressources/casabianca-personne-biadelli-antoine.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-biadelli-antoine.md
+  - id: casabianca-personne-biadelli-lucien
+    route: /ressources/casabianca-personne-biadelli-lucien.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-biadelli-lucien.md
   - id: casabianca-personne-biadelli-p
     route: /ressources/casabianca-personne-biadelli-p.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-biadelli-p.md
+  - id: casabianca-personne-biadelli-raphael
+    route: /ressources/casabianca-personne-biadelli-raphael.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-biadelli-raphael.md
   - id: casabianca-personne-biguglia-maria-ursula
     route: /ressources/casabianca-personne-biguglia-maria-ursula.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-biguglia-maria-ursula.md
@@ -1115,6 +1121,9 @@ resources:
   - id: casabianca-personne-poli-nina
     route: /ressources/casabianca-personne-poli-nina.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-poli-nina.md
+  - id: casabianca-personne-poli-philippe-marie
+    route: /ressources/casabianca-personne-poli-philippe-marie.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-poli-philippe-marie.md
   - id: casabianca-personne-quatrebarbes-elisabeth
     route: /ressources/casabianca-personne-quatrebarbes-elisabeth.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-quatrebarbes-elisabeth.md
@@ -1124,6 +1133,12 @@ resources:
   - id: casabianca-personne-reymond-m
     route: /ressources/casabianca-personne-reymond-m.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-reymond-m.md
+  - id: casabianca-personne-rigo-alexandre
+    route: /ressources/casabianca-personne-rigo-alexandre.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-rigo-alexandre.md
+  - id: casabianca-personne-rigo-antoine-vincent
+    route: /ressources/casabianca-personne-rigo-antoine-vincent.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-rigo-antoine-vincent.md
   - id: casabianca-personne-rigo-h
     route: /ressources/casabianca-personne-rigo-h.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-rigo-h.md
@@ -1169,9 +1184,15 @@ resources:
   - id: casabianca-personne-stefanini-f
     route: /ressources/casabianca-personne-stefanini-f.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-stefanini-f.md
+  - id: casabianca-personne-suzzoni-dom-jean
+    route: /ressources/casabianca-personne-suzzoni-dom-jean.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-suzzoni-dom-jean.md
   - id: casabianca-personne-suzzoni-p
     route: /ressources/casabianca-personne-suzzoni-p.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-suzzoni-p.md
+  - id: casabianca-personne-suzzoni-raphael
+    route: /ressources/casabianca-personne-suzzoni-raphael.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-suzzoni-raphael.md
   - id: casabianca-personne-taddei-jf
     route: /ressources/casabianca-personne-taddei-jf.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-taddei-jf.md

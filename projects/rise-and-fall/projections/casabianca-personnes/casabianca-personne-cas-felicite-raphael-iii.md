@@ -29,6 +29,11 @@ Identifiant : `CAS-FELICITE-RAPHAEL-III`.
 - [Raphaël III de Casabianca](casabianca-personne-cas-raphael-iii.md) — p.154.
 - [Maria-Ursula Biguglia](casabianca-personne-biguglia-maria-ursula.md) — p.154.
 
+## Enfants
+
+- [Antoine-Vincent Rigo](casabianca-personne-rigo-antoine-vincent.md) — p.120.
+- [Alexandre Rigo](casabianca-personne-rigo-alexandre.md) — p.120.
+
 ## Conjoints
 
 - [Henri Rigo](casabianca-personne-rigo-h.md) — p.154.

@@ -33,6 +33,7 @@ Identifiant : `CAS-ROSE-1789`.
 ## Enfants
 
 - [Nina de Poli](casabianca-personne-poli-nina.md) — p.147.
+- [Philippe-Marie de Poli](casabianca-personne-poli-philippe-marie.md) — p.120.
 
 ## Conjoints
 

@@ -24,6 +24,11 @@ Procureur impérial près les tribunaux d'Ajaccio puis de Bastia ; épouse Féli
 
 *Source : Moussia (2010), p. 120.*
 
+## Enfants
+
+- [Antoine-Vincent Rigo](casabianca-personne-rigo-antoine-vincent.md) — p.120.
+- [Alexandre Rigo](casabianca-personne-rigo-alexandre.md) — p.120.
+
 ## Conjoints
 
 - [Félicité de Casabianca](casabianca-personne-cas-felicite-raphael-iii.md) — p.154.

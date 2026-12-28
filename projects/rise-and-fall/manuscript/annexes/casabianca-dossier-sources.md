@@ -139,3 +139,21 @@ Les 192 pages sont classées dans l’audit lié ci-dessus. 225 personnes enrich
 ### Individualisation des grandes notices
 
 [Actes, correspondances et témoignages](casabianca-actes-correspondances.md) : 67 unités de repérage dans les notices de Joseph-Marie, François-Xavier III et Raphaël III, dont 18 entrées reprises de l’inventaire explicite de Moussia p.45. Contexte pp.23–24 enrichi dans le chapitre. Les originaux ne sont pas déclarés retrouvés ; la recherche reste différée dans #193 et #195.
+
+### Les sept filles de Raphaël : contrôle des rameaux
+
+Confrontation des pp.120 et 123 avec les tableaux 5, 6, 11 et 12 (pp.146–147, 154–155), puis des notices pp.73–74, 127 et de la bibliographie p.179. Les chiffres décrivent les enfants directs rapportés ou identifiés dans le graphe, non la descendance totale.
+
+| Fille | Alliance | Enfants annoncés ou dénombrés chez Moussia | Enfants nommés reliés dans le graphe | Reste à identifier |
+|---|---|---:|---:|---|
+| Françoise | Buttafoco | 6 | 0 | 6 ; trois rameaux avec descendance |
+| Maria-Ilaria | Casabianca (Joyeux) | 2 (tableau 5) | 2 | Descendances des filles, notamment Biadelli et Cervoni |
+| Marianne | Suzzoni | 5 | 2 | 3 filles |
+| Marie | Rivarola | 3 (p.127, tableau 12), deux filles p.120 | 3 | Contrôler dates et union ; prolongements Donati |
+| Rose | Poli | 6 | 2 | 4 ; François de Poli, filleul cité p.123, à identifier |
+| Félicité | Rigo | 4 | 2 | 2 filles ; petite-fille non nommée |
+| Thérèse | Biadelli | 7 | 2 dont 1 filiation à confirmer | 5 ; Lucien et la descendance d'Antoine à raccorder |
+
+Au total, 33 enfants annoncés ou dénombrés, dont 13 nommés et reliés (une filiation hypothétique). Les 20 autres positions demeurent des lacunes, non des fiches fictives. Antoine Rivarola, mort en 1821, ne figure pas dans l'énumération des deux filles p.120, mais est nommé p.127 et dans le tableau 12 ; il figurait déjà dans le graphe.
+
+Sept personnes historiques ont été individualisées, dont Lucien Biadelli, sans lui attribuer de parents non explicitement établis. Son rôle de copiste des Mémoires manuscrits (p.179) explique une partie de la conservation des sources utilisées par Moussia. Les branches Buttafoco, Suzzoni, Poli, Rigo et Biadelli constituent un prolongement concret de la limite qu'elle formule p.123.

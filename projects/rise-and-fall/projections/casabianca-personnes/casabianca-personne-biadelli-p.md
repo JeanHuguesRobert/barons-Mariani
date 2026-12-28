@@ -29,6 +29,7 @@ Identifiant : `BIADELLI-P`.
 ## Enfants
 
 - [Antoine Biadelli](casabianca-personne-biadelli-antoine.md) — p.146.
+- **Filiation hypothétique** — [Raphaël Biadelli](casabianca-personne-biadelli-raphael.md) — pp.74, 120 ; frère d’Antoine, filiation commune à confirmer.
 
 ## Conjoints
 
