@@ -59,6 +59,7 @@ review:
 6. **Jean-Marie Arrighi & Olivier Jehasse**, *Histoire de la Corse et des Corses*, Perrin, 2008.
 7. **Franco Venturi**, *Settecento riformatore : La prima crisi dell'Antico Regime (1768–1776)*, Einaudi, Turin, 1979 (consacrant un chapitre majeur à la crise corse dans les Lumières).
 8. **Elinor Ostrom**, *Governing the Commons: The Evolution of Institutions for Collective Action*, Cambridge University Press, 1990 (grille conceptuelle de capture des corps intermédiaires appliquée aux Nobles Douze).
+9. [Philippe Pergola — source de contexte pour la longue durée de Corte et des pievi](pergola-contexte-longue-duree.md) : étude de Santa Mariona di Talcini, topographie chrétienne de l'Antiquité tardive et du haut Moyen Âge, et Castellu/Tusani. Cette source enrichit le contexte territorial antérieur à 1755 ; elle ne constitue pas une source directe sur les institutions de 1755.
 
 ## 3. Sources vérifiées pour la qualification constitutionnelle et les prolongements 1789–1943 (20 novembre 2026)
 

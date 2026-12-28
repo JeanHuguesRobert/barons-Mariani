@@ -58,6 +58,16 @@ L’ensemble religieux de San Giovanni conserve des vestiges d’édifices médi
 
 Au nord de la ville, Santa Mariona di Talcini témoigne d’un autre centre de vie religieuse. Philippe Pergola lui a consacré en 1979 une étude sur l’archéologie et la topographie médiévales de cette pieve rurale. Une piève associait un territoire et des communautés autour d’une organisation ecclésiastique. Comprendre ses contours, ses églises et leurs relations éclaire la manière dont la société se structurait avant le développement de la cité fortifiée.
 
+### Ce que les travaux de Pergola ajoutent à cette longue durée
+
+L’étude de 1979 ne présente pas Santa Mariona comme un simple édifice isolé : elle traite ensemble l’église, son environnement, la topographie et le problème de la reconstitution d’une pieve rurale. Pergola insiste précisément sur les lacunes documentaires et sur la nécessité de croiser fouilles, sources historiques et enquête topographique. Cette méthode est utile au Livre Vivant : elle interdit de transformer une tradition locale, un toponyme ou une datation stylistique en certitude historique sans chaîne de preuves. ([Pergola, 1979](https://www.persee.fr/doc/mefr_0223-5110_1979_num_91_1_5176))
+
+Le même souci apparaît dans sa synthèse de 1991 sur la topographie chrétienne de la Corse : l’étude de l’Antiquité tardive et du haut Moyen Âge doit articuler les édifices de culte, les habitats et les transformations territoriales. Pour Corti, cela renforce une lecture dans laquelle les pievi et les habitats ruraux ne sont pas un arrière-plan de la ville : ils constituent une partie de la structure historique du territoire qui précède et accompagne la formation de la cité. ([Pergola, 1991](https://www.persee.fr/doc/mefr_1123-9883_1991_num_103_2_3204))
+
+Castellu fournit ici un contrepoint matériel : les campagnes de 1981-1985, publiées en 1989, portent sur un établissement rural de l’Antiquité tardive et sa chronologie s’étend du Ve au VIIe siècle. Les travaux archéologiques ultérieurs identifient le site de Tusani/Castellu au sud de Corte, en limite de Poggio di Venaco. ([Pergola & Vismara, 1989](https://www.editions-msh.fr/livre/castellu-haute-corse/); [ADLFI](https://journals.openedition.org/adlfi/pdf/23369#page=58))
+
+Ces résultats ne permettent pas, à eux seuls, de reconstruire une continuité politique ou démographique jusqu’à Corte. Ils permettent en revanche de documenter une chose plus simple et plus solide : le territoire cortenais était occupé, structuré et relié à des dynamiques méditerranéennes bien avant le château de 1419.
+
 Le relief, les chemins, les terres exploitées et les lieux de culte sont ainsi des éléments de l’histoire médiévale autant que les fortifications. Les ruines ne disent pas toujours qui en était le maître. Les traditions attachées au nom de Poggio del Palazzo et à Ugo Colonna doivent être confrontées à l’étude des bâtiments et à la date des textes qui les rapportent. On ne peut identifier un occupant sur la seule foi d’un nom de lieu.
 
 ## Vers la ville fortifiée

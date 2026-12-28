@@ -30,6 +30,12 @@ review:
 
 # Du Castellu aux Castellacce
 
+## Avant le château : un territoire déjà structuré
+
+Les recherches de Philippe Pergola permettent de préciser ce que signifie « avant Corte ». Santa Mariona di Talcini constitue un cas documenté de pieve rurale étudiée conjointement par l’archéologie, la topographie et les sources historiques ; Castellu/Tusani constitue un autre ancrage matériel, cette fois dans l’habitat rural de l’Antiquité tardive. Il faut donc distinguer la naissance de la cité fortifiée de la continuité d’occupation et d’organisation du territoire. ([Pergola, 1979](https://www.persee.fr/doc/mefr_0223-5110_1979_num_91_1_5176); [Pergola & Vismara, 1989](https://www.editions-msh.fr/livre/castellu-haute-corse/))
+
+Cette distinction est importante pour la lecture du rocher de Corte : Vincentello d’Istria n’installe pas un territoire humain ex nihilo lorsqu’il fortifie le site en 1419. Le château inaugure une nouvelle centralité politique et militaire ; il ne constitue pas le commencement de l’histoire du territoire.
+
 ## Un château au-dessus de la ville
 
 Le château médiéval qui domine Corte ne doit pas être confondu avec l'ensemble des fortifications que nous voyons aujourd'hui. Le Musée de la Corse attribue sa fondation en 1419 à Vincentello d'Istria, engagé dans la lutte contre Gênes avec l'appui aragonais. Ce promontoire devient un centre de pouvoir.
