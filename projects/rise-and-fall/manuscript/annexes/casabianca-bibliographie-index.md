@@ -172,7 +172,7 @@ Relevé de Rose-Marie de Casabianca (2010), bibliographie pp.179–181 et index 
 | RAPHAËL II (N) | 73, 77, 78, 146, 161 | [Raphaël II Joseph Marie de Casabianca](../../projections/casabianca-personnes/casabianca-personne-cas-raphael-ii.md) |
 | RAPHAËL III (R) | 26, 44, 45, 57, 58, 62–64, 66, 82, 83, 97, 112–120, 127, 153, 154, 161, 162 | [Raphaël III de Casabianca](../../projections/casabianca-personnes/casabianca-personne-cas-raphael-iii.md) |
 | RINUCCIO I (N et R) | 10–12, 139 | [Rinuccio de Casabianca](../../projections/casabianca-personnes/casabianca-personne-cas-rinuccio.md) |
-| RIVAROLA (Dominique-Charles de) | 32, 120, 123, 127, 155 | [Dominique-Charles de Rivarola](../../projections/casabianca-personnes/casabianca-personne-rivarola-dominique-charles.md) |
+| RIVAROLA (Dominique-Charles de) | 32, 120, 123, 127, 155 | [Dominique-Charles (Rivarola-Barbaggi) de Rivarola](../../projections/casabianca-personnes/casabianca-personne-rivarola-dominique-charles.md) |
 | Saint-Georges (« Banque » ou « Office » de) | 11, 12, 18, 22 | theme |
 | SAMPIERO CORSO | 10, 20, 21, 41, 101–103 | personne externe |
 | SCIPIONE I (N) | 39, 87, 140, 148 | [Scipione I de Casabianca](../../projections/casabianca-personnes/casabianca-personne-cas-scipione-i.md) |

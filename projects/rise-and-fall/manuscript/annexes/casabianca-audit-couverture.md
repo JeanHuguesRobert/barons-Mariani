@@ -286,4 +286,4 @@ Pages 154–158 et 127–135 rapprochées ; 34 entrées supplémentaires, quatre
 | 152 | 3 |
 | 153 | 4 |
 
-Ce décompte est un indicateur de travail, non une mesure d'exhaustivité familiale. Priorité aux groupes les plus nombreux : p.146 et p.149. Distinguer une information narrative encore inexploitéе d'une cellule ne donnant que le nom et les dates. Ne pas fabriquer une notice redondante à partir de ces seules données. Les rapprochements visuels et les générations contemporaines demeurent à traiter.
+Ce décompte est un indicateur de travail, non une mesure d'exhaustivité familiale. Priorité aux groupes les plus nombreux : p.146 et p.149. Distinguer une information narrative encore inexploitée d'une cellule ne donnant que le nom et les dates. Ne pas fabriquer une notice redondante à partir de ces seules données. Les rapprochements visuels et les générations contemporaines demeurent à traiter.
