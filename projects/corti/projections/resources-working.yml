@@ -45,3 +45,6 @@ resources:
 - id: saint-pascal
   route: /ressources/saint-pascal.html
   source: projects/corti/research/saint-pascal.md
+- id: enquetes-ouvertes-2026-12-28
+  route: /ressources/enquetes-ouvertes-2026-12-28.html
+  source: projects/corti/magazine/2026-12-28-enquetes-ouvertes.md
