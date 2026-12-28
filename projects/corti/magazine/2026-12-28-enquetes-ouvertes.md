@@ -65,6 +65,16 @@ Notre [inventaire religieux et mémoriel](https://corti.acorsica.org/ressources/
 
 Le [Plan Terrier](https://corti.acorsica.org/ressources/atlas.html) et le cadastre ancien ouvrent d'autres enquêtes : des noms, des chemins et des bâtiments ont disparu ou changé de forme. La [toponymie de Minesteggio](https://corti.acorsica.org/ressources/minesteggio-toponymie.html) et l'[histoire de l'eau des fontaines](https://corti.acorsica.org/ressources/minesteghju-eau.html) en sont deux exemples : retrouver les actes, les conduites, les prises d'eau et leurs usages permettra de mieux comprendre le paysage actuel.
 
+## Un possible réseau romain entre Tavignano et Golo
+
+Une autre enquête vient de s'ouvrir le 28 décembre : le point candidat de Minesteggio pourrait-il avoir participé à un dispositif romain d'observation reliant les corridors du Tavignano, de Corte, du passage de Ponte Leccia et du Golo ?
+
+Nous testons la boucle géographique **Aléria → Tavignano → Corte / Minesteggio → Ponte Leccia → Golo → mer**. Elle ne constitue pas encore une route romaine démontrée. Le contexte romain de la moyenne vallée du Tavignano, le *praesidium* discuté vers Poggio di Venaco / Riventosa et la position de carrefour de Ponte Leccia justifient néanmoins une enquête de visibilité et de circulation.
+
+Le point candidat actuel est **42.323699, 9.155066**. Nous cherchons notamment des cartes, toponymes, vestiges, observations de visibilité, références archéologiques et objections permettant de confirmer, déplacer ou réfuter cette piste.
+
+[Lire le dossier de recherche sur le réseau Tavignano–Corte–Golo](../research/reseau-romain-tavignano-golo.md) · [Lire l'enquête Talkinon / Minesteggio](../research/talkinon-geohistory.md).
+
 ## Corte avant Corte, et les sociabilités de la ville
 
 Le nom antique de Talkinon et sa localisation demeurent des questions ouvertes. Nous comparons les sites possibles, les itinéraires et les [champs de visibilité du relief](https://corti.acorsica.org/ressources/talkinon-relief.html), sans confondre un emplacement plausible avec un vestige attesté.
