@@ -4,9 +4,9 @@ author: unknown
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-11"
-last_modified_at: "2026-12-25"
+last_modified_at: "2026-12-28"
 status: working-paper
-version: "0.2"
+version: "0.3"
 document_role: source
 document_kind: manuscript-chapter
 visibility: public
