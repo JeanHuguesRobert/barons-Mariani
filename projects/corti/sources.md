@@ -73,6 +73,29 @@ Les dates et les références sont reliées dans la [chronologie de Corti](chron
 
 Les Mémoires de Costa sont repérés par le compte rendu de Galliani, non lus intégralement. La notice Gaffori et son dossier critique dans 1755 conservent les divergences et les cotes archivistiques.
 
+## Corte de 1769 à 1945 (28 décembre 2026)
+
+- [Inventaire — monument du duc de Padoue](https://pop.culture.gouv.fr/notice/merimee/IA2B001768).
+- [Corsicathèque — monument aux morts de Corte](https://www.corsicatheque.com/Histoire-patrimoine/Monuments-aux-morts/Monument-aux-morts-de-Corte).
+- [Office de tourisme — découverte patrimoniale de Corte](https://tourisme-centrecorse.corsica/une-decouverte-patrimoniale-de-corte-2/).
+- [Inventaire — jardin de l’hôtel de ville](https://pop.culture.gouv.fr/notice/merimee/IA2B001289).
+- [Musée de la Résistance en ligne — Libération de la Corse](https://www.museedelaresistanceenligne.org/media.php?expo=&media=6555).
+- [Jean Suberbielle — tome II, notice M3C](https://m3c.universita.corsica/s/fr/item/8966).
+- [Corti d’Eri — L’école primaire en 1928](http://cortideri.fr/?p=1636).
+- [Corti d’Eri — Association Amicale des Anciens Élèves du Collège de Corte (École Paoli) Année 1931-1932](http://cortideri.fr/?p=8765).
+- [Corti d’Eri — Monument aux morts](http://cortideri.fr/?p=5718).
+- [Corti d’Eri — Jeudi 11 novembre 1948: monument aux morts](http://cortideri.fr/?p=5409).
+- [Corti d’Eri — Libération de Corte 1943, le Général Giraud et les Représentants de l’Etat](http://cortideri.fr/?p=1200).
+- [Corti d’Eri — Libération de la Corse en 1943, sous-préfecture de Corte / Venue du Général Giraud](http://cortideri.fr/?p=1204).
+- [Corti d’Eri — Le cours Paoli](http://cortideri.fr/?p=3958).
+- [Corti d’Eri — Bars, cafés, commerces, Cours Paoli](http://cortideri.fr/?p=10489).
+- [Corti d’Eri — Hôtel de ville après la guerre 14-18, transformé en hôpital](http://cortideri.fr/?p=7221).
+- [Corti d’Eri — Rapports et délibérations – Corse, Conseil général – 1894](http://cortideri.fr/?p=7005).
+- [Corti d’Eri — Rapport et délibérations – Corse, Conseil général – 1860](http://cortideri.fr/?p=7022).
+- [Corti d’Eri — Rapport et délibérations – Corse, Conseil général – 1869](http://cortideri.fr/?p=7026).
+
+Les notices de Corti d’Eri sont ici des repères d’inventaire, non des transcriptions intégrales ni des identifications photographiques. La notice Corsicathèque sur le monument aux morts rapporte une donation historique de terrain ; rechercher la délibération et l’acte. Le tome II de Suberbielle reste à consulter intégralement.
+
 ## Extrait consulté : tome I, édition FeniXX
 
 [Extrait PDF de 37 pages, ISBN numérique 9782307352044](https://excerpts.numilog.com/books/9782307352044.pdf), vérifié le 9 décembre 2026. Original de 1989, ISBN 2-86523-025-2 ; exemplaire numérisé issu des collections de la BnF selon la notice de fin d'extrait.

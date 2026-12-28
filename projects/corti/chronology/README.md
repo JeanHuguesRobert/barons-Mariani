@@ -34,7 +34,7 @@ review:
 
 # Chronologie historique de Corte
 
-Sélection de 40 repères : événements historiques et jalons de la recherche archéologique. Les périodes antérieures à 1419 sont abordées dans le chapitre « Corte avant Corte » ; les dates de fouilles et publications ci-dessous ne sont pas celles de l’occupation des sites.
+Sélection de 49 repères : événements historiques et jalons de la recherche archéologique. Les périodes antérieures à 1419 sont abordées dans le chapitre « Corte avant Corte » ; les dates de fouilles et publications ci-dessous ne sont pas celles de l’occupation des sites.
 
 Les synthèses institutionnelles ou historiques permettent de situer les grands événements. Une notice documentaire de Corti d'Eri permet de repérer une photographie ou un texte, sans établir à elle seule chaque détail de sa légende. La date d'un document ne doit pas être confondue avec celle de l'événement qu'il représente. Les dates au jour près sont conservées seulement lorsqu'elles figurent dans la source citée.
 
@@ -80,6 +80,20 @@ Les synthèses institutionnelles ou historiques permettent de situer les grands 
 | 1753-10-24 | Cérémonie funéraire publique pour Gaffori | Contexte insulaire | Référence historique | [1755 — dossier critique Gaffori](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/1755/sources/enquete-osint-gaffori-2026-11-17.md) |
 | 1755-10-19 | Lettre de Paoli sur les papiers de Gaffori | Contexte insulaire | Référence historique | [Erick Miceli — La création de l’università](https://lumi.univ-corse.fr/la-creation-de-luniversita-vue-par-les-agents-de-lintelligence-genoise-a-rome-1755-1765/), [1755 — dossier critique Gaffori](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/1755/sources/enquete-osint-gaffori-2026-11-17.md) |
 | 1900-12-23 | Inauguration du monument de Gaffori | Monument de Gaffori, Place Gaffori | Référence historique | [Inventaire — monument Gaffori](https://pop.culture.gouv.fr/notice/merimee/IA2B001773) |
+
+### Transformations urbaines et mémoire des guerres
+
+| Date | Repère | Lieu associé | Nature de preuve | Source |
+|---|---|---|---|---|
+| 1835 – 1848 | Démolitions progressives des Castellacce | E Castellacce (quartier historique) | Référence historique | [Patrimoine Corse 3D — citadelle](https://www.patrimoine-corse-3d.corsica/modeles/citadelle-de-corte/) |
+| 1851 | Commission du monument de Paoli | Monument de Pascal Paoli | Référence historique | [Mérimée IA2B001774 — monument Paoli](https://pop.culture.gouv.fr/notice/merimee/IA2B001774) |
+| 1853-06-02 | Décret approuvant le nom de place Paoli | Place Paoli | Référence historique | [Mérimée IA2B001774 — monument Paoli](https://pop.culture.gouv.fr/notice/merimee/IA2B001774) |
+| 1862-11-20 | Décision municipale d’élever le monument du duc de Padoue | Monument du duc de Padoue | Référence historique | [Inventaire — monument du duc de Padoue](https://pop.culture.gouv.fr/notice/merimee/IA2B001768) |
+| 1868-05-17 | Inauguration du monument du duc de Padoue | Monument du duc de Padoue, Place Padoue | Référence historique | [Inventaire — monument du duc de Padoue](https://pop.culture.gouv.fr/notice/merimee/IA2B001768) |
+| 1924 | Inauguration du monument aux morts | Monument aux morts, Place Padoue | Référence historique | [Corsicathèque — monument aux morts de Corte](https://www.corsicatheque.com/Histoire-patrimoine/Monuments-aux-morts/Monument-aux-morts-de-Corte) |
+| 1928 | Photographie d’école primaire (notice) | Corte | Notice documentaire | [Corti d’Eri — L’école primaire en 1928](http://cortideri.fr/?p=1636) |
+| 1931 – 1932 | Amicale des anciens élèves du collège (notice) | Corte | Notice documentaire | [Corti d’Eri — Association Amicale des Anciens Élèves du Collège de Corte (École Paoli) Année 1931-1932](http://cortideri.fr/?p=8765) |
+| 1948-11-11 | Commémoration au monument aux morts (notice) | Monument aux morts | Notice documentaire | [Corti d’Eri — Jeudi 11 novembre 1948: monument aux morts](http://cortideri.fr/?p=5409) |
 
 ### Jalons de la recherche archéologique
 

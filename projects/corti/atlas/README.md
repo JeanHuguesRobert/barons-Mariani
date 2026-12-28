@@ -31,7 +31,7 @@ review:
 
 L'atlas relie le récit aux lieux, aux événements, aux personnes et aux documents, selon l'approche GIS de [Survey](https://github.com/JeanHuguesRobert/survey/blob/main/docs/GIS_IMPACT_ANALYSIS.md) et les travaux cartographiques de [L'Orta](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/orta/atlas/README.md). Il constitue une extension éditoriale ; aucun moteur cartographique particulier n'est introduit ici.
 
-Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 31 entrées documentaires, reliées à des références de [Corti d'Eri](../annexes/inventaire-cortideri.md) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Les géométries restent nulles tant qu'une localisation et sa source n'ont pas été vérifiées.
+Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 35 entrées documentaires, reliées à des références de [Corti d'Eri](../annexes/inventaire-cortideri.md) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Les géométries restent nulles tant qu'une localisation et sa source n'ont pas été vérifiées.
 
 | Lieu | Nature proposée | Articles de repérage |
 |---|---|---|
@@ -68,6 +68,11 @@ Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blo
 | Maison Gaffori | édifice historique | [Mérimée — Maison Gaffori](https://pop.culture.gouv.fr/notice/merimee/PA00135324) |
 | Monument de Gaffori | monument commémoratif | [Inventaire — monument Gaffori](https://pop.culture.gouv.fr/notice/merimee/IA2B001773) |
 | Place Gaffori | place | [Mérimée — Maison Gaffori](https://pop.culture.gouv.fr/notice/merimee/PA00135324), [Inventaire — monument Gaffori](https://pop.culture.gouv.fr/notice/merimee/IA2B001773) |
+
+| Monument de Pascal Paoli | monument commémoratif | [Mérimée IA2B001774 — monument Paoli](https://pop.culture.gouv.fr/notice/merimee/IA2B001774) |
+| Monument du duc de Padoue | monument commémoratif | [Inventaire — monument du duc de Padoue](https://pop.culture.gouv.fr/notice/merimee/IA2B001768) |
+| Jardin de l’hôtel de ville | jardin historique | [Inventaire — jardin de l’hôtel de ville](https://pop.culture.gouv.fr/notice/merimee/IA2B001289) |
+| Monument aux morts | monument commémoratif | [Corsicathèque — monument aux morts de Corte](https://www.corsicatheque.com/Histoire-patrimoine/Monuments-aux-morts/Monument-aux-morts-de-Corte), [Corti d’Eri — Monument aux morts](http://cortideri.fr/?p=5718) |
 
 Les entrées sont reliées aux chapitres du manuscrit déjà rédigés et aux identifiants d'événements de la [chronologie](../chronology/README.md). Le registre des sources est partagé par les fichiers JSON de la chronologie et de l'atlas.
 

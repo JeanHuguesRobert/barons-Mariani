@@ -307,6 +307,91 @@
       "url": "https://www.corsicatheque.com/Histoire/Moyen-Age/Corte-au-moyen-age",
       "label": "Corsicathèque — Corte au Moyen Âge",
       "kind": "historical-reference"
+    },
+    "padoue-inventaire": {
+      "url": "https://pop.culture.gouv.fr/notice/merimee/IA2B001768",
+      "label": "Inventaire — monument du duc de Padoue",
+      "kind": "historical-reference"
+    },
+    "monument-morts-corte": {
+      "url": "https://www.corsicatheque.com/Histoire-patrimoine/Monuments-aux-morts/Monument-aux-morts-de-Corte",
+      "label": "Corsicathèque — monument aux morts de Corte",
+      "kind": "historical-reference"
+    },
+    "ot-centre-corse": {
+      "url": "https://tourisme-centrecorse.corsica/une-decouverte-patrimoniale-de-corte-2/",
+      "label": "Office de tourisme — découverte patrimoniale de Corte",
+      "kind": "historical-reference"
+    },
+    "jardin-mairie": {
+      "url": "https://pop.culture.gouv.fr/notice/merimee/IA2B001289",
+      "label": "Inventaire — jardin de l’hôtel de ville",
+      "kind": "historical-reference"
+    },
+    "resistance-liberation": {
+      "url": "https://www.museedelaresistanceenligne.org/media.php?expo=&media=6555",
+      "label": "Musée de la Résistance en ligne — Libération de la Corse",
+      "kind": "historical-reference"
+    },
+    "suberbielle-II": {
+      "url": "https://m3c.universita.corsica/s/fr/item/8966",
+      "label": "Jean Suberbielle — tome II, notice M3C",
+      "kind": "historical-reference"
+    },
+    "cortideri:1636": {
+      "url": "http://cortideri.fr/?p=1636",
+      "label": "Corti d’Eri — L’école primaire en 1928",
+      "kind": "documentary-notice"
+    },
+    "cortideri:8765": {
+      "url": "http://cortideri.fr/?p=8765",
+      "label": "Corti d’Eri — Association Amicale des Anciens Élèves du Collège de Corte (École Paoli) Année 1931-1932",
+      "kind": "documentary-notice"
+    },
+    "cortideri:5718": {
+      "url": "http://cortideri.fr/?p=5718",
+      "label": "Corti d’Eri — Monument aux morts",
+      "kind": "documentary-notice"
+    },
+    "cortideri:5409": {
+      "url": "http://cortideri.fr/?p=5409",
+      "label": "Corti d’Eri — Jeudi 11 novembre 1948: monument aux morts",
+      "kind": "documentary-notice"
+    },
+    "cortideri:1200": {
+      "url": "http://cortideri.fr/?p=1200",
+      "label": "Corti d’Eri — Libération de Corte 1943, le Général Giraud et les Représentants de l’Etat",
+      "kind": "documentary-notice"
+    },
+    "cortideri:1204": {
+      "url": "http://cortideri.fr/?p=1204",
+      "label": "Corti d’Eri — Libération de la Corse en 1943, sous-préfecture de Corte / Venue du Général Giraud",
+      "kind": "documentary-notice"
+    },
+    "cortideri:3958": {
+      "url": "http://cortideri.fr/?p=3958",
+      "label": "Corti d’Eri — Le cours Paoli",
+      "kind": "documentary-notice"
+    },
+    "cortideri:10489": {
+      "url": "http://cortideri.fr/?p=10489",
+      "label": "Corti d’Eri — Bars, cafés, commerces, Cours Paoli",
+      "kind": "documentary-notice"
+    },
+    "cortideri:7005": {
+      "url": "http://cortideri.fr/?p=7005",
+      "label": "Corti d’Eri — Rapports et délibérations – Corse, Conseil général – 1894",
+      "kind": "documentary-notice"
+    },
+    "cortideri:7022": {
+      "url": "http://cortideri.fr/?p=7022",
+      "label": "Corti d’Eri — Rapport et délibérations – Corse, Conseil général – 1860",
+      "kind": "documentary-notice"
+    },
+    "cortideri:7026": {
+      "url": "http://cortideri.fr/?p=7026",
+      "label": "Corti d’Eri — Rapport et délibérations – Corse, Conseil général – 1869",
+      "kind": "documentary-notice"
     }
   },
   "events": [
@@ -653,7 +738,74 @@
       ],
       "note": "Le texte original de l'ordonnance et les dates effectives du relogement restent à consulter.",
       "manuscript_chapters": [
-        "manuscript/03-du-castellu-aux-castellacce.md"
+        "manuscript/03-du-castellu-aux-castellacce.md",
+        "manuscript/03c-une-ville-qui-se-transforme.md"
+      ]
+    },
+    {
+      "id": "corti:event:castellacce-demolitions",
+      "start": "1835",
+      "end": "1848",
+      "precision": "range",
+      "label": "Démolitions progressives des Castellacce",
+      "evidence": "historical-reference",
+      "sources": [
+        "corte-3d"
+      ],
+      "places": [
+        "corti:place:castellacce"
+      ],
+      "plan_chapters": [
+        11,
+        12
+      ],
+      "note": "Intervalle des démolitions selon Patrimoine Corse 3D.",
+      "manuscript_chapters": [
+        "manuscript/03c-une-ville-qui-se-transforme.md"
+      ]
+    },
+    {
+      "id": "corti:event:commission-paoli-1851",
+      "start": "1851",
+      "end": null,
+      "precision": "year",
+      "label": "Commission du monument de Paoli",
+      "evidence": "historical-reference",
+      "sources": [
+        "merimee-statue-paoli"
+      ],
+      "places": [
+        "corti:place:monument-paoli"
+      ],
+      "plan_chapters": [
+        14,
+        23
+      ],
+      "note": "Commission et pétition mentionnées par l’Inventaire.",
+      "manuscript_chapters": [
+        "manuscript/03c-une-ville-qui-se-transforme.md"
+      ]
+    },
+    {
+      "id": "corti:event:place-paoli-1853",
+      "start": "1853-06-02",
+      "end": null,
+      "precision": "day",
+      "label": "Décret approuvant le nom de place Paoli",
+      "evidence": "historical-reference",
+      "sources": [
+        "merimee-statue-paoli"
+      ],
+      "places": [
+        "corti:place:place-paoli"
+      ],
+      "plan_chapters": [
+        14,
+        23
+      ],
+      "note": "Date donnée par l’Inventaire.",
+      "manuscript_chapters": [
+        "manuscript/03c-une-ville-qui-se-transforme.md"
       ]
     },
     {
@@ -668,14 +820,39 @@
         "cortideri:9941"
       ],
       "places": [
-        "corti:place:place-paoli"
+        "corti:place:place-paoli",
+        "corti:place:monument-paoli"
       ],
       "plan_chapters": [
         14,
         23
       ],
       "note": "La notice Mérimée confirme l'implantation sur la place Paoli, la date 1854 et la souscription publique.",
-      "manuscript_chapters": []
+      "manuscript_chapters": [
+        "manuscript/03c-une-ville-qui-se-transforme.md"
+      ]
+    },
+    {
+      "id": "corti:event:padoue-deliberation-1862",
+      "start": "1862-11-20",
+      "end": null,
+      "precision": "day",
+      "label": "Décision municipale d’élever le monument du duc de Padoue",
+      "evidence": "historical-reference",
+      "sources": [
+        "padoue-inventaire"
+      ],
+      "places": [
+        "corti:place:monument-padoue"
+      ],
+      "plan_chapters": [
+        14,
+        23
+      ],
+      "note": "Délibération citée dans l’Inventaire.",
+      "manuscript_chapters": [
+        "manuscript/03c-une-ville-qui-se-transforme.md"
+      ]
     },
     {
       "id": "corti:event:bartholdi-1865",
@@ -688,14 +865,40 @@
         "cortideri:9431"
       ],
       "places": [
-        "corti:place:place-padoue"
+        "corti:place:place-padoue",
+        "corti:place:monument-padoue"
       ],
       "plan_chapters": [
         14,
         23
       ],
       "note": "La notice décrit un projet de statue du duc de Padoue ; original à examiner.",
-      "manuscript_chapters": []
+      "manuscript_chapters": [
+        "manuscript/03c-une-ville-qui-se-transforme.md"
+      ]
+    },
+    {
+      "id": "corti:event:padoue-inauguration-1868",
+      "start": "1868-05-17",
+      "end": null,
+      "precision": "day",
+      "label": "Inauguration du monument du duc de Padoue",
+      "evidence": "historical-reference",
+      "sources": [
+        "padoue-inventaire"
+      ],
+      "places": [
+        "corti:place:monument-padoue",
+        "corti:place:place-padoue"
+      ],
+      "plan_chapters": [
+        14,
+        23
+      ],
+      "note": "Date de cérémonie, distincte de l’inscription 1867.",
+      "manuscript_chapters": [
+        "manuscript/03c-une-ville-qui-se-transforme.md"
+      ]
     },
     {
       "id": "corti:event:rail-1888",
@@ -717,7 +920,8 @@
       ],
       "note": "",
       "manuscript_chapters": [
-        "manuscript/05-une-ville-au-quotidien.md"
+        "manuscript/05-une-ville-au-quotidien.md",
+        "manuscript/03c-une-ville-qui-se-transforme.md"
       ]
     },
     {
@@ -824,7 +1028,8 @@
       ],
       "note": "",
       "manuscript_chapters": [
-        "manuscript/05-une-ville-au-quotidien.md"
+        "manuscript/05-une-ville-au-quotidien.md",
+        "manuscript/03d-deux-guerres-et-leurs-memoires.md"
       ]
     },
     {
@@ -846,6 +1051,69 @@
       "manuscript_chapters": []
     },
     {
+      "id": "corti:event:monument-morts-1924",
+      "start": "1924",
+      "end": null,
+      "precision": "year",
+      "label": "Inauguration du monument aux morts",
+      "evidence": "historical-reference",
+      "sources": [
+        "monument-morts-corte"
+      ],
+      "places": [
+        "corti:place:monument-morts",
+        "corti:place:place-padoue"
+      ],
+      "plan_chapters": [
+        16,
+        23
+      ],
+      "note": "Notice patrimoniale locale ; acte municipal à retrouver.",
+      "manuscript_chapters": [
+        "manuscript/03d-deux-guerres-et-leurs-memoires.md"
+      ]
+    },
+    {
+      "id": "corti:event:ecole-1928",
+      "start": "1928",
+      "end": null,
+      "precision": "year",
+      "label": "Photographie d’école primaire (notice)",
+      "evidence": "documentary-notice",
+      "sources": [
+        "cortideri:1636"
+      ],
+      "places": [],
+      "plan_chapters": [
+        16,
+        22
+      ],
+      "note": "Date de la légende ; noms et emplacement à identifier.",
+      "manuscript_chapters": [
+        "manuscript/03d-deux-guerres-et-leurs-memoires.md"
+      ]
+    },
+    {
+      "id": "corti:event:amicale-college-1931",
+      "start": "1931",
+      "end": "1932",
+      "precision": "range",
+      "label": "Amicale des anciens élèves du collège (notice)",
+      "evidence": "documentary-notice",
+      "sources": [
+        "cortideri:8765"
+      ],
+      "places": [],
+      "plan_chapters": [
+        16,
+        22
+      ],
+      "note": "Année scolaire 1931–1932 indiquée dans la notice.",
+      "manuscript_chapters": [
+        "manuscript/03d-deux-guerres-et-leurs-memoires.md"
+      ]
+    },
+    {
       "id": "corti:event:liberation-corte-1943",
       "start": "1943-09",
       "end": null,
@@ -860,7 +1128,9 @@
         16
       ],
       "note": "Date locale à confirmer indépendamment ; ne pas confondre avec la libération complète de l'île.",
-      "manuscript_chapters": []
+      "manuscript_chapters": [
+        "manuscript/03d-deux-guerres-et-leurs-memoires.md"
+      ]
     },
     {
       "id": "corti:event:liberation-corse-1943",
@@ -921,6 +1191,28 @@
       "note": "",
       "manuscript_chapters": [
         "manuscript/05-une-ville-au-quotidien.md"
+      ]
+    },
+    {
+      "id": "corti:event:monument-commemoration-1948",
+      "start": "1948-11-11",
+      "end": null,
+      "precision": "day",
+      "label": "Commémoration au monument aux morts (notice)",
+      "evidence": "documentary-notice",
+      "sources": [
+        "cortideri:5409"
+      ],
+      "places": [
+        "corti:place:monument-morts"
+      ],
+      "plan_chapters": [
+        16,
+        23
+      ],
+      "note": "Date figurant dans la légende.",
+      "manuscript_chapters": [
+        "manuscript/03d-deux-guerres-et-leurs-memoires.md"
       ]
     },
     {
