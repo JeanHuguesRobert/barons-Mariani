@@ -1,0 +1,73 @@
+{
+  "schema": "corti.iconography/v1",
+  "checked_at": "2026-12-28",
+  "scope": "working-cover",
+  "assets": [
+    {
+      "id": "lear-xxvii",
+      "file": "lear-corte-1868-pl-xxvii.jpg",
+      "credit": "Edward Lear (dessin), Pibaraud (gravure), Corte, planche XXVII, Journal of a Landscape Painter in Corsica, Londres, Robert John Bush, 1870. Dessin de 1868.",
+      "institution": "Harold B. Lee Library, Brigham Young University, exemplaire numérisé sur Internet Archive, vue 240 ; image tournée et recadrée sur Commons par Kalaexj.",
+      "original_record": "https://archive.org/details/journaloflandsca00lear/page/n240",
+      "rights": "Public Domain Mark 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "basis": "Notice Commons : domaine public dans le pays d’origine, durée de protection écoulée ; Lear mort en 1888, gravure publiée en 1870. Crédit et intégrité conservés.",
+      "derivative": "Fichier Commons original, intégralement reproduit dans la maquette sans recadrage supplémentaire.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Lear,_Journal_of_a_Landscape_Painter_in_Corsica_(1870),_pl._XXVII_-_Corte.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Lear%2C_Journal_of_a_Landscape_Painter_in_Corsica_%281870%29%2C_pl._XXVII_-_Corte.jpg",
+      "checked_at": "2026-12-28",
+      "commercial_reuse": "permitted",
+      "status": "qualified-for-working-cover",
+      "source_revision": "1306694983",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Lear%2C_Journal_of_a_Landscape_Painter_in_Corsica_%281870%29%2C_pl._XXVII_-_Corte.jpg",
+      "pixels": [
+        4019,
+        2569
+      ],
+      "sha256": "310b68dccaca7daaf89baef7496f91ccc00d0dd7aaf20d923a6806f42ba9ed8a",
+      "bytes": 3562021,
+      "source_permalink": "https://commons.wikimedia.org/w/index.php?title=File:Lear,_Journal_of_a_Landscape_Painter_in_Corsica_(1870),_pl._XXVII_-_Corte.jpg&oldid=1306694983"
+    },
+    {
+      "id": "noxstar8-2016",
+      "file": "noxstar8-corte-2016.jpg",
+      "credit": "Noxstar8 (Espen Faugstad, crédit dans les métadonnées EXIF), Overview - Corte, Corsica, 21 septembre 2016.",
+      "institution": "Wikimedia Commons, travail personnel de Noxstar8.",
+      "rights": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "basis": "Déclaration de licence de l’auteur sur la fiche Commons ; reproduction et adaptation y compris commerciales, avec attribution et partage des adaptations sous licence compatible.",
+      "derivative": "Fichier Commons original, sans recadrage ni retouche supplémentaire dans la maquette.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Overview_-_Corte,_Corsica.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Overview_-_Corte%2C_Corsica.jpg",
+      "checked_at": "2026-12-28",
+      "commercial_reuse": "permitted",
+      "status": "qualified-for-working-cover",
+      "source_revision": "995972385",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Overview_-_Corte%2C_Corsica.jpg",
+      "pixels": [
+        6000,
+        3390
+      ],
+      "sha256": "a3c691f19ecceb4540732c1ab3ccea71240f954da7793bc5e84cd754a4ed349a",
+      "bytes": 7048741,
+      "copyright_notice": "Copyright: Espen Faugstad (EXIF du fichier source)",
+      "source_permalink": "https://commons.wikimedia.org/w/index.php?title=File:Overview_-_Corte,_Corsica.jpg&oldid=995972385"
+    }
+  ],
+  "composition_license": "CC BY-SA 4.0, hors œuvres du domaine public conservant leur statut",
+  "working_composition": {
+    "source": "cover.html",
+    "preview": "preview.jpg",
+    "preview_sha256": "1a09fb282420809aa9f5382fc88e461d6aa120aadfabe8c0c6565d2258391e4d",
+    "preview_pixels": [
+      560,
+      794
+    ],
+    "preview_method": "Chromium local, capture écran vérifiée visuellement, recadrage des marges hors page",
+    "state": "working-cover-proof-not-edition",
+    "format_mm": [
+      148,
+      210
+    ]
+  }
+}
