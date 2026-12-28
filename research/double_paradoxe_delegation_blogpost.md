@@ -35,6 +35,12 @@ publication:
     - ia
     - pouvoir
     - transparence
+  social_shares:
+    facebook:
+      published: true
+      url: "https://www.facebook.com/jeanhuguesrobert/posts/pfbid03A4qo8kcuoALaSbbrbk7YJe2ydgG5CzkfZPrYf9hDY5JAHjmzVuiQrrFcrsXaLjKl"
+      published_at_display: "27 décembre 2026 à 20:14 (profil) ; 12:14 (permalien), fuseaux non établis"
+      audience: "public"
 ---
 
 # Le double paradoxe de la délégation à l'ère de l'intelligence artificielle
