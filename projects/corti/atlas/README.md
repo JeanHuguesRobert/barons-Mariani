@@ -4,7 +4,7 @@ author: unknown
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 date: "2026-12-09"
-version: "0.6"
+version: "0.7"
 last_modified_at: "2026-12-28"
 status: working-paper
 document_role: source
@@ -170,6 +170,12 @@ La [maison de Minesteggio](https://corti.acorsica.org/ressources/atlas.html#atla
 ## Talkinon — point candidat 38
 
 Le [point 38](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-talkinon-tour-guet-candidate) est une hypothèse personnelle de Jean Hugues Noël Robert, révisée le 28 décembre 2026 : 42.323699, 9.155066. La vue supposée sur Corte motive ce choix plutôt que le Monte Cecu, plus éloigné. Il ne représente ni un vestige attesté ni le centre antique de Talkinon, qui reste non localisé. Voir l’[enquête géohistorique](https://corti.acorsica.org/ressources/talkinon.html).
+
+## Réseau d'observation antique à tester — 28 décembre 2026
+
+L'enquête [Talkinon / Minesteggio](../research/talkinon-geohistory.md) est désormais reliée à une hypothèse plus large : un possible système de surveillance des corridors reliant le bassin du Tavignano, Corte, le seuil vers Ponte Leccia et le bassin du Golo. Le [dossier dédié](../research/reseau-romain-tavignano-golo.md) distingue les faits géographiques, le contexte romain documenté et l'hypothèse d'éventuels points d'observation intervisibles. Le point 38 reste le seul point actuellement candidat à une structure de guet ; le réseau lui-même n'est pas cartographié comme un fait établi.
+
+La boucle conceptuelle **Aléria → Tavignano → Corte / Minesteggio → Ponte Leccia → Golo → mer** est donc enregistrée comme **hypothèse de circulation et de visibilité à tester**, non comme tracé antique.
 
 ## Trois lieux documentaires supplémentaires
 
