@@ -19,6 +19,12 @@ Identifiant : `CAS-GIO-VICENZO`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.140.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Tué en 1555 lors des affrontements entre branches ; sans postérité selon Moussia.
+
+*Source : Moussia (2010), p. 19.*
+
 ## Parents
 
 - [Pietro-Paolo I de Casabianca](casabianca-personne-cas-pietro-paolo-i.md) — p.140.

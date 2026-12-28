@@ -21,6 +21,12 @@ Identifiant : `CAS-FRANCOIS-MARIE-III`.
 - **Source :** Rose-Marie de Casabianca (2010), p.31; tableaux 3-4; tableau p.143.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Reçu à l'École des mines de Paris en 1914, ancien combattant décoré, ingénieur en Sarre puis dans la métallurgie. Épouse Paule Donati à Bastia le 2 avril 1923. Directeur technique de la MIOM à Vitry à partir de 1929, aide des ouvriers à échapper au STO selon le témoignage familial. Conseiller municipal de Sceaux en 1945. Mort le 4 novembre 1964, inhumé à Venzolasca.
+
+*Source : Moussia (2010), p. 31–32.*
+
 ## Parents
 
 - [Pierre Joseph Jacques Antoine de Casabianca](casabianca-personne-cas-pierre-1859.md) — Moussia, relevé antérieur.

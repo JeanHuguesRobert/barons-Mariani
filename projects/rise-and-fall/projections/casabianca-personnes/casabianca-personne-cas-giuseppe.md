@@ -18,6 +18,12 @@ Identifiant : `CAS-GIUSEPPE`.
 - **Source :** Rose-Marie de Casabianca (2010), p.20; ep. Catherine Morlas; tableau p.141; mention 1656.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Capitaine, marié à Catherine Morlas ; testament daté du 5 juin 1656. Père de Carlo-Francesco, Antonio-Paolo et Francesco II.
+
+*Source : Moussia (2010), p. 20.*
+
 ## Parents
 
 - [Francesco I de Casabianca](casabianca-personne-cas-francesco-i.md) — Moussia, relevé antérieur.

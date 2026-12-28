@@ -20,6 +20,12 @@ Identifiant : `RIVAROLA-DOMINIQUE-CHARLES`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.154; 1772 tableau p.155 ; à vérifier; p.127 ; 1771 p.120 et tableau 11 ; mariage 1792 et 1799 dans la même page.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Émigré sous la Révolution, conservateur des Eaux et Forêts des départements du Golo et du Liamone ; député de la Corse de 1824 à 1830. Porte le nom Rivarola-Barbaggi. Les dates de naissance et de mariage varient dans la source.
+
+*Source : Moussia (2010), p. 127.*
+
 ## Enfants
 
 - [Désirée de Rivarola](casabianca-personne-rivarola-desiree.md) — p.155.

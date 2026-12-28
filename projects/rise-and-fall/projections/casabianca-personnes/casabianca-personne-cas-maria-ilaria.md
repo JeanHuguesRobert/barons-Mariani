@@ -20,6 +20,12 @@ Identifiant : `CAS-MARIA-ILARIA`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.154; tableau p.146.
 - **Statut :** rapporte.
 
+## Sources indépendantes et confrontation
+
+Née le 6 juillet 1773 à Vescovato, décédée le 24 novembre 1839 à Bastia, contre 1840 au tableau familial. Mariage à Nice le 9 septembre 1795 avec dispense de consanguinité.
+
+*Source : [COUR-DES-COMPTES — Notice de son fils François-Xavier](https://www.ccomptes.fr/fr/biographies/casabianca-francois-xavier-baron-puis-comte-de).*
+
 ## Parents
 
 - [Raphaël III de Casabianca](casabianca-personne-cas-raphael-iii.md) — p.154.

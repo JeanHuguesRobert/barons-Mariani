@@ -20,6 +20,12 @@ Identifiant : `CIPRIANI-ADELAIDE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.143; second mariage.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Marianne-Adélaïde, née à Trinidad le 3 septembre 1800, épouse en secondes noces Pierre Joseph Vincent ; six enfants. Morte le 19 juillet 1876 à Venzolasca où elle repose dans le tombeau familial.
+
+*Source : Moussia (2010), p. 28.*
+
 ## Enfants
 
 - [Étienne de Casabianca](casabianca-personne-cas-etienne-1823.md) — p.143.

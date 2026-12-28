@@ -20,6 +20,12 @@ Identifiant : `CAS-PIETRO-II`.
 - **Source :** Rose-Marie de Casabianca (2010), p.20; tableau p.140.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Né à Venzolasca, mort en 1608 ; Moussia dispose de peu d'autres renseignements.
+
+*Source : Moussia (2010), p. 20.*
+
 ## Parents
 
 - [Vincenzo II de Casabianca](casabianca-personne-cas-vincenzo-ii.md) — Moussia, relevé antérieur.

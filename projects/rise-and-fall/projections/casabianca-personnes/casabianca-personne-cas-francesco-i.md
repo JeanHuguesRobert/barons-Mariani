@@ -20,6 +20,12 @@ Identifiant : `CAS-FRANCESCO-I`.
 - **Source :** Rose-Marie de Casabianca (2010), p.20; ep. Anna Casella; tableau p.140; mention 1632.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Capitaine en 1632, membre des Nobles Douze selon le récit ; époux d'Anna Casella.
+
+*Source : Moussia (2010), p. 20.*
+
 ## Parents
 
 - [Pietro II de Casabianca](casabianca-personne-cas-pietro-ii.md) — Moussia, relevé antérieur.

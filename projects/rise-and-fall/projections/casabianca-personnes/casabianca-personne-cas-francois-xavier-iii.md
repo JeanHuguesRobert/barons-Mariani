@@ -20,6 +20,12 @@ Identifiant : `CAS-FRANCOIS-XAVIER-III`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.142 (union avec Laure); p.146 (filiation, naissance, décès).
 - **Statut :** rapporte.
 
+## Sources indépendantes et confrontation
+
+Né à Nice le 27 juin 1796, mort à Paris le 25 mai 1881. La notice établit les filiations paternelle et maternelle jusqu'aux grands-parents, et cite le mariage des parents le 9 septembre 1795 à Sainte-Réparate, Nice, avec dispense de consanguinité.
+
+*Source : [COUR-DES-COMPTES — Dictionnaire historique, généalogique et biographique](https://www.ccomptes.fr/fr/biographies/casabianca-francois-xavier-baron-puis-comte-de).*
+
 ## Parents
 
 - [François-Louis Camille Joyeux de Casabianca](casabianca-personne-cas-joyeux.md) — p.146.

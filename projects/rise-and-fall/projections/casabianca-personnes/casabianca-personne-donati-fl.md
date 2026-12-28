@@ -20,6 +20,12 @@ Identifiant : `DONATI-FL`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.155; p.127; p.127.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Né à Sorbo-Ocagnano en 1818, capitaine de gendarmerie ; épouse Adélaïde de Vidau en 1862, mort en 1867.
+
+*Source : Moussia (2010), p. 127.*
+
 ## Enfants
 
 - [Étienne Donati](casabianca-personne-donati-etienne.md) — p.155.

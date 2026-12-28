@@ -20,6 +20,12 @@ Identifiant : `CAS-ETIENNE-1823`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.143.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Étienne Jean Sébastien, Saint-Cyrien, officier en Algérie, Italie et Mexique ; chef de bataillon en 1870, tué le 1er septembre près de Noisseville. Célibataire ; plaque commémorative au tombeau de Venzolasca.
+
+*Source : Moussia (2010), p. 49–50.*
+
 ## Parents
 
 - [Pierre Joseph Vincent de Casabianca](casabianca-personne-cas-pierre-joseph-vincent.md) — p.143.

@@ -20,6 +20,12 @@ Identifiant : `DANGELIS-GASTON-1924`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.143.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Né à Bastia le 28 janvier 1924, carrière aux éditions Hachette, attaché à sa maison de Lumio. Mort à Paris le 30 octobre 1996, inhumé à Lumio.
+
+*Source : Moussia (2010), p. 52.*
+
 ## Parents
 
 - [François d'Angelis](casabianca-personne-dangelis-francois-1882.md) — p.143.

@@ -20,6 +20,12 @@ Identifiant : `CAS-MARIE-1857`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.143.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Henri Piazza, fonctionnaire des douanes à Tunis ; retraités à Bastia. Meurt à Vence le 27 février 1941, inhumée à Bastia. Sans enfant.
+
+*Source : Moussia (2010), p. 53.*
+
 ## Parents
 
 - [François-Marie II Jean de Casabianca](casabianca-personne-cas-francois-marie-ii.md) — p.143.

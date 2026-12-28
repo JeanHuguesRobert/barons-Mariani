@@ -20,6 +20,12 @@ Identifiant : `CAS-FRANCOIS-MARIE-I`.
 - **Source :** Rose-Marie de Casabianca (2010), p.27; tableau p.142.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Magistrat : élu à la junte d'Orezza en juin 1779, membre du Conseil supérieur de Bastia en 1783, député de la noblesse aux États de Corse en 1785, membre du Parlement anglo-corse en 1794. Moussia propose de l'identifier au second président mentionné par Émile Rémy. Première des quatre générations de magistrats de la lignée directe.
+
+*Source : Moussia (2010), p. 27–28.*
+
 ## Parents
 
 - [Pietro III de Casabianca](casabianca-personne-cas-pietro-iii.md) — Moussia, relevé antérieur.

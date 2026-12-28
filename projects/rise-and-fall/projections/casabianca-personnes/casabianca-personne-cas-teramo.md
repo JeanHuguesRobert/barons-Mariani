@@ -18,6 +18,12 @@ Identifiant : `CAS-TERAMO`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.152; mention 1468.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Partisan du duc de Milan, puis lieutenant de Giudicello de Gaggio ; adversaire de son oncle Pietro. La rivalité inaugure, dans le récit familial, la division des deux branches.
+
+*Source : Moussia (2010), p. 17.*
+
 ## Parents
 
 - [Nicoroso de Casabianca](casabianca-personne-cas-nicoroso.md) — p.152.

@@ -19,6 +19,12 @@ Identifiant : `CAS-PIETRO-PAOLO-I`.
 - **Source :** Rose-Marie de Casabianca (2010), p.19; tableau p.140; mention 1550.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Capitaine au service de Gênes, à Bastia ; obtient la révocation de Lamba Doria après un litige avec Giacomo des Rossi. Père de trois fils.
+
+*Source : Moussia (2010), p. 19.*
+
 ## Parents
 
 - [Bernardino de Casabianca](casabianca-personne-cas-bernardino.md) — Moussia, relevé antérieur.

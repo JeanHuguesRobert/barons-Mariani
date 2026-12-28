@@ -21,6 +21,12 @@ Identifiant : `CAS-FRANCOIS-MARIE-II`.
 - **Source :** Rose-Marie de Casabianca (2010), p.29; AN BB 6 II 75; ep. Joséphine Gregorj; tableau p.143; p.29 : mères des époux sœurs.
 - **Statut :** documente_dans_source.
 
+## Biographie d’après Moussia
+
+Avocat puis juge à Bastia en 1854, conseiller en 1860, président des assises de 1870 à 1877. Chevalier de la Légion d'honneur en 1878. Moussia cite un jugement professionnel conservé aux Archives nationales, BB 6 II 75. Elle place la retraite en septembre 1896 mais le décès en avril de la même année : dates à contrôler.
+
+*Source : Moussia (2010), p. 29.*
+
 ## Parents
 
 - [Pierre Joseph Vincent de Casabianca](casabianca-personne-cas-pierre-joseph-vincent.md) — Moussia, relevé antérieur.

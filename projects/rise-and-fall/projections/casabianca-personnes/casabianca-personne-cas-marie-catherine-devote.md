@@ -19,6 +19,12 @@ Identifiant : `CAS-MARIE-CATHERINE-DEVOTE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.153; p.106.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Sœur de Luce, baptisée en même temps que lui selon Moussia. Épouse Jules-Étienne de Mari, de Taglio ; leur fils Luce meurt également à Aboukir.
+
+*Source : Moussia (2010), p. 106.*
+
 ## Parents
 
 - [Jean-Quilico de Casabianca](casabianca-personne-cas-jean-quilico.md) — p.153.

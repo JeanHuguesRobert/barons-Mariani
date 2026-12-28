@@ -18,6 +18,12 @@ Identifiant : `CAS-FRANCESCO-SAVERIO-I`.
 - **Source :** Rose-Marie de Casabianca (2010), p.20; capitaine vers 1720; ep. Catherine Testoni; tableau p.141; mention 1720.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Capitaine vers 1720, époux de Catherine Testoni (identification alternative d'Ampugnani proposée par Moussia). Quatre enfants, dont Pierre III.
+
+*Source : Moussia (2010), p. 20, 44.*
+
 ## Parents
 
 - [Antonio-Paolo II (récit p.20) ; Antonio-Paolo I (tableau p.141) de Casabianca](casabianca-personne-cas-antonio-paolo-ii.md) — Moussia, relevé antérieur.

@@ -20,6 +20,12 @@ Identifiant : `CAS-GIOCANTE-I`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.140.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Officier au service de la France, de Venise puis de Gênes ; participe aux guerres d'Italie. Moussia reproduit son épitaphe, qui nomme son épouse Calidonia et sa fille Félicie. L'inscription est une piste de contrôle de la chronologie.
+
+*Source : Moussia (2010), p. 40–41.*
+
 ## Parents
 
 - [Giudice de Casabianca](casabianca-personne-cas-giudice.md) — p.140.

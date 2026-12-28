@@ -21,6 +21,12 @@ Identifiant : `ROB-MARGUERITE-1940`.
 - **Source :** Rose-Marie de Casabianca (2010), p.54; tableau p.143.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Études d'assistante sociale à Paris, travaille à l'hôpital de Nîmes puis en psychiatrie à Bastia. Morte à Bastia le 9 septembre 1993.
+
+*Source : Moussia (2010), p. 54.*
+
 ## Parents
 
 - [Marie-Louise Mariani](casabianca-personne-mar-marie-louise-1901.md) — Moussia, relevé antérieur.

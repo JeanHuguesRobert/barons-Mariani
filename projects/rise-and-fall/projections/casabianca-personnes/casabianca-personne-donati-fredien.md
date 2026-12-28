@@ -20,6 +20,12 @@ Identifiant : `DONATI-FREDIEN`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.155; p.134; p.134.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Professeur d'agriculture ; épouse Laure Bonaccorsi, trois enfants. Né le 26 juillet 1864, mort le 3 juillet 1952.
+
+*Source : Moussia (2010), p. 134.*
+
 ## Parents
 
 - [Adélaïde de Vidau](casabianca-personne-vidau-adelaide.md) — p.155.

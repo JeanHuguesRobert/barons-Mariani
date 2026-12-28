@@ -20,6 +20,12 @@ Identifiant : `DANGELIS-FRANCOIS-1882`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.143.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Carrière diplomatique, consul en Égypte ; épouse Angéline Colonna de Lecca. Mort le 31 mai 1950.
+
+*Source : Moussia (2010), p. 52.*
+
 ## Parents
 
 - [Marie-Louise de Casabianca](casabianca-personne-cas-marie-louise-1855.md) — p.143.

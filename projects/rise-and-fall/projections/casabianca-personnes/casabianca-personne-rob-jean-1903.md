@@ -21,6 +21,12 @@ Identifiant : `ROB-JEAN-1903`.
 - **Source :** Rose-Marie de Casabianca (2010), p.54; tableau p.143; naissance 1900 au tableau, 1903 dans notre relevé p.54, vérifier acte.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Caissier principal à la Banque de France de Bastia, épouse Marie-Louise Mariani en 1939. Vie professionnelle et familiale à Cannes, Reims et Nîmes. Décès le 27 décembre 1969 ; année de naissance discordante entre récit et tableau.
+
+*Source : Moussia (2010), p. 54.*
+
 ## Enfants
 
 - [Marguerite Robert](casabianca-personne-rob-marguerite-1940.md) — Moussia, relevé antérieur.

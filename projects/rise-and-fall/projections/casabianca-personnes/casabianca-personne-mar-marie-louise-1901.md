@@ -21,6 +21,12 @@ Identifiant : `MAR-MARIE-LOUISE-1901`.
 - **Source :** Rose-Marie de Casabianca (2010), p.54; ep. Jean Robert juillet 1939; tableau p.143.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Pionnière du scoutisme corse, notamment cheftaine de louveteaux. Épouse Jean Robert en juillet 1939. Séjours familiaux à Venzolasca et Minesteggio. Mort à Nîmes le 26 février 1983 ; inhumation familiale à Bastia.
+
+*Source : Moussia (2010), p. 54.*
+
 ## Parents
 
 - [Marguerite de Casabianca](casabianca-personne-cas-marguerite-1861.md) — Moussia, relevé antérieur.

@@ -21,6 +21,12 @@ Identifiant : `CAS-MARGUERITE-1861`.
 - **Source :** Rose-Marie de Casabianca (2010), pp.53-54; ep. Pierre Mariani en 1893; tableau p.143.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Née à Bastia ; épouse en 1893 Pierre Mariani, de Corte. Mère de Louis, mort en bas âge, et de Marie-Louise. Meurt le 17 septembre 1919 au Minesteggio.
+
+*Source : Moussia (2010), p. 53–54.*
+
 ## Parents
 
 - [François-Marie II Jean de Casabianca](casabianca-personne-cas-francois-marie-ii.md) — Moussia, relevé antérieur.

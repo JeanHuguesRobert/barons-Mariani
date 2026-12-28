@@ -20,6 +20,12 @@ Identifiant : `VIDAU-ADELAIDE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.155; p.127.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Adélaïde dite Alaïde épouse en février 1862 François-Louis Donati ; mère d'Étienne, Frediano et Louis.
+
+*Source : Moussia (2010), p. 127.*
+
 ## Parents
 
 - [Fanny de Rivarola](casabianca-personne-rivarola-fanny.md) — p.155.

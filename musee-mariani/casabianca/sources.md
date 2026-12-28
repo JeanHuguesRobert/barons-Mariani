@@ -16,3 +16,14 @@ Recherches initiales de Marguerite de Casabianca (« Guite », sœur Maria-Ancil
 ### Contrôle épistémique
 
 Source secondaire familiale majeure, particulièrement utile pour orienter les recherches et reconstruire l'arbre. Elle n'est pas assimilée à un registre d'état civil. Les filiations proches de Marie-Louise destinées à publication doivent, autant que raisonnablement possible, être corroborées par sources primaires ou indépendantes.
+
+## Sources indépendantes — première collation biographique
+
+- LÉONORE : [Joseph-Marie de Casabianca, L0439035, LH//439/35](https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/68239), notice consultée le 28 décembre 2026.
+- VERGÉ-FRANCESCHI-1998 : [Le héros d’Aboukir : Luce de Casabianca (1762–1798)](https://www.persee.fr/doc/camed_0395-9317_1998_num_57_1_1236), Cahiers de la Méditerranée, 57, 1998 ; mémoire de Fleur de Casabianca cité par l’auteur.
+- COUR-DES-COMPTES : [François-Xavier de Casabianca](https://www.ccomptes.fr/fr/biographies/casabianca-francois-xavier-baron-puis-comte-de), dictionnaire historique, généalogique et biographique ; notice et ascendance.
+- SÉNAT : [Paul de Casabianca](https://www.senat.fr/senateur-3eme-republique/casabianca_de_paul1854r3.html), dictionnaires parlementaires.
+- NII-CATALOGUE : [Code pénal du Royaume d’Italie, traduction de Pierre de Casabianca](https://webfront2.nii.ac.jp/ncid/BB17851728), édition 1932, catalogue japonais, exemplaire à Kyoto.
+- LE-DROIT-CRIMINEL : [Introduction au Code pénal italien de 1930](https://www.ledroitcriminel.fr/la_science_criminelle/penalistes/introduction/code_rocco.htm), Pierre de Casabianca, Paris 1932, transcription en ligne.
+
+Les notices individualisées, leurs localisateurs et leurs liens se trouvent dans `biographies.tsv`. Elles distinguent le récit familial des sources indépendantes ; elles ne modifient pas silencieusement les dates ou les filiations du graphe.

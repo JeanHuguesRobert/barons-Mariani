@@ -20,6 +20,12 @@ Identifiant : `CAS-LOUIS-1840`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.147; un fils et une fille ; postérité en Angleterre.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Employé de la télégraphie militaire en 1870 ; Moussia relate son évasion de Metz et le retour en France grâce à sa connaissance de l'allemand.
+
+*Source : Moussia (2010), p. 83.*
+
 ## Parents
 
 - [François-Xavier IV de Casabianca](casabianca-personne-cas-francois-xavier-iv.md) — p.147.

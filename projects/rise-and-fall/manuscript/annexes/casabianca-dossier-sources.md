@@ -95,3 +95,7 @@ Une entrée du sommaire n'est achevée que lorsque les personnes, événements, 
 [Consulter les fiches individuelles et leurs liens généalogiques](../../projections/casabianca-personnes/casabianca-annuaire.md). La projection est dérivée des deux TSV canoniques par le générateur `scripts/ops/render-casabianca-directory.py` ; elle ne constitue pas un arbre indépendant. La [liste des divergences](../../../../musee-mariani/casabianca/questions-ouvertes.md) conserve les contradictions ouvertes.
 
 **Deuxième collation (28 décembre 2026).** Le graphe totalise 405 personnes et 633 relations ; 403 fiches individuelles sont générées. Tous les tableaux ont été consultés, mais la transcription des générations contemporaines reste partielle, ainsi que l’extraction des données biographiques du récit. Les mariages Maria-Ilaria–Joyeux et Nina–Pierre-Paul Rinuccio ainsi que le raccord Paule Donati–François-Marie III relient les deux branches anciennes.
+
+### Première tranche biographique
+
+75 personnes disposent désormais de notices enrichies, soit 82 entrées (70 issues du récit familial, 12 confrontations indépendantes). Les références sont rattachées à chaque fiche et au registre `musee-mariani/casabianca/biographies.tsv`. Les divergences concernant Joseph-Marie, Raphaël III et Maria-Ilaria, notamment, sont explicites ; aucun arbitrage d’état civil n’a été simulé. Le catalogue NII identifie un exemplaire de la traduction du code pénal italien par Pierre de Casabianca à Kyoto.

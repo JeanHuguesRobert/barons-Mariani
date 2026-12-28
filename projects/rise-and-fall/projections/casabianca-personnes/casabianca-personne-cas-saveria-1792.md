@@ -19,6 +19,12 @@ Identifiant : `CAS-SAVERIA-1792`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.141; même union tableau 2 et 3; p.43; décès 26 novembre 1792.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse son cousin François-Marie I ; morte le 26 novembre 1792 et inhumée au couvent Saint-François de Venzolasca selon le récit.
+
+*Source : Moussia (2010), p. 27, 43.*
+
 ## Parents
 
 - [Giuseppe de Casabianca](casabianca-personne-cas-giuseppe-1732.md) — p.141.

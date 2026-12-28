@@ -19,6 +19,12 @@ Identifiant : `CAS-GIACOMO`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.152.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Giacomo ou Jacopo, partisan de la France dès 1553 puis de Sampiero Corso ; défend Furiani, participe à la résistance à Gênes et exerce des responsabilités fiscales. Acteur majeur des affrontements entre Neri et Rossi selon les chroniques mobilisées par Moussia.
+
+*Source : Moussia (2010), p. 101–103.*
+
 ## Parents
 
 - [Rinuccio II de Casabianca](casabianca-personne-cas-rinuccio-ii.md) — p.152.

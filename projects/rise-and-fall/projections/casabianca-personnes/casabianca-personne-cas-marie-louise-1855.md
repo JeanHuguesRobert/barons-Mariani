@@ -20,6 +20,12 @@ Identifiant : `CAS-MARIE-LOUISE-1855`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.143.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Marie-Louise Catherine épouse Gaston d'Angelis, caissier de la Banque de France, et a trois enfants ; meurt le 9 octobre 1930.
+
+*Source : Moussia (2010), p. 52.*
+
 ## Parents
 
 - [François-Marie II Jean de Casabianca](casabianca-personne-cas-francois-marie-ii.md) — p.143.

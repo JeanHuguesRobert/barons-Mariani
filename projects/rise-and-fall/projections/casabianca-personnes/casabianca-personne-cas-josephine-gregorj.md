@@ -20,6 +20,12 @@ Identifiant : `CAS-JOSEPHINE-GREGORJ`.
 - **Source :** Rose-Marie de Casabianca (2010), p.29; cousine germaine et epouse de François-Marie II; tableau p.143.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse en 1853 son cousin germain François-Marie II ; leurs mères sont sœurs. Quatre enfants. Inhumée auprès de son époux à Bastia.
+
+*Source : Moussia (2010), p. 29, 52.*
+
 ## Enfants
 
 - [Pierre Joseph Jacques Antoine de Casabianca](casabianca-personne-cas-pierre-1859.md) — Moussia, relevé antérieur.

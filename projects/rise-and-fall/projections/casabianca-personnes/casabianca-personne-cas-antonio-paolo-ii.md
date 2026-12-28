@@ -19,6 +19,12 @@ Identifiant : `CAS-ANTONIO-PAOLO-II`.
 - **Source :** Rose-Marie de Casabianca (2010), p.20; ep. Madeleine Petrignani; divergence de numérotation interne, identifiant historique conservé; tableau p.141.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Baptisé le 9 avril 1662 ; époux de Madeleine Petrignani. Le récit le numérote II, le tableau p.141 I. Un fils unique, Francesco-Saverio.
+
+*Source : Moussia (2010), p. 20.*
+
 ## Parents
 
 - [Giuseppe; capitaine Giuseppe de Casabianca](casabianca-personne-cas-giuseppe.md) — Moussia, relevé antérieur.

@@ -21,6 +21,12 @@ Identifiant : `CAS-PIERRE-JOSEPH-VINCENT`.
 - **Source :** Rose-Marie de Casabianca (2010), p.28; tableau p.143.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Élève du Prytanée, licencié en droit à Paris. Conseiller auditeur en 1813, conseiller à Bastia en 1821 ; préside régulièrement les assises après l'introduction du jury en 1831. Légion d'honneur en 1837 selon Moussia. Deux mariages ; mort à Venzolasca le 27 juillet 1840.
+
+*Source : Moussia (2010), p. 28.*
+
 ## Parents
 
 - [François-Marie I de Casabianca](casabianca-personne-cas-francois-marie-i.md) — Moussia, relevé antérieur.

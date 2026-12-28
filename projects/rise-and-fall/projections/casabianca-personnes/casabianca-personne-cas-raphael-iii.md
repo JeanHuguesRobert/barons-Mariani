@@ -20,6 +20,18 @@ Identifiant : `CAS-RAPHAEL-III`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.153; tableau p.154.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fils de Pietro-Francesco et Rose Savini. Sert d'abord Paoli, puis la France ; reconnaissance de noblesse en juin 1771. Officier du régiment provincial corse, membre d'une délégation corse à Paris en 1790. Colonel en 1791, puis général et sénateur. Moussia s'appuie sur près de deux cents copies de documents militaires.
+
+*Source : Moussia (2010), p. 112–113.*
+
+## Sources indépendantes et confrontation
+
+Donne le 27 novembre 1737 à Vescovato, contre 1738 chez Moussia, et le 28 novembre 1825 à Bastia. Général de division en 1794, gouverneur de Gênes en 1796, sénateur, comte de l'Empire et pair de France. Réintégré à la pairie en 1819.
+
+*Source : [COUR-DES-COMPTES — Notice de son petit-fils François-Xavier](https://www.ccomptes.fr/fr/biographies/casabianca-francois-xavier-baron-puis-comte-de).*
+
 ## Parents
 
 - [Pietro Francesco de Casabianca](casabianca-personne-cas-pietro-francesco.md) — p.153.

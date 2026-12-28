@@ -20,6 +20,12 @@ Identifiant : `DONATI-FRANCOIS-1921`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.156.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Diplômé de Sciences Po, ordonné prêtre en 1948 après une interruption de formation liée au STO ; réduit à l'état laïc en 1958, puis journaliste. Mort le 31 octobre 1985.
+
+*Source : Moussia (2010), p. 129.*
+
 ## Parents
 
 - [Charles Donati](casabianca-personne-donati-charles.md) — p.156.

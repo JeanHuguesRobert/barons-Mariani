@@ -20,6 +20,12 @@ Identifiant : `DANGELIS-JOSEPH-1884`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.143.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Employé à la Banque de France, puis au Crédit industriel et commercial ; époux d'Yvonne Balohé. Retraite à Pau, mort le 6 mars 1971. Sans enfant.
+
+*Source : Moussia (2010), p. 52.*
+
 ## Parents
 
 - [Marie-Louise de Casabianca](casabianca-personne-cas-marie-louise-1855.md) — p.143.

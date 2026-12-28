@@ -20,6 +20,12 @@ Identifiant : `CAS-LAURE-1804`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.142.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Née à Mantoue le 30 mars 1804, épouse son cousin François-Xavier III en 1822 ; morte le 6 décembre 1880.
+
+*Source : Moussia (2010), p. 49.*
+
 ## Parents
 
 - [Joseph-Marie de Casabianca](casabianca-personne-cas-joseph-marie-1745.md) — p.142.

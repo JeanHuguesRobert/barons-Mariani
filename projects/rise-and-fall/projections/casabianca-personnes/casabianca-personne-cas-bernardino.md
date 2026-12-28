@@ -19,6 +19,12 @@ Identifiant : `CAS-BERNARDINO`.
 - **Source :** Rose-Marie de Casabianca (2010), p.18; tableau p.140; mention 1502.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Gendre de Rinuccio della Rocca, dont il suit le soulèvement de 1502 ; blessé à Canari. Père de Pietro-Paolo et Martino.
+
+*Source : Moussia (2010), p. 18.*
+
 ## Parents
 
 - [Pietro I de Casabianca](casabianca-personne-cas-pietro-i.md) — Moussia, relevé antérieur.

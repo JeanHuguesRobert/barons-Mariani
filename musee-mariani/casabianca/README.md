@@ -55,3 +55,7 @@ Les pages 139–143 (tableaux 1, 1 bis, 2 et partie historique du tableau 3) ont
 ### Deuxième collation des tableaux
 
 405 personnes et 633 relations, 403 fiches projetées. Les tableaux 5 à 12 apportent les branches d’en haut, sénatoriale, Ampugnani, Normandie, Bastia, Rossi, Rivarola, Vidau et Donati. Les tableaux 4 et 13–15 sont partiellement transcrits, 4 bis a été consulté mais reste à transcrire. Les relations nouvelles sont toutes rattachées à la source familiale ; les contradictions sont conservées dans questions-ouvertes.md.
+
+### Premier enrichissement biographique
+
+Le registre [biographies.tsv](biographies.tsv) contient 82 entrées pour 75 personnes : 70 notices d’après Moussia, 12 rapprochements documentaires externes, dont la Cour des comptes, Léonore et le catalogue japonais NII. Le générateur projette les deux familles de sources séparément. La collation biographique reste progressive : 328 des 403 fiches publiques ne comportent pas encore de notice biographique propre.

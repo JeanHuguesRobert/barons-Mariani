@@ -20,6 +20,12 @@ Identifiant : `MARI-DON-PIERRE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.158; p.134.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Magistrat et poète selon Moussia ; époux d'Angèle Donati.
+
+*Source : Moussia (2010), p. 134.*
+
 ## Enfants
 
 - [Alexandre (Sandro) de Mari](casabianca-personne-mari-sandro.md) — p.158.

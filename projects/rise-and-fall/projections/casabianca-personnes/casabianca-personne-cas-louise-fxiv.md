@@ -18,6 +18,12 @@ Identifiant : `CAS-LOUISE-FXIV`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.147.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Marc-Antoine Colonna de Lecca ; mère d'Angéline, épouse de François d'Angelis, et Caroline, épouse de François Stefanini.
+
+*Source : Moussia (2010), p. 84.*
+
 ## Parents
 
 - [François-Xavier IV de Casabianca](casabianca-personne-cas-francois-xavier-iv.md) — p.147.

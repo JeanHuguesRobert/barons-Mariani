@@ -28,3 +28,13 @@
 - p. 77 : dates de Camille Féry d’Esclands incompatibles avec la naissance de ses enfants ; ne pas corriger sans acte.
 - p. 87–89 : distinguer les Antoine-André d’Ampugnani ; le médecin est nommé I dans le récit mais distinct de son aïeul baptisé en 1724. Deux Bernard, dont le premier mort en bas âge, dans le tableau de Normandie.
 - p. 144–145 et 156–158 : génération contemporaine partielle, à poursuivre avec les cousins. Tableau 4 bis (p. 145) lu mais non transcrit dans cette tranche ; le tableau 4 et les tableaux 13–15 sont partiels.
+
+## Confrontation biographique aux sources indépendantes
+
+- Joseph-Marie : Léonore L0439035, LH//439/35, confirme le 1er juin 1745 à Venzolasca mais indique le décès le 4 novembre 1803, contre 1805 dans le récit. Contrôler le dossier et les actes ; le lieu Avignon est marqué Wikidata.
+- Cour des comptes, notice François-Xavier : Raphaël né en 1737 (1738 chez Moussia) ; Maria-Ilaria morte le 24 novembre 1839 (1840 au tableau). Le mariage du 9 septembre 1795 à Nice, Sainte-Réparate, avec dispense de consanguinité, fournit une piste d’acte précise.
+- François-Marie II : p.29 retraite le 15 septembre 1896, décès le 16 avril 1896 ; contradiction interne.
+- Étienne-Sébastien : p.27, Étienne époux de Marie-Comtesse est frère de Saveria. Confronter à p.43 (sans postérité) avant fusion des deux fiches.
+- Francesco II et Giuseppe : testament du 5 juin 1656 attribué aux deux p.20 et 43.
+- François-Louis, fils de Francesco-Saverio : p.44 lui attribue une fille Marie-Jéronime mariée à un François-Xavier III ; relation et numéro à clarifier avant ajout.
+- François-Marie I et Saveria : p.28, quatre filles mortes en bas âge, dont trois ne sont pas encore individualisées dans le graphe.

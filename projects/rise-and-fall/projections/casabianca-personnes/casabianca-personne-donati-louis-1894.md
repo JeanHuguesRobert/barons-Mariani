@@ -20,6 +20,12 @@ Identifiant : `DONATI-LOUIS-1894`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.155.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Engagé dans l'artillerie en 1913 ; plusieurs citations pendant la Grande Guerre, instructeur à Fontainebleau, observateur aérien en 1926, poursuit sa formation militaire après un accident en 1930.
+
+*Source : Moussia (2010), p. 130.*
+
 ## Parents
 
 - [Étienne Donati](casabianca-personne-donati-etienne.md) — p.155.

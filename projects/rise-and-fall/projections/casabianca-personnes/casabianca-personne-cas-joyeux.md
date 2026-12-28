@@ -20,6 +20,12 @@ Identifiant : `CAS-JOYEUX`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.142; branche d'en haut; tableau p.146.
 - **Statut :** rapporte.
 
+## Sources indépendantes et confrontation
+
+Né le 17 avril 1776 à Venzolasca, mort le 20 mai 1837 à Bastia. Officier dès 1793, colonel de gendarmerie en 1813 en Catalogne, maréchal de camp honoraire en 1823. Prénom Giocante dans la notice ; Joyeux dans le récit familial.
+
+*Source : [COUR-DES-COMPTES — Notice de son fils François-Xavier](https://www.ccomptes.fr/fr/biographies/casabianca-francois-xavier-baron-puis-comte-de).*
+
 ## Parents
 
 - [François-Xavier II de Casabianca](casabianca-personne-cas-francois-xavier-ii.md) — p.142.

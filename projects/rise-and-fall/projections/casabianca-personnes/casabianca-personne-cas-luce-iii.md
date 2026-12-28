@@ -21,6 +21,18 @@ Identifiant : `CAS-LUCE-III`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.153; p.105.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Né à Vescovato selon Moussia, formé à Juilly, La Flèche, Paris et Effiat. Entre dans la marine en 1778 ; participe à la guerre d'indépendance américaine, notamment à Chesapeake en 1781. Épouse Orsola-Felice Raffali en 1784. Député à la Convention, meurt à Aboukir avec son fils Giocante en 1798.
+
+*Source : Moussia (2010), p. 105–106.*
+
+## Sources indépendantes et confrontation
+
+L'article de Michel Vergé-Franceschi, publié en 1998, mobilise notamment le mémoire de maîtrise de Fleur de Casabianca. Il confirme le décès de Luce et de Giocante à Aboukir ; ce mémoire constitue une piste de coopération et de recherche.
+
+*Source : [VERGÉ-FRANCESCHI-1998 — Cahiers de la Méditerranée, 57](https://www.persee.fr/doc/camed_0395-9317_1998_num_57_1_1236).*
+
 ## Parents
 
 - [Jean-Quilico de Casabianca](casabianca-personne-cas-jean-quilico.md) — p.153.

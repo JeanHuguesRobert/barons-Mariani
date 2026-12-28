@@ -21,6 +21,12 @@ Identifiant : `DONATI-ETIENNE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.155; p.128 ; Corte, Angoulême.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Saint-Cyrien, instructeur au Prytanée de La Flèche de 1891 à 1895, auteur d'un ouvrage sur cet établissement en 1895. Chef de bataillon au 107e régiment en 1912 ; chevalier de la Légion d'honneur en 1909.
+
+*Source : Moussia (2010), p. 128.*
+
 ## Parents
 
 - [Adélaïde de Vidau](casabianca-personne-vidau-adelaide.md) — p.155.

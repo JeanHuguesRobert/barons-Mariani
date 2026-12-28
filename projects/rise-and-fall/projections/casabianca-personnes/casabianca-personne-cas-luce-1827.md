@@ -20,6 +20,12 @@ Identifiant : `CAS-LUCE-1827`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.143.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Né le 6 novembre 1827, maire de Venzolasca ; mort le 18 novembre 1892, sans descendance selon Moussia.
+
+*Source : Moussia (2010), p. 28.*
+
 ## Parents
 
 - [Pierre Joseph Vincent de Casabianca](casabianca-personne-cas-pierre-joseph-vincent.md) — p.143.

@@ -21,6 +21,12 @@ Identifiant : `CAS-PIETRO-III`.
 - **Source :** Rose-Marie de Casabianca (2010), p.22; bapt. 1709-06-23; testament 1772/1779; tableau p.142.
 - **Statut :** documente_dans_source.
 
+## Biographie d’après Moussia
+
+Baptisé à Venzolasca en 1709, épouse Marie-Marsilia Mariotti de Borgo. Testament de 1772 confirmé le 16 janvier 1779 : financement des études continentales de ses fils officiers et désignation de François-Marie comme héritier chargé de veiller sur ses sœurs. Reconnaissance de noblesse par le Conseil supérieur le 27 avril 1772. Sépulture au couvent Saint-François seulement proposée.
+
+*Source : Moussia (2010), p. 22, 27.*
+
 ## Parents
 
 - [Francesco-Saverio I de Casabianca](casabianca-personne-cas-francesco-saverio-i.md) — Moussia, relevé antérieur.

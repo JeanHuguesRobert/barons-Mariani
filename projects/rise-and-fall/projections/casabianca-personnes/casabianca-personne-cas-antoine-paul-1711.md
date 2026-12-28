@@ -19,6 +19,12 @@ Identifiant : `CAS-ANTOINE-PAUL-1711`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.141; distinct de l'ancêtre baptisé en 1662; p.44; baptisé le 1er novembre 1711, sans postérité.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Baptisé le 1er novembre 1711 ; reconnu noble le 27 avril 1772, sans postérité.
+
+*Source : Moussia (2010), p. 44.*
+
 ## Parents
 
 - [Francesco-Saverio I de Casabianca](casabianca-personne-cas-francesco-saverio-i.md) — p.141.

@@ -20,6 +20,12 @@ Identifiant : `CAS-ANTOINE-PAUL-1824`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.143.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Né le 21 juillet 1824, sous-préfet de Louviers. Célibataire, mort à Venzolasca le 7 octobre 1892 ; inhumé au tombeau familial.
+
+*Source : Moussia (2010), p. 28, 50.*
+
 ## Parents
 
 - [Pierre Joseph Vincent de Casabianca](casabianca-personne-cas-pierre-joseph-vincent.md) — p.143.

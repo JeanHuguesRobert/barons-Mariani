@@ -19,6 +19,12 @@ Identifiant : `CAS-RINUCCIO`.
 - **Source :** Rose-Marie de Casabianca (2010), p.12; tableau p.139; mention 1440.
 - **Statut :** rapporte.
 
+## Sources indépendantes et confrontation
+
+L'historien situe Rinuccio en 1444 et mentionne Pietro et Nicroso comme auteurs des deux branches. Il n'énumère pas Angeliotto dans ce passage, ce qui ne suffit pas à contredire Moussia.
+
+*Source : [VERGÉ-FRANCESCHI-1998 — Cahiers de la Méditerranée, 57, section I](https://www.persee.fr/doc/camed_0395-9317_1998_num_57_1_1236?pageId=T1_250).*
+
 ## Enfants
 
 - [Pietro I de Casabianca](casabianca-personne-cas-pietro-i.md) — Moussia, relevé antérieur.

@@ -20,6 +20,12 @@ Identifiant : `CAS-GUITE-1903`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.143; avant-propos p.5.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Assistante sociale diplômée en 1938, directrice d'école en 1943. Entre chez les Dominicaines de Béthanie en 1946 ; maîtresse des novices et prieure. Dirige le projet de Saint-Sulpice-de-Favières à partir de 1971. Entreprend ses recherches généalogiques en 1973 ; elles constituent la base du livre de Moussia.
+
+*Source : Moussia (2010), p. 30–31.*
+
 ## Parents
 
 - [Pierre Joseph Jacques Antoine de Casabianca](casabianca-personne-cas-pierre-1859.md) — p.143.

@@ -20,6 +20,12 @@ Identifiant : `VIDAU-F`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.155; p.127; p.127.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Frédien de Vidau, avocat au barreau de Bastia, nommé commissaire du gouvernement pour l'arrondissement de Bastia en 1848. Époux de Fanny de Rivarola.
+
+*Source : Moussia (2010), p. 127.*
+
 ## Enfants
 
 - [Louis de Vidau](casabianca-personne-vidau-louis.md) — p.155.

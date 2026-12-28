@@ -19,6 +19,12 @@ Identifiant : `CAS-FRANCESCO-III`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.141.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Né le 20 janvier 1745, reconnu noble le 27 avril 1772, sans postérité.
+
+*Source : Moussia (2010), p. 44.*
+
 ## Parents
 
 - [Jean-Baptiste de Casabianca](casabianca-personne-cas-jean-baptiste-1709.md) — p.141.
