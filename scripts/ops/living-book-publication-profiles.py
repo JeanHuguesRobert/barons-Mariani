@@ -13,7 +13,7 @@ SLUG = re.compile(r'[a-z0-9][a-z0-9-]*\Z')
 HOST = re.compile(r'(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,}\Z')
 HTML = re.compile(r'(?:[a-z0-9-]+/)*[a-z0-9-]+\.html\Z')
 FIELDS = {'origin_slug', 'canonical_host', 'working_link_pages', 'home_page',
-          'entry_route', 'navigation_container', 'bootstrap_site', 'composition_adapter', 'working_projection', 'managed_site_files', 'legacy_preview', 'legacy_working_revision', 'editorial_readers'}
+          'entry_route', 'navigation_container', 'bootstrap_site', 'composition_adapter', 'working_projection', 'managed_site_files', 'legacy_preview', 'legacy_working_revision', 'legacy_site_revision', 'editorial_readers'}
 ADAPTERS = {'prepare-capable-composed-release'}
 
 
@@ -72,6 +72,8 @@ def load_profiles(path=PROFILE):
                 raise ValueError('Invalid working projection or incompatible adapter: ' + book)
         if 'legacy_working_revision' in p and (not matches(re.compile(r'[a-f0-9]{40}\Z'), p['legacy_working_revision']) or p.get('working_projection') is not True):
             raise ValueError('Invalid historical working revision: ' + book)
+        if 'legacy_site_revision' in p and (not matches(re.compile(r'[a-f0-9]{40}\Z'), p['legacy_site_revision']) or not managed or 'composition_adapter' in p or 'bootstrap_site' in p):
+            raise ValueError('Invalid historical site revision: ' + book)
         if 'legacy_preview' in p and (p['legacy_preview'] is not True or 'working_projection' in p or 'composition_adapter' in p):
             raise ValueError('Invalid legacy preview or incompatible reader: ' + book)
         if 'composition_adapter' in p and (not isinstance(p['composition_adapter'], str) or p['composition_adapter'] not in ADAPTERS or 'bootstrap_site' in p):

@@ -102,6 +102,12 @@ with tempfile.TemporaryDirectory(prefix="resource-release-test-") as tmp:
         must_fail(lambda: release.documentary_objects(repo,rev,"test",{}), "Invalid documentary object manifest")
     finally:
         release.git_bytes, release.git = original_git_bytes, original_git
+    historical = release.inventory(repo/"projects/test")
+    proof = release.legacy_site_ownership(repo,rev,"test",historical,rev)
+    assert proof["file_count"] == len(historical)
+    assert proof["tree_sha256"] == release.digest(release.canonical(historical))
+    must_fail(lambda:release.legacy_site_ownership(repo,rev,"test",{**historical,"unexpected": {"sha256":"x","size":1}},rev),"differs from complete")
+    must_fail(lambda:release.legacy_site_ownership(repo,rev,"test",historical,"bad"),"Invalid historical site revision")
     fixture=release.inventory(base)
     fixture["book.epub"]={"sha256":formats["epub"]["sha256"],"size":formats["epub"]["size"]}
     projected,inputs=release.legacy_preview_projection(repo,rev,"test",fixture)

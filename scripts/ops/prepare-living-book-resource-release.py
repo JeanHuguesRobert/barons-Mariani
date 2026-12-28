@@ -212,7 +212,7 @@ def committed_site_changes(repo, revision, book, names):
                 or name in ('book.html', 'book.pdf', 'book.epub', 'receipt.json')
                 or name in changes):
             raise ValueError("Unsafe managed site file")
-        source = (f"projects/{book}/{name}" if name.startswith("web/") else f"projects/{book}/site/{name}")
+        source = (f"projects/{book}/{name}" if name.startswith(("web/", "data/")) else f"projects/{book}/site/{name}")
         entry = git(repo, "ls-tree", revision, "--", source).decode().split()
         if len(entry) != 4 or entry[0] not in ('100644', '100755') or entry[1] != 'blob' or entry[3] != source:
             raise ValueError("Missing or nonregular managed site file: " + source)
@@ -296,9 +296,32 @@ def documentary_objects(repo, revision, book, resource_files):
     return changes, {"source": source, "source_sha256": digest(raw), "files": records}
 
 
+def legacy_site_ownership(repo, revision, book, inherited, legacy_revision):
+    """Adopt a historical static project tree only on complete Git byte identity."""
+    if not re.fullmatch(r"[a-f0-9]{40}", legacy_revision or "") or subprocess.run(
+            ["git", "-C", str(repo), "merge-base", "--is-ancestor", legacy_revision, revision],
+            check=False).returncode:
+        raise ValueError("Invalid historical site revision")
+    prefix = f"projects/{book}/"
+    expected = {}
+    for entry in git(repo, "ls-tree", "-r", "-z", legacy_revision, "--", prefix).split(b"\x00"):
+        if not entry:
+            continue
+        metadata, name = entry.decode().split("\t", 1)
+        mode, kind, oid = metadata.split()
+        if mode not in ("100644", "100755") or kind != "blob" or not name.startswith(prefix):
+            raise ValueError("Nonregular historical site source")
+        data = git(repo, "cat-file", "blob", oid)
+        expected[name[len(prefix):]] = {"sha256": digest(data), "size": len(data)}
+    if not expected or any(n.startswith(("ressources/", "tract/")) for n in expected) or expected != inherited:
+        raise ValueError("Historical site differs from complete committed project tree")
+    return {"source_revision": legacy_revision, "tree_sha256": digest(canonical(expected)),
+            "file_count": len(expected)}
+
+
 def resource_overlay_plan(base, book, host, receipt, resource_files, previous=None,
                           working_link_pages=(), *, home_page="index.html",
-                          entry_route="/", navigation_container="nav", site_changes=None):
+                          entry_route="/", navigation_container="nav", site_changes=None, legacy_site_proof=None):
     """Plan a resource layer over an already selected working site, without writes."""
     inherited = inventory(base)
     if home_page not in inherited:
@@ -318,7 +341,9 @@ def resource_overlay_plan(base, book, host, receipt, resource_files, previous=No
     if receipt is None and (old_resources or resource_files or working_link_pages):
         raise ValueError("Reader-only delivery cannot remove or invent resource routes")
     changes = dict(site_changes or {})
-    if changes and (previous is None or old.get("files") != inherited):
+    if changes and (previous is None or old.get("files") != inherited) and not (
+            previous is None and legacy_site_proof is not None and
+            legacy_site_proof.get("tree_sha256") == digest(canonical(inherited))):
         raise ValueError("Managed site overlay requires exact prior release receipt")
     homepage = changes.get(home_page, (base / home_page).read_bytes())
     if receipt is not None:
@@ -430,7 +455,7 @@ def legacy_working_ownership(repo, revision, book, host, inherited, previous, le
 
 def prepare(repo, revision, book, host, base, build, out, previous=None,
             working_link_pages=(), *, home_page="index.html",
-            entry_route="/", navigation_container="nav", working_date=None, initial=False, managed_site_files=(), legacy_preview=False, legacy_working_revision=None):
+            entry_route="/", navigation_container="nav", working_date=None, initial=False, managed_site_files=(), legacy_preview=False, legacy_working_revision=None, legacy_site_revision=None):
     if not re.fullmatch(r"(?:[a-z0-9-]+/)*[a-z0-9-]+\.html", home_page):
         raise ValueError("Invalid homepage path")
     if entry_route not in ("/", "/" + home_page):
@@ -469,10 +494,13 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
         raise ValueError("Documentary resources require a declared resource layer")
     if documentary_meta:
         resource_files.update(documentary_meta["files"])
+    legacy_site_proof = None
+    if legacy_site_revision is not None and previous is None and not initial:
+        legacy_site_proof = legacy_site_ownership(repo, revision, book, inventory(base), legacy_site_revision)
     inherited, old_resources, expected, changes, route_map = resource_overlay_plan(
         base, book, host, receipt, resource_files, previous, working_link_pages,
         home_page=home_page, entry_route=entry_route,
-        navigation_container=navigation_container, site_changes=site_changes)
+        navigation_container=navigation_container, site_changes=site_changes, legacy_site_proof=legacy_site_proof)
     changes.update(external)
     preview_inputs, preview_meta = {}, {}
     if legacy_preview:
@@ -584,6 +612,8 @@ def prepare(repo, revision, book, host, base, build, out, previous=None,
         result.update(resource_input_sha256=receipt["input_sha256"], resource_receipt_sha256=receipt_sha)
     if initial:
         result["bootstrap_base_tree_sha256"] = digest(canonical(inherited))
+    if legacy_site_proof is not None:
+        result["legacy_site_migration"] = legacy_site_proof
     if site_changes:
         result["managed_site_inputs"] = {name: {"sha256": digest(data), "size": len(data)} for name,data in site_changes.items()}
     result.update(tract_meta)
