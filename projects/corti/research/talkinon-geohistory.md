@@ -57,9 +57,24 @@ Cette donnée est importante pour deux raisons. D'une part, elle montre que la l
 
 Le **point candidat 42.324110, 9.153963** fourni par le Principal se situe à environ **375 m** de cette localisation gazetteer. Il est donc suffisamment proche pour tester une hypothèse différente : non pas nécessairement « Talkinon ailleurs », mais **un élément périphérique ou défensif associé au même dispositif territorial**. Cette possibilité reste entièrement hypothétique : aucune tour, garnison ou structure militaire n'est encore documentée sur ce point.
 
-Une difficulté documentaire supplémentaire doit être conservée : la table du *Barrington Atlas* rattache Talkinon à « Talcini? », tandis qu'une synthèse cartographique en ligne donne pour Pleiades 472133 une latitude `42.2318`, manifestement discordante avec `42.3218` fourni par Vici. Le site Pleiades lui-même est actuellement protégé par une page anti-bot, ce qui empêche une vérification directe immédiate. ([Barrington Atlas](https://assets.press.princeton.edu/B_ATLAS/BATL048_.pdf#page=8); [Pleiades](https://pleiades.stoa.org/places/472133))
+Une vérification directe du JSON publié par Pleiades lève désormais l'ambiguïté. La fiche `472133` contient une seule `Location` publiée : **DARMC location 19884**, coordonnées `42.23177, 9.20048`, description « 1M scale point location », avec `location_precision = precise` mais **accuracy_value = 10000 m** et une provenance explicite `DARMC OBJECTID: 19884`. Son historique indique que cette géométrie a été importée depuis le projet DARMC en 2011 puis reprise lors d'une mise à jour des références en 2026. ([Pleiades JSON 472133](https://pleiades.stoa.org/places/472133/json))
 
-Nous devons donc conserver **42.3218, 9.15729** comme localisation secondaire actuellement exploitable, sans la qualifier de localisation définitive tant que la chaîne bibliographique de Pleiades/DARE n'a pas été vérifiée.
+La même fiche Pleiades cite :
+- le *Barrington Atlas* (`48 D2 Talkinon`) ;
+- Moracchini-Mazel & Boinard, *La Corse Selon Ptolémée* (1989), pp. 31-32 ;
+- Vici comme source liée ;
+- Wikidata.
+
+**Vici ne doit donc pas être présenté comme une simple lecture des coordonnées Pleiades.** Sa fiche, créée par R.J.J. Voorburg le 5 octobre 2013, donne indépendamment `42.3218, 9.15729`, classification `vicus`, et relie cette fiche à Pleiades `472133`, DARE `31232` et Wikidata `Q3388244`. ([Vici](https://vici.org/vici/16670)) La provenance précise de sa géométrie n'est pas exposée dans la fiche publique consultée.
+
+Nous avons donc deux géométries associées au même référent antique :
+
+- **Pleiades / DARMC** : `42.23177, 9.20048`, avec une incertitude explicitement donnée de 10 km ;
+- **Vici** : `42.3218, 9.15729`, pratiquement sur Santa Mariona.
+
+Cette divergence est désormais un **résultat documentaire à part entière**, pas une anomalie à corriger arbitrairement. Elle interdit de traiter l'une ou l'autre coordonnée comme « la position de Talkinon » sans qualifier sa provenance.
+
+Pour notre hypothèse Minesteggio, la conséquence est importante : le point Pleiades/DARMC est situé à environ 10 km au sud-est du point Vici/Santa Mariona, tandis que le point candidat du Principal est voisin du second. Les trois localisations doivent donc être comparées comme hypothèses/documentations distinctes.
 
 ### Trois niveaux de localisation à ne pas confondre
 
