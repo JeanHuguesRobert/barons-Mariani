@@ -753,6 +753,71 @@
       "url": "https://corti.acorsica.org/ressources/minesteggio-toponymie.html",
       "kind": "corpus-cross-reference",
       "label": "Minesteggio — enquête sur les graphies du toponyme"
+    },
+    "capucins-dossier": {
+      "url": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/musee-mariani/lieux/couvent-des-capucins/chronologie.md",
+      "label": "Couvent des Capucins — chronologie critique",
+      "kind": "historical-reference"
+    },
+    "capucins-2020": {
+      "url": "https://www.isula.corsica/assemblea/docs/RapportCP/RAPPORT-254-CP.pdf",
+      "label": "Collectivité de Corse — rapport CP 2020/254",
+      "kind": "historical-reference"
+    },
+    "capucins-2025": {
+      "url": "https://www.corsenetinfos.corsica/Corte-L-ancien-cinema-l-Aiglon-sauve-de-la-ruine_a83162.html",
+      "label": "Corse Net Infos — L’Aiglon, 26 février 2025",
+      "kind": "historical-reference"
+    },
+    "gaffori-descendance": {
+      "url": "https://1755.acorsica.org/ressources/gaffori-enquete-2026-11-18.html",
+      "label": "1755 — enquête Gaffori",
+      "kind": "historical-reference"
+    },
+    "sincere-amitie": {
+      "url": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/rise-and-fall/manuscript/annexes/revolutions-lumineuses-dossier-sources.md#la-sincère-amitié-en-1778",
+      "label": "Rise & Fall — La Sincère Amitié en 1778",
+      "kind": "historical-reference"
+    },
+    "gaffori-beretti": {
+      "url": "https://iris.unive.it/retrieve/e4239ddc-11c7-7180-e053-3705fe0a3322/ETUDES%20CORSES_78.pdf#page=91",
+      "label": "Francis Beretti, Études corses 78, p. 91, note 34",
+      "kind": "historical-reference"
+    },
+    "ruggeri-corte": {
+      "url": "https://m3c.universita.corsica/s/en/item/124888",
+      "label": "Catherine Ruggeri — Corte de 1815 à 1848",
+      "kind": "historical-reference"
+    },
+    "pomponi-clans": {
+      "url": "https://www.persee.fr/doc/camed_0395-9317_1978_hos_3_1_1517",
+      "label": "Francis Pomponi — Structure de clan et structure de classe en Corse",
+      "kind": "historical-reference"
+    },
+    "partitellu-dossier": {
+      "url": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/notice_candidature_senatoriales_2026_medias.md",
+      "label": "Enquête historique Partitellu et Partitone",
+      "kind": "historical-reference"
+    },
+    "pertitellu-contemporain": {
+      "url": "https://pertitellu.baronsmariani.org/",
+      "label": "U Pertitellu — projet contemporain",
+      "kind": "historical-reference"
+    },
+    "minesteggio-hydro": {
+      "url": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/enquete_hydro_toponymique_source_minesteggio_panate.md",
+      "label": "Enquête hydro-toponymique de Minesteggio",
+      "kind": "historical-reference"
+    },
+    "mariani-1863": {
+      "url": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/rise-and-fall/manuscript/book/03-reality-case-rc01-1863.md",
+      "label": "Rise & Fall — élection de 1863",
+      "kind": "historical-reference"
+    },
+    "bapteme-1776": {
+      "url": "https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/248078",
+      "label": "Archives nationales — extraits du baptême de 1776",
+      "kind": "historical-reference"
     }
   },
   "events": [
@@ -2274,6 +2339,304 @@
       "note": "Selon la notice de protection ; archives primaires à rechercher.",
       "manuscript_chapters": [
         "manuscript/03b-de-theodore-a-paoli.md"
+      ]
+    },
+    {
+      "id": "corti:event:capucins-fondation-1620",
+      "start": "1620",
+      "end": null,
+      "precision": "year",
+      "label": "Fondation du couvent des Capucins (date rapportée)",
+      "evidence": "historical-reference",
+      "sources": [
+        "capucins-dossier"
+      ],
+      "places": [
+        "corti:place:couvent-capucins"
+      ],
+      "plan_chapters": [
+        7,
+        15
+      ],
+      "note": "Sources patrimoniales municipales ; acte de fondation à retrouver.",
+      "manuscript_chapters": [
+        "manuscript/03e-les-capucins.md"
+      ]
+    },
+    {
+      "id": "corti:event:gaffori-fils-naissance-1744",
+      "start": "1744",
+      "end": null,
+      "precision": "year",
+      "label": "Naissance de François-Antoine Gaffori",
+      "evidence": "historical-reference",
+      "sources": [
+        "gaffori-descendance"
+      ],
+      "places": [],
+      "plan_chapters": [
+        8,
+        13
+      ],
+      "note": "14 ou 17 août selon les sources.",
+      "manuscript_chapters": [
+        "manuscript/03f-les-gaffori-et-la-sincere-amitie.md"
+      ]
+    },
+    {
+      "id": "corti:event:minesteggio-terrier",
+      "start": "1770",
+      "end": "1795",
+      "precision": "year",
+      "label": "Menasteggio dans la collection du Plan Terrier",
+      "evidence": "historical-reference",
+      "sources": [
+        "terrier-geoplateforme",
+        "minesteggio-toponymie"
+      ],
+      "places": [
+        "corti:place:maison-minesteggio"
+      ],
+      "plan_chapters": [
+        3,
+        20
+      ],
+      "note": "Toponyme du secteur ; date de la planche et existence de la maison non établies.",
+      "manuscript_chapters": [
+        "manuscript/02b-menasteggio.md"
+      ]
+    },
+    {
+      "id": "corti:event:mariani-bapteme-1776",
+      "start": "1776",
+      "end": null,
+      "precision": "year",
+      "label": "Baptême d’Antoine-Dominique Mariani, parrainage Gafforio",
+      "evidence": "historical-reference",
+      "sources": [
+        "bapteme-1776",
+        "sincere-amitie"
+      ],
+      "places": [],
+      "plan_chapters": [
+        13,
+        15
+      ],
+      "note": "Parrain et marraine par procuration ; identification du parrain à confirmer.",
+      "manuscript_chapters": [
+        "manuscript/03f-les-gaffori-et-la-sincere-amitie.md"
+      ]
+    },
+    {
+      "id": "corti:event:loge-rang-1778",
+      "start": "1778-05-26",
+      "end": null,
+      "precision": "day",
+      "label": "Rang de La Sincère Amitié à Corte (Daruty)",
+      "evidence": "historical-reference",
+      "sources": [
+        "sincere-amitie"
+      ],
+      "places": [
+        "corti:place:loge-sincere-amitie"
+      ],
+      "plan_chapters": [
+        13,
+        15
+      ],
+      "note": "Répertoire de 1879 ; tableau contemporain à collationner.",
+      "manuscript_chapters": [
+        "manuscript/03f-les-gaffori-et-la-sincere-amitie.md"
+      ]
+    },
+    {
+      "id": "corti:event:loge-constitution-1778",
+      "start": "1778-07-02",
+      "end": null,
+      "precision": "day",
+      "label": "Constitution de La Sincère Amitié (Daruty)",
+      "evidence": "historical-reference",
+      "sources": [
+        "sincere-amitie"
+      ],
+      "places": [
+        "corti:place:loge-sincere-amitie"
+      ],
+      "plan_chapters": [
+        13,
+        15
+      ],
+      "note": "Distincte de l’ouverture rapportée à Bastia et de la visite.",
+      "manuscript_chapters": [
+        "manuscript/03f-les-gaffori-et-la-sincere-amitie.md"
+      ]
+    },
+    {
+      "id": "corti:event:loge-tableau-1787",
+      "start": "1787",
+      "end": null,
+      "precision": "year",
+      "label": "Pichon, vénérable de La Sincère Amitié (tableau du Grand Orient)",
+      "evidence": "historical-reference",
+      "sources": [
+        "sincere-amitie"
+      ],
+      "places": [
+        "corti:place:loge-sincere-amitie"
+      ],
+      "plan_chapters": [
+        13,
+        15
+      ],
+      "note": "Lecture OCR à collationner.",
+      "manuscript_chapters": [
+        "manuscript/03f-les-gaffori-et-la-sincere-amitie.md"
+      ]
+    },
+    {
+      "id": "corti:event:gaffori-fils-mort-1796",
+      "start": "1796-02",
+      "end": null,
+      "precision": "month",
+      "label": "Mort de François-Antoine Gaffori",
+      "evidence": "historical-reference",
+      "sources": [
+        "gaffori-descendance",
+        "gaffori-beretti"
+      ],
+      "places": [],
+      "plan_chapters": [
+        13
+      ],
+      "note": "Mois attesté par les sources secondaires.",
+      "manuscript_chapters": [
+        "manuscript/03f-les-gaffori-et-la-sincere-amitie.md"
+      ]
+    },
+    {
+      "id": "corti:event:partis-1815-1848",
+      "start": "1815",
+      "end": "1848",
+      "precision": "year",
+      "label": "Formation des camps Partitellu et Pertidone : période étudiée par Ruggeri",
+      "evidence": "historical-reference",
+      "sources": [
+        "ruggeri-corte",
+        "pomponi-clans"
+      ],
+      "places": [],
+      "plan_chapters": [
+        12,
+        14,
+        15
+      ],
+      "note": "Période d’étude, non date précise de fondation.",
+      "manuscript_chapters": [
+        "manuscript/03g-partitellu-et-partitone.md"
+      ]
+    },
+    {
+      "id": "corti:event:capucins-vente-1845",
+      "start": "1845-02-28",
+      "end": null,
+      "precision": "day",
+      "label": "Vente du couvent au duc de Padoue selon la mairie",
+      "evidence": "historical-reference",
+      "sources": [
+        "capucins-dossier"
+      ],
+      "places": [
+        "corti:place:couvent-capucins"
+      ],
+      "plan_chapters": [
+        14,
+        15
+      ],
+      "note": "Minute et périmètre à retrouver.",
+      "manuscript_chapters": [
+        "manuscript/03e-les-capucins.md"
+      ]
+    },
+    {
+      "id": "corti:event:election-mariani-gavini-1863",
+      "start": "1863-06-07",
+      "end": null,
+      "precision": "day",
+      "label": "Élection législative Mariani–Gavini",
+      "evidence": "historical-reference",
+      "sources": [
+        "mariani-1863"
+      ],
+      "places": [],
+      "plan_chapters": [
+        14
+      ],
+      "note": "Scrutin de circonscription ; protestation à étudier.",
+      "manuscript_chapters": [
+        "manuscript/03g-partitellu-et-partitone.md"
+      ]
+    },
+    {
+      "id": "corti:event:capucins-projet-2020",
+      "start": "2020-09",
+      "end": null,
+      "precision": "month",
+      "label": "Projet d’acquisition publique de lots du couvent",
+      "evidence": "historical-reference",
+      "sources": [
+        "capucins-2020"
+      ],
+      "places": [
+        "corti:place:couvent-capucins"
+      ],
+      "plan_chapters": [
+        19
+      ],
+      "note": "Autorisation, non preuve de vente.",
+      "manuscript_chapters": [
+        "manuscript/03e-les-capucins.md"
+      ]
+    },
+    {
+      "id": "corti:event:minesteggio-protection-2026",
+      "start": "2026-09-21",
+      "end": null,
+      "precision": "day",
+      "label": "Inscription du domaine de Minesteggio au titre des monuments historiques",
+      "evidence": "historical-reference",
+      "sources": [
+        "minesteggio-arrete-2026"
+      ],
+      "places": [
+        "corti:place:maison-minesteggio"
+      ],
+      "plan_chapters": [
+        19,
+        20
+      ],
+      "note": "Arrêté R20-2026-09-21-00003, protection des éléments désignés.",
+      "manuscript_chapters": [
+        "manuscript/02b-menasteggio.md"
+      ]
+    },
+    {
+      "id": "corti:event:pertitellu-reprise-2025",
+      "start": "2025",
+      "end": null,
+      "precision": "year",
+      "label": "Réactivation contemporaine du nom U Pertitellu",
+      "evidence": "historical-reference",
+      "sources": [
+        "pertitellu-contemporain",
+        "partitellu-dossier"
+      ],
+      "places": [],
+      "plan_chapters": [
+        19
+      ],
+      "note": "Initiative civique, non continuité juridique.",
+      "manuscript_chapters": [
+        "manuscript/03g-partitellu-et-partitone.md"
       ]
     }
   ],

@@ -39,7 +39,7 @@ Le plan ci-dessous est une proposition originale inspirée des périodes et thè
 4. Christianisation, églises et communautés rurales.
 5. Pouvoirs seigneuriaux, Pise, Gênes et rapports avec le reste de l'île.
 6. Citadelle, fortifications, habitat et organisation de la ville.
-7. Économie, familles et vie quotidienne à l'époque moderne.
+7. Économie, familles et vie quotidienne à l'époque moderne ; le couvent des Capucins.
 
 ## III. La ville au cœur des révolutions corses (1729–1769)
 8. Les insurrections et leurs acteurs cortenais.
@@ -49,8 +49,8 @@ Le plan ci-dessous est une proposition originale inspirée des périodes et thè
 
 ## IV. Corte dans les transformations du monde français (1769–1945)
 12. Les changements politiques et militaires, de 1769 au XIXe siècle.
-13. Révolution française, royaume anglo-corse, Empire et familles.
-14. Le XIXe siècle : quartiers, administrations, voies de communication, économie et chemin de fer.
+13. Révolution française, royaume anglo-corse, Empire et familles ; François-Antoine Gaffori et La Sincère Amitié.
+14. Le XIXe siècle : quartiers, administrations, voies de communication, économie et chemin de fer ; Partitellu et Partitone.
 15. Éducation, religion, vie associative et sociabilités.
 16. Guerres mondiales, transformations sociales et années 1939–1945.
 
@@ -58,7 +58,7 @@ Le plan ci-dessous est une proposition originale inspirée des périodes et thè
 17. Reconstructions, migrations, démographie et transformations de l'habitat. Distinguer accueil temporaire lié aux études et installation durable ; confronter recensement, corps électoral, structure par âge et trajectoires des jeunes.
 18. Réouverture de l'Université en 1981 et ville étudiante : effets à documenter.
 19. Langue, culture, mobilisations, patrimoine, vie municipale et associative.
-20. Commerce, agriculture, tourisme, mobilités, eau et environnement.
+20. Commerce, agriculture, tourisme, mobilités, eau et environnement ; le domaine de Minesteggio et ses transformations.
 
 ## VI. Les Cortenais racontent Corte
 21. Familles et diaspora ; récits croisés des habitants de naissance et d'adoption.

@@ -32,7 +32,7 @@ review:
 
 L'atlas relie le récit aux lieux, aux événements, aux personnes et aux documents, selon l'approche GIS de [Survey](https://github.com/JeanHuguesRobert/survey/blob/main/docs/GIS_IMPACT_ANALYSIS.md) et les travaux cartographiques de [L'Orta](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/orta/atlas/README.md). Il constitue une extension éditoriale dont la projection interactive utilise la brique cartographique générique des Livres Vivants.
 
-Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 48 entrées documentaires, reliées à des références de [Corti d'Eri](https://corti.acorsica.org/ressources/inventaire-cortideri.html) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Trente-huit entrées disposent d’un repère cartographique, dont 37 repères documentaires et un point hypothétique : neuf issus de Mérimée, vingt-six d’OpenStreetMap, un d’une notice mémorielle et un fourni par le Principal pour la maison de Minesteggio, et le point candidat de la tour de guet (hypothèse personnelle). Dix lieux restent sans géométrie qualifiée.
+Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 51 entrées documentaires, reliées à des références de [Corti d'Eri](https://corti.acorsica.org/ressources/inventaire-cortideri.html) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Trente-huit entrées disposent d’un repère cartographique, dont 37 repères documentaires et un point hypothétique : neuf issus de Mérimée, vingt-six d’OpenStreetMap, un d’une notice mémorielle et un fourni par le Principal pour la maison de Minesteggio, et le point candidat de la tour de guet (hypothèse personnelle). Treize lieux restent sans géométrie qualifiée.
 
 | Lieu | Nature proposée | Articles de repérage |
 |---|---|---|
@@ -170,3 +170,7 @@ La [maison de Minesteggio](https://corti.acorsica.org/ressources/atlas.html#atla
 ## Talkinon — point candidat 38
 
 Le [point 38](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-talkinon-tour-guet-candidate) est une hypothèse personnelle de Jean Hugues Noël Robert, révisée le 28 décembre 2026 : 42.323699, 9.155066. La vue supposée sur Corte motive ce choix plutôt que le Monte Cecu, plus éloigné. Il ne représente ni un vestige attesté ni le centre antique de Talkinon, qui reste non localisé. Voir l’[enquête géohistorique](https://corti.acorsica.org/ressources/talkinon.html).
+
+## Trois lieux documentaires supplémentaires
+
+Le couvent des Capucins, U Casinu et le siège historique de La Sincère Amitié sont désormais reliés aux nouveaux chapitres et à la chronologie. Leurs coordonnées ne sont pas inventées : les emprises et adresses doivent être documentées. Minesteggio conserve son point 37 et Talkinon son point candidat 38.

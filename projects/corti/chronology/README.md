@@ -34,7 +34,7 @@ review:
 
 # Chronologie historique de Corte
 
-Sélection de 70 repères : événements historiques et jalons de la recherche archéologique. Les périodes antérieures à 1419 sont abordées dans le chapitre « Corte avant Corte » ; les dates de fouilles et publications ci-dessous ne sont pas celles de l’occupation des sites.
+Sélection de 84 repères : événements historiques et jalons de la recherche archéologique. Les périodes antérieures à 1419 sont abordées dans le chapitre « Corte avant Corte » ; les dates de fouilles et publications ci-dessous ne sont pas celles de l’occupation des sites.
 
 Les synthèses institutionnelles ou historiques permettent de situer les grands événements. Une notice documentaire de Corti d'Eri permet de repérer une photographie ou un texte, sans établir à elle seule chaque détail de sa légende. La date d'un document ne doit pas être confondue avec celle de l'événement qu'il représente. Les dates au jour près sont conservées seulement lorsqu'elles figurent dans la source citée.
 
@@ -141,3 +141,22 @@ La date d’une protection n’est pas celle de la construction. Ces jalons comp
 | 1995-01-24 | Inscription partielle du 1 cours Paoli | Immeuble du 1 cours Paoli | Notice de protection | [PA00135323](https://pop.culture.gouv.fr/notice/merimee/PA00135323) |
 | 1995-01-24 | Inscription partielle du 11 rue Colonel-Feracci | Immeuble du 11 rue Colonel-Feracci | Notice de protection | [PA00135325](https://pop.culture.gouv.fr/notice/merimee/PA00135325) |
 | 1995-01-24 | Inscription partielle du 2 place Gaffori | Immeuble du 2 place Gaffori | Notice de protection | [PA00135324](https://pop.culture.gouv.fr/notice/merimee/PA00135324) |
+
+### Domaines, Capucins, Gaffori et vie politique cortenaise
+
+| Date | Repère | Sources |
+|---|---|---|
+| 1620 | Fondation du couvent des Capucins (date rapportée) | [Couvent des Capucins — chronologie critique](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/musee-mariani/lieux/couvent-des-capucins/chronologie.md) |
+| 1744 | Naissance de François-Antoine Gaffori | [1755 — enquête Gaffori](https://1755.acorsica.org/ressources/gaffori-enquete-2026-11-18.html) |
+| 1770–1795 | Menasteggio dans la collection du Plan Terrier | [Géoplateforme IGN — Plan Terrier V1 et V2](https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetCapabilities&VERSION=1.0.0), [Minesteggio — enquête sur les graphies du toponyme](https://corti.acorsica.org/ressources/minesteggio-toponymie.html) |
+| 1776 | Baptême d’Antoine-Dominique Mariani, parrainage Gafforio | [Archives nationales — extraits du baptême de 1776](https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/248078), [Rise & Fall — La Sincère Amitié en 1778](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/rise-and-fall/manuscript/annexes/revolutions-lumineuses-dossier-sources.md#la-sincère-amitié-en-1778) |
+| 1778-05-26 | Rang de La Sincère Amitié à Corte (Daruty) | [Rise & Fall — La Sincère Amitié en 1778](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/rise-and-fall/manuscript/annexes/revolutions-lumineuses-dossier-sources.md#la-sincère-amitié-en-1778) |
+| 1778-07-02 | Constitution de La Sincère Amitié (Daruty) | [Rise & Fall — La Sincère Amitié en 1778](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/rise-and-fall/manuscript/annexes/revolutions-lumineuses-dossier-sources.md#la-sincère-amitié-en-1778) |
+| 1787 | Pichon, vénérable de La Sincère Amitié (tableau du Grand Orient) | [Rise & Fall — La Sincère Amitié en 1778](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/rise-and-fall/manuscript/annexes/revolutions-lumineuses-dossier-sources.md#la-sincère-amitié-en-1778) |
+| 1796-02 | Mort de François-Antoine Gaffori | [1755 — enquête Gaffori](https://1755.acorsica.org/ressources/gaffori-enquete-2026-11-18.html), [Francis Beretti, Études corses 78, p. 91, note 34](https://iris.unive.it/retrieve/e4239ddc-11c7-7180-e053-3705fe0a3322/ETUDES%20CORSES_78.pdf#page=91) |
+| 1815–1848 | Formation des camps Partitellu et Pertidone : période étudiée par Ruggeri | [Catherine Ruggeri — Corte de 1815 à 1848](https://m3c.universita.corsica/s/en/item/124888), [Francis Pomponi — Structure de clan et structure de classe en Corse](https://www.persee.fr/doc/camed_0395-9317_1978_hos_3_1_1517) |
+| 1845-02-28 | Vente du couvent au duc de Padoue selon la mairie | [Couvent des Capucins — chronologie critique](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/musee-mariani/lieux/couvent-des-capucins/chronologie.md) |
+| 1863-06-07 | Élection législative Mariani–Gavini | [Rise & Fall — élection de 1863](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/rise-and-fall/manuscript/book/03-reality-case-rc01-1863.md) |
+| 2020-09 | Projet d’acquisition publique de lots du couvent | [Collectivité de Corse — rapport CP 2020/254](https://www.isula.corsica/assemblea/docs/RapportCP/RAPPORT-254-CP.pdf) |
+| 2025 | Réactivation contemporaine du nom U Pertitellu | [U Pertitellu — projet contemporain](https://pertitellu.baronsmariani.org/), [Enquête historique Partitellu et Partitone](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/notice_candidature_senatoriales_2026_medias.md) |
+| 2026-09-21 | Inscription du domaine de Minesteggio au titre des monuments historiques | [Arrêté R20-2026-09-21-00003 du 21 septembre 2026 — Minesteggio](https://politique.pappers.fr/commune/document/3c1b99a6fc76eb7aedbe9f3597d44e92) |

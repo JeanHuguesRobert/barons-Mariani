@@ -1,0 +1,55 @@
+---
+title: "Le couvent des Capucins : quatre siècles de transformations"
+author: unknown
+affiliation: "Institut Mariani / C.O.R.S.I.C.A."
+ai_assisted_by: ["ChatGPT GPT-6.2"]
+date: "2026-12-28"
+last_modified_at: "2026-12-28"
+version: "0.1"
+status: working-paper
+document_role: source
+document_kind: manuscript-chapter
+visibility: public
+lifecycle_state: working
+language: fr
+license: CC BY-SA 4.0
+update_policy: UP-DEFAULT-REVIEWED
+canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/manuscript/03e-les-capucins.md
+provenance:
+  origin_type: conversation
+  origin_repository: JeanHuguesRobert/barons-Mariani
+  origin_ref: "https://github.com/JeanHuguesRobert/barons-Mariani/issues/165"
+  origin_date: "2026-12-28"
+  derived_from:
+    - "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/musee-mariani/lieux/couvent-des-capucins/chronologie.md"
+    - "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/musee-mariani/lieux/couvent-des-capucins/registre-preuves-2026-10.md"
+    - "https://www.mairie-corte.fr/catalog_repository/uploads/7/Patrimoine_definitif2020.pdf"
+    - "https://www.isula.corsica/assemblea/docs/RapportCP/RAPPORT-254-CP.pdf"
+    - "https://www.corsenetinfos.corsica/Corte-L-ancien-cinema-l-Aiglon-sauve-de-la-ruine_a83162.html"
+    - "https://riseandfall.baronsmariani.org/book.html"
+review:
+  status: unreviewed
+  reviewed_by: []
+---
+
+# Le couvent des Capucins : quatre siècles de transformations
+
+La documentation patrimoniale municipale situe en **1620** la fondation du couvent des Capucins de Corte. Cette date constitue un jalon de l'histoire religieuse et urbaine, à préciser par les actes de fondation et les phases de construction. L'ensemble comprenait une église conventuelle et des espaces associés. Ses changements successifs d'usage ont modifié le rapport entre le bâtiment, les habitants et la mémoire de la ville.
+
+## La question de la sépulture de Gaffori
+
+La tradition patrimoniale situe au couvent l'inhumation du général Jean-Pierre Gaffori, assassiné en 1753. Le lieu exact de sa sépulture, les déplacements éventuels des restes et leur conservation ne sont pas établis. La cérémonie publique du 24 octobre 1753 documentée par l'enquête sur les archives génoises constitue un fait distinct. Les autres traditions funéraires associées au couvent, notamment celles concernant l'entourage des Bonaparte, demandent également des actes précis.
+
+Ce chantier est au cœur de [Looking for Gaffory](https://riseandfall.baronsmariani.org/revolutions-lumineuses.html). La recherche mobilise l'histoire des lieux, les sources funéraires et l'archéologie ; elle ne prétend pas avoir identifié des restes.
+
+## De la Révolution à L'Aiglon
+
+Après l'aliénation révolutionnaire, des sources patrimoniales attribuent le couvent à un baron Mariani. La brochure municipale indique une vente au duc de Padoue le 28 février 1845. Le vendeur exact, les emprises et la chaîne des titres demeurent à établir. La presse situe le passage à la famille Bertrand au début du XXe siècle. La chapelle devient ensuite le cinéma L'Aiglon, dont la fermeture est rapportée en 1985.
+
+L'histoire des propriétés du couvent ne doit pas être confondue avec celle du terrain offert par Pierre Mariani pour le monument aux morts inauguré en 1924, étudiée dans [Rise & Fall](https://riseandfall.baronsmariani.org/book.html).
+
+## Le patrimoine au XXIe siècle
+
+En septembre 2020, la Collectivité de Corse approuve un projet d'acquisition de lots pour 530 000 euros ; cette autorisation ne démontre pas une vente accomplie. La presse rapporte l'abandon du projet et, en février 2025, l'acquisition de l'ancien cinéma par Marc-Antoine Campana en vue de sa réhabilitation. Les divisions du bâti et les interventions archéologiques doivent être suivies par leurs documents propres.
+
+Le [dossier source des Capucins](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/musee-mariani/lieux/couvent-des-capucins/README.md) réunit chronologie, foncier, archéologie, preuves et questions ouvertes. Il constitue la référence de l'enquête ; ce chapitre en propose la lecture cortenaise.

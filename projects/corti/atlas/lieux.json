@@ -834,7 +834,8 @@
       ],
       "events": [],
       "manuscript_chapters": [
-        "manuscript/03b-de-theodore-a-paoli.md"
+        "manuscript/03b-de-theodore-a-paoli.md",
+        "manuscript/03f-les-gaffori-et-la-sincere-amitie.md"
       ],
       "note": "La demeure dite Gaffori est signalée près de la statue, face à l’Annonciation. Son identité cadastrale avec le 2 place Gaffori (PA00135324) reste à établir."
     },
@@ -858,7 +859,8 @@
         "corti:event:gaffori-monument-1900"
       ],
       "manuscript_chapters": [
-        "manuscript/03b-de-theodore-a-paoli.md"
+        "manuscript/03b-de-theodore-a-paoli.md",
+        "manuscript/03f-les-gaffori-et-la-sincere-amitie.md"
       ],
       "geometry_provenance": {
         "source": "osm:node:1357176186",
@@ -891,7 +893,8 @@
         "corti:event:gaffori-monument-1900"
       ],
       "manuscript_chapters": [
-        "manuscript/03b-de-theodore-a-paoli.md"
+        "manuscript/03b-de-theodore-a-paoli.md",
+        "manuscript/03f-les-gaffori-et-la-sincere-amitie.md"
       ],
       "geometry_provenance": {
         "source": "osm:way:804053768",
@@ -1359,7 +1362,8 @@
         "corti:event:protection-immeuble-2-place-gaffori-1995"
       ],
       "manuscript_chapters": [
-        "manuscript/03b-de-theodore-a-paoli.md"
+        "manuscript/03b-de-theodore-a-paoli.md",
+        "manuscript/03f-les-gaffori-et-la-sincere-amitie.md"
       ],
       "geometry_provenance": {
         "source": "merimee-open-data",
@@ -1427,11 +1431,16 @@
         "talkinon-geohistory",
         "minesteggio-arrete-2026",
         "terrier-geoplateforme",
-        "minesteggio-toponymie"
+        "minesteggio-toponymie",
+        "minesteggio-hydro"
       ],
-      "events": [],
+      "events": [
+        "corti:event:minesteggio-terrier",
+        "corti:event:minesteggio-protection-2026"
+      ],
       "manuscript_chapters": [
-        "manuscript/02a-corte-avant-corte.md"
+        "manuscript/02a-corte-avant-corte.md",
+        "manuscript/02b-menasteggio.md"
       ],
       "geometry_provenance": {
         "source": "talkinon-geohistory",
@@ -1487,6 +1496,79 @@
         "manuscript/02a-corte-avant-corte.md"
       ],
       "note": "Jean Hugues Noël Robert propose ce point, à environ 442 m de la maison de Minesteggio, 302 m de Santa Mariona et 2,09 km de la citadelle à vol d’oiseau. Selon sa connaissance du terrain, le site offrirait une bonne vue sur Corte ; le Monte Cecu est plus élevé mais plus éloigné au nord. L’ancien point de travail (42.324110, 9.153963) est conservé dans l’enquête, à environ 102 m. Aucune tour, garnison, structure antique ou datation n’est attestée ici. La visibilité réelle et les éventuels vestiges restent à vérifier."
+    },
+    {
+      "id": "corti:place:couvent-capucins",
+      "name": "Ancien couvent des Capucins / L’Aiglon",
+      "type": "ensemble religieux et culturel",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "capucins-dossier",
+        "capucins-2020",
+        "capucins-2025"
+      ],
+      "events": [
+        "corti:event:capucins-fondation-1620",
+        "corti:event:capucins-vente-1845",
+        "corti:event:capucins-projet-2020"
+      ],
+      "manuscript_chapters": [
+        "manuscript/03e-les-capucins.md"
+      ],
+      "note": "Ensemble historique dont les emprises successives restent à établir. Tradition d’inhumation de Gaffori, sépulture non identifiée.",
+      "related_links": [
+        {
+          "label": "Looking for Gaffory",
+          "url": "https://riseandfall.baronsmariani.org/revolutions-lumineuses.html"
+        }
+      ]
+    },
+    {
+      "id": "corti:place:u-casinu-gaffory",
+      "name": "U Casinu / Casino Gaffory",
+      "type": "domaine historique",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "gaffori-descendance"
+      ],
+      "events": [],
+      "manuscript_chapters": [
+        "manuscript/03f-les-gaffori-et-la-sincere-amitie.md"
+      ],
+      "note": "Domaine distinct de la maison de la place de l’Annonciation ; parcelle de travail AB 347, position à vérifier sur plan officiel.",
+      "related_links": [
+        {
+          "label": "Enquête Gaffori",
+          "url": "https://1755.acorsica.org/ressources/gaffori-enquete-2026-11-18.html"
+        }
+      ]
+    },
+    {
+      "id": "corti:place:loge-sincere-amitie",
+      "name": "La Sincère Amitié — siège historique à rechercher",
+      "type": "lieu de sociabilité",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "sincere-amitie"
+      ],
+      "events": [
+        "corti:event:loge-rang-1778",
+        "corti:event:loge-constitution-1778",
+        "corti:event:loge-tableau-1787"
+      ],
+      "manuscript_chapters": [
+        "manuscript/03f-les-gaffori-et-la-sincere-amitie.md"
+      ],
+      "note": "Orient de Corte attesté par les sources historiques ; adresse du local non établie.",
+      "related_links": [
+        {
+          "label": "Rise & Fall — dossier de sources",
+          "url": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/rise-and-fall/manuscript/annexes/revolutions-lumineuses-dossier-sources.md#la-sincère-amitié-en-1778"
+        }
+      ]
     }
   ],
   "rule": "References locate topics in source documents. Published geometry is a sourced point of reference, not a surveyed location, historical boundary, protection perimeter or assertion of public access. OpenStreetMap-derived coordinates and object references retain ODbL 1.0 attribution and license; they describe contemporary cartographic reference points, not historical attestations.",

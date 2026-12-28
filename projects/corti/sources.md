@@ -226,3 +226,14 @@ Chaque notice de document doit conserver son auteur, son titre, sa date (ou inte
 
 - [Minesteggio — enquête sur les graphies](https://corti.acorsica.org/ressources/minesteggio-toponymie.html) : reprise documentaire du dossier hydro-toponymique, lecture du Terrier V1/V2, références administratives et scientifiques.
 - [Talkinon — enquête géohistorique](https://corti.acorsica.org/ressources/talkinon.html) : gazetteers, hypothèses de localisation et point candidat révisé.
+
+## Réemploi des enquêtes du Corpus : quatre nouveaux chapitres
+
+- [Enquête hydro-toponymique de Minesteggio](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/enquete_hydro_toponymique_source_minesteggio_panate.md)
+- [Couvent des Capucins — chronologie critique](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/musee-mariani/lieux/couvent-des-capucins/chronologie.md)
+- [1755 — enquête Gaffori](https://1755.acorsica.org/ressources/gaffori-enquete-2026-11-18.html)
+- [Rise & Fall — La Sincère Amitié en 1778](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/rise-and-fall/manuscript/annexes/revolutions-lumineuses-dossier-sources.md#la-sincère-amitié-en-1778)
+- [Francis Beretti, Études corses 78, p. 91, note 34](https://iris.unive.it/retrieve/e4239ddc-11c7-7180-e053-3705fe0a3322/ETUDES%20CORSES_78.pdf#page=91)
+- [Catherine Ruggeri — Corte de 1815 à 1848](https://m3c.universita.corsica/s/en/item/124888)
+- [Francis Pomponi — Structure de clan et structure de classe en Corse](https://www.persee.fr/doc/camed_0395-9317_1978_hos_3_1_1517)
+- [Enquête historique Partitellu et Partitone](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/notice_candidature_senatoriales_2026_medias.md)
