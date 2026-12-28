@@ -26,9 +26,9 @@
   "paths": [
     {
       "number": "01",
-      "title": "Avec mon assistant IA habituel",
+      "title": "Avec votre assistant IA habituel",
       "description": "ChatGPT, Claude, Grok, Gemini ou autre : poursuivez avec l'outil que vous connaissez, à partir de sources vérifiables.",
-      "label": "Explorer avec mon IA",
+      "label": "Explorer avec votre IA",
       "href": "assistants.html"
     },
     {
@@ -119,7 +119,7 @@
       "href": "marche/"
     },
     {
-      "label": "Avec mon IA",
+      "label": "Avec votre IA",
       "href": "assistants.html"
     },
     {
@@ -280,7 +280,7 @@
           "Le même service est ouvert à toutes les candidatures recensées : vous n’avez pas à soutenir Capable pour participer."
         ],
         "action": {
-          "label": "Choisir une candidature et obtenir mon tract",
+          "label": "Choisir une candidature et obtenir votre tract",
           "href": "https://services.acorsica.org/3code/marche-du-soleil"
         },
         "links": [
@@ -293,7 +293,7 @@
             "href": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/campaign/marche-du-soleil.md"
           },
           {
-            "label": "L’explorer avec mon IA",
+            "label": "L’explorer avec votre IA",
             "href": "assistants.html"
           }
         ]

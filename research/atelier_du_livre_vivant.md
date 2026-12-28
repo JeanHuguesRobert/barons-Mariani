@@ -299,3 +299,7 @@ Pour un agent : lire le présent guide et la doctrine source pertinente, retrouv
 Le guide lui-même doit évoluer par l'expérience de ceux qui l'utilisent, humains ou agents. Ses opérations, exemples et descriptions sont des instruments corrigibles. Les acquis utiles pourront devenir des capacités réutilisables de la Factory.
 
 **Une œuvre, des intentions, des expressions multiples : la liberté de créer, assistée par ordinateur.**
+
+### Voix de l’interface — décision du 28 décembre 2026
+
+Les intitulés et instructions s’adressent au lecteur : « Avec votre IA », « Votre contribution », « Vos annotations ». Préférer un intitulé neutre lorsque le possessif est redondant. Les textes que le lecteur est invité à transmettre en son nom (prompts, consentements), les citations, titres d’auteur et récits autobiographiques conservent leur voix propre. Appliquer la [politique d’ingénierie commune](https://github.com/JeanHuguesRobert/cogentia/blob/main/instructions/AGENTS.policy-engineering.md#interface-voice-and-possessives-principal-decision-2026-12-28), corriger les générateurs puis les configurations et projections de travail ; ne pas réécrire les éditions gelées.

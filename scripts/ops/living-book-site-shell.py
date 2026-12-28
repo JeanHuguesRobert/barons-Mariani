@@ -60,7 +60,7 @@ def item(label,href):return {'label':label,'href':href}
 def defaults(inventory):
     return [
         ('Lire',[item('Accueil','index.html'),item('Le livre','book.html'),item('PDF','book.pdf'),item('EPUB','book.epub'),item('Éditions et papier','parution/index.html'),item('Magazine','magazine/index.html')]),
-        ('Explorer',[item('Ressources documentaires','ressources/index.html'),item('Avec mon IA','assistants.html'),item('Guide','guide.html')]),
+        ('Explorer',[item('Ressources documentaires','ressources/index.html'),item('Avec votre IA','assistants.html'),item('Guide','guide.html')]),
         ('Participer',[item('Contribuer','contribuer.html'),item('Campagnes et missions','campaigns.html'),item('Tract Vivant','tract/index.html')]),
         ('Comprendre le projet',[item('Revue et transparence','ressources/revue.html'),item('Mentions et responsabilité éditoriale','mentions.html')])
     ]

@@ -40,7 +40,7 @@
       "href": "magazine/index.html"
     },
     {
-      "label": "Avec mon IA",
+      "label": "Avec votre IA",
       "href": "assistants.html"
     },
     {
@@ -92,15 +92,15 @@
       "href": "ressources/index.html"
     },
     {
-      "title": "Avec mon assistant IA",
+      "title": "Avec votre assistant IA",
       "description": "Emporter les sources publiques dans la conversation de votre choix.",
-      "label": "Explorer avec mon IA",
+      "label": "Explorer avec votre IA",
       "href": "assistants.html"
     },
     {
       "title": "Contribuer",
       "description": "Identifier une photo, signaler un document, raconter un souvenir ou corriger un fait.",
-      "label": "Apporter ma contribution",
+      "label": "Apporter votre contribution",
       "href": "contribuer.html"
     },
     {
@@ -361,7 +361,7 @@
             "href": "ressources/plan.html"
           },
           {
-            "label": "Avec mon IA",
+            "label": "Avec votre IA",
             "href": "assistants.html"
           }
         ]

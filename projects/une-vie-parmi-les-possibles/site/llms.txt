@@ -10,5 +10,5 @@
 - Magazine: https://memoires.baronsmariani.org/magazine.html
 - Annexes: https://memoires.baronsmariani.org/annexes.html
 - Chronologie: https://memoires.baronsmariani.org/ressources/chronologie.html
-- Avec mon IA: https://memoires.baronsmariani.org/assistants.html
+- Avec votre IA: https://memoires.baronsmariani.org/assistants.html
 - Guide expérimental: https://memoires.baronsmariani.org/guide.html

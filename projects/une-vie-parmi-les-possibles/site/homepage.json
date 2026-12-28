@@ -24,7 +24,7 @@
       "href": "guide.html"
     },
     {
-      "label": "Avec mon IA",
+      "label": "Avec votre IA",
       "href": "assistants.html"
     },
     {
@@ -82,9 +82,9 @@
       "href": "guide.html"
     },
     {
-      "title": "Interroger avec mon IA",
+      "title": "Interroger avec votre IA",
       "description": "Utilisez votre assistant habituel pour explorer les sources, les questions et les idées.",
-      "label": "Explorer avec mon IA",
+      "label": "Explorer avec votre IA",
       "href": "assistants.html"
     },
     {

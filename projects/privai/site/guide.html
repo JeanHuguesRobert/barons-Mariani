@@ -57,22 +57,22 @@
   <div id="guide-stream" class="status-msg" style="white-space:pre-wrap"></div>
 
   <section class="card" aria-labelledby="agent-title" style="margin-top: 2rem;">
-    <h2 id="agent-title">Poursuivre avec mon agent personnel — facultatif</h2>
+    <h2 id="agent-title">Poursuivre avec votre agent personnel — facultatif</h2>
     <p>Composez un prompt, contrôlez et modifiez son contenu, puis copiez-le dans l'agent de votre choix (ChatGPT, Claude, Gemini ou agent local). Le Guide ne contacte pas ce fournisseur. Une réponse collée demeure non vérifiée et n'est renvoyée à Cogentia que si vous choisissez explicitement de l'inclure dans votre prochaine interrogation.</p>
     <label><input type="checkbox" id="include-guide"> Inclure la dernière réponse du Guide</label>
     <label><input type="checkbox" id="include-history"> Inclure l'historique documentaire</label>
-    <button type="button" class="action-btn" id="compose-agent">Composer le prompt pour mon agent</button>
+    <button type="button" class="action-btn" id="compose-agent">Composer le prompt pour votre agent</button>
     <label for="agent-prompt">Prompt modifiable avant copie</label>
     <textarea id="agent-prompt" rows="9"></textarea>
     <button type="button" class="action-btn" id="copy-agent">Copier le prompt</button>
     <label for="agent-name">Nom de l'agent utilisé</label>
     <input id="agent-name" type="text" maxlength="80" placeholder="ChatGPT, Claude, Gemini, agent local…">
-    <label for="agent-reply">Coller la réponse de mon agent (non vérifiée)</label>
+    <label for="agent-reply">Coller la réponse de votre agent (non vérifiée)</label>
     <textarea id="agent-reply" rows="7" maxlength="15000"></textarea>
-    <label for="agent-note">Mon annotation ou objection (facultative)</label>
+    <label for="agent-note">Votre annotation ou objection (facultative)</label>
     <textarea id="agent-note" rows="3" maxlength="2000"></textarea>
     <button type="button" class="action-btn" id="add-agent-reply">Conserver cette réponse dans la conversation</button>
-    <label><input type="checkbox" id="include-agent"> Inclure la dernière réponse externe dans ma prochaine requête au Guide</label>
+    <label><input type="checkbox" id="include-agent"> Inclure la dernière réponse externe dans votre prochaine requête au Guide</label>
     <p id="agent-status" class="status-msg" role="status"></p>
   </section>
   <section class="draft" aria-labelledby="draft-title">
