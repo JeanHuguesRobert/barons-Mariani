@@ -1,7 +1,7 @@
 {
   "schema": "diaspora.seed.v0",
   "description": "Public seed for the DIASPORA directory. Facts are limited to named public sources. Person records are explicit, public, provenance-bound and contain no private contact data.",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "entities": [
     {
       "id": "source-cd-website-2026-09-30",
@@ -1789,6 +1789,159 @@
         "notes": "Observation du fil Facebook par le Principal ; le commentaire préparé a été publié manuellement par le Principal."
       },
       "updated_at": "2026-12-27"
+    },
+    {
+      "id": "source-philippe-pergola-hal",
+      "type": "source",
+      "name": "HAL — Philippe Pergola",
+      "url": "https://cv.hal.science/philippe-pergola",
+      "visibility": "public",
+      "publication_status": "published",
+      "verification_status": "fetched",
+      "provenance": {
+        "sources": [
+          "source-philippe-pergola-hal"
+        ],
+        "observed_at": "2026-12-28",
+        "notes": "Notice de recherche : spécialiste de la Corse, archéologie, Méditerranée ; rattachement CNRS/Université Côte d’Azur/CEPAM ; publications et identifiants chercheurs."
+      },
+      "updated_at": "2026-12-28"
+    },
+    {
+      "id": "source-philippe-pergola-piac",
+      "type": "source",
+      "name": "Pontificio Istituto di Archeologia Cristiana — Philippe Pergola",
+      "url": "https://piac.academia.edu/PPergola",
+      "visibility": "public",
+      "publication_status": "published",
+      "verification_status": "fetched",
+      "provenance": {
+        "sources": [
+          "source-philippe-pergola-piac"
+        ],
+        "observed_at": "2026-12-28",
+        "notes": "Profil public : Professeur émérite de Topographie chrétienne ; ancien recteur et doyen du PIAC ; directeur de recherche émérite du CNRS ; membre de l’École française de Rome ; travaux et affiliations internationales."
+      },
+      "updated_at": "2026-12-28"
+    },
+    {
+      "id": "source-philippe-pergola-chronica",
+      "type": "source",
+      "name": "Cronica di a Corsica — Philippe Pergola",
+      "url": "https://www.cronicadiacorsica.ovh/Repertoire/RepertoireP.html",
+      "visibility": "public",
+      "publication_status": "published",
+      "verification_status": "fetched",
+      "provenance": {
+        "sources": [
+          "source-philippe-pergola-chronica"
+        ],
+        "observed_at": "2026-12-28",
+        "notes": "Notice biographique publique : né à Corte, originaire de Venaco ; parcours CNRS, École française de Rome, PIAC ; recherches sur Mariana, Castellu et la Corse ; auteur d’Isula."
+      },
+      "updated_at": "2026-12-28"
+    },
+    {
+      "id": "source-philippe-pergola-castellu-1989",
+      "type": "source",
+      "name": "Éditions de la Maison des sciences de l’homme — Castellu (Haute-Corse)",
+      "url": "https://www.editions-msh.fr/livre/castellu-haute-corse/",
+      "visibility": "public",
+      "publication_status": "published",
+      "verification_status": "fetched",
+      "provenance": {
+        "sources": [
+          "source-philippe-pergola-castellu-1989"
+        ],
+        "observed_at": "2026-12-28",
+        "notes": "Ouvrage dirigé par Philippe Pergola et Cinzia Vismara ; publication 1989 ; 192 pages ; fouilles récentes 1981-1985 à Castellu."
+      },
+      "updated_at": "2026-12-28"
+    },
+    {
+      "id": "source-philippe-pergola-storia-2026",
+      "type": "source",
+      "name": "ICI RCFM — Philippe Pergola, la Corse des Vandales et la fin de l’Empire romain",
+      "url": "https://www.podcast-mediterranee.fr/philippe-pergola-vandales-corse/",
+      "visibility": "public",
+      "publication_status": "published",
+      "verification_status": "fetched",
+      "provenance": {
+        "sources": [
+          "source-philippe-pergola-storia-2026"
+        ],
+        "observed_at": "2026-12-28",
+        "notes": "Émission Storia du 23 février 2026 consacrée à l’histoire de la Corse à l’époque vandale, avec Philippe Pergola."
+      },
+      "updated_at": "2026-12-28"
+    },
+    {
+      "id": "person-philippe-pergola",
+      "type": "person",
+      "name": "Philippe Pergola",
+      "display_name": "Philippe Pergola",
+      "summary": "Historien et archéologue corse, spécialiste de l’Antiquité tardive, du haut Moyen Âge et de la topographie chrétienne ; né à Corte et originaire de Venaco. Parcours partagé entre France et Italie : École française de Rome, CNRS, Pontificio Istituto di Archeologia Cristiana, direction et recherche en archéologie corse et méditerranéenne, puis écriture littéraire avec Isula.",
+      "visibility": "public",
+      "publication_status": "published",
+      "verification_status": "multi-source-public-profile",
+      "works": [
+        "Castellu (Haute-Corse) : un établissement rural de l’Antiquité tardive. Fouilles récentes (1981-1985) (1989)",
+        "Isula 1 : La mer en plus... la mer en trop (2017)",
+        "Corsica christiana : 2000 ans de christianisme (2001, contribution)",
+        "Corse antique (contribution)",
+        "publications et conférences sur la Corse antique, médiévale et paléochrétienne"
+      ],
+      "skills": [
+        "archéologie de l’Antiquité tardive",
+        "haut Moyen Âge corse",
+        "topographie chrétienne",
+        "archéologie et histoire de la Corse",
+        "archéologie méditerranéenne"
+      ],
+      "corsican_links": [
+        {
+          "kind": "corsican_origin_or_link",
+          "place_id": "place-corsica",
+          "role": "né à Corte, originaire de Venaco ; recherche et écriture consacrées notamment à la Corse",
+          "declared_by": "source-philippe-pergola-chronica"
+        }
+      ],
+      "public_profiles": [
+        {
+          "kind": "research_profile",
+          "url": "https://cv.hal.science/philippe-pergola",
+          "source": "source-philippe-pergola-hal"
+        },
+        {
+          "kind": "academic_profile",
+          "url": "https://piac.academia.edu/PPergola",
+          "source": "source-philippe-pergola-piac"
+        }
+      ],
+      "interaction_history": [
+        {
+          "date": "2026-12-28",
+          "platform": "Facebook",
+          "kind": "existing_public_comment_observed",
+          "direction": "outbound",
+          "status": "published_by_principal",
+          "publication_url": "https://www.facebook.com/philippe.pergola/posts/pfbid0PRPNyUrFs17p6AhMLcXKQbjpq5vH4eTZhVh8MxqyCwxU6tdgwA2WBR1KLuF4mRBal?comment_id=3313270435534966",
+          "summary": "Interaction publique du Principal avec une publication de Philippe Pergola ; relation personnelle signalée par le Principal, sans extrapolation de contenu privé.",
+          "evidence": "browser_observed_public_comment_url"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "source-philippe-pergola-hal",
+          "source-philippe-pergola-piac",
+          "source-philippe-pergola-chronica",
+          "source-philippe-pergola-castellu-1989",
+          "source-philippe-pergola-storia-2026"
+        ],
+        "observed_at": "2026-12-28",
+        "notes": "Fiche documentaire publique. Aucun contact privé enregistré. La mention d’une relation personnelle avec le Principal est conservée uniquement dans l’historique d’interaction, sans détailler de correspondance privée."
+      },
+      "updated_at": "2026-12-28"
     }
   ],
   "relations": [
