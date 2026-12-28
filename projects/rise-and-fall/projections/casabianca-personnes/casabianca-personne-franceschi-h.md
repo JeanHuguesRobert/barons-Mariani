@@ -1,5 +1,5 @@
 ---
-title: "H. de Franceschi"
+title: "Henriette de Franceschi"
 date: "2026-12-28"
 status: working-draft
 language: fr
@@ -9,13 +9,13 @@ visibility: public
 license: CC BY-SA 4.0
 ---
 
-# H. de Franceschi
+# Henriette de Franceschi
 
 [Retour à l’annuaire](casabianca-annuaire.md)
 
 Identifiant : `FRANCESCHI-H`.
 
-- **Source :** Rose-Marie de Casabianca (2010), Tableau p.146.
+- **Source :** Rose-Marie de Casabianca (2010), Tableau p.146; prénom complet p.62.
 - **Statut :** rapporte.
 
 ## Enfants

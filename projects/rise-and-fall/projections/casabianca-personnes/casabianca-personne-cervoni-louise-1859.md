@@ -19,7 +19,13 @@ Identifiant : `CERVONI-LOUISE-1859`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.146.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Célibataire ; le décès rapporté en 1859 impliquerait qu’Albert, né en 1850, soit devenu père avant ses dix ans. Chronologie à vérifier.
+
+*Source : Moussia (2010), p. 62.*
+
 ## Parents
 
 - [Albert](casabianca-personne-cervoni-albert.md) — p.146.
-- [S. de Franceschi](casabianca-personne-franceschi-s.md) — p.146.
+- [Sophie de Franceschi](casabianca-personne-franceschi-s.md) — p.146.

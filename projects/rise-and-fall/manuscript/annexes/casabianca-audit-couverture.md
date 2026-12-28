@@ -35,7 +35,7 @@ Chaque page a été classée et rapprochée des localisateurs explicites des TSV
 | Index | 3 |
 | Sommaire | 2 |
 
-Sur 106 pages de récit, 102 portent au moins un renvoi biographique direct après la présente tranche. Avant celle-ci, 10 pages n’en avaient pas (9, 10, 11, 21, 23, 24, 25, 26, 108, 109). Il en reste 4 (9, 21, 23, 24). Les pages sans renvoi sont principalement du contexte historique, déjà partiellement exploité dans le récit ; elles ne sont pas assimilées à des pages ignorées. Le registre atteint 362 personnes enrichies et 403 entrées après la nouvelle passe ciblée.
+Sur 106 pages de récit, 102 portent au moins un renvoi biographique direct après la présente tranche. Avant celle-ci, 10 pages n’en avaient pas (9, 10, 11, 21, 23, 24, 25, 26, 108, 109). Il en reste 4 (9, 21, 23, 24). Les pages sans renvoi sont principalement du contexte historique, déjà partiellement exploité dans le récit ; elles ne sont pas assimilées à des pages ignorées. Le registre atteint 378 personnes enrichies et 419 entrées après la qualification finale des notices.
 
 ## Priorités de collation en largeur
 
@@ -104,7 +104,7 @@ B = notices biographiques ; P = personnes ; R = relations ; Bib = bibliographie 
 | 48 | Récit | Joseph-Marie | 5 | 1 | 0 | 0 | 0 | Renvoi biographique | Décomposer la longue notice et contrôler actes #195 |
 | 49 | Récit | Joseph-Marie | 6 | 0 | 1 | 0 | 0 | Renvoi biographique | Décomposer la longue notice et contrôler actes #195 |
 | 50 | Récit | Neri et Mariani | 3 | 0 | 0 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
-| 51 | Récit | Neri et Mariani | 8 | 5 | 2 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
+| 51 | Récit | Neri et Mariani | 9 | 5 | 2 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
 | 52 | Récit | Neri et Mariani | 10 | 2 | 0 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
 | 53 | Récit | Neri et Mariani | 7 | 4 | 0 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
 | 54 | Récit | Neri et Mariani | 5 | 5 | 0 | 0 | 0 | Renvoi biographique | Patrimoine, filiations et descendants ; collation |
@@ -114,8 +114,8 @@ B = notices biographiques ; P = personnes ; R = relations ; Bib = bibliographie 
 | 58 | Récit | Joyeux | 2 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrière et mémoires ; #193/#195 |
 | 59 | Récit | Joyeux | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrière et mémoires ; #193/#195 |
 | 60 | Récit | Joyeux | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrière et mémoires ; #193/#195 |
-| 61 | Récit | Joyeux | 9 | 2 | 0 | 0 | 0 | Renvoi biographique | Carrière et mémoires ; #193/#195 |
-| 62 | Récit | Joyeux | 4 | 0 | 0 | 0 | 0 | Renvoi biographique | Carrière et mémoires ; #193/#195 |
+| 61 | Récit | Joyeux | 14 | 7 | 6 | 0 | 0 | Renvoi biographique | Carrière et mémoires ; #193/#195 |
+| 62 | Récit | Joyeux | 7 | 4 | 0 | 0 | 0 | Renvoi biographique | Carrière et mémoires ; #193/#195 |
 | 63 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
 | 64 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
 | 65 | Récit | François-Xavier III et Raphaël II | 1 | 0 | 0 | 0 | 0 | Renvoi biographique | Extraire lettres, dates et actes distincts ; #193/#195 |
@@ -141,8 +141,8 @@ B = notices biographiques ; P = personnes ; R = relations ; Bib = bibliographie 
 | 85 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
 | 86 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
 | 87 | Récit | Ampugnani, Normandie, Bastia | 10 | 9 | 0 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
-| 88 | Récit | Ampugnani, Normandie, Bastia | 19 | 16 | 4 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
-| 89 | Récit | Ampugnani, Normandie, Bastia | 17 | 12 | 5 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
+| 88 | Récit | Ampugnani, Normandie, Bastia | 22 | 16 | 4 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
+| 89 | Récit | Ampugnani, Normandie, Bastia | 21 | 12 | 5 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
 | 90 | Récit | Ampugnani, Normandie, Bastia | 14 | 10 | 0 | 0 | 0 | Renvoi biographique | Filiations et descendants ; acte 1879 #193/#195 |
 | 91 | Paratexte | Titre / introduction de section | 0 | 0 | 0 | 0 | 0 | Repère structurel | Conserver notes et renvois éventuels |
 | 92 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
@@ -307,7 +307,7 @@ La confrontation des pages 20, 22, 27–28, 41, 44–45, 48, 52–53, 61, 77, 84
 | 152 | 3 |
 | 153 | 4 |
 
-### Inventaire nominatif des lacunes de notice
+### Inventaire nominatif des lacunes de notice (état intermédiaire, remplacé par le bilan ci-dessous)
 
 Identifiants canoniques, non nouvelles personnes. Les catégories reflètent cette passe, pas une preuve d’exhaustivité.
 
@@ -376,3 +376,91 @@ Identifiants canoniques, non nouvelles personnes. Les catégories reflètent cet
 | CAS-FXIV-URSULE-BEBE | p.147 | Données tabulaires ou renseignements à approfondir |
 | CAS-FXIV-ENFANT-12 | p.147 | Données tabulaires ou renseignements à approfondir |
 | CAS-FXIV-ENFANT-13 | p.147 | Données tabulaires ou renseignements à approfondir |
+
+## Bilan de la première exploration en largeur — 28 décembre 2026
+
+La dernière confrontation porte notamment sur pp.20,34,41,51,61–62,77,84,87–90,95–96. Cinq personnes historiques supplémentaires et six relations, onze fiches existantes enrichies ; quatre prénoms restitués. Le registre atteint 431 personnes, 672 relations, 430 fiches sélectionnées, 378 personnes enrichies et 419 notices.
+
+Les 52 fiches sans notice sont toutes qualifiées ci-dessous. Le statut « tableau à approfondir » ne signifie pas que l’ensemble du texte ou des archives a été épuisé. Le statut « récit déjà représenté ou complété » ne signifie pas que toutes les générations de la branche ont été enregistrées. Une nouvelle notice n’est pas nécessaire pour répéter un lien ou une date.
+
+| Catégorie | Nombre |
+|---|---:|
+| Attribution à résoudre | 4 |
+| Données minimales | 4 |
+| Générations récentes | 1 |
+| Limite explicitée | 11 |
+| Récit déjà représenté ou complété | 25 |
+| Tableau à approfondir | 7 |
+
+| Fiche | Localisateur principal | Catégorie | Suite |
+|---|---|---|---|
+| CAS-PIETRO-PAOLO-II | p.140 | Récit déjà représenté ou complété | p.87 : filiation déjà portée au graphe |
+| CAS-FRANCESCO-VALERIO-I | p.140 | Limite explicitée | Absence de renseignement supplémentaire explicitement signalée dans la passe précédente. |
+| CAS-VALERIO-FRANCESCO | p.140 | Récit déjà représenté ou complété | p.41 : filiation déjà portée au graphe |
+| CAS-MARTINO-ANDREA | p.140 | Limite explicitée | Absence de renseignement supplémentaire explicitement signalée dans la passe précédente. |
+| CAS-CATARINA-ANDREA | p.140 | Limite explicitée | Absence de renseignement supplémentaire explicitement signalée dans la passe précédente. |
+| CAS-MARIA-ANDREA | p.140 | Limite explicitée | Absence de renseignement supplémentaire explicitement signalée dans la passe précédente. |
+| MORLAS-CATHERINE | p.141 | Récit déjà représenté ou complété | p.20 : alliance et trois fils déjà enregistrés |
+| PETRIGNANI-MADELEINE | p.141 | Récit déjà représenté ou complété | p.20 : alliance et variante déjà enregistrées |
+| CAS-CARLO-FRANCESCO | p.141 | Limite explicitée | Absence de renseignement supplémentaire explicitement signalée dans la passe précédente. |
+| BUTTAFOCO-LAURA | p.141 | Récit déjà représenté ou complété | pp.20,43 : alliance et deux fils déjà enregistrés |
+| CAS-MARIE-MADELEINE-FS-I | p.141 | Limite explicitée | Absence de renseignement supplémentaire explicitement signalée dans la passe précédente. |
+| CAS-QUILICO-1736 | p.142 | Limite explicitée | Absence de renseignement supplémentaire explicitement signalée dans la passe précédente. |
+| CAS-ORIA-MARIA-1738 | p.142 | Limite explicitée | Absence de renseignement supplémentaire explicitement signalée dans la passe précédente. |
+| TADDEI-JF | p.143 | Tableau à approfondir | Aucune précision narrative nouvelle repérée dans les passages confrontés ; recherche ouverte. |
+| MARCHETTI-EPOUX-FELICE | p.143 | Tableau à approfondir | Aucune précision narrative nouvelle repérée dans les passages confrontés ; recherche ouverte. |
+| CAS-CECILIA | p.152 | Limite explicitée | Absence de renseignement supplémentaire explicitement signalée dans la passe précédente. |
+| CAS-ANTON-PIETRO | p.152 | Limite explicitée | Absence de renseignement supplémentaire explicitement signalée dans la passe précédente. |
+| CAS-SANTO | p.152 | Limite explicitée | Absence de renseignement supplémentaire explicitement signalée dans la passe précédente. |
+| CAS-MARIE-JEANNE-ROSSI | p.153 | Attribution à résoudre | p.96 note 1 : trois unions et un célibat, sans correspondance nominative ; tableau p.153 à collationner. |
+| CAS-MARIE-TOUSSAINTE-ROSSI | p.153 | Attribution à résoudre | p.96 note 1 : trois unions et un célibat, sans correspondance nominative ; tableau p.153 à collationner. |
+| CAS-MARIE-FRANCOIS-II | p.153 | Attribution à résoudre | p.96 note 1 : trois unions et un célibat, sans correspondance nominative ; tableau p.153 à collationner. |
+| CAS-TERESA-FRANCOIS-II | p.153 | Attribution à résoudre | p.96 note 1 : trois unions et un célibat, sans correspondance nominative ; tableau p.153 à collationner. |
+| ARNAUD-M | p.146 | Récit déjà représenté ou complété | p.61 : première union déjà enregistrée |
+| FRANCESCHI-H | p.146 | Récit déjà représenté ou complété | p.62 : prénom complet restitué dans la fiche |
+| LANDEVOISIN-ARMAND | p.146 | Récit déjà représenté ou complété | p.77 : dates, union et deux fils déjà enregistrés |
+| CERVONI-ERNEST-1860 | p.146 | Récit déjà représenté ou complété | p.62 : dates partielles, union et trois enfants déjà enregistrés |
+| REYMOND-M | p.146 | Récit déjà représenté ou complété | p.62 : prénom complet restitué dans la fiche |
+| VALROGER-S | p.146 | Tableau à approfondir | Aucune précision narrative nouvelle repérée dans les passages confrontés ; recherche ouverte. |
+| ALEXIEFF-K | p.146 | Tableau à approfondir | Aucune précision narrative nouvelle repérée dans les passages confrontés ; recherche ouverte. |
+| CERVONI-MADELEINE | p.146 | Récit déjà représenté ou complété | p.62 : union déjà enregistrée |
+| AJACCIO-J | p.146 | Récit déjà représenté ou complété | p.62 : prénom complet restitué dans la fiche |
+| CERVONI-FELICIA | p.146 | Tableau à approfondir | Aucune précision narrative nouvelle repérée dans les passages confrontés ; recherche ouverte. |
+| CERVONI-HENRIETTE | p.146 | Tableau à approfondir | Aucune précision narrative nouvelle repérée dans les passages confrontés ; recherche ouverte. |
+| CERVONI-LOUIS-1892 | p.146 | Tableau à approfondir | Aucune précision narrative nouvelle repérée dans les passages confrontés ; recherche ouverte. |
+| AMPU-MARIA-ANTONIA | p.148 | Récit déjà représenté ou complété | p.87 : union et filiation déjà enregistrées |
+| CAS-FRANCOIS-MARIE-AMPU-A | p.148 | Récit déjà représenté ou complété | p.87 : filiation, dates inconnues |
+| LURI-M | p.148 | Récit déjà représenté ou complété | p.88 : alliance et fille déjà enregistrées |
+| COLOMBANI-A | p.148 | Récit déjà représenté ou complété | p.88 : alliance et fille déjà enregistrées |
+| CAS-BERNARD-1915 | p.149 | Récit déjà représenté ou complété | p.88 : né et mort en 1915, déjà enregistré |
+| CAS-RAPHAEL-1970 | p.149 | Récit déjà représenté ou complété | p.88 : né et mort en 1970, déjà enregistré |
+| HERILIER-COLETTE | p.149 | Récit déjà représenté ou complété | p.88 : alliance connue ; second fils non encore représenté |
+| LEGAY-ANDREE | p.149 | Récit déjà représenté ou complété | p.89 : alliance connue ; second enfant non encore représenté |
+| RUEDOLF-CHRISTIANE | p.149 | Récit déjà représenté ou complété | p.89 : alliance connue ; trois fils non encore représentés |
+| MONDET-COLETTE | p.149 | Récit déjà représenté ou complété | p.89 : alliance connue ; fille non encore représentée |
+| FOUGY-HUGUES | p.149 | Récit déjà représenté ou complété | p.89 : dates et filiation déjà enregistrées |
+| FOUGY-BERTRAND | p.149 | Récit déjà représenté ou complété | p.89 : dates et filiation déjà enregistrées |
+| PASQUIER-EMILE | p.149 | Récit déjà représenté ou complété | p.89 : alliance déjà enregistrée |
+| COMMENTRY-MONIQUE | p.144 | Générations récentes | p.34 : données narratives présentes ; compléter avec la collation des générations récentes. |
+| CAS-FXIV-ENFANT-10 | p.147 | Données minimales | p.84 : rang de fratrie, décès jeune, déjà documentés. |
+| CAS-FXIV-URSULE-BEBE | p.147 | Données minimales | p.84 : rang de fratrie, décès jeune, déjà documentés. |
+| CAS-FXIV-ENFANT-12 | p.147 | Données minimales | p.84 : rang de fratrie, décès jeune, déjà documentés. |
+| CAS-FXIV-ENFANT-13 | p.147 | Données minimales | p.84 : rang de fratrie, décès jeune, déjà documentés. |
+
+### Ce que cette première exploration permet de conclure
+
+- La totalité des 192 pages est recensée ; les sections narratives, tableaux, patrimoine, mémoire maritime, bibliographie et index ont été confrontés aux projections du livre. Les 59 références bibliographiques et 100 entrées d'index sont structurées ; 67 unités d'actes, correspondances et épisodes sont repérées. La couverture des références n'est pas une collation exhaustive des assertions.
+- L'œuvre de Moussia est désormais consultable avec recherche et navigation. Le récit, les notices et les annexes permettent des lectures complémentaires. Les sources externes déjà utilisées sont distinguées du témoignage de l'autrice.
+- Restent ouverts : la transcription complète des générations contemporaines, les liens d'adoption et autres relations non biologiques, les rameaux dont les enfants ne sont pas nommés, les contradictions de dates et d'identités, les tableaux nécessitant un examen visuel et les illustrations (notamment p.163). Ne pas confondre cette frontière avec l'exhaustivité familiale ou l'exhaustivité de l'œuvre.
+
+### Ordre proposé pour la deuxième exploration
+
+| Paquet existant | Priorité et premier objectif | Résultat discriminant |
+|---|---|---|
+| [#193 — Manuscrits](https://github.com/JeanHuguesRobert/barons-Mariani/issues/193) | 1. Localiser les Mémoires et Notices de François-Xavier III, leurs copies et la provenance familiale | Une référence localisable, un inventaire ou un texte accessible, plutôt qu'une simple mention |
+| [#195 — Actes et chroniques](https://github.com/JeanHuguesRobert/barons-Mariani/issues/195) | 2. Sélectionner les actes les plus utiles à résoudre les filiations et dates ; exploiter les inventaires déjà constitués | Une contradiction résolue ou une piste précisément documentée ; commencer avec les sources accessibles |
+| [#97 — Meurgey](https://github.com/JeanHuguesRobert/barons-Mariani/issues/97) | 3. Confronter les alliances Mariani–Casabianca à la transcription existante, sans refaire sa numérisation | Concordances et divergences identifiées par page et acte |
+| [#194 — Prieuré](https://github.com/JeanHuguesRobert/barons-Mariani/issues/194) | 4. Retrouver la convention de 1839 et l'histoire de la transmission familiale | Document localisé et compréhension de la gouvernance du tombeau |
+| [#196 — Patrimoine et Marine](https://github.com/JeanHuguesRobert/barons-Mariani/issues/196) | 5. Retrouver les relevés épigraphiques et documents iconographiques ou maritimes | Source attribuée et localisée, distinction des objets et témoignages |
+
+Cette hiérarchie est une proposition de travail, non un changement de statut des paquets. Commencer par une recherche bornée sur les manuscrits, réévaluer les priorités à partir des résultats, puis revenir à la couverture du livre. Conserver les autres pistes sans lancer simultanément cinq enquêtes.

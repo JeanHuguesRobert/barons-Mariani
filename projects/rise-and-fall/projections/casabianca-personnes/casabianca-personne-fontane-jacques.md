@@ -18,6 +18,12 @@ Identifiant : `FONTANE-JACQUES`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.149.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Sans enfant selon Moussia.
+
+*Source : Moussia (2010), p. 88.*
+
 ## Parents
 
 - [Thérèse de Casabianca](casabianca-personne-cas-therese-adrien.md) — p.149.

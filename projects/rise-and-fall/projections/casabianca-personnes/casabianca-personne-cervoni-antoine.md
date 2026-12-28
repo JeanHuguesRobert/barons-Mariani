@@ -37,4 +37,4 @@ Officier de marine puis historien de la Corse. Épouse Henriette de Franceschi ;
 
 ## Conjoints
 
-- [H. de Franceschi](casabianca-personne-franceschi-h.md) — p.146.
+- [Henriette de Franceschi](casabianca-personne-franceschi-h.md) — p.146.

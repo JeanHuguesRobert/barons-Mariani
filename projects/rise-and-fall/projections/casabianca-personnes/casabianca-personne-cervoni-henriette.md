@@ -22,4 +22,4 @@ Identifiant : `CERVONI-HENRIETTE`.
 ## Parents
 
 - [Ernest](casabianca-personne-cervoni-ernest-1860.md) — p.146.
-- [M. Reymond](casabianca-personne-reymond-m.md) — p.146.
+- [Marie Reymond](casabianca-personne-reymond-m.md) — p.146.

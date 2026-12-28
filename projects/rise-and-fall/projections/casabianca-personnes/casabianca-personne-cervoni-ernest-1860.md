@@ -22,7 +22,7 @@ Identifiant : `CERVONI-ERNEST-1860`.
 ## Parents
 
 - [Antoine](casabianca-personne-cervoni-antoine.md) — p.146.
-- [H. de Franceschi](casabianca-personne-franceschi-h.md) — p.146.
+- [Henriette de Franceschi](casabianca-personne-franceschi-h.md) — p.146.
 
 ## Enfants
 
@@ -32,4 +32,4 @@ Identifiant : `CERVONI-ERNEST-1860`.
 
 ## Conjoints
 
-- [M. Reymond](casabianca-personne-reymond-m.md) — p.146.
+- [Marie Reymond](casabianca-personne-reymond-m.md) — p.146.

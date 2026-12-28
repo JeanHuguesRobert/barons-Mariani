@@ -26,6 +26,11 @@ Louis-César Cervoni, baron, fils du général d'Empire Jean-Baptiste Cervoni ; 
 
 *Source : Moussia (2010), p. 61.*
 
+## Parents
+
+- [Jean-Baptiste Cervoni](casabianca-personne-cervoni-jean-baptiste.md) — p.61.
+- [Marie-Elisabeth Securani](casabianca-personne-securani-marie-elisabeth.md) — p.61.
+
 ## Enfants
 
 - [Auguste](casabianca-personne-cervoni-auguste.md) — p.146.

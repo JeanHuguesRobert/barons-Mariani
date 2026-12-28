@@ -19,6 +19,12 @@ Identifiant : `CAS-MARGUERITE-1987`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.150.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Célibataire selon Moussia.
+
+*Source : Moussia (2010), p. 89.*
+
 ## Parents
 
 - [Denis de Casabianca](casabianca-personne-cas-denis-1852.md) — p.150.

@@ -20,7 +20,13 @@ Identifiant : `CERVONI-LOUISE-1868`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.146.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Célibataire selon le récit.
+
+*Source : Moussia (2010), p. 62.*
+
 ## Parents
 
 - [Antoine](casabianca-personne-cervoni-antoine.md) — p.146.
-- [H. de Franceschi](casabianca-personne-franceschi-h.md) — p.146.
+- [Henriette de Franceschi](casabianca-personne-franceschi-h.md) — p.146.

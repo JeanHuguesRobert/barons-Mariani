@@ -26,6 +26,11 @@ Louis de Maupoint de Vandeuil, colonel, fils du général homonyme et d'Irène C
 
 *Source : Moussia (2010), p. 61.*
 
+## Parents
+
+- [Irène Cervoni](casabianca-personne-cervoni-irene.md) — p.61.
+- [Louis de Maupoint de Vandeuil](casabianca-personne-maupoint-louis-general.md) — p.61.
+
 ## Conjoints
 
 - [Marie-Adélaïde](casabianca-personne-cervoni-marie-adelaide.md) — p.146.

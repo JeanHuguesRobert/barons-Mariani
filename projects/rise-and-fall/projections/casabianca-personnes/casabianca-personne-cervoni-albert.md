@@ -28,7 +28,7 @@ Né à Centuri en 1850, officier puis ingénieur ; épouse sa cousine Sophie de 
 ## Parents
 
 - [Antoine](casabianca-personne-cervoni-antoine.md) — p.146.
-- [H. de Franceschi](casabianca-personne-franceschi-h.md) — p.146.
+- [Henriette de Franceschi](casabianca-personne-franceschi-h.md) — p.146.
 
 ## Enfants
 
@@ -37,4 +37,4 @@ Né à Centuri en 1850, officier puis ingénieur ; épouse sa cousine Sophie de 
 
 ## Conjoints
 
-- [S. de Franceschi](casabianca-personne-franceschi-s.md) — p.146.
+- [Sophie de Franceschi](casabianca-personne-franceschi-s.md) — p.146.

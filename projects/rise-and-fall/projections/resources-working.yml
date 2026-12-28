@@ -791,6 +791,12 @@ resources:
   - id: casabianca-personne-cervoni-henriette
     route: /ressources/casabianca-personne-cervoni-henriette.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cervoni-henriette.md
+  - id: casabianca-personne-cervoni-irene
+    route: /ressources/casabianca-personne-cervoni-irene.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cervoni-irene.md
+  - id: casabianca-personne-cervoni-jean-baptiste
+    route: /ressources/casabianca-personne-cervoni-jean-baptiste.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cervoni-jean-baptiste.md
   - id: casabianca-personne-cervoni-josephine
     route: /ressources/casabianca-personne-cervoni-josephine.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-cervoni-josephine.md
@@ -1070,6 +1076,9 @@ resources:
   - id: casabianca-personne-luri-pauline
     route: /ressources/casabianca-personne-luri-pauline.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-luri-pauline.md
+  - id: casabianca-personne-maggi-marie
+    route: /ressources/casabianca-personne-maggi-marie.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-maggi-marie.md
   - id: casabianca-personne-mar-louis-1893
     route: /ressources/casabianca-personne-mar-louis-1893.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-mar-louis-1893.md
@@ -1112,6 +1121,9 @@ resources:
   - id: casabianca-personne-maupoint-l
     route: /ressources/casabianca-personne-maupoint-l.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-maupoint-l.md
+  - id: casabianca-personne-maupoint-louis-general
+    route: /ressources/casabianca-personne-maupoint-louis-general.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-maupoint-louis-general.md
   - id: casabianca-personne-mellot-liliane
     route: /ressources/casabianca-personne-mellot-liliane.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-mellot-liliane.md
@@ -1208,6 +1220,9 @@ resources:
   - id: casabianca-personne-savini-r
     route: /ressources/casabianca-personne-savini-r.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-savini-r.md
+  - id: casabianca-personne-securani-marie-elisabeth
+    route: /ressources/casabianca-personne-securani-marie-elisabeth.html
+    source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-securani-marie-elisabeth.md
   - id: casabianca-personne-sede-guy
     route: /ressources/casabianca-personne-sede-guy.html
     source: projects/rise-and-fall/projections/casabianca-personnes/casabianca-personne-sede-guy.md

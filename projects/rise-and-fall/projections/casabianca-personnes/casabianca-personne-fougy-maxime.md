@@ -18,6 +18,12 @@ Identifiant : `FOUGY-MAXIME`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.149; p.89.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Comte ; Moussia indique que sa famille fut anoblie par Charles X en 1830. Trois fils avec Marie-Thérèse.
+
+*Source : Moussia (2010), p. 89.*
+
 ## Enfants
 
 - [Hugues de Fougy](casabianca-personne-fougy-hugues.md) — p.149.

@@ -28,3 +28,7 @@ Sous-préfet ; épouse Marie Maggi. Mort sans postérité selon le récit.
 
 - [Caroline de Casabianca](casabianca-personne-cas-caroline-1804.md) — p.146.
 - [Louis-César Cervoni](casabianca-personne-cervoni-l.md) — p.146.
+
+## Conjoints
+
+- [Marie Maggi](casabianca-personne-maggi-marie.md) — p.61.

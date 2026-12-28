@@ -114,3 +114,10 @@
 - Branche normande pp.88–89 : les nombres d'enfants de Bernard (1919), Alain, François (1920) et Marie-Thérèse excèdent les liens actuels. Collation des générations restantes à poursuivre.
 - Bernavon/Barnavon : variante narrative/tableau conservée ; les dates 1768–1822 proviennent de p.48.
 - Les 63 fiches sans notice sont listées dans l'audit ; 11 limites explicites de Moussia, 52 cas restant à qualifier.
+
+## Frontière après la première exploration
+
+- Cervoni : décès de Louise en 1859 alors qu'Albert est né en 1850 ; contrôler les actes. Les deux généraux Cervoni et Maupoint, Irène et Securani sont désormais au graphe.
+- P.96 note 1 : ne pas attribuer arbitrairement les trois mariages aux quatre filles de François II nommées au tableau p.153.
+- P.89 : Jacques de Dauskza dans le récit, L. au tableau.
+- Bilan et ordre proposé des recherches #193–196/#97 dans l'audit paginé ; ne pas assimiler 52 fiches sans notice à 52 personnes non identifiées.

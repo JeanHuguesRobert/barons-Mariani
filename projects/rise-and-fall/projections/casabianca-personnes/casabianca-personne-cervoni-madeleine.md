@@ -21,8 +21,8 @@ Identifiant : `CERVONI-MADELEINE`.
 ## Parents
 
 - [Albert](casabianca-personne-cervoni-albert.md) — p.146.
-- [S. de Franceschi](casabianca-personne-franceschi-s.md) — p.146.
+- [Sophie de Franceschi](casabianca-personne-franceschi-s.md) — p.146.
 
 ## Conjoints
 
-- [J. Ajaccio](casabianca-personne-ajaccio-j.md) — p.146.
+- [Jean Ajaccio](casabianca-personne-ajaccio-j.md) — p.146.

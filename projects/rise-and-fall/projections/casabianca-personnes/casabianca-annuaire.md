@@ -13,9 +13,9 @@ license: CC BY-SA 4.0
 
 Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de Casabianca (2010), complétée par des renvois au récit. Couverture historique des Neri, Rossi, branche d’en haut, branche sénatoriale, Ampugnani, Normandie, Bastia et Donati. Les tableaux de descendance contemporaine sont encore partiels. Les parenthèses de la source indiquent une mention datée, et non une naissance. Les relations sont rapportées par Moussia ; elles ne constituent pas une vérification indépendante des actes.
 
-**425 personnes disposant d’une fiche.**
+**430 personnes disposant d’une fiche.**
 
-**362 fiches enrichies de notices biographiques**, avec distinction entre le récit familial et les sources indépendantes.
+**378 fiches enrichies de notices biographiques**, avec distinction entre le récit familial et les sources indépendantes.
 
 [Lire le chapitre Les Casabianca](https://riseandfall.baronsmariani.org/ressources/casabianca.html) · [Dossier de sources](https://riseandfall.baronsmariani.org/ressources/casabianca-dossier-sources.html) · [Bibliographie et index](https://riseandfall.baronsmariani.org/ressources/casabianca-bibliographie-index.html)
 
@@ -57,7 +57,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Solange](casabianca-personne-arquinvilliers-solange.md) | 1891 | 1968 |
 | [Théodore](casabianca-personne-filippi-theodore.md) | — | — |
 | [Françoise Agostini](casabianca-personne-agostini-francoise.md) | — | — |
-| [J. Ajaccio](casabianca-personne-ajaccio-j.md) | — | — |
+| [Jean Ajaccio](casabianca-personne-ajaccio-j.md) | — | — |
 | [K. Alexieff](casabianca-personne-alexieff-k.md) | — | — |
 | [M. Arnaud](casabianca-personne-arnaud-m.md) | — | — |
 | [Maurice Aydalot](casabianca-personne-aydalot-m.md) | — | — |
@@ -89,6 +89,8 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Anna Casella](casabianca-personne-casella-anna.md) | — | — |
 | [Xavier Casella](casabianca-personne-casella-xavier.md) | — | — |
 | [Marcantonia Ceccaldi](casabianca-personne-ceccaldi-m-giocante.md) | — | — |
+| [Irène Cervoni](casabianca-personne-cervoni-irene.md) | — | — |
+| [Jean-Baptiste Cervoni](casabianca-personne-cervoni-jean-baptiste.md) | 1765 | 1809 |
 | [Louis-César Cervoni](casabianca-personne-cervoni-l.md) | 1800 | 1833 |
 | [Adélaïde Cipriani](casabianca-personne-cipriani-adelaide.md) | 1800 | 1876 |
 | [A. Colombani](casabianca-personne-colombani-a.md) | — | — |
@@ -327,8 +329,8 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Bertrand de Fougy](casabianca-personne-fougy-bertrand.md) | 1955 | 1974 |
 | [Hugues de Fougy](casabianca-personne-fougy-hugues.md) | 1948 | 1971 |
 | [Maxime de Fougy](casabianca-personne-fougy-maxime.md) | — | — |
-| [H. de Franceschi](casabianca-personne-franceschi-h.md) | — | — |
-| [S. de Franceschi](casabianca-personne-franceschi-s.md) | — | — |
+| [Henriette de Franceschi](casabianca-personne-franceschi-h.md) | — | — |
+| [Sophie de Franceschi](casabianca-personne-franceschi-s.md) | — | — |
 | [Armand de Landevoisin](casabianca-personne-landevoisin-armand.md) | 1866 | 1926 |
 | [M. de Luri](casabianca-personne-luri-m.md) | — | — |
 | [Alexandre (Sandro) de Mari](casabianca-personne-mari-sandro.md) | 1924-01-01 | 2003-03-13 |
@@ -338,6 +340,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Jules-Étienne de Mari](casabianca-personne-mari-je.md) | — | — |
 | [Philippe de Mari](casabianca-personne-mari-philippe.md) | 1927-06-26 | 1993-08-30 |
 | [Louis de Maupoint de Vandeuil](casabianca-personne-maupoint-l.md) | 1809 | 1870 |
+| [Louis de Maupoint de Vandeuil](casabianca-personne-maupoint-louis-general.md) | — | — |
 | [Louis de Poli](casabianca-personne-poli-l.md) | 1786 | — |
 | [Nina de Poli](casabianca-personne-poli-nina.md) | 1800-03-11 | 1866-11-16 |
 | [Philippe-Marie de Poli](casabianca-personne-poli-philippe-marie.md) | — | — |
@@ -410,6 +413,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Maurice Lorenzi](casabianca-personne-lorenzi-maurice.md) | 1950-09-23 | 2003-01-09 |
 | [Pierre Lorenzi](casabianca-personne-lorenzi-pierre.md) | 1922-10-20 | 1995-10-11 |
 | [Marie-Jéronime Luccioni](casabianca-personne-luccioni-marie-jeronime.md) | — | — |
+| [Marie Maggi](casabianca-personne-maggi-marie.md) | — | — |
 | [Marchetti](casabianca-personne-marchetti-epoux-felice.md) | — | — |
 | [Vincent-Marie Marchetti](casabianca-personne-marchetti-vm.md) | — | — |
 | [Louis Mariani](casabianca-personne-mar-louis-1893.md) | 1893 | 1895 |
@@ -425,7 +429,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Madeleine Petrignani](casabianca-personne-petrignani-madeleine.md) | — | — |
 | [Henri Piazza](casabianca-personne-piazza-h.md) | — | 1933-03-28 |
 | [Orsola-Felice Raffali](casabianca-personne-raffali-orsola.md) | — | — |
-| [M. Reymond](casabianca-personne-reymond-m.md) | — | — |
+| [Marie Reymond](casabianca-personne-reymond-m.md) | — | — |
 | [Alexandre Rigo](casabianca-personne-rigo-alexandre.md) | — | — |
 | [Antoine-Vincent Rigo](casabianca-personne-rigo-antoine-vincent.md) | 1810 | 1887 |
 | [Henri Rigo](casabianca-personne-rigo-h.md) | — | — |
@@ -435,6 +439,7 @@ Collation des tableaux 1 à 15 (p. 139–158, p. 151 blanche) de Rose-Marie de C
 | [Antonia Salicetti](casabianca-personne-salicetti-a-andrea.md) | — | — |
 | [Marie-Louise Santelli](casabianca-personne-santelli-marie-louise.md) | 1797 | 1817 |
 | [Rose Savini](casabianca-personne-savini-r.md) | — | — |
+| [Marie-Elisabeth Securani](casabianca-personne-securani-marie-elisabeth.md) | — | — |
 | [François Stefanini](casabianca-personne-stefanini-f.md) | — | 1972 |
 | [J. F. Taddei](casabianca-personne-taddei-jf.md) | — | — |
 | [Catherine Testoni](casabianca-personne-testoni-catherine.md) | — | — |

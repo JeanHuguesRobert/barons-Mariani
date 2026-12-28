@@ -105,3 +105,7 @@ Relecture pp.95–106 et 120–123 ; 224 personnes enrichies, 261 entrées. Méd
 ### Passe ciblée sur les notices restantes
 
 426 personnes, 666 relations, 425 fiches, 362 personnes enrichies, 403 entrées. 63 fiches sans notice ; limites explicites de Moussia distinguées des lacunes de collation.
+
+### Bilan de la première exploration en largeur
+
+431 personnes, 672 relations, 430 fiches sélectionnées, 378 personnes enrichies, 419 entrées. 52 fiches sans notice qualifiées dans l'audit paginé. La couverture des générations récentes, les ambiguïtés de filiation et les images restent ouvertes.
