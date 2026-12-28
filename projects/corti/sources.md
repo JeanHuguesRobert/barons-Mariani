@@ -215,3 +215,6 @@ Chaque notice de document doit conserver son auteur, son titre, sa date (ou inte
 - [Mérimée — Maison Arrighi de Casanova](https://pop.culture.gouv.fr/notice/merimee/PA00099265) : reconstruction en 1760, naissance de Joseph Bonaparte le 7 janvier 1768, inscription en 1990.
 
 - [OpenStreetMap — données et attribution](https://www.openstreetmap.org/copyright) (ODbL 1.0) : vingt-cinq repères actuels identifiés par référence d’objet et méthode de localisation dans l’atlas le 28 décembre 2026 ; les repères approximatifs de voies, quartiers et emprises ne sont pas des limites historiques.
+
+- [Géoplateforme IGN — capacités WMTS](https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetCapabilities&VERSION=1.0.0) : couches historiques effectivement éprouvées sur Corte le 28 décembre 2026 : GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40 (1820–1866, PM_6_15), GEOGRAPHICALGRIDSYSTEMS.MAPS.SCAN50.1950 (PM_3_15), ORTHOIMAGERY.ORTHOPHOTOS.1950-1965 (PM_0_18). Attribution IGN ; aucune copie massive.
+- [Corsicafan — monument aux morts de Corte](https://www.corsicafan.com/cfan/mam/fotol7.php?aki=z-999-95) : repère approximatif fourni par le lien de carte, situation générale corroborée par l’Office de tourisme.

@@ -874,18 +874,34 @@
       "id": "corti:place:place-gaffori",
       "name": "Place Gaffori",
       "type": "place",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.149679,
+          42.3050394
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
         "gaffori-maison",
-        "gaffori-monument"
+        "gaffori-monument",
+        "osm:way:804053768"
       ],
       "events": [
         "corti:event:gaffori-monument-1900"
       ],
       "manuscript_chapters": [
         "manuscript/03b-de-theodore-a-paoli.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "osm:way:804053768",
+        "reference": "way/804053768",
+        "observed_at": "2026-12-28",
+        "role": "centre de la place actuelle ; ne constitue pas sa délimitation",
+        "precision": "representative-area",
+        "coordinate_method": "Overpass out center (bounding box center)",
+        "license": "ODbL-1.0"
+      }
     },
     {
       "id": "corti:place:monument-paoli",
@@ -988,11 +1004,19 @@
       "id": "corti:place:monument-morts",
       "name": "Monument aux morts",
       "type": "monument commémoratif",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.15213,
+          42.3086
+        ]
+      },
       "status": "documentary-seed",
       "sources": [
         "monument-morts-corte",
-        "cortideri:5718"
+        "cortideri:5718",
+        "monument-morts-corsicafan",
+        "office-tourisme-patrimoine"
       ],
       "events": [
         "corti:event:monument-morts-1924",
@@ -1000,7 +1024,15 @@
       ],
       "manuscript_chapters": [
         "manuscript/03d-deux-guerres-et-leurs-memoires.md"
-      ]
+      ],
+      "geometry_provenance": {
+        "source": "monument-morts-corsicafan",
+        "reference": "lien Localiser le MAM sur Google maps",
+        "observed_at": "2026-12-28",
+        "role": "repère publié au fond de la place du duc de Padoue, emplacement précis à vérifier sur place",
+        "precision": "representative-area",
+        "coordinate_method": "Coordonnées du lien cartographique de la notice Corsicafan, corroboration de la situation générale par l’Office de tourisme"
+      }
     },
     {
       "id": "corti:place:campus-mariani",

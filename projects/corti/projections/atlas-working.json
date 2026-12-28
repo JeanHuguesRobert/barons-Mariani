@@ -10,7 +10,10 @@
     "layers": [
       "ign-plan",
       "ign-ortho",
-      "osm"
+      "osm",
+      "ign-etatmajor",
+      "ign-scan50",
+      "ign-ortho-historique"
     ],
     "cadastre": true
   }

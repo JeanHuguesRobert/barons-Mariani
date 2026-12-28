@@ -51,4 +51,11 @@ reject(lambda:render(cfg={**cfg,"basemap":{**base,"cadastre":"yes"}}),'Invalid b
 p=copy.deepcopy(places);p['places'][0]['geometry_provenance'].update(precision='representative-area',license='ODbL-1.0')
 approx=render(places=p)[0]
 assert b'data-approx="yes"' in approx and b'data-osm="yes"' in approx and b'ODbL 1.0' in approx
+historical={**base,"layers":[*base["layers"],"ign-etatmajor","ign-scan50","ign-ortho-historique"]}
+h=render(cfg={**cfg,"basemap":historical})[0]
+assert b'data-history-opacity' in h and b'data-history-controls hidden' in h
+for layer in historical["layers"]:assert ('value="'+layer+'"').encode() in h
+for matrix in (b'PM_6_15',b'PM_3_15',b'PM_0_18'):assert matrix in h
+assert b'data-history-opacity type="range" min="0" max="100"' in h
+assert b'data-history-opacity type="range"' not in with_base
 print('LIVING_BOOK_ATLAS_LAYER_TEST_PASS')

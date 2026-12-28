@@ -4,7 +4,7 @@ author: unknown
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 date: "2026-12-09"
-version: "0.3"
+version: "0.4"
 last_modified_at: "2026-12-28"
 status: working-paper
 document_role: source
@@ -32,7 +32,7 @@ review:
 
 L'atlas relie le récit aux lieux, aux événements, aux personnes et aux documents, selon l'approche GIS de [Survey](https://github.com/JeanHuguesRobert/survey/blob/main/docs/GIS_IMPACT_ANALYSIS.md) et les travaux cartographiques de [L'Orta](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/orta/atlas/README.md). Il constitue une extension éditoriale dont la projection interactive utilise la brique cartographique générique des Livres Vivants.
 
-Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 46 entrées documentaires, reliées à des références de [Corti d'Eri](https://corti.acorsica.org/ressources/inventaire-cortideri.html) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Trente-quatre entrées disposent d’un repère cartographique : neuf issus de Mérimée et vingt-cinq d’OpenStreetMap. Douze lieux restent sans géométrie qualifiée.
+Le [répertoire de lieux](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/atlas/lieux.json) contient 46 entrées documentaires, reliées à des références de [Corti d'Eri](https://corti.acorsica.org/ressources/inventaire-cortideri.html) et à des sources historiques. Les identifiants sont stables à l'intérieur du projet. Trente-six entrées disposent d’un repère cartographique : neuf issus de Mérimée, vingt-six d’OpenStreetMap et un d’une notice mémorielle. Dix lieux restent sans géométrie qualifiée.
 
 | Lieu | Nature proposée | Articles de repérage |
 |---|---|---|
@@ -147,4 +147,10 @@ Les vingt-cinq objets ci-dessous ont été identifiés dans OpenStreetMap par le
 | Musée de la Corse | [Objet OSM](https://www.openstreetmap.org/node/6234663071) | point d’intérêt Museu di a Corsica ; pas l’emprise du musée |
 | École Porette | [Objet OSM](https://www.openstreetmap.org/way/984752835) | centre de l’emprise de l’école élémentaire actuelle ; continuité historique à documenter |
 
-Les douze notices encore non localisées sont consultables par le filtre correspondant. Les rapprochements Grossetti/Grimaldi, maison Gaffori/2 place Gaffori et Talkinon/Santa Mariona ne sont pas assimilés.
+Les dix notices encore non localisées sont consultables par le filtre correspondant. Les rapprochements Grossetti/Grimaldi, maison Gaffori/2 place Gaffori et Talkinon/Santa Mariona ne sont pas assimilés.
+
+## Deux nouveaux repères et fonds historiques — 28 décembre 2026
+
+La [place Gaffory](https://www.openstreetmap.org/way/804053768) est repérée par le centre de son emprise actuelle (OpenStreetMap, ODbL 1.0). Le [monument aux morts](https://www.corsicafan.com/cfan/mam/fotol7.php?aki=z-999-95) est situé approximativement par le lien de localisation de cette notice ; l’[Office de tourisme](https://tourisme-centrecorse.corsica/une-decouverte-patrimoniale-de-corte-2/) confirme sa situation au fond de la place Padoue. Il reste à vérifier précisément sur place.
+
+La projection cartographique permet de choisir trois fonds géoréférencés diffusés par la [Géoplateforme IGN](https://cartes.gouv.fr/) : carte d’état-major (1820–1866), SCAN 50 de 1950 et orthophotographies 1950–1965. Le curseur de transparence révèle le fond contemporain sous le fond historique, au même emplacement et au même zoom. Les dates sont celles des collections ; la date exacte du levé ou du cliché de Corte reste à rechercher. Les marqueurs représentent nos repères documentaires, non une assertion de présence de tous les bâtiments à la date du fond choisi. Les tuiles d’essai de Corte ont été consultées et contrôlées visuellement ; Cassini et la série aérienne 1965–1980 n’ont pas fourni de tuile utilisable lors de cet essai.

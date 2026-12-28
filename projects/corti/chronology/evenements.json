@@ -724,6 +724,20 @@
       "license": "ODbL-1.0",
       "attribution": "© OpenStreetMap contributors",
       "observed_at": "2026-12-28"
+    },
+    "osm:way:804053768": {
+      "url": "https://www.openstreetmap.org/way/804053768",
+      "kind": "open-cartographic-data",
+      "label": "OpenStreetMap — Place Gaffory",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "observed_at": "2026-12-28"
+    },
+    "monument-morts-corsicafan": {
+      "url": "https://www.corsicafan.com/cfan/mam/fotol7.php?aki=z-999-95",
+      "kind": "documentary-notice",
+      "label": "Corsicafan — Monument aux morts de Corti, lien de localisation",
+      "observed_at": "2026-12-28"
     }
   },
   "events": [
