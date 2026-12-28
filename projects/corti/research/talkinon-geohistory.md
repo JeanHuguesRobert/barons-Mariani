@@ -49,6 +49,23 @@ Une autre source de synthèse précise que Pergola considère comme philologique
 
 Les travaux directs de Pergola sur **Santa Mariona di Talcini** portent précisément sur l'archéologie et la topographie de cette pieve rurale. ([Pergola, 1979](https://www.persee.fr/doc/mefr_0223-5110_1979_num_91_1_5176))
 
+## Coordonnées de travail fournies par le Principal
+
+Le 28 décembre 2026, le Principal a fourni quatre repères géographiques précis qui permettent pour la première fois de tester la géométrie locale de l'hypothèse :
+
+- **Maison de Minesteggio** : 42.321920, 9.150262 ;
+- **ruisseau de l'Orta au droit de la maison** : 42.321963, 9.150743 ;
+- **point candidat pour une petite garnison / tour de guet** : 42.324110, 9.153963 ; hypothèse personnelle, sans preuve archéologique à ce stade ;
+- **Santa Mariona**, coordonnées publiques proches : 42.321765, 9.157643.
+
+Calcul géométrique approximatif sur coordonnées planimétriques : le point candidat est à environ **390 m au nord-est de la maison** et **399 m au sud-ouest de Santa Mariona**. La maison et le point candidat sont donc dans le même versant local, avec Santa Mariona au-delà vers le nord-est.
+
+Une source publique décrit précisément Santa Mariona comme isolée sur le **flanc méridional de la Serra Avena**. ([source secondaire reprenant la bibliographie Pergola](https://fr.wikipedia.org/wiki/Pieve_Santa_Mariona_di_Talcini)) Cette mention est importante : elle confirme désormais le toponyme de travail sous la forme **Serra Avena**, et rend la demande de vérification cartographique de la crête beaucoup plus concrète.
+
+La source officielle patrimoniale de Corte décrit de son côté Santa Mariona comme située après le franchissement de l'Orta, à environ 1 km de Corte. ([Mairie de Corte, *Corti — Storia è Patrimoniu*](https://www.mairie-corte.fr/catalog_repository/uploads/7/Patrimoine_definitif2020.pdf#page=29))
+
+Le point candidat ne doit pas être qualifié de garnison, tour ou fortification avant identification d'une structure, d'un microtoponyme, d'une trace bâtie ou d'une source historique. Pour l'instant, sa valeur est **topographique** : c'est un point précis à examiner dans la reconstruction du dispositif spatial de Talcini.
+
 ## Hypothèse Minesteggio
 
 L'hypothèse étudiée ici ne conteste pas le rapprochement `Talkinon / Talcinum / Talcini`. Elle déplace la question d'une étape : **où se trouvait exactement le centre antique correspondant au nom ?**
