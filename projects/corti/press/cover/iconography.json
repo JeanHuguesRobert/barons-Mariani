@@ -26,7 +26,18 @@
       ],
       "sha256": "310b68dccaca7daaf89baef7496f91ccc00d0dd7aaf20d923a6806f42ba9ed8a",
       "bytes": 3562021,
-      "source_permalink": "https://commons.wikimedia.org/w/index.php?title=File:Lear,_Journal_of_a_Landscape_Painter_in_Corsica_(1870),_pl._XXVII_-_Corte.jpg&oldid=1306694983"
+      "source_permalink": "https://commons.wikimedia.org/w/index.php?title=File:Lear,_Journal_of_a_Landscape_Painter_in_Corsica_(1870),_pl._XXVII_-_Corte.jpg&oldid=1306694983",
+      "description": "Vue gravée depuis la vallée : ville étagée sous la citadelle, pont de pierre sur le Tavignanu, montagnes et personnages au premier plan. Planche XXVII, publiée en 1870.",
+      "retention": "external-reference",
+      "resolution": {
+        "method": "retrieve-exact-bytes",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Lear%2C_Journal_of_a_Landscape_Painter_in_Corsica_%281870%29%2C_pl._XXVII_-_Corte.jpg",
+        "verify": [
+          "sha256",
+          "bytes"
+        ],
+        "on_failure": "unresolved; no silent substitute"
+      }
     },
     {
       "id": "noxstar8-2016",
@@ -51,14 +62,24 @@
       "sha256": "a3c691f19ecceb4540732c1ab3ccea71240f954da7793bc5e84cd754a4ed349a",
       "bytes": 7048741,
       "copyright_notice": "Copyright: Espen Faugstad (EXIF du fichier source)",
-      "source_permalink": "https://commons.wikimedia.org/w/index.php?title=File:Overview_-_Corte,_Corsica.jpg&oldid=995972385"
+      "source_permalink": "https://commons.wikimedia.org/w/index.php?title=File:Overview_-_Corte,_Corsica.jpg&oldid=995972385",
+      "description": "Panorama en couleurs de Corte depuis un point élevé : toits, ville basse et extensions dans la vallée, montagnes boisées, ciel bleu nuageux. Photographie de 2016.",
+      "retention": "external-reference",
+      "resolution": {
+        "method": "retrieve-exact-bytes",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Overview_-_Corte%2C_Corsica.jpg",
+        "verify": [
+          "sha256",
+          "bytes"
+        ],
+        "on_failure": "unresolved; no silent substitute"
+      }
     }
   ],
   "composition_license": "CC BY-SA 4.0, hors œuvres du domaine public conservant leur statut",
   "working_composition": {
     "source": "cover.html",
-    "preview": "preview.jpg",
-    "preview_sha256": "1a09fb282420809aa9f5382fc88e461d6aa120aadfabe8c0c6565d2258391e4d",
+    "preview": "preview.jpg (generated outside Git)",
     "preview_pixels": [
       560,
       794
@@ -68,6 +89,26 @@
     "format_mm": [
       148,
       210
-    ]
-  }
+    ],
+    "observed_preview_sha256": "1a09fb282420809aa9f5382fc88e461d6aa120aadfabe8c0c6565d2258391e4d",
+    "resolution": {
+      "method": "render-html-css",
+      "recipe": "materialize.py",
+      "equivalence": "visual, not byte-exact",
+      "browser_observed": "Chromium 156.0.8078.47",
+      "viewport_px": [
+        660,
+        850
+      ],
+      "crop_px": [
+        50,
+        12,
+        560,
+        794
+      ],
+      "jpeg_quality": 90,
+      "sharp_observed": "0.35.5"
+    }
+  },
+  "retention": "references-and-recipe-only"
 }
