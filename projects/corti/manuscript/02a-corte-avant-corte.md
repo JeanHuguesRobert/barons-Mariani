@@ -58,7 +58,17 @@ L’ensemble religieux de San Giovanni conserve des vestiges d’édifices médi
 
 Au nord de la ville, Santa Mariona di Talcini témoigne d’un autre centre de vie religieuse. Philippe Pergola lui a consacré en 1979 une étude sur l’archéologie et la topographie médiévales de cette pieve rurale. Une piève associait un territoire et des communautés autour d’une organisation ecclésiastique. Comprendre ses contours, ses églises et leurs relations éclaire la manière dont la société se structurait avant le développement de la cité fortifiée.
 
-### Ce que les travaux de Pergola ajoutent à cette longue durée
+#### Talkinon : une localisation moins certaine qu'il n'y paraît
+
+Les gazetteers antiques permettent aujourd'hui de documenter non seulement le nom de **Talkinon**, mais aussi les incertitudes de sa localisation. Le *Digital Atlas of the Roman Empire* (DARE 31232) associe Talkinon/Talcini à Corte et propose les coordonnées **42.3218, 9.15729**, avec une précision annoncée de **2 km**. Le RDF indique explicitement une correspondance avec Pleiades 472133, tout en rapprochant le lieu de Santa Mariona di Talcini et de Wikidata.
+
+Cette précision est importante pour notre Livre Vivant : elle ne signifie pas que les vestiges de Talkinon ont été retrouvés exactement à ce point. Elle signifie que la localisation scientifique actuellement enregistrée couvre un secteur de plusieurs kilomètres et laisse donc ouvertes des hypothèses locales à l'intérieur de cette enveloppe.
+
+Le Principal a identifié, comme hypothèse personnelle, un point à **42.324110, 9.153963**, au nord-est de Minesteggio, qu'il soupçonne de pouvoir correspondre à un petit poste de garde ou à une garnison. Ce point se situe à environ 375–400 m de la géométrie DARE/Vici actuellement utilisée pour Talkinon. **Aucune preuve archéologique d'une garnison ou d'une tour n'est encore établie à cet endroit.** Sa valeur actuelle est celle d'un point d'enquête qui reste compatible avec la précision spatiale déclarée par DARE.
+
+Cette situation justifie de distinguer dans l'atlas quatre niveaux : le nom antique `Talkinon`, le territoire/pieve `Talcini`, la localisation de travail `Santa Mariona / I Bagni` et les points candidats permettant de tester la géographie locale.
+
+## Ce que les travaux de Pergola ajoutent à cette longue durée
 
 L’étude de 1979 ne présente pas Santa Mariona comme un simple édifice isolé : elle traite ensemble l’église, son environnement, la topographie et le problème de la reconstitution d’une pieve rurale. Pergola insiste précisément sur les lacunes documentaires et sur la nécessité de croiser fouilles, sources historiques et enquête topographique. Cette méthode est utile au Livre Vivant : elle interdit de transformer une tradition locale, un toponyme ou une datation stylistique en certitude historique sans chaîne de preuves. ([Pergola, 1979](https://www.persee.fr/doc/mefr_0223-5110_1979_num_91_1_5176))
 

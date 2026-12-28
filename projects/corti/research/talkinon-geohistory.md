@@ -76,6 +76,12 @@ Cette divergence est désormais un **résultat documentaire à part entière**, 
 
 Pour notre hypothèse Minesteggio, la conséquence est importante : le point Pleiades/DARMC est situé à environ 10 km au sud-est du point Vici/Santa Mariona, tandis que le point candidat du Principal est voisin du second. Les trois localisations doivent donc être comparées comme hypothèses/documentations distinctes.
 
+### Conséquence pour Corti
+
+La géométrie DARE n'exclut pas le point candidat du Principal. À `42.3218, 9.15729` avec une précision annoncée de **2 km**, le point `42.324110, 9.153963` reste dans l'enveloppe spatiale revendiquée par le gazetteer. Il serait donc méthodologiquement incorrect de conclure « Talkinon est à Santa Mariona, donc le point Minesteggio est hors sujet » sur la seule base de DARE.
+
+La question utile devient : **quelle structure ou quelle organisation territoriale se trouve réellement dans cette enveloppe ?** Le point candidat peut être un élément du même dispositif que Santa Mariona/I Bagni, ou ne rien avoir à voir avec Talkinon. La recherche doit maintenant chercher des traces positives : archéologie, voies, fortifications, microtoponymes, visibilité, eau, limites de pieve et documents cadastraux anciens.
+
 ### Trois niveaux de localisation à ne pas confondre
 
 Les sources publiques font apparaître trois objets différents :
