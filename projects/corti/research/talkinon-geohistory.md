@@ -53,12 +53,12 @@ Les travaux directs de Pergola sur **Santa Mariona di Talcini** portent précis�
 
 Le 28 décembre 2026, le Principal a fourni quatre repères géographiques précis qui permettent pour la première fois de tester la géométrie locale de l'hypothèse :
 
-- **Maison de Minesteggio** : 42.321920, 9.150262 ;
-- **ruisseau de l'Orta au droit de la maison** : 42.321963, 9.150743 ;
+- **Maison de Minesteggio** : repère privé fourni par le Principal ; coordonnées exactes conservées hors de la note publique ;
+- **ruisseau de l'Orta au droit de la maison** : repère privé fourni par le Principal ; coordonnées exactes conservées hors de la note publique ;
 - **point candidat pour une petite garnison / tour de guet** : 42.324110, 9.153963 ; hypothèse personnelle, sans preuve archéologique à ce stade ;
 - **Santa Mariona**, coordonnées publiques proches : 42.321765, 9.157643.
 
-Calcul géométrique approximatif sur coordonnées planimétriques : le point candidat est à environ **390 m au nord-est de la maison** et **399 m au sud-ouest de Santa Mariona**. La maison et le point candidat sont donc dans le même versant local, avec Santa Mariona au-delà vers le nord-est.
+Calcul géométrique approximatif sur les coordonnées de travail fournies au cours de l’enquête : le point candidat est à environ **390 m au nord-est de la maison** et **399 m au sud-ouest de Santa Mariona**. La maison et le point candidat sont donc dans le même versant local, avec Santa Mariona au-delà vers le nord-est.
 
 Une source publique décrit précisément Santa Mariona comme isolée sur le **flanc méridional de la Serra Avena**. ([source secondaire reprenant la bibliographie Pergola](https://fr.wikipedia.org/wiki/Pieve_Santa_Mariona_di_Talcini)) Cette mention est importante : elle confirme désormais le toponyme de travail sous la forme **Serra Avena**, et rend la demande de vérification cartographique de la crête beaucoup plus concrète.
 
