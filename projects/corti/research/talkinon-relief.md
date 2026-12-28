@@ -4,7 +4,7 @@ author: "Institut Mariani / C.O.R.S.I.C.A."
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-28"
 last_modified_at: "2026-12-28"
-version: "0.1"
+version: "0.2"
 status: working-paper
 document_role: source
 document_kind: research-note
@@ -82,3 +82,36 @@ Les profils fins et la grille exploratoire répondent à deux questions différe
 [Échantillons numériques IGN et paramètres](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/research/relief/samples.json) et [programme de reproduction hors ligne](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/research/relief/analyze.py). Le programme restitue les comptes et les masques de visibilité sans nouvel appel au service IGN, et régénère le SVG. Le jeu compact conserve les valeurs effectivement reçues, les coordonnées, le pas et les conditions du calcul ; données IGN sous Licence Ouverte. L'API ne fournit pas une précision altimétrique uniforme pour tous les points.
 
 La [fiche 38](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-talkinon-tour-guet-candidate) est conservée à son emplacement. A paraît plus intéressant pour observer la ville que B, lequel pourrait présenter un autre intérêt spatial. Le Monte Cecu offre lui aussi un panorama théorique. Il reste à examiner les passages vers le Golo, à affiner le relief de la Serra d'Avena et à confronter le résultat au terrain et aux traces documentaires.
+
+## Précision de l'hypothèse : le promontoire sud
+
+Le Principal précise que ses coordonnées étaient approximatives, relevées en 2D : il vise l'extrémité sud de la crête, juste avant la descente rapide vers Corte. La question n'est donc pas de défendre B comme point exact.
+
+Le maillage local de 10 m a été étendu vers le sud de 300 m, pour couvrir 400 × 700 m (41 × 71 points, 1 230 nouveaux échantillons IGN). Les maxima de chaque coupe est-ouest révèlent un petit sommet local F à 42.3225298819, 9.1544578182 (644,74 m), à 139 m de B, puis une descente vers le sud. Le test recherche les maxima locaux dans la bande située 40 à 240 m au sud de B ; F est l'unique maximum local sur cette maille. G, 30 m plus au sud selon les coupes, se situe à 42.3222600854, 9.1547010909 (636,61 m). F n'est pas nécessairement le maximum exact entre les nœuds.
+
+| Distance méridionale depuis F | Maximum de la coupe |
+|---:|---:|
+| 0 m | 644,74 m |
+| 50 m | 629,71 m |
+| 100 m | 605,77 m |
+| 150 m | 578,33 m |
+| 200 m | 552,38 m |
+| 250 m | 532,37 m |
+| 300 m | 518,77 m |
+
+Il s'agit de maxima successifs de coupes, pas d'un profil rectiligne. Le dénivelé de 92 m sur 200 m est compatible avec le relief décrit.
+
+Les nouvelles requêtes de profils directs ont rencontré une limitation HTTP 429. Les estimations suivantes sont donc obtenues par interpolation bilinéaire des échantillons locaux (10 m) et de la grille précédente (50 m hors zone locale), pas de rayon 5 m, altitude exacte des cibles déjà échantillonnées, observateur et cible à 1,70 m, courbure terrestre. Une discontinuité de résolution peut affecter les marges ; il faut les confirmer par des profils directs.
+
+| Cible | F : marge minimale (m) | G : marge minimale (m) |
+|---|---:|---:|
+| Citadelle | +3,11 | +3,08 |
+| Annonciation | +2,22 | +2,22 |
+| Place Paoli | +2,61 | +2,60 |
+| Gare | +2,35 | +2,34 |
+| U Casinu | +2,85 | +2,73 |
+| Santa Mariona | −1,02 | −5,18 |
+| San Giovanni | +3,07 | +3,05 |
+| Maison de Minesteggio | −2,50 | −11,16 |
+
+F constitue une proposition mieux située par rapport à la description ; le calcul ne prouve aucune structure. Le [point 44](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-talkinon-promontoire-sud) est ajouté pour permettre au Principal de vérifier sur le terrain. Le point 38 demeure inchangé. Les [échantillons et paramètres](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/corti/research/relief/south-ridge.json) conservent les résultats. Prochaine vérification : profils directs F/G et voisinage, puis observation du rebord et des passages vers le Golo.
