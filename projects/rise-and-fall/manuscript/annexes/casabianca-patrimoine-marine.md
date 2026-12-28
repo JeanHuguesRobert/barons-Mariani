@@ -59,6 +59,18 @@ La p.162 décrit les armes de Joseph-Marie (écartelé, miroir et serpent, tour 
 
 Moussia rappelle que les supports commémoratifs navals ont parfois ajouté des ornements sans rapport avec le modèle familial. Elle distingue le fac-similé sobre transmis par son père pour la brochure des chantiers de la Loire et les ornements ajoutés sur des objets de l'escorteur. Le blason documenté, les emblèmes militaires et leurs variantes doivent donc être catalogués séparément.
 
+### Blasonnements : éléments discriminants
+
+La description p.162 permet de préciser les couleurs et les positions, sans prétendre restituer l'image p.163 non transcrite.
+
+| Armes | Partition et motifs rapportés par Moussia |
+|---|---|
+| Joseph-Marie | Écartelé : 1, azur, miroir d'or et serpent d'argent ; 2, gueules, tour à guérite du côté dextre et cyprès, d'argent ; 3, gueules, pin d'or et colombe d'argent ; 4, azur, badelaire d'argent à garniture d'or. |
+| Raphaël III | Parti : 1, gueules, tour d'argent à cinq créneaux, guérite à senestre et cyprès d'or à dextre ; 2, or, pin au naturel surmonté d'une colombe d'argent. Couronne comtale à neuf perles. |
+| François-Xavier III | Même composition que Raphaël III, selon Moussia ; couronne comtale. |
+
+Le côté dextre est celui du porteur de l'écu, non celui du spectateur. La devise est transcrite avec *colombae* p.162 et *columbae* p.167. Moussia la fait remonter au XVe siècle, mais l'inscription funéraire qu'elle invoque (Giocante I, pp.40–41) est du XVIe siècle. L'attestation ne permet donc pas à elle seule de dater la devise du XVe siècle. L'original de l'illustration p.163 demeure à collationner.
+
 ## Les sept porteurs du nom dans la Marine
 
 Les six premiers sont recensés par Moussia (pp.167–176). La septième unité prolonge le récit au-delà de 2010.
@@ -89,6 +101,57 @@ Moussia consigne plusieurs repères supplémentaires (pp.108–109), qui permett
 | 2009 | Copie du buste présentée à Corte lors de l'exposition « Napoléon et les Corses ». | 108 |
 
 Ce relevé est issu de Moussia ; l'identification des objets, des archives des cérémonies et des lieux de conservation actuels reste dans #196. Le couvert de 1827 constitue aussi un témoignage de la transmission entre les deux branches anciennes.
+
+## La transmission navale : témoignages, objets et cérémonies
+
+Moussia distingue explicitement le prestige attaché au nom familial des mérites propres aux équipages (p.168, note 1). Membre de l'Amicale des Anciens des Unités Casabianca, elle connaissait Jeannette L'Herminier et a assisté à plusieurs cérémonies. Cette dimension de témoin complète le récit des campagnes.
+
+| Date ou période | Repère documentaire ou mémoriel | Source |
+|---|---|---|
+| 1859–1879 | L'aviso à roues assure le service de Maroni en Guyane ; voyages au Brésil et en Martinique, réparations à Lorient et épidémie de fièvre jaune en 1876. | p.167 |
+| 1895 | Des membres de la famille assistent au lancement de l'aviso-torpilleur à Bordeaux. | p.167 |
+| 1935 | Dans le métro parisien, un rescapé de l'aviso-torpilleur reconnaît le nom sur les bérets marins de Moussia et de son frère. | p.167, note 4 |
+| 14 août 1934 | Lettre de François Pietri concernant le changement de nom de Casablanca en Casabianca ; l'intervention de Pierre de Casabianca est une hypothèse de Moussia. | p.168 |
+| 2 février 1935 | Lancement à Saint-Nazaire, en présence du grand-père, du père et du frère de Moussia. | p.168 |
+| 1942–1943 | Coopération du sous-marin, des réseaux de Résistance et des Alliés ; sept opérations distinguées dans le récit de Moussia. | pp.169–171 |
+| 1949–1952 | Deux ouvrages de Jean L'Herminier. | p.172 |
+| 1950–1951 | Film de Georges Péclet, avec Jean Vilar ; Moussia se souvient de l'avant-première et de l'émotion des anciens. | p.172 |
+| 1954 | Lancement de l'escorteur à Bordeaux ; présence de Mme L'Herminier et du père et du frère de Moussia. | p.173 |
+| 1957 et 1962 | Visites de l'escorteur en Corse ; Bastia est sa ville marraine selon Moussia. | p.173, note 1 |
+| Septembre 1962 | Installation du kiosque original à la citadelle de Bastia après mobilisation pour sa sauvegarde ; transfert ultérieur à Solenzara. | p.172 |
+| 1973 et suivantes | Commémorations décennales de la libération de la Corse ; souvenir de la réunion des anciens devant le kiosque en 1993. | p.173 |
+| 8 septembre 1984 | Désarmement de l'escorteur à Brest ; présence de Moussia, de son frère et de Jeannette L'Herminier. L'amiral Cordier annonce la transmission du nom. | p.174 |
+| 22 décembre 1984 | Lancement du SNA à Cherbourg ; transmission de la fourragère, de la croix et du fanion du premier sous-marin par les anciens. | pp.174–175 |
+| 2003 selon Moussia | Cérémonie place Saint-Nicolas à Bastia ; retrouvailles avec les anciens. Date et nature exacte du kiosque à vérifier. | p.173 |
+| 2007 | Carnet de bord de l'enseigne Cabon, six articles puis brochure. | p.175 |
+| 2010 | Notice officielle transmise à Moussia par le lieutenant de vaisseau Bellis ; souhait de transmission future du nom. | pp.175–176 |
+
+Le bilan de l'escorteur donné par Cordier (p.174) comprend 2 572 jours de mer, 630 000 milles nautiques et 67 vies sauvées. Ces chiffres sont rapportés par Moussia à partir de l'allocution ; le texte original reste à retrouver.
+
+## Actualisations et corroborations documentaires (28 décembre 2026)
+
+- **Film retrouvé dans les catalogues et l'édition commerciale.** Moussia écrivait p.172 qu'aucune copie du film de Georges Péclet ne subsistait. La [Cinémathèque française](https://www.cinematheque.fr/film/50553.html) le répertorie comme production française de 1950, 84 minutes, avec Jean Vilar ; [Larousse](https://www.larousse.fr/encyclopedie/film/Casabianca/1737) indique une sortie en 1951. Les [Éditions Montparnasse](https://www.editionsmontparnasse.fr/p1988/Casabianca-DVD) proposent une édition DVD. L'affirmation de disparition n'est donc plus valable aujourd'hui. Le film n'a pas été visionné ni acquis dans cette tranche.
+- **Mémoire nationale.** Le [Mont-Valérien](https://www.mont-valerien.fr/visiter/le-memorial-de-la-france-combattante/les-seize-hauts-reliefs/) confirme la présence d'un haut-relief consacré au Casabianca au Mémorial de la France combattante ; la description de Moussia p.172 est ainsi corroborée au niveau du monument.
+- **Transmission institutionnelle.** La [Marine nationale, cérémonie du 28 juin 2023](https://www.defense.gouv.fr/marine/actualites/derniere-ceremonie-militaire-hommage-au-casabianca-son-retrait-du-service-actif), documente les partenariats du SNA avec la ville de Moulins, les associations mémorielles et les établissements scolaires, dont un projet intergénérationnel portant le nom des lions et colombes. Cette continuité prolonge directement le sujet de Moussia.
+- **Kiosque.** Ne pas confondre l'original transféré et sa réplique : la [notice patrimoniale bastiaise](https://www.baladesencorse.fr/sites-de-haute-corse/2b-bastia/xx-1943-ville-liberee-kiosque-du-sous-marin-casabianca) mentionne encore une date différente (2002) pour l'inauguration de la réplique. Conserver les divergences 2002/2003/2004 jusqu'aux actes municipaux.
+
+## Références supplémentaires citées dans le corps du texte
+
+Ces références ne constituent pas une modification de la bibliographie originale pp.179–181, qui reste distincte.
+
+| Localisateur | Source à retrouver ou à collationner |
+|---|---|
+| pp.40–41 | Deux inscriptions du tombeau de Giocante I ; manuscrit de la bibliothèque impériale et manuscrit de Biaggo à Gênes, selon Moussia. |
+| p.162, note 2 | Brochure des Ateliers et chantiers de la Loire reproduisant les armes fournies par le père de Moussia ; papier à en-tête et objets commémoratifs de l'escorteur. |
+| p.167 | Lettre du 5 décembre 1798 concernant la djerme ; date et attribution à contrôler. |
+| p.168 | Lettre de François Pietri du 14 août 1934 et carte postale du sous-marin sous son nom initial Casablanca. |
+| pp.169–171 | Ouvrage du commandant Blanchard, cité notamment pp.77–79, 166, 213, 222 et 240 ; titre et édition à établir. |
+| p.172 | Film de Péclet, désormais identifié ; émission des Dossiers de l'écran à retrouver. |
+| pp.173–174 | Plaquette de l'aspirant Pimor (1984), historique de l'escorteur ; allocution de l'amiral Cordier le 8 septembre 1984. |
+| p.174, note 1 | Témoignage personnel de Moussia sur les commandants Bodard et du bâtiment Commandant L'Herminier. |
+| p.175 | Texte transmis par le lieutenant de vaisseau Bellis, avec accord de sa hiérarchie, en 2010 ; complément au fonds de presse Cabon. |
+
+Ces références et objets forment une liste d'investigations pour #196 ; elle n'implique pas que leurs originaux soient localisés.
 
 ## Sources de Moussia à retrouver
 

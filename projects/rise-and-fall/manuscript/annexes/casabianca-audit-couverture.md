@@ -262,3 +262,7 @@ Pages 139–143 confrontées à pp.20, 27–28, 39–45 et 53. Quatre personnes 
 ## Collation des tableaux 5–10 bis
 
 Pages 146–150 et 152–153 confrontées au récit pp.77–78, 81–84, 87–90, 95–97 et 112. Deux personnes et deux relations ajoutées ; 46 entrées biographiques. Contradiction de filiation p.112 explicitée sans modifier le graphe concordant. Voir dossier sources.
+
+## Patrimoine et bibliographie — confrontation du contenu
+
+Relus pp.161–162, 167–176, 179–181, 185–187. Annexes enrichies par les blasonnements, 17 repères mémoriels, références supplémentaires hors bibliographie et corroborations indépendantes. Bibliographie originale : 59 références ; index : 100 entrées, trois ambiguïtés conservées. La p.163 (image) nécessite l'original. Les nombres du graphe et des notices restent inchangés. Cette passe clôt la première confrontation des sections patrimoniales et bibliographiques, non l'ensemble de la recherche documentaire.

@@ -188,3 +188,11 @@ Pages 146–150 et 152–153 confrontées au récit pp.77–78, 81–84, 87–90
 La première occurrence Angelo du tableau 10 correspond à Angela dans le récit p.95 ; la seconde, Angelo époux Doria, est conservée séparément. La variante Tardi/Cardi est déjà enregistrée. L'alignement de la mention 1809 entre Marie et Teresa, filles de François II, exige un contrôle visuel de l'original : aucune réattribution conjecturale.
 
 Les notices ajoutées comprennent uniquement les éléments effectivement rapportés par Moussia. La collation textuelle n'est pas une validation visuelle exhaustive des arbres.
+
+### Patrimoine, Marine, bibliographie et index — deuxième confrontation
+
+Les pages 161–162 et 167–176 ont été relues. Blasonnements précisés, transmission familiale et institutionnelle du nom détaillée, références citées hors bibliographie finale recensées. Le film de Péclet que Moussia croyait perdu est identifié dans les catalogues actuels et proposé en DVD ; sources et limites dans l'annexe patrimoine. La p.163 exige toujours un contrôle visuel de l'original.
+
+Les 59 références bibliographiques et les 100 entrées d'index ont été rapprochées des pp.179–181 et 185–187. Le relevé conserve les éditions et les libellés de Moussia : 47 entrées de personnes raccordées sans ambiguïté au graphe, trois signalées ambiguës, 21 personnes externes et 29 lieux, branches, thèmes ou contextes. Les compléments Meurgey, Cabon et Mémoires de François-Xavier sont intégrés aux notes de bibliographie. Les références hors liste finale restent séparées, afin de ne pas réécrire la bibliographie de Moussia.
+
+Ce contrôle ne vaut ni lecture intégrale des 59 références ni résolution des trois ambiguïtés de l'index. Les pistes spécialisées restent différées dans les paquets existants.
