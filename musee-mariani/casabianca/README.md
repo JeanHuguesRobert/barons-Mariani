@@ -77,3 +77,7 @@ Le registre [biographies.tsv](biographies.tsv) contient 82 entrées pour 75 pers
 ### Nouvelle tranche : collatéraux Neri, Pierre et Donati
 
 177 personnes enrichies par 203 entrées biographiques. Pages 34–54 et 127–135 exploitées : carrières, transmissions et corrections de filiation. Les enquêtes longues sont différées dans les paquets #193–196 ; le relevé en largeur reste piloté par #64.
+
+### Ampugnani, Normandie et Bastia — couverture en largeur
+
+205 personnes enrichies, 236 entrées. Relecture p.54 (voix de Guite), pp.87–90 et 105–118 ; nouvelle section du chapitre, matrice de couverture mise à jour. Enquêtes longues #193–196 maintenues différées.

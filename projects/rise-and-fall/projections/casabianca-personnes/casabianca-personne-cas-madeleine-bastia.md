@@ -18,6 +18,12 @@ Identifiant : `CAS-MADELEINE-BASTIA`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.150.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Maurice Aydalot, magistrat ; deux fils. Sa date de naissance n'est pas donnée par Moussia.
+
+*Source : Moussia (2010), p. 90.*
+
 ## Parents
 
 - [Jérôme de Casabianca](casabianca-personne-cas-jerome-1867.md) — p.150.

@@ -19,6 +19,12 @@ Identifiant : `CAS-JEROME-1867`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.150; p.90.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Catherine Weith, d'origine suisse. Trois enfants : André, Louis et Madeleine.
+
+*Source : Moussia (2010), p. 90.*
+
 ## Parents
 
 - [Antoine-André (Dr) de Casabianca](casabianca-personne-cas-antoine-andre-bastia.md) — p.150.

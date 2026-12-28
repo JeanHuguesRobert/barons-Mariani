@@ -20,6 +20,12 @@ Identifiant : `CAS-ADRIEN`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.149; maire d'Offranville p.88.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Maire d'Offranville près de Dieppe ; épouse Adrienne Lainay. Deux enfants, Thérèse et Antoine-André III.
+
+*Source : Moussia (2010), p. 88.*
+
 ## Parents
 
 - [Alphonse II de Casabianca](casabianca-personne-cas-alphonse-ii.md) — p.149.

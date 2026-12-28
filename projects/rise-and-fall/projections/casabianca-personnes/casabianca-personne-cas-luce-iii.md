@@ -27,6 +27,10 @@ Né à Vescovato selon Moussia, formé à Juilly, La Flèche, Paris et Effiat. E
 
 *Source : Moussia (2010), p. 105–106.*
 
+Moussia cite l'acte de baptême du 13 janvier 1763 à Saint-Martin de Vescovato : né le 7 février 1762, filleul de Pascal Paoli et de Denise Paoli-Barbaggi. Études à Juilly, La Flèche, Paris et Effiat ; entre dans la Marine en 1778 et participe à la guerre d'indépendance américaine. Député à la Convention, favorable à la détention du roi plutôt qu'à sa mort, puis député aux Cinq-Cents. Défend en 1796 la compétence des marins dans la conduite de la Marine. Le mémoire de Fleur est cité pour son éducation et son discours.
+
+*Source : Moussia (2010), p. 105–107.*
+
 ## Sources indépendantes et confrontation
 
 L'article de Michel Vergé-Franceschi, publié en 1998, mobilise notamment le mémoire de maîtrise de Fleur de Casabianca. Il confirme le décès de Luce et de Giocante à Aboukir ; ce mémoire constitue une piste de coopération et de recherche.

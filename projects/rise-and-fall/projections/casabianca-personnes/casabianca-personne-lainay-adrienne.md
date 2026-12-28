@@ -20,6 +20,12 @@ Identifiant : `LAINAY-ADRIENNE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.149; p.88 et 90; p.88.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Adrien, maire d'Offranville ; devenue veuve, se remarie avec son cousin par alliance Alphonse, consul général de France. La seconde union reste sans enfant.
+
+*Source : Moussia (2010), p. 88–90.*
+
 ## Enfants
 
 - [Thérèse de Casabianca](casabianca-personne-cas-therese-adrien.md) — p.149.

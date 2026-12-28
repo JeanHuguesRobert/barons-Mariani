@@ -23,7 +23,7 @@ Identifiant : `MAR-MARIE-LOUISE-1901`.
 
 ## Biographie d’après Moussia
 
-Pionnière du scoutisme corse, notamment cheftaine de louveteaux. Épouse Jean Robert en juillet 1939. Séjours familiaux à Venzolasca et Minesteggio. Mort à Nîmes le 26 février 1983 ; inhumation familiale à Bastia.
+Pionnière du scoutisme corse, notamment cheftaine de louveteaux. Épouse Jean Robert en juillet 1939. Séjours familiaux à Venzolasca et Minesteggio. Mort à Nîmes le 26 février 1983 ; inhumation familiale à Bastia. Le passage à la première personne est celui de Guite (née en 1903), comme le montrent la différence d’âge de deux ans, la mention de Moussia à la troisième personne et la note de bas de page.
 
 *Source : Moussia (2010), p. 54.*
 

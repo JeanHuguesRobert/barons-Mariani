@@ -19,6 +19,12 @@ Identifiant : `CAS-FRANCOIS-MARIE-1879`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.148; sans postérité p.88.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Fils de Pierre-Paul et Marie-Joséphine Thomasi, meurt en 1879 sans postérité selon Moussia.
+
+*Source : Moussia (2010), p. 88.*
+
 ## Parents
 
 - [Pierre-Paul de Casabianca](casabianca-personne-cas-pierre-paul-ampu.md) — p.148.

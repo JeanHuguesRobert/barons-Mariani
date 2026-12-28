@@ -26,6 +26,10 @@ Fils de Pietro-Francesco et Rose Savini. Sert d'abord Paoli, puis la France ; re
 
 *Source : Moussia (2010), p. 112–113.*
 
+Moussia rapporte ses campagnes de Sardaigne et de Calvi, ses difficultés de réintégration, puis ses charges de sénateur et de pair. Elle cite des pièces de la Guerre, notamment une lettre impériale du 29 mars 1805 demandant des rapports réguliers sur l'administration, l'instruction et l'économie locale, ainsi que l'enquête de 1809 sur le général Morand. Le récit précise que Napoléon Ier le confirme dans la pairie le 2 juin 1815 ; Louis XVIII l'en exclut ensuite, puis le réintègre en 1819.
+
+*Source : Moussia (2010), p. 114–118.*
+
 ## Sources indépendantes et confrontation
 
 Donne le 27 novembre 1737 à Vescovato, contre 1738 chez Moussia, et le 28 novembre 1825 à Bastia. Général de division en 1794, gouverneur de Gênes en 1796, sénateur, comte de l'Empire et pair de France. Réintégré à la pairie en 1819.

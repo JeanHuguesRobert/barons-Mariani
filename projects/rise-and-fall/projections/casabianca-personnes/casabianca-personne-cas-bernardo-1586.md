@@ -19,6 +19,12 @@ Identifiant : `CAS-BERNARDO-1586`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.148; p.87.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Baptisé le 20 décembre 1586, qualifié de Messire dans les documents cités par Moussia ; épouse Laure Casabianca en 1618.
+
+*Source : Moussia (2010), p. 87.*
+
 ## Parents
 
 - [Scipione I de Casabianca](casabianca-personne-cas-scipione-i.md) — p.148.

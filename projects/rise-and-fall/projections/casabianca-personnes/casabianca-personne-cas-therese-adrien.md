@@ -18,6 +18,12 @@ Identifiant : `CAS-THERESE-ADRIEN`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.149.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse le commandant Louis Fontane ; leurs trois fils n'ont pas eu de descendance selon Moussia.
+
+*Source : Moussia (2010), p. 88.*
+
 ## Parents
 
 - [Adrien de Casabianca](casabianca-personne-cas-adrien.md) — p.149.

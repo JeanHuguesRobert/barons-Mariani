@@ -20,6 +20,12 @@ Identifiant : `CAS-DENIS-1852`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.150.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Médecin-colonel, officier de la Légion d'honneur selon Moussia. Épouse Angélique Farinole ; trois filles.
+
+*Source : Moussia (2010), p. 89.*
+
 ## Parents
 
 - [Antoine-André (Dr) de Casabianca](casabianca-personne-cas-antoine-andre-bastia.md) — p.150.

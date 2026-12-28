@@ -20,6 +20,12 @@ Identifiant : `COLOMBANI-MARIE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.148; p.88 ; épouse André de Casabianca; p.90.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Petite-fille de Marie-Ludovica de Casabianca, épouse André, magistrat à Bastia. Meurt en septembre 2005 à La Porta, à 103 ans selon Moussia.
+
+*Source : Moussia (2010), p. 88, 90.*
+
 ## Parents
 
 - [Pauline](casabianca-personne-luri-pauline.md) — p.148.

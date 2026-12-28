@@ -20,6 +20,12 @@ Identifiant : `CAS-PIERRE-1916`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.149.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Jésuite et enseignant, meurt à Bastia en mars 1986.
+
+*Source : Moussia (2010), p. 88.*
+
 ## Parents
 
 - [Antoine-André III de Casabianca](casabianca-personne-cas-antoine-andre-iii.md) — p.149.

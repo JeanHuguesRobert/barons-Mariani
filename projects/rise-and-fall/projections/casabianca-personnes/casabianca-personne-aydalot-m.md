@@ -18,6 +18,12 @@ Identifiant : `AYDALOT-M`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.150; p.90.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Originaire du Gers, premier président de la Cour de cassation en 1967 selon le récit ; époux de Madeleine.
+
+*Source : Moussia (2010), p. 90.*
+
 ## Conjoints
 
 - [Madeleine de Casabianca](casabianca-personne-cas-madeleine-bastia.md) — p.150.

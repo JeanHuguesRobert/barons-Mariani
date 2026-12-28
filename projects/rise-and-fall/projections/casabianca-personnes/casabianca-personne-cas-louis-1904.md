@@ -20,6 +20,12 @@ Identifiant : `CAS-LOUIS-1904`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.150; p.90.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Architecte, président de l'Ordre des architectes de Provence-Côte d'Azur-Corse. Épouse Antoinette Flot ; deux filles.
+
+*Source : Moussia (2010), p. 90.*
+
 ## Parents
 
 - [Jérôme de Casabianca](casabianca-personne-cas-jerome-1867.md) — p.150.

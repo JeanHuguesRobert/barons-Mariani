@@ -19,6 +19,12 @@ Identifiant : `CAS-ALPHONSE-I`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.148; enseigne p.87.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Enseigne, fils de Simone ; épouse Maria Antonia et meurt le 28 juillet 1685.
+
+*Source : Moussia (2010), p. 87.*
+
 ## Parents
 
 - [Simone de Casabianca](casabianca-personne-cas-simone.md) — p.148.

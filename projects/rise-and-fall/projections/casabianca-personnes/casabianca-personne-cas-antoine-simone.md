@@ -18,6 +18,12 @@ Identifiant : `CAS-ANTOINE-SIMONE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.148; 1699 mariage p.87.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Silvia di Carlopio le 27 avril 1699 ; leur fils François-Marie est l'aïeul d'Antoine-André I.
+
+*Source : Moussia (2010), p. 87.*
+
 ## Parents
 
 - [Alphonso (Alphonse I) de Casabianca](casabianca-personne-cas-alphonse-i.md) — p.148.

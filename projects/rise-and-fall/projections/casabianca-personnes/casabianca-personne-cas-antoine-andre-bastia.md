@@ -18,6 +18,12 @@ Identifiant : `CAS-ANTOINE-ANDRE-BASTIA`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.148; le récit p.89 le numérote I ; distinct de son aïeul; tableau p.150.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Médecin, reste en Corse contrairement à son frère Alphonse II. Épouse Hippolyte Camagna ; sept enfants. Moussia l'appelle Antoine-André I, comme son aïeul du XVIIIe siècle : conserver des identités distinctes.
+
+*Source : Moussia (2010), p. 89.*
+
 ## Parents
 
 - [Pierre-Paul de Casabianca](casabianca-personne-cas-pierre-paul-ampu.md) — p.148.

@@ -20,6 +20,12 @@ Identifiant : `CAS-ALPHONSE-II`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.148; p.88 ; Solférino; tableau p.149.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Officier de l'armée française, lieutenant, épouse Alphonsine Lemoine à Louviers en 1853 ; meurt à Solférino le 24 juin 1859. À l'origine de la branche normande.
+
+*Source : Moussia (2010), p. 88.*
+
 ## Parents
 
 - [Pierre-Paul de Casabianca](casabianca-personne-cas-pierre-paul-ampu.md) — p.148.

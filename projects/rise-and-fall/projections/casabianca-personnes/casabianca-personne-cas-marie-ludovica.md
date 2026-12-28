@@ -18,6 +18,12 @@ Identifiant : `CAS-MARIE-LUDOVICA`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.148.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse M. de Luri ; par leur fille Pauline et Marie Colombani, la descendance rejoint la branche bastiaise lors du mariage de Marie avec André de Casabianca.
+
+*Source : Moussia (2010), p. 88.*
+
 ## Parents
 
 - [Pierre-Paul de Casabianca](casabianca-personne-cas-pierre-paul-ampu.md) — p.148.

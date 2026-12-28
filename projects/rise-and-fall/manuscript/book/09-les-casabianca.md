@@ -60,6 +60,16 @@ Deux notices du service de l'Inventaire rendent tangible ce passé. À Venzolasc
 
 La question n'est donc pas seulement : de quelles maisons disposaient les Casabianca ? Il s'agit aussi de comprendre les activités que ces maisons rendaient possibles, les terres auxquelles elles étaient reliées, et la manière dont leur propriété et leurs usages ont évolué.
 
+## La branche demeurée en Ampugnani et ses prolongements
+
+La branche issue de Vincenzo I ne s'est pas installée en Casinca avec les autres Neri. Elle est longtemps restée moins visible dans les chroniques. Moussia indique avoir trouvé la pièce décisive pour la rattacher à l'arbre commun : une déclaration de noblesse établie le 16 juin 1879 par le notaire Le Barbier à Dieppe. Cette piste rappelle combien la mobilité des descendants peut déplacer les traces de l'histoire familiale bien loin des lieux d'origine.
+
+De Vincenzo, nommé notaire et chancelier du Syndicat en Corse en 1497 selon le récit, à Scipione, commissaire du Cap Corse en 1562, puis à Bernardo, Simone et Alphonse I, les documents font apparaître des fonctions civiles et militaires. Antoine-André I, baptisé en 1724, obtient une reconnaissance de noblesse en 1788 ; son petit-fils Pierre-Paul exerce comme juge de paix.
+
+Au XIXe siècle, deux des fils de Pierre-Paul illustrent des trajectoires différentes. Alphonse II, officier de l'armée française, épouse Alphonsine Lemoine à Louviers en 1853 et meurt à Solférino en 1859. Son fils Adrien devient maire d'Offranville : c'est l'origine de la branche normande. Antoine-André, son frère, reste médecin en Corse ; son fils Denis poursuit une carrière médicale militaire. Un petit-fils, André, devient président de chambre à la cour de Bastia, tandis que son frère Louis exerce comme architecte. Le mariage d'André avec Marie Colombani, elle-même descendante de Marie-Ludovica, rapproche deux rameaux d'Ampugnani. Les professions, les mariages et les lieux de vie sont autant de liens entre la Corse et les autres régions françaises.
+
+Les éléments de cette section proviennent des pages 87–90 de Moussia ; les fiches et les documents à retrouver sont accessibles dans l'annuaire et le dossier des sources.
+
 ## La Révolution de Corse : plusieurs fidélités
 
 Le XVIIIe siècle transforme profondément la condition des familles de notables. Les révoltes contre Gênes, le bref royaume de Théodore, le gouvernement national de Pascal Paoli et la conquête française ouvrent des choix auxquels aucune lignée n'apporte une réponse unique.
@@ -127,7 +137,7 @@ Il importe de ne pas donner à ces pages le statut d'une simple annexe aux carri
 
 Le mariage de Marguerite de Casabianca (1861–1919), fille de François-Marie II et de Joséphine Gregorj, avec Pierre Mariani en 1893, relie directement les deux histoires.
 
-Leur fille Marie-Louise Mariani (1901–1983), qui épouse Jean Robert en 1939, prolonge cette transmission à travers le nom Robert. Moussia évoque son engagement dans les débuts du scoutisme corse et leurs vacances communes à Venzolasca et à Minesteggio. Les deux maisons appartiennent ainsi à une même géographie vécue de la parenté.
+Leur fille Marie-Louise Mariani (1901–1983), qui épouse Jean Robert en 1939, prolonge cette transmission à travers le nom Robert. Le livre de Moussia conserve le témoignage de Guite sur son engagement dans les débuts du scoutisme corse et leurs vacances communes à Venzolasca et à Minesteggio. Les deux maisons appartiennent ainsi à une même géographie vécue de la parenté.
 
 Marguerite et Pierre de Casabianca (1859–1944) étant sœur et frère, leurs descendants partagent François-Marie II et Joséphine Gregorj comme ancêtres. Cette parenté, déjà reconstruite dans le [dossier généalogique du Musée Mariani](../../../../musee-mariani/casabianca/README.md), constitue le lien entre le travail de Moussia et le présent Livre Vivant.
 

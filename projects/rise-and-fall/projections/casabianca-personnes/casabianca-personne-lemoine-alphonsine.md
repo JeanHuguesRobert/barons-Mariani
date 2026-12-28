@@ -18,6 +18,12 @@ Identifiant : `LEMOINE-ALPHONSINE`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.149; mariage 1853 Louviers p.88.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Alphonse II en 1853 ; après son veuvage, tente de renouer avec sa belle-famille en Corse. Moussia rapporte un accueil défavorable et son retour à Louviers. Deux enfants, Julie et Adrien.
+
+*Source : Moussia (2010), p. 88.*
+
 ## Enfants
 
 - [Julie de Casabianca](casabianca-personne-cas-julie-alphonse-ii.md) — p.149.

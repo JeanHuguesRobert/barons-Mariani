@@ -26,6 +26,10 @@ Médiateur entre les chefs corses dans les années 1740, commandant d'Ampugnani,
 
 *Source : Moussia (2010), p. 104–105.*
 
+Élu au Conseil supérieur de la Nation en 1764, combat auprès de Paoli jusqu'à Ponte-Novo, puis rejoint le service français. Maréchal de camp en 1791, mort en 1793 à Vescovato ; oraison funèbre prononcée par le jeune abbé Horace Sebastiani. Épouse Marie-Françoise Colonna-Ceccaldi en 1760.
+
+*Source : Moussia (2010), p. 105–106.*
+
 ## Parents
 
 - [Quilico III de Casabianca](casabianca-personne-cas-quilico-iii.md) — p.153.

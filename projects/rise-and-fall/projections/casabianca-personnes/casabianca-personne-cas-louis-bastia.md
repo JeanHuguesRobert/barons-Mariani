@@ -18,6 +18,12 @@ Identifiant : `CAS-LOUIS-BASTIA`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.150.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Chef de bataillon au 363e régiment d'infanterie, combattant à Verdun selon Moussia ; épouse Marie Benedetti, sans enfant.
+
+*Source : Moussia (2010), p. 90.*
+
 ## Parents
 
 - [Antoine-André (Dr) de Casabianca](casabianca-personne-cas-antoine-andre-bastia.md) — p.150.

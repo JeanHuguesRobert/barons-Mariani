@@ -51,7 +51,7 @@ Inventaire des dates données à la p.161, à confronter aux originaux. Une reco
 | 21 novembre 1819 (p.118) | Raphaël III | Réintégration à la pairie |
 | 22 mai 1852 | François-Xavier III | Titre de comte |
 
-La p.161 attribue à Napoléon III une confirmation de la pairie le 2 juin 1815 : anachronisme manifeste (Napoléon III n'avait que sept ans). Il faut retrouver l'acte et identifier le souverain effectivement concerné. La p.161 date aussi le titre de François-Xavier du 22 mai 1852 : Louis-Napoléon est alors président de la République, avant la proclamation du Second Empire. Ne pas confondre l'auteur de l'acte et la qualification rétrospective du personnage. Le texte de la p.161 évoque l'extinction des trois rameaux titrés ; distinguer extinction de la lignée masculine et descendance par les femmes.
+La p.161 attribue à Napoléon III une confirmation de la pairie le 2 juin 1815 : anachronisme manifeste (Napoléon III n'avait que sept ans). Le récit p.118 attribue correctement cet acte à Napoléon Ier pendant les Cent-Jours. Il reste à retrouver l'acte original. La p.161 date aussi le titre de François-Xavier du 22 mai 1852 : Louis-Napoléon est alors président de la République, avant la proclamation du Second Empire. Ne pas confondre l'auteur de l'acte et la qualification rétrospective du personnage. Le texte de la p.161 évoque l'extinction des trois rameaux titrés ; distinguer extinction de la lignée masculine et descendance par les femmes.
 
 ## Trois armoiries et une devise
 

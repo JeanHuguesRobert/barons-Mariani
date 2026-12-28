@@ -26,6 +26,10 @@ Identifiant : `CAS-MARIANNE-1777`.
 
 *Source : Moussia (2010), p. 119–120.*
 
+Marie-Anne (Marianne) bénéficie en 1784 d'une place à Saint-Cyr ; Moussia signale qu'elle y côtoie une sœur de Napoléon, future Élisa Bonaparte.
+
+*Source : Moussia (2010), p. 113.*
+
 ## Parents
 
 - [Raphaël III de Casabianca](casabianca-personne-cas-raphael-iii.md) — p.154.

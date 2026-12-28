@@ -20,6 +20,12 @@ Identifiant : `CAS-ANTOINE-ANDRE-III`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.149; p.88.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Épouse Marie-Marguerite Decoularé-Delafontaine, issue d'une famille de Haute-Normandie ; sept enfants, dont deux prénommés Bernard, à distinguer.
+
+*Source : Moussia (2010), p. 88–89.*
+
 ## Parents
 
 - [Adrien de Casabianca](casabianca-personne-cas-adrien.md) — p.149.

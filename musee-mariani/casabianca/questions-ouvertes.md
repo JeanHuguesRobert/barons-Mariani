@@ -69,3 +69,9 @@
 - Joseph-Achille : la p.49 discute expressément sa filiation, ne pas la tenir pour prouvée. Octave : dates 1839/1841 et 1863/1865 à contrôler.
 - Charles Donati : p.128 place son baccalauréat en 1809, impossible au regard de sa naissance en 1891 ; ne pas inventer une date corrigée.
 - Archives nouvelles à retrouver : Moussia p.133 indique 344 pages de lettres Donati de 1914–1916 transcrites par Philippe Donati ; p.131, Notes de campagne de Louis Donati citées par Pierre Miquel. Pistes différées #193 et #195.
+
+## Relecture des pages 54, 87–90 et 105–118
+
+- p.54 : la première personne est attribuable à Guite, née en 1903, et non à Moussia, née en 1925. Le passage parle de Moussia à la troisième personne ; note « Note de Guite ». L’écart de deux ans avec Marie-Louise née en 1901 est donc cohérent.
+- p.118 : le récit attribue bien à Napoléon Ier la confirmation de la pairie du 2 juin 1815, contrairement à p.161. L’incohérence interne est identifiée ; acte original à retrouver dans #195.
+- p.87 : la déclaration notariale du 16 juin 1879, Me Le Barbier à Dieppe, constitue la pièce pivot de la branche d’Ampugnani. P.112–117 : environ 200 copies de documents militaires de Raphaël et les lettres impériales de 1805 et 1809. Pistes différées #193/#195.

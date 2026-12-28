@@ -19,46 +19,46 @@ Rose-Marie de Casabianca, *La famille de Casabianca de 1400 à nos jours*, 2010,
 
 ## Matrice de couverture
 
-Tous les ensembles du sommaire de 2010 (p. 191–192) sont recensés. « Synthèse » signifie traitement narratif initial et non couverture exhaustive des personnes et épisodes. « Indexé » signifie sujet identifié, sans dépouillement individuel achevé.
+Tous les ensembles du sommaire de 2010 (p. 191–192) sont recensés. « Synthèse » signifie traitement narratif initial et non couverture exhaustive des personnes et épisodes. Les états ci-dessous reflètent le relevé actuel ; ils distinguent couverture du récit, extraction des tableaux et corroboration externe. Le nombre de fiches biographiques ne mesure pas à lui seul la couverture : nombre de personnes ne sont connues de Moussia que par leur présence dans un tableau.
 
 | Pages | Ensemble de Moussia | État du nouveau chapitre / travail restant |
 |---|---|---|
 | 5–6 | Origine du livre, Guite, Battestini, Donati, sources | Synthèse ; inventorier les archives de la recherche |
 | 9–12 | Origines, Rinuccio, Caporali, Neri/Rossi | Synthèse + Vergé-Franceschi ; contrôler chroniques |
 | 17–19 | Pietro I, Bernardino, Pietro-Paolo I, Vincenzo II | Synthèse + graphe partiel ; homonymes, dates, actes |
-| 20–21 | Pietro II et quatre générations suivantes | Graphe existant ; notices et contexte détaillés à faire |
+| 20–21 | Pietro II et quatre générations suivantes | Notices de la lignée directe ; Moussia indique le peu de renseignements disponibles ; chroniques différées #195 |
 | 22–26 | Pietro III et enfants, Révolution de Corse | Synthèse ; testament et neuf enfants à documenter |
 | 27–28 | François-Marie I, Pierre Joseph Vincent | Synthèse ; actes, charges, fratries |
 | 29–31 | François-Marie II, Pierre Joseph Jacques Antoine | Synthèse ; dossiers judiciaires, descendance |
 | 31–35 | François-Marie III Luce, Pierre Charles Joseph et descendants | Synthèse ; histoire contemporaine, correspondance et inventaire familial |
-| 39–43 | Fils de Pietro I, Giocante I, Valerio I, Camillo I, Orazio I | Synthèse ; cinq notices distinctes, monument et patente |
-| 43–45 | Francesco II, enfants de Francesco-Saverio I, François-Xavier II | Indexé ; notices et arêtes collatérales |
-| 45–49 | Joseph-Marie et descendants | Synthèse ; dossier militaire, vicomté, branche d'Aléria |
-| 49–52 | Descendants de Pierre Joseph Vincent | Synthèse ; Étienne, autres enfants, demeures et jardins |
+| 39–43 | Fils de Pietro I, Giocante I, Valerio I, Camillo I, Orazio I | Notices des collatéraux anciens enrichies ; actes et monument différés #195/#196 |
+| 43–45 | Francesco II, enfants de Francesco-Saverio I, François-Xavier II | Notices et liens des collatéraux complétés ; identités et actes à contrôler #195 |
+| 45–49 | Joseph-Marie et descendants | Notices Joseph-Marie et descendants enrichies ; divergences de dates/filiation explicites ; enquête #195 |
+| 49–52 | Descendants de Pierre Joseph Vincent | Notices des descendants enrichies ; Charlotte corrigée p.51 ; transmission des maisons à approfondir |
 | 52–54 | Descendants de François-Marie II | Synthèse Mariani/d'Angelis ; toutes les branches à traiter |
-| 57–62 | François-Louis Camille Joyeux | Synthèse ; carrière et actes |
-| 62–77 | François-Xavier III | Synthèse + Sénat/Cour des comptes ; dépouiller mémoires, ministères et correspondances |
-| 77–78 | Raphaël II Joseph Marie | Indexé ; notice et descendance |
-| 81–82 | Pierre-Paul Rinuccio | Synthèse ; carrière et mariage de Poli |
-| 82–84 | François-Xavier IV et enfants, branche sénatoriale | Synthèse Paul ; notices et trajectoires complètes |
-| 87–90 | Ampugnani, Normandie, Bastia | Synthèse ; trois sous-branches à reconstituer |
-| 95–97 | Nicoroso, Teramo à Quilico II, Francesco IV et enfants | Synthèse ; graphe Rossi à reconstruire |
-| 101–103 | Giacomo et fils | Synthèse ; chroniques, Sampiero, actes |
-| 104–105 | Jean-Quilico | Synthèse ; correspondance Paoli, fonctions |
-| 105–112 | Luce III et enfants | Synthèse + étude historique ; descendance et documents |
-| 112–123 | Raphaël III et enfants | Synthèse + Sénat ; carrière, Pierre-François II et alliances |
-| 127–128 | Marie de Casabianca, Dominique-Charles de Rivarola | Synthèse ; branche Rivarola |
-| 128–134 | Étienne Donati, descendants, Paule | Synthèse ; notices familiales et carrières |
-| 134–135 | Frediano Donati, descendants | Indexé ; branche à documenter |
-| 135–136 | Louis Donati | Indexé ; branche à documenter |
-| 139–143 | Tableaux 1, 1 bis, 2 et partie historique du tableau 3 | Première collation : 136 personnes, 201 relations dans le graphe ; 134 fiches historiques reliées ; contemporains et descendants anonymes à compléter |
-| 144–145 | Tableaux 4 et 4 bis | Relevé partiel du tableau 4 (Pierre, Étienne et François-Marie) ; 4 bis lu, à transcrire |
+| 57–62 | François-Louis Camille Joyeux | Notice Joyeux enrichie, sources Cour des comptes ; actes et Mémoires #193/#195 |
+| 62–77 | François-Xavier III | Notices du ministre et enfants, sources Cour des comptes/Sénat ; manuscrits #193 |
+| 77–78 | Raphaël II Joseph Marie | Notice Raphaël II et plusieurs descendants ; divergences documentaires #195 |
+| 81–82 | Pierre-Paul Rinuccio | Notice Pierre-Paul Rinuccio et Nina de Poli ; mariage et actes #195 |
+| 82–84 | François-Xavier IV et enfants, branche sénatoriale | Notices et quatorze enfants représentés ; carrières et dates divergentes #195 |
+| 87–90 | Ampugnani, Normandie, Bastia | Notices historiques et nouvelle section narrative Ampugnani–Normandie–Bastia ; données contemporaines partielles ; déclaration 1879 #193/#195 |
+| 95–97 | Nicoroso, Teramo à Quilico II, Francesco IV et enfants | Graphe et notices Rossi anciens ; chroniques et actes #195 |
+| 101–103 | Giacomo et fils | Notices Giacomo et fils ; chroniques #195 |
+| 104–105 | Jean-Quilico | Notice Jean-Quilico ; correspondance Paoli #195 |
+| 105–112 | Luce III et enfants | Notices Luce, Giocante, neveu Luce ; mémoire Fleur #193, sources navales #196 |
+| 112–123 | Raphaël III et enfants | Notices Raphaël, enfants, Prieuré ; pièces militaires #195 et patrimoine #194 |
+| 127–128 | Marie de Casabianca, Dominique-Charles de Rivarola | Notices Rivarola–Vidau–Donati ; liens du graphe ; actes #195 |
+| 128–134 | Étienne Donati, descendants, Paule | Notices Étienne, Charles, Louis et Paule ; correspondance 344 pages #193 |
+| 134–135 | Frediano Donati, descendants | Notices Frediano, Angèle, Fanny et Ange-Philippe ; descendants partiels |
+| 135–136 | Louis Donati | Notice Louis Donati ; descendants partiels |
+| 139–143 | Tableaux 1, 1 bis, 2 et partie historique du tableau 3 | Tronc et collatéraux historiques transcrits ; corrections de filiation p.51 ; générations contemporaines partielles |
+| 144–145 | Tableaux 4 et 4 bis | Tableaux relus ; première partie historique transcrite ; descendants contemporains partiels |
 | 146–150 | Tableaux 5 à 9 | Tronc historique et collatéraux de la branche d’en haut, sénatoriale, Ampugnani, Normandie et Bastia ; descendants récents à compléter |
 | 151 | Page blanche | Sans données |
 | 152–155 | Tableaux 10, 10 bis, 11 et 12 | Rossi et raccord Rivarola–Vidau–Donati : tronc et personnes nommées historiques transcrits |
 | 156–158 | Tableaux 13 à 15 | Premières générations Donati et de Mari transcrites ; descendants récents à compléter |
-| 161–163 | Actes, titres de noblesse, armoiries | Synthèse ; catalogue des actes et variantes de blasons |
-| 167–176 | Six bateaux Casabianca | Synthèse + actualisation Barracuda ; six notices historiques et une contemporaine |
+| 161–163 | Actes, titres de noblesse, armoiries | Annexe patrimoine/titres et variantes d’armoiries ; actes #195 et héraldique #196 |
+| 167–176 | Six bateaux Casabianca | Annexe sept unités dont la dernière annoncée ; vérifications et iconographie #196 |
 | 177–182 | Bibliographie | 59 références structurées ; localisation progressive |
 | 183–187 | Index des noms | 100 entrées ; 47 raccords simples et 3 entrées ambiguës, contexte et personnes externes distingués |
 
@@ -83,7 +83,7 @@ Tous les ensembles du sommaire de 2010 (p. 191–192) sont recensés. « Synthè
 - François-Marie II : la p. 29 donne 1816, la p. 49 indique 1817. Relever l'acte.
 - Joseph-Marie : Moussia signale des documents contradictoires (1742/1745). Ne pas résoudre sans acte.
 - François-Xavier III : la notice sénatoriale le dit petit-neveu de Raphaël, alors que la Cour des comptes et Moussia documentent sa mère comme fille de Raphaël ; vérifier les originaux.
-- Moussia, p. 33 et p. 54 : contrôler la formulation relative de l'âge de Marie-Louise et de l'autrice au regard des dates de naissance données.
+- P.54 : le passage à la première personne est celui de Guite (1903), non de Moussia (1925), comme l’indiquent la note et la mention de Moussia à la troisième personne. L’écart de deux ans avec Marie-Louise (1901) est cohérent.
 - Ne pas confondre titres français, reconnaissances, qualités de Caporale et armoiries de branches.
 
 ## Objectif de complétude
@@ -115,3 +115,7 @@ Une entrée du sommaire n'est achevée que lorsque les personnes, événements, 
 ### Nouvelle tranche : collatéraux Neri, Pierre et Donati
 
 177 personnes enrichies par 203 entrées biographiques. Pages 34–54 et 127–135 exploitées : carrières, transmissions et corrections de filiation. Les enquêtes longues sont différées dans les paquets #193–196 ; le relevé en largeur reste piloté par #64.
+
+### État consolidé — parcours en largeur
+
+409 personnes, 641 relations, 407 fiches ; 205 personnes enrichies par 236 entrées biographiques. Les pages 87–90 et 105–118 sont davantage représentées. Les notices narratives disponibles doivent être distinguées des simples mentions généalogiques. La matrice n’atteste pas encore l’exhaustivité du récit ni des tableaux récents. Les enquêtes longues sont conservées dans #193–196 et #97 ; le chapitre doit progresser sans les attendre.

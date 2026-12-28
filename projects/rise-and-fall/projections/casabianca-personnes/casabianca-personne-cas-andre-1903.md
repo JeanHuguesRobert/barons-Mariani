@@ -20,6 +20,12 @@ Identifiant : `CAS-ANDRE-1903`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.150; p.88; p.90.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Magistrat en Corse, président de chambre à la cour de Bastia ; épouse Marie Colombani, apparentée à l'autre rameau d'Ampugnani. Meurt le 3 février 1999 à Bastia.
+
+*Source : Moussia (2010), p. 90.*
+
 ## Parents
 
 - [Jérôme de Casabianca](casabianca-personne-cas-jerome-1867.md) — p.150.

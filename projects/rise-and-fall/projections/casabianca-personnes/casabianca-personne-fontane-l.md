@@ -18,6 +18,12 @@ Identifiant : `FONTANE-L`.
 - **Source :** Rose-Marie de Casabianca (2010), Tableau p.149; p.88.
 - **Statut :** rapporte.
 
+## Biographie d’après Moussia
+
+Commandant, époux de Thérèse, père de Jacques, François et Claude.
+
+*Source : Moussia (2010), p. 88.*
+
 ## Enfants
 
 - [Jacques](casabianca-personne-fontane-jacques.md) — p.149.
