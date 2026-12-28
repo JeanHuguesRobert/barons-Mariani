@@ -78,6 +78,8 @@ Les éléments de cette section proviennent des pages 87–90 de Moussia ; les f
 
 Le XVIIIe siècle transforme profondément la condition des familles de notables. Les révoltes contre Gênes, le bref royaume de Théodore, le gouvernement national de Pascal Paoli et la conquête française ouvrent des choix auxquels aucune lignée n'apporte une réponse unique.
 
+Moussia revient sur la consulte de 1735 à Corte, la constitution, le choix du *Dio vi salvi, Regina* et les institutions du gouvernement paolien : université, monnaie, drapeau (pp.23–24). Elle insiste aussi sur la circulation des compétences : les Corses établis sur le continent soutiennent les patriotes par leurs relations, leurs ressources et leur retour éventuel dans l'île. Ce rôle de la diaspora constitue un précédent pour comprendre l'articulation entre ancrage local et capacité d'agir à distance. Ces pages ne suffisent pas à attribuer un engagement précis à Pietro III.
+
 Moussia rappelle que les Casabianca siègent dans les institutions issues de cette nouvelle période : Jean-Quilico parmi les Nobles Douze à partir de 1770, François-Marie en 1773 et 1781, Raphaël en 1775. En 1779, Jean-Quilico et Charles de Bonaparte participent à une commission sur l'orientation professionnelle des enfants. Elle note en revanche ne disposer d'aucune pièce attestant un rôle de Pietro III durant les décennies révolutionnaires (pp.25–26). Il serait donc erroné d'attribuer automatiquement les engagements d'un membre à toute la famille.
 
 Jean-Quilico de Casabianca (1718–1793), de la branche des Rossi, fournit un exemple particulièrement instructif. D'abord partisan de Théodore, il se rapproche ensuite du mouvement national corse. Moussia rapporte sa participation aux institutions paoliennes et cite sa correspondance avec Paoli. Après Ponte-Novo en 1769, il entre au service de la France. En 1779, Moussia le situe, avec Charles Bonaparte, dans une commission consacrée à l'instruction et à l'orientation professionnelle des enfants.
@@ -91,6 +93,12 @@ François-Marie I, né en 1739, aurait siégé au Conseil supérieur de Bastia, 
 Raphaël de Casabianca, des Rossi, rejoint le service français et devient général. Il défend Calvi contre les Britanniques en 1794, puis poursuit sa carrière sous la République et l'Empire. Le rapprochement de ces parcours avec celui de François-Marie montre que des parents pouvaient appartenir à des institutions politiquement adverses.
 
 Le travail de Moussia signale des reconnaissances de noblesse accordées à différents Casabianca en 1771 et 1772. Il importe de distinguer ces reconnaissances de l'ancienne qualité de Caporale et des titres individuels conférés plus tard.
+
+### Joseph-Marie : le service et le domaine d'Aléria
+
+Les lettres patentes du 28 septembre 1776, enregistrées en 1780 selon Moussia, associent la reconnaissance de la famille à ses services et à ses alliances, et érigent la seigneurie d'Aléria en vicomté. La possession du domaine de Precojo donne cependant lieu à une importante correspondance administrative. Les ressources et titres acquis par le service militaire ne se traduisent pas automatiquement par la maîtrise paisible d'un patrimoine.
+
+Le relevé établi par Moussia p.45 mentionne quinze dossiers ou ensembles d'archives, en plus de trois sources imprimées. Les demandes de promotion, de réintégration et de transfert éclairent les ruptures de carrière de Joseph-Marie, du service de la monarchie aux armées de la République et au gouvernement de Mantoue. Les documents ne concordent pas tous sur ses dates. Le [relevé des actes et correspondances](https://riseandfall.baronsmariani.org/ressources/casabianca-actes-correspondances.html) conserve ces pièces à retrouver.
 
 ## Luce de Casabianca : le passage à la mémoire nationale
 
@@ -118,6 +126,12 @@ Le rapprochement de ces branches, autrefois adversaires, ne signifie pas que tou
 Raphaël (1738–1825), né à Vescovato, devient sénateur du Premier Empire, puis pair de France. Sa [biographie au Sénat](https://www.senat.fr/pair-de-france/casabianca_raphaelpf0073.html) permet de suivre sa carrière au-delà des ruptures de 1814 et 1815.
 
 Son petit-fils François-Xavier (1796–1881), de la branche d'en haut de Venzolasca, se forme au droit. Avocat à Bastia, élu à la Constituante de 1848, il soutient Louis-Napoléon Bonaparte et exerce des responsabilités ministérielles, puis siège au Sénat du Second Empire. En 1864, il est nommé procureur général impérial à la Cour des comptes. Il revient à la Chambre des députés en 1876 ; son fils Joseph-Marie Raphaël lui succède en 1877. Les [notices du Sénat](https://www.senat.fr/senateur-2nd-empire/casabianca_francois_xavier0176e2.html) et de la Cour des comptes permettent de préciser cette trajectoire.
+
+### Deux générations au service de l'administration
+
+Deux documents de Raphaël, rapportés par Moussia p.117, éclairent une dimension moins visible de la carrière du sénateur. Le 29 mars 1805, Napoléon lui demande des rapports confidentiels réguliers sur les fonctionnaires, l'influence des notables et du clergé, l'instruction et l'économie. Le 29 septembre 1809, il lui confie une enquête sur le général Morand. Selon Moussia, Raphaël réclame le renvoi de ce dernier sans l'obtenir. La confiance impériale permet donc une capacité d'observation et d'intervention, mais pas nécessairement une capacité de décision.
+
+Son petit-fils François-Xavier travaille pour sa part sur les forêts et les infrastructures portuaires corses. Procureur général à la Cour des comptes, il compare les finances publiques françaises et britanniques, puis prussiennes, dans ses discours de 1865 à 1869. Ses Mémoires rapportent aussi une consultation de l'impératrice Eugénie en exil, à l'automne 1870, sur la demande de blanc-seing du maréchal Bazaine : François-Xavier soutient que la régente ne peut déléguer à un tiers les pouvoirs qui lui ont été confiés, et s'oppose à une ratification anticipée des conditions de paix. Cette argumentation, rapportée par l'intéressé lui-même (pp.71–72), mérite d'être lue comme une source de pensée constitutionnelle du XIXe siècle.
 
 Ce parcours ne saurait être confondu avec celui de Pierre-Paul, dit Paul de Casabianca (1839–1916), de la branche sénatoriale issue de Pierre-Paul Rinuccio. Candidat républicain face aux bonapartistes en 1881, il siège au Sénat de 1885 à 1903. La [notice du Sénat](https://www.senat.fr/senateur-3eme-republique/casabianca_de_paul1854r3.html) précise ses votes et sa réélection en 1894.
 
@@ -166,6 +180,8 @@ Le portrait de Paule permet de suivre cette transmission à hauteur d'une vie. A
 Il importe de ne pas donner à ces pages le statut d'une simple annexe aux carrières masculines. La continuité familiale dépend de l'éducation, des soins, de la conservation des archives, de l'entretien des lieux et de la circulation des récits.
 
 ## Les Casabianca et les Mariani
+
+Les relations entre les deux familles sont antérieures à leur alliance de 1893. À la page 65, Moussia résume un épisode des Mémoires de François-Xavier III : il y évoque ses démêlés électoraux, notamment avec le baron Mariani, alors sous-préfet de l'arrondissement de Corte, et rappelle les relations anciennes entre les familles. Il prête à ce dernier des motivations liées à la conservation de sa fonction. Ce témoignage unilatéral est une piste pour notre enquête sur les Mariani, non une démonstration de ces motivations. L'identité du sous-préfet et la date précise de l'épisode restent à établir à partir des archives.
 
 Le mariage de Marguerite de Casabianca (1861–1919), fille de François-Marie II et de Joséphine Gregorj, avec Pierre Mariani en 1893, relie directement les deux histoires.
 

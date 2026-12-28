@@ -1,0 +1,106 @@
+---
+title: "Casabianca — actes, correspondances et témoignages"
+date: "2026-12-28"
+language: fr
+document_role: source-dossier
+visibility: public
+status: working-draft
+generated_by: ChatGPT
+---
+
+# Actes, correspondances et témoignages
+
+[Lire Moussia](https://riseandfall.baronsmariani.org/ressources/moussia-2010.html) · [Audit de couverture](casabianca-audit-couverture.md) · [Dossier des sources](casabianca-dossier-sources.md)
+
+Première individualisation des longues notices (pp.45–49, 62–76, 113–118) : **67 unités de repérage**, certaines regroupant plusieurs pièces. Il ne s'agit pas de 67 originaux retrouvés : les documents et épisodes sont repérés dans le récit de Moussia. Les investigations de #193 et #195 restent différées. Les dates sont celles rapportées par l'autrice, à contrôler sur les originaux.
+
+## Joseph-Marie — inventaire de Moussia, p.45
+
+| ID | Date rapportée | Page | Document / épisode |
+|---|---|---:|---|
+| JM01 | 1803 | 45 | États de service officiels (16 brumaire XII) |
+| JM02 | 1776–1780 | 45–46 | Lettres patentes : vicomté, Precojo à Aléria et correspondance administrative |
+| JM03 | 27 juillet 1781 | 45 | Texte royal émanant du Conseil supérieur de Bastia, 15 pages |
+| JM04 | 1778 | 45–46 | Demande d'affectation à Bastia |
+| JM05 | 1784–1786 | 45,48 | Demande et attribution de la croix de Saint-Louis |
+| JM06 | 1789 | 45–46 | Nomination aux fonctions de major général des logis ; libellé à vérifier |
+| JM07 | 1793 | 45–46 | Demande et nomination au grade de maréchal de camp |
+| JM08 | 1793 selon inventaire | 45,47 | Demande de réintégration après captivité ; date à vérifier |
+| JM09 | 1794 selon inventaire | 45,47 | Nomination général de division ; récit donne aussi 1793 et 1795 |
+| JM10 | Non daté | 45,47 | Demande de transfert Alpes–Italie |
+| JM11 | 1800 | 45 | Demande de réintégration |
+| JM12 | 1801 | 45,48 | Nomination au commandement de Mantoue |
+| JM13 | 1802 | 45 | Demande de réinscription parmi les généraux de division actifs |
+| JM14 | 1783,1786,1792,1799 | 45 | Attestations de courage |
+| JM15 | 1910 | 45 | Enquête sur sa mort demandée par M. Lanzi |
+| JM16 | 1959 | 45 | Albertini et Rivollet, La Corse militaire, pp.211–214 |
+| JM17 | Non daté | 45 | Babié et Saint-Sauveur, Archives de l'Honneur ; erreurs de dates signalées |
+| JM18 | Non daté | 45 | Extraits de Georges Six copiés par Pierre de Casabianca |
+
+## François-Xavier III — Mémoires et gouvernement
+
+| ID | Date rapportée | Page | Document / épisode |
+|---|---|---:|---|
+| FX01 | 1815 | 62–63 | Récit du voyage avec Raphaël et de la rencontre avec Murat |
+| FX02 | 1818–1819 | 64 | Licence de droit et inscription comme avocat à Bastia |
+| FX03 | 1834 | 64–65 | Voyage à Florence ; entretiens avec Louis et Jérôme Bonaparte, souvenirs de Luce et Raphaël |
+| FX04 | Avant 1848 | 65 | Démêlés électoraux rapportés avec le baron Mariani, sous-préfet de Corte ; projet d'irrigation du Golo et opposition de Sébastiani |
+| FX05 | 1848–1851 | 65–66 | Élections et proposition de révision constitutionnelle et prorogation des pouvoirs |
+| FX06 | 1849–1852 | 66 | Loi forestière, crédits et projet de port à Bastia |
+| FX07 | 1854,1860,1862,1865,1866 | 66 n.3 | Lettres de reconnaissance des autorités bastiaises et Chambre de commerce |
+| FX08 | 1888 | 66 n.3 | Lettres de Raphaël II à Pierre sur routes, forêts et initiatives de son père |
+| FX09 | 1851–1852 | 66 | Nominations ministérielles et formation du gouvernement |
+| FX10 | 22 mai 1852 | 66–67 | Lettre de Louis-Napoléon autorisant la reprise du titre de comte de Raphaël |
+| FX11 | 5 novembre 1859 | 67 | Acte de Compiègne confirmant titre et transmission masculine |
+| FX12 | 25 juillet 1852 | 67 | Discours à la première pierre des travaux de réunion du Louvre |
+| FX13 | 1852 | 67 | Conseil général et récit du désarmement ; Moussia exprime un doute sur le bilan |
+| FX14 | Années 1850 | 67–68 | Médiation auprès de Jérôme et Napoléon concernant le patrimoine Bonaparte à Ajaccio |
+| FX15 | Novembre 1852 | 68 | Participation à la présentation du sénatus-consulte de rétablissement de l'Empire |
+| FX16 | 1861–1869 | 68–69 | Critique de l'évolution parlementaire et budgétaire ; lettre du 27 décembre 1869 confiant le cabinet à Ollivier |
+| FX17 | 1865,1866,1867,1869 | 68–69 | Discours comparatifs sur contrôle budgétaire, dette publique et institutions financières britanniques et prussiennes |
+| FX18 | 1870 | 69–71 | Crise impériale, départ vers Dieppe et Angleterre, entretiens à Camden Place |
+| FX19 | 1870 | 71–72 | Consultation constitutionnelle d'Eugénie sur le blanc-seing demandé par Bazaine ; limites de la délégation |
+| FX20 | Mi-juillet 1871 | 72–73 | Lettre autographe d'Eugénie |
+| FX21 | 1870–1871 | 73–75 | Témoignages familiaux sur la guerre et la Commune |
+| FX22 | 5 juin 1871 | 74–75 | Retraite d'office de la Cour des comptes ; chronologie du récit à resituer |
+| FX23 | 7 août 1871,17 juillet 1872 | 74–75 | Lettres de Napoléon III dont celle de Camden reproduite |
+| FX24 | Mars 1874 | 75–76 | Conseils au Prince impérial lors de sa majorité |
+| FX25 | 1880 | 76 | Des finances françaises, traité préparé pour le Prince impérial et publié après sa mort |
+| FX26 | 30 juillet 1877 | 76 | Conclusion datée des Mémoires et retour sur son parcours spirituel et politique |
+
+## Raphaël III — dossiers militaires et correspondance
+
+| ID | Date rapportée | Page | Document / épisode |
+|---|---|---:|---|
+| RA01 | 1784 | 113 | Admission de Marie-Anne à Saint-Cyr ; rapprochement avec Élisa Bonaparte et autre pensionnaire Casabianca à identifier |
+| RA02 | 1790 | 113 | Députation extraordinaire de Corse, réception de Paoli le 22 avril |
+| RA03 | 1791–1792 | 113 | Promotions et service aux armées du Nord et des Alpes |
+| RA04 | 1793, rapport ultérieur | 114 | Rapport visé par Kellermann sur l'expédition de Sardaigne |
+| RA05 | 24 juillet 1793 | 115 | Lettre de J.-P. Lacombe au Conseil exécutif défendant la réintégration |
+| RA06 | 25 juillet 1793 | 114–115 | Lettre de Raphaël au ministre sur destitution, pillage de sa maison et engagement républicain |
+| RA07 | 1794 et 12 octobre 1935 | 115 | Siège de Calvi ; article rétrospectif du Petit Bastiais |
+| RA08 | 24 messidor III, 11 fructidor | 115 | Deux interventions de Luce pour Raphaël ; dates et qualité parlementaire à contrôler |
+| RA09 | 1795 | 115–116 | Recommandations de Kellermann, décisions de Chiappe et Berthier |
+| RA10 | 1795 | 116 n.1 | État de services de Joyeux signé par Raphaël ; naissance donnée en 1775 |
+| RA11 | Juillet 1798 | 116 | Lettre du ministre de la Guerre à Lucien Bonaparte |
+| RA12 | 25 janvier 1799 | 116 | Adresse de reconnaissance de la municipalité de Coni |
+| RA13 | 16 mars 1799 | 116 | Défense de Raphaël évoquant la disparition de Luce et Giocante |
+| RA14 | 13 juin 1799 | 116 | Lettre de soutien des frères Bonaparte |
+| RA15 | Frimaire et nivôse VIII | 116 | Lettres de Bonaparte : nouvelles du fils, appréciation d'un rapport et nomination au Sénat conservateur |
+| RA16 | Février–juin 1803 | 116–117 | Dix-sept documents sur le différend Chabot–Raphaël ; interventions de Murat |
+| RA17 | 29 mars 1805 | 117 | Instruction impériale prescrivant des rapports confidentiels réguliers sur administration, instruction, économie et société |
+| RA18 | 22 mars et 5 octobre 1808 | 117 | Sénatorerie d'Ajaccio et titre de comte |
+| RA19 | 29 septembre 1809 | 117–118 | Mission confidentielle d'enquête sur les abus allégués de Morand ; issue défavorable à Raphaël selon Moussia |
+| RA20 | 1790 et 21 décembre 1814 | 118 | Demande puis attribution de l'ordre de Saint-Louis |
+| RA21 | 1814–1815 | 118 | Pairie, confirmation pendant les Cent-Jours, exclusion sous la seconde Restauration |
+| RA22 | 26 septembre 1815 | 118 | Lettre à Gouvion-Saint-Cyr plaidant pour une administration adaptée de la Corse |
+| RA23 | 1817 et 1819 | 118 | Confirmation du titre de comte puis réintégration à la pairie |
+
+## Divergences et pistes
+
+- JM : les quinze premières entrées correspondent aux ensembles d'archives de la note p.45 (Vincennes et Ajaccio), les trois dernières aux ouvrages. Décès en 1805 dans le récit contre 1803 dans Léonore ; promotions et équivalences calendaires discordantes.
+- FX : témoignage sur le sous-préfet Mariani à identifier et dater. Les motivations qu'il lui attribue ne sont pas corroborées. La consultation constitutionnelle est un témoignage de François-Xavier lui-même, non une démonstration du droit alors applicable.
+- RA : p.113, Maria-Antonia-Santa est donnée comme fille de Joyeux et pensionnaire en 1784 alors que Joyeux naît en 1776 ; vérifier identité et filiation. L'âge de 73 ans en 1801 (p.116) est incompatible avec une naissance en 1737/1738. Les dates révolutionnaires et la chronologie du différend Chabot sont à contrôler.
+- Les instructions de 1805 et de 1809 sont distinctes : ne pas déduire que les rapports périodiques furent remis ni que les griefs contre Morand furent établis.
+
+La prochaine passe poursuit la couverture des autres notices et des tableaux avant l'approfondissement des dossiers.

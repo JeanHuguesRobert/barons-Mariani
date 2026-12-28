@@ -135,3 +135,7 @@ Pages 95–106 et 120–123 relues ; 224 personnes enrichies par 261 entrées. S
 ### Audit paginé — première passe
 
 Les 192 pages sont classées dans l’audit lié ci-dessus. 225 personnes enrichies, 266 entrées biographiques. Enrichissements ciblés : Rinuccio, Pietro III, Jean-Quilico, Faustine et mémoire de Luce. La collation des assertions des longues notices reste à mener.
+
+### Individualisation des grandes notices
+
+[Actes, correspondances et témoignages](casabianca-actes-correspondances.md) : 67 unités de repérage dans les notices de Joseph-Marie, François-Xavier III et Raphaël III, dont 18 entrées reprises de l’inventaire explicite de Moussia p.45. Contexte pp.23–24 enrichi dans le chapitre. Les originaux ne sont pas déclarés retrouvés ; la recherche reste différée dans #193 et #195.

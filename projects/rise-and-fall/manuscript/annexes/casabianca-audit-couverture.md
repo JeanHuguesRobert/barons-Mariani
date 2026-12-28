@@ -246,3 +246,7 @@ B = notices biographiques ; P = personnes ; R = relations ; Bib = bibliographie 
 | 190 | Blanche | — | 0 | 0 | 0 | 0 | 0 | Sans contenu | — |
 | 191 | Sommaire | Sommaire | 0 | 0 | 0 | 0 | 0 | Relevé existant | Matrice thématique existante |
 | 192 | Sommaire | Sommaire | 0 | 0 | 0 | 0 | 0 | Relevé existant | Matrice thématique existante |
+
+## Suite de la collation : actes et correspondances
+
+La première passe sur les longues notices (pp.45–49, 62–76, 113–118) a produit [un inventaire de 67 unités documentaires](casabianca-actes-correspondances.md). La couverture du contexte pp.23–24 est enrichie dans le chapitre sans créer de notices artificielles. Les comptages des TSV ci-dessus demeurent inchangés. Cette étape ne constitue pas une collation de chaque assertion ni des originaux.

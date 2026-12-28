@@ -75,3 +75,9 @@
 - p.54 : la première personne est attribuable à Guite, née en 1903, et non à Moussia, née en 1925. Le passage parle de Moussia à la troisième personne ; note « Note de Guite ». L’écart de deux ans avec Marie-Louise née en 1901 est donc cohérent.
 - p.118 : le récit attribue bien à Napoléon Ier la confirmation de la pairie du 2 juin 1815, contrairement à p.161. L’incohérence interne est identifiée ; acte original à retrouver dans #195.
 - p.87 : la déclaration notariale du 16 juin 1879, Me Le Barbier à Dieppe, constitue la pièce pivot de la branche d’Ampugnani. P.112–117 : environ 200 copies de documents militaires de Raphaël et les lettres impériales de 1805 et 1809. Pistes différées #193/#195.
+
+## Actes et correspondances — première individualisation
+
+- P.65 : le témoignage de François-Xavier III sur ses démêlés avec le baron Mariani, sous-préfet de Corte, fournit une piste transversale pour Rise & Fall. Identifier le titulaire et dater les faits ; ne pas assimiler son attribution de motivations à un fait établi.
+- P.113 : une fille de Joyeux est donnée comme pensionnaire en 1784, alors que Joyeux est né en 1776. Vérifier l’identité et la filiation. P.116 : âge de 73 ans en 1801 incompatible avec la naissance de Raphaël en 1737/1738.
+- Pp.45–49 et 115–117 : les dates révolutionnaires et promotions présentent des divergences internes ; contrôler les pièces, sans correction conjecturale. Voir l’annexe des actes et correspondances.
