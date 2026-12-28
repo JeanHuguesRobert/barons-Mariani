@@ -1,0 +1,31 @@
+---
+title: "François-Marie III Luce de Casabianca"
+date: "2026-12-28"
+status: working-draft
+language: fr
+document_role: derived
+document_kind: documentary-directory
+visibility: public
+license: CC BY-SA 4.0
+---
+
+# François-Marie III Luce de Casabianca
+
+[Retour à l’annuaire](casabianca-annuaire.md)
+
+Identifiant : `CAS-FRANCOIS-MARIE-III`.
+
+- **Naissance / baptême :** 1894-12-18
+- **Décès :** 1964
+- **Lieux :** Marseille
+- **Source :** Rose-Marie de Casabianca (2010), p.31; tableaux 3-4; tableau p.143.
+- **Statut :** rapporte.
+
+## Parents
+
+- [Pierre Joseph Jacques Antoine de Casabianca](casabianca-personne-cas-pierre-1859.md) — Moussia, relevé antérieur.
+- [Marie Nadal](casabianca-personne-nadal-m.md) — p.143.
+
+## Conjoints
+
+- [Paule Donati](casabianca-personne-donati-paule.md) — p.143.

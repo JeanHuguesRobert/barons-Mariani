@@ -22,6 +22,8 @@ De l'Ampugnani à la Casinca, de Venzolasca à Vescovato, de la Corse génoise a
 
 Une source exceptionnelle permet de suivre ces transformations : *La famille de Casabianca de 1400 à nos jours*, achevé en 2010 par Rose-Marie de Casabianca, dite Moussia. Ce chapitre prolonge son travail et celui de sa tante Guite. Il en propose une lecture historique autonome, enrichie de sources indépendantes. Le [dossier documentaire associé](../annexes/casabianca-dossier-sources.md) permet de retrouver les différentes branches, les références précises et les chantiers d'approfondissement.
 
+L’[annuaire généalogique des Casabianca](../../projections/casabianca-personnes/casabianca-annuaire.md) permet de parcourir les personnes et leurs relations documentées, génération par génération.
+
 ## Le pays des Caporali
 
 Le nom renvoie au village de La Casabianca, en Ampugnani, dans la Castagniccia. Avant que les patronymes et les particules ne prennent leur forme moderne, les chroniques désignent volontiers un homme par son prénom et sa localité : Rinuccio della Casabianca.

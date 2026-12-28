@@ -47,3 +47,7 @@ L'ouvrage précise lui-même son statut : travail de vulgarisation familiale « 
 ## Livre Vivant Rise & Fall
 
 Le chapitre [Les Casabianca — six siècles d’histoire corse](../../projects/rise-and-fall/manuscript/book/09-les-casabianca.md) et son [registre de couverture](../../projects/rise-and-fall/manuscript/annexes/casabianca-dossier-sources.md) prolongent ce dossier depuis le 28 décembre 2026. La phase de corroboration externe est ouverte ; les relations du graphe attribuées à Moussia conservent leur statut.
+
+### Collation des tableaux du 28 décembre 2026
+
+Les pages 139–143 (tableaux 1, 1 bis, 2 et partie historique du tableau 3) ont porté le graphe à 136 personnes et 201 relations. L’[annuaire documentaire](../../projects/rise-and-fall/projections/casabianca-personnes/casabianca-annuaire.md) en projette 134 fiches historiques, générées par `scripts/ops/render-casabianca-directory.py`. Les divergences figurent dans [questions-ouvertes.md](questions-ouvertes.md). Les tableaux ultérieurs, les actes et les descendants non encore représentés restent à dépouiller.

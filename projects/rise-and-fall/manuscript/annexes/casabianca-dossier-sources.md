@@ -51,7 +51,8 @@ Tous les ensembles du sommaire de 2010 (p. 191–192) sont recensés. « Synthè
 | 128–134 | Étienne Donati, descendants, Paule | Synthèse ; notices familiales et carrières |
 | 134–135 | Frediano Donati, descendants | Indexé ; branche à documenter |
 | 135–136 | Louis Donati | Indexé ; branche à documenter |
-| 139–158 | Tableaux généalogiques | Graphe Neri partiel ; transcrire et collationner chaque tableau, réconcilier filiations |
+| 139–143 | Tableaux 1, 1 bis, 2 et partie historique du tableau 3 | Première collation : 136 personnes, 201 relations dans le graphe ; 134 fiches historiques reliées ; contemporains et descendants anonymes à compléter |
+| 144–158 | Tableaux suivants | Dépouillement systématique restant à effectuer |
 | 161–163 | Actes, titres de noblesse, armoiries | Synthèse ; catalogue des actes et variantes de blasons |
 | 167–176 | Six bateaux Casabianca | Synthèse + actualisation Barracuda ; six notices historiques et une contemporaine |
 | 177–182 | Bibliographie | À dépouiller référence par référence et enrichir |
@@ -84,3 +85,7 @@ Tous les ensembles du sommaire de 2010 (p. 191–192) sont recensés. « Synthè
 ## Objectif de complétude
 
 Une entrée du sommaire n'est achevée que lorsque les personnes, événements, lieux, documents et assertions historiques propres à cette entrée sont représentés, avec leurs liens vers les pages de Moussia, les preuves accessibles et les incertitudes. Le graphe canonique est dans musee-mariani/casabianca ; ne pas créer un second arbre divergent. Produire ensuite un annuaire navigable et une chronologie interbranches selon les primitives existantes du Livre Vivant. Les sources originales familiales restent distinctes de la nouvelle rédaction. Les détails familiaux non publics restent dans un dossier de travail à visibilité appropriée.
+
+## Annuaire documentaire
+
+[Consulter les fiches individuelles et leurs liens généalogiques](../../projections/casabianca-personnes/casabianca-annuaire.md). La projection est dérivée des deux TSV canoniques par le générateur `scripts/ops/render-casabianca-directory.py` ; elle ne constitue pas un arbre indépendant. La [liste des divergences](../../../../musee-mariani/casabianca/questions-ouvertes.md) conserve les contradictions ouvertes.
