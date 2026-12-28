@@ -5,7 +5,7 @@ author: "Jean Hugues Noël Robert"
 affiliation: "Mouvement Capable"
 publisher: "Mouvement Capable"
 date: "2026-11-20"
-last_modified_at: '2026-12-14'
+last_modified_at: '2026-12-28'
 language: fr
 license: "CC BY-SA 4.0"
 status: working-paper
@@ -139,6 +139,14 @@ La répétition de demandes ou d'adaptations comparables constitue un signal d'i
 Cette boucle distingue trois décisions : autoriser une adaptation, reconnaître la transférabilité de ses résultats, modifier éventuellement le droit national. Le Parlement conserve la troisième. Le texte du 12 novembre prévoit la transmission des demandes législatives, leur évaluation et le réexamen des obstacles substantiels ; il ne fixe ni seuil numérique de généralisation ni obligation spécifique de voter une loi nationale. Une éventuelle procédure dédiée d'examen des convergences demeure à étudier.
 
 Le caractère transformateur de cette architecture tient à la possibilité d'une évolution cumulative des règles par apprentissage distribué, plutôt qu'à une réforme générale dont tous les résultats seraient connus d'avance. Cette lecture rapproche le Pacte de la [Seconde Méthode](../../../research/agile.md) et du [métaprogramme politique génératif](metaprogramme-politique-generatif.md). Elle n'ajoute aucune disposition à l'article unique proposé.
+
+## Trajectoire institutionnelle et expérimentation de la coopération — synthèse de reprise du 28 décembre 2026
+
+**Orientation exprimée par l'auteur dans les échanges des 9–12 décembre 2026.** Distinguer l'horizon d'une démocratie plus effective du chemin permettant de s'en rapprocher depuis les institutions existantes. L'auteur considère ces dernières comme fortement contraintes par leur évolution historique. Il recherche des changements circonscrits, compatibles avec les procédures légitimes de transformation, susceptibles d'ouvrir des capacités nouvelles et de rendre possibles d'autres évolutions. La proposition de révision de l'article 72 du 12 novembre constitue pour lui un cas de [Booster institutionnel](../../../research/booster_principle.md), et non une constitution finale. Son article unique demeure inchangé. L'effet cumulatif escompté reste à éprouver.
+
+**Piste d'expérimentation discutée, non constitution adoptée du mouvement.** Capable pourrait éprouver sur lui-même les principes de capacité effective : distinguer la doctrine personnelle de son fondateur, les règles communes, les décisions collectives, les mandats exécutifs et les contributions ouvertes. L'initiative dans le mandat, la traçabilité, le contrôle, la révocabilité, l'arbitrage indépendant et la subsidiarité sont les principes à examiner ; la composition des organes, la durée des mandats, le veto et les modalités de révision restent à déterminer. Ni la coopération ni l'accès aux biens communs ne supposent une adhésion politique.
+
+La finalité humaine commune à cette recherche et à Cogentia est d'augmenter la capacité des personnes à coopérer, sans les rendre dépendantes d'une autorité technique unique. Voir [IA pour tous, IA pour chacun](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/ia_pour_tous_ia_pour_chacun.md), [paquet générique de coopération #319](https://github.com/JeanHuguesRobert/cogentia/issues/319) et [coordination documentaire Capable #152](https://github.com/JeanHuguesRobert/barons-Mariani/issues/152). La présente synthèse conserve les acquis et hypothèses de l'échange ; elle n'adopte ni statuts, ni engagement électoral nouveau, ni autorisation d'acte externe.
 
 ## Le test du Réel : trois réponses distinctes
 
