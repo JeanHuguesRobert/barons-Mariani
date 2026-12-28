@@ -3,7 +3,8 @@ title: Never complain, never explain — accountability démocratique
 subtitle: Transformer une formule aristocratique en discipline de mandat contrôlable
 author: Jean Hugues Noël Robert, assisté par ChatGPT
 status: document source — doctrine courte — conclusions provisoires
-version: '0.1'
+version: '0.2'
+last_modified_at: '2026-12-28'
 date: '2026-07-06'
 license: CC BY-SA 4.0
 language: fr
@@ -205,9 +206,21 @@ Cette attribution signale à la fois :
 - l’inscription dans un corpus vivant ;
 - la volonté de ne pas tromper sur l’origine assistée de la formulation.
 
+## Réalisation ouverte — décision du Principal, 28 décembre 2026
+
+Jean Hugues Noël Robert décide de privilégier désormais la réalisation ouverte de ses projets : ne plus faire de la recherche active d'une coopération institutionnelle une condition ou un préalable de l'action. Les outils et méthodes sont ouverts, les contributions demeurent bienvenues et la disponibilité à la coopération demeure entière. L'objectif est le partage des capacités et, par conséquent, du pouvoir d'agir.
+
+Cette orientation n'est ni un refus de coopérer ni une recherche d'affrontement. Elle consiste à avancer, aussi efficacement que possible, sans subordonner le travail à l'adhésion des acteurs en place ni ralentir pour préserver les positions acquises. Les réalisations, y compris intermédiaires, sont rendues publiques selon le Design in the Open. Chacun doit pouvoir les examiner, les critiquer, les réutiliser et, lorsque les droits le permettent, les prolonger indépendamment.
+
+La discipline du *Never complain, never explain* s'applique ici aux relations et à l'attention : ne pas s'épuiser à déplorer un refus, à rechercher une reconnaissance ou à se justifier indéfiniment. Elle ne s'oppose pas à l'explication des réalisations, à la correction des erreurs, à la preuve, à l'imputabilité ni à l'exercice des droits. La coopération reste une possibilité, non une permission à obtenir.
+
+**Ne plus solliciter la coopération comme préalable. La rendre possible. Et réaliser.**
+
+Formulation éditoriale assistée par IA de la décision exprimée par le Principal le 28 décembre 2026, autorisée à la publication ; elle ne constitue pas une validation mot à mot du reste du document. Voir [L'Atelier du Livre Vivant](atelier_du_livre_vivant.md) et le [chantier de recherche Anthropologie de la coopération empêchée](https://github.com/JeanHuguesRobert/barons-Mariani/issues/186). La décision d'action est distincte des hypothèses de cette recherche.
+
 ## Statut
 
-Document source v0.1.
+Document source v0.2. La clarification du 28 décembre prolonge la formule et la correction démocratique de juillet 2026.
 
 À relier à :
 
