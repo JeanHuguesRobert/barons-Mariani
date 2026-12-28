@@ -1657,7 +1657,7 @@
           "url": "https://corti.acorsica.org/ressources/minesteggio-toponymie.html"
         }
       ],
-      "note": "OpenStreetMap identifie une source captée alimentant les fontaines de Panate et des Quatre Canons. Environ 372 m au sud de la maison. Le point OSM diffère d’environ 458 m du repère donné dans le dossier hydro-toponymique de septembre (42°19′21″ N, 9°9′0″ E) ; le rapprochement avec le captage officiel reste à vérifier. Il ne s’agit pas de la source privée du domaine."
+      "note": "OpenStreetMap identifie une source captée alimentant les fontaines de Panate et des Quatre Canons. Environ 372 m au sud de la maison. Le point OSM diffère d’environ 438 m du repère donné dans le dossier hydro-toponymique de septembre (42°19′21″ N, 9°9′0″ E) ; le rapprochement avec le captage officiel reste à vérifier. Le descriptif OSM désigne le captage public ; ne pas assimiler ce point à la source privée du domaine."
     }
   ],
   "rule": "References locate topics in source documents. Published geometry is a sourced point of reference, not a surveyed location, historical boundary, protection perimeter or assertion of public access. OpenStreetMap-derived coordinates and object references retain ODbL 1.0 attribution and license; they describe contemporary cartographic reference points, not historical attestations.",
