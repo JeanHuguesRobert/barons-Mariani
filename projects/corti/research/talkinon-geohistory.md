@@ -49,6 +49,18 @@ Une autre source de synthèse précise que Pergola considère comme philologique
 
 Les travaux directs de Pergola sur **Santa Mariona di Talcini** portent précisément sur l'archéologie et la topographie de cette pieve rurale. ([Pergola, 1979](https://www.persee.fr/doc/mefr_0223-5110_1979_num_91_1_5176))
 
+### Trois niveaux de localisation à ne pas confondre
+
+Les sources publiques font apparaître trois objets différents :
+
+1. la **pieve de Talcini**, qui est un territoire historique et non simplement un point ; une source historiographique la décrit comme s'étendant entre Castirla et Castellare di Mercurio ;
+2. **Santa Mariona / Talcini**, localisation ecclésiale médiévale explicitement associée au nom Talcini ;
+3. **Talkinon / Talcinum**, localisation antique que certaines synthèses placent probablement à proximité de Santa Mariona et d'I Bagni, tandis qu'un atlas historique de référence cartographie « Talkinon — Talcini? ».
+
+La brochure officielle de Corte affirme pour sa part que Corte figure sous le vocable de *Talkinon* et place Talcini au-dessus de l'ancienne Santa Mariona. ([Ville de Corte](https://www.mairie-corte.fr/catalog_repository/uploads/7/Patrimoine_definitif2020.pdf#page=3)) L'atlas historique de Talbert conserve explicitement un point d'interrogation dans l'équivalence « Talkinon / Talcini? ». ([Barrington Atlas / Princeton, Map 48](https://assets.press.princeton.edu/B_ATLAS/BATL048_.pdf#page=8))
+
+Cette coexistence des formulations est précisément ce qui autorise notre enquête : **l'identification du nom Talkinon avec le pays de Talcini est beaucoup mieux établie que la localisation exacte de son centre antique**.
+
 ## Coordonnées de travail fournies par le Principal
 
 Le 28 décembre 2026, le Principal a fourni quatre repères géographiques précis qui permettent pour la première fois de tester la géométrie locale de l'hypothèse :
