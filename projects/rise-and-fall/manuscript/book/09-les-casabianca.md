@@ -185,6 +185,18 @@ La génération suivante s'inscrit davantage encore dans une économie internati
 
 Moussia propose elle-même, aux pages 29 et 31, une interprétation de ce changement. François-Marie II est le premier de sa lignée directe né à Bastia plutôt qu'au village ; les carrières continentales allongent ensuite la distance avec les lieux familiaux. Elle compare les trois mois de congés que son grand-père Pierre consacrait chaque année à Bastia et Venzolasca aux trois semaines de ses descendants. À ses yeux, cette évolution réduit progressivement la présence et l'influence insulaires de la famille. Le constat éclaire un aspect de *Rise & Fall* : une augmentation de certaines capacités individuelles peut s'accompagner d'une diminution de la capacité collective à agir dans le territoire d'origine.
 
+### Continentalisation et possibilité d'un réenracinement
+
+Le témoignage de Jean Hugues Noël Robert, recueilli le 28 décembre 2026, prolonge le constat de Moussia : à sa connaissance, il est désormais le dernier représentant établi en Corse de cette branche des Casabianca de Venzolasca. Il rapporte que les fils de Pierre, frère de Moussia, ont vendu la maison et les terrains familiaux. Le tombeau serait, pense-t-il, encore conservé par eux. Il regrette cette évolution, mais n'exclut nullement que leurs descendants reviennent un jour dans l'île.
+
+Cette trajectoire illustre la continentalisation des familles insulaires, phénomène que l'usage corse exprime notamment par le terme *impinzutiti* (voir, pour un exemple d'usage contemporain, [Corse Net Infos](https://www.corsenetinfos.corsica/Pene-in-capu-simu-tutti-impinzutiti_a70958.html)). Ce terme culturel ne constitue ici ni une qualification de l'identité des descendants ni un jugement sur leurs choix individuels.
+
+La succession des générations permet de distinguer plusieurs formes d'ancrage : résidence et activité dans l'île ; carrière ailleurs avec maintien des séjours et de la demeure familiale ; éloignement durable et cession des biens ; puis, éventuellement, réenracinement. La perte d'une maison ne fait pas disparaître une parenté, mais elle peut réduire les occasions de rencontre, de transmission et d'action collective dans le territoire d'origine. Le maintien du tombeau, si son statut actuel est bien celui rapporté, conserve un lien matériel et symbolique.
+
+Jean Hugues Noël Robert, descendant des Casabianca par sa grand-mère Marie-Louise Mariani, illustre lui-même la continuité possible de l'ancrage insulaire au-delà du patronyme. Le Livre Vivant peut contribuer à un éventuel retour des générations suivantes : rendre accessibles l'histoire, les liens de parenté et les lieux de mémoire, faciliter les rencontres et laisser à chacun la liberté de renouer avec cet héritage. La transmission de la mémoire peut précéder et favoriser celle du territoire.
+
+*Source : témoignage familial de Jean Hugues Noël Robert, 28 décembre 2026, dont l'intégration publique a été approuvée ; Moussia (2010), pp.29 et 31. Le périmètre est celui de la branche de Venzolasca évoquée, non celui de l'ensemble des Casabianca. Les actes de vente et la situation juridique du tombeau n'ont pas été examinés.*
+
 ## Les femmes, les alliances et les Donati
 
 Moussia consacre une partie entière à la famille Donati, issue par les femmes des Rossi. Marie de Casabianca et Dominique-Charles de Rivarola constituent une articulation de cette généalogie ; les branches d'Étienne, de Frediano et de Louis Donati prolongent l'histoire en Corse et hors de l'île.
