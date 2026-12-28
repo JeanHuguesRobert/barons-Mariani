@@ -74,4 +74,10 @@ rel=render(places=p)[0]
 assert 'Musée &amp; livre'.encode() in rel and b'href="https://example.org/book"' in rel
 p['places'][0]['related_links'][0]['url']='javascript:alert(1)'
 reject(lambda:render(places=p),'Unsafe atlas source URL')
+for projection in (out,with_base,t):
+    assert b'data-center-coordinates' in projection and b'data-copy-center' in projection
+    assert b'data-proj-cx' in projection and b'data-proj-scale' in projection
+    assert b'navigator.clipboard.writeText(value)' in projection
+assert b"lm.on('move zoom moveend zoomend',updateCoordinates)" in t
+assert t.index(b'<svg data-schematic') < t.index(b'<div class="atlas-coordinates"')
 print('LIVING_BOOK_ATLAS_LAYER_TEST_PASS')
