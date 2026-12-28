@@ -33,3 +33,6 @@ resources:
 - id: talkinon
   route: /ressources/talkinon.html
   source: projects/corti/research/talkinon-geohistory.md
+- id: minesteghju-eau
+  route: /ressources/minesteghju-eau.html
+  source: projects/corti/research/minesteghju-eau.md

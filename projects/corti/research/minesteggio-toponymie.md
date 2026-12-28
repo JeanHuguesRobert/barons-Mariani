@@ -3,7 +3,7 @@ title: "Menasteggio, Menesteggio, Minesteggio — enquête sur un nom de lieu"
 author: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-12-28"
 last_modified_at: "2026-12-28"
-version: "0.2"
+version: "0.3"
 status: "working-paper"
 document_role: "research-note"
 document_kind: "toponymic-investigation"
@@ -65,3 +65,7 @@ Priorités : identifier la planche et le registre du Terrier, relever l'acte d'a
 Signalée par Jean Hugues Noël Robert le 28 décembre 2026, la forme Minesteja est vérifiée dans les données OSM (nœud 4141886566, 42.3218185, 9.1485314). Elle est située à environ 143 m à l’ouest de la maison. La provenance cadastrale DGFiP et la mise à jour 2016 sont déclarées par OSM, non encore contrôlées dans le cadastre original. La terminaison -eja constitue une piste philologique nouvelle, à confronter à la graphie orale et aux usages cadastraux plutôt que d’en déduire une prononciation ou une étymologie.
 
 Le nœud 13323794164, nommé Minesteghju, signale une source captée (42.3185828, 9.1505544), à environ 372 m au sud de la maison. Son descriptif reprend les débits et l’alimentation des fontaines évoqués dans le dossier hydro-toponymique ; ce rapprochement ne constitue pas une confirmation indépendante des débits. Sa position diverge d’environ 438 m du point donné en septembre (42°19′21″ N, 9°9′0″ E). Le captage exact, l’altitude et la correspondance avec le point BRGM doivent donc être contrôlés. Les trois objets — maison, lieu-dit et source cartographiée — ont chacun une notice distincte dans l’atlas.
+
+## Rectification géographique du 28 décembre 2026
+
+La [station officielle Hub’Eau](https://hubeau.eaufrance.fr/api/v1/niveaux_nappes/stations?code_bss=11106X0027%2FSOURCE) confirme le point OSM à 3,6 m près : 42.318551014, 9.150543915, altitude de station 450 m. Cette donnée remplace la position de travail et l’altitude de 550 m utilisées en septembre ; l’ancien dossier reste conservé. Voir le [dossier de l’eau des fontaines](https://corti.acorsica.org/ressources/minesteghju-eau.html).

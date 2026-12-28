@@ -245,3 +245,11 @@ Chaque notice de document doit conserver son auteur, son titre, sa date (ou inte
 - [Musée Mariani des Possibles](https://museum.baronsmariani.org/) — patrimoine et transmission.
 
 - [OSM — Minesteja (lieu-dit)](https://www.openstreetmap.org/node/4141886566) et [OSM — Minesteghju (source)](https://www.openstreetmap.org/node/13323794164), objets relus le 28 décembre 2026, ODbL 1.0.
+
+## Histoire de l’eau et des fontaines
+
+- [Hub’Eau — station BSS002NAQG / 11106X0027/SOURCE](https://hubeau.eaufrance.fr/api/v1/niveaux_nappes/stations?code_bss=11106X0027%2FSOURCE)
+- [BRGM RP-62162-FR, §4.2.2, jaugeage du 22 octobre 2012](https://infoterre.brgm.fr/rapports/RP-62162-FR.pdf#page=23)
+- [Musée de la Corse — La fontaine des quatre canons à Corti (1769–1778)](https://www.museudiacorsica.corsica/fr/collections/la-fontaine-des-quatre-canons-a-corti-1769-1778/)
+- [Corse Net Infos — Les fontaines historiques de Corte, un héritage en péril (2024)](https://www.corsenetinfos.corsica/Les-fontaines-historiques-de-Corte-un-heritage-en-peril_a79939.html)
+- [Corti — Minesteghju, l’eau des fontaines](https://corti.acorsica.org/ressources/minesteghju-eau.html)

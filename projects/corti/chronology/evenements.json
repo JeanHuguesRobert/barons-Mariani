@@ -834,6 +834,36 @@
       "license": "ODbL-1.0",
       "attribution": "© OpenStreetMap contributors",
       "observed_at": "2026-12-28"
+    },
+    "hubeau-minesteghju": {
+      "url": "https://hubeau.eaufrance.fr/api/v1/niveaux_nappes/stations?code_bss=11106X0027%2FSOURCE",
+      "label": "Hub’Eau — station BSS002NAQG / 11106X0027/SOURCE",
+      "kind": "institutional-open-data",
+      "observed_at": "2026-12-28"
+    },
+    "brgm-minesteghju-2012": {
+      "url": "https://infoterre.brgm.fr/rapports/RP-62162-FR.pdf#page=23",
+      "label": "BRGM RP-62162-FR, §4.2.2, jaugeage du 22 octobre 2012",
+      "kind": "scientific-report",
+      "observed_at": "2026-12-28"
+    },
+    "musee-quatre-canons": {
+      "url": "https://www.museudiacorsica.corsica/fr/collections/la-fontaine-des-quatre-canons-a-corti-1769-1778/",
+      "label": "Musée de la Corse — La fontaine des quatre canons à Corti (1769–1778)",
+      "kind": "institutional-synthesis",
+      "observed_at": "2026-12-28"
+    },
+    "fontaines-corte-2024": {
+      "url": "https://www.corsenetinfos.corsica/Les-fontaines-historiques-de-Corte-un-heritage-en-peril_a79939.html",
+      "label": "Corse Net Infos — Les fontaines historiques de Corte, un héritage en péril (2024)",
+      "kind": "press-interview",
+      "observed_at": "2026-12-28"
+    },
+    "minesteghju-eau": {
+      "url": "https://corti.acorsica.org/ressources/minesteghju-eau.html",
+      "label": "Corti — Minesteghju, l’eau des fontaines",
+      "kind": "corpus-cross-reference",
+      "observed_at": "2026-12-28"
     }
   },
   "events": [
@@ -2654,6 +2684,95 @@
       "note": "Initiative civique, non continuité juridique.",
       "manuscript_chapters": [
         "manuscript/03g-partitellu-et-partitone.md"
+      ]
+    },
+    {
+      "id": "corti:event:quatre-canons-1769",
+      "start": "1769",
+      "end": null,
+      "precision": "year",
+      "label": "Début de la construction de la fontaine des Quatre Canons",
+      "evidence": "historical-reference",
+      "sources": [
+        "musee-quatre-canons"
+      ],
+      "places": [
+        "corti:place:fontaine-quatre-canons"
+      ],
+      "plan_chapters": [
+        14,
+        20
+      ],
+      "note": "Travaux militaires concomitants à ceux de la citadelle.",
+      "manuscript_chapters": [
+        "manuscript/02b-menasteggio.md"
+      ]
+    },
+    {
+      "id": "corti:event:quatre-canons-1778",
+      "start": "1778",
+      "end": null,
+      "precision": "year",
+      "label": "Achèvement de la fontaine des Quatre Canons",
+      "evidence": "historical-reference",
+      "sources": [
+        "musee-quatre-canons"
+      ],
+      "places": [
+        "corti:place:fontaine-quatre-canons",
+        "corti:place:source-minesteghju"
+      ],
+      "plan_chapters": [
+        14,
+        20
+      ],
+      "note": "Usages publics et irrigation documentés ; le tracé du canal historique reste à restituer.",
+      "manuscript_chapters": [
+        "manuscript/02b-menasteggio.md"
+      ]
+    },
+    {
+      "id": "corti:event:minesteghju-etude-2001",
+      "start": "2001",
+      "end": null,
+      "precision": "year",
+      "label": "Aménagement communal et début de l’étude hydrogéologique rapportés",
+      "evidence": "historical-reference",
+      "sources": [
+        "fontaines-corte-2024"
+      ],
+      "places": [
+        "corti:place:source-minesteghju"
+      ],
+      "plan_chapters": [
+        14,
+        20
+      ],
+      "note": "Date rapportée par la presse en 2024 ; dossier communal à retrouver.",
+      "manuscript_chapters": [
+        "manuscript/02b-menasteggio.md"
+      ]
+    },
+    {
+      "id": "corti:event:minesteghju-jaugeage-2012",
+      "start": "2012-10-22",
+      "end": null,
+      "precision": "day",
+      "label": "Jaugeage de Minesteghju par le BRGM",
+      "evidence": "historical-reference",
+      "sources": [
+        "brgm-minesteghju-2012"
+      ],
+      "places": [
+        "corti:place:source-minesteghju"
+      ],
+      "plan_chapters": [
+        14,
+        20
+      ],
+      "note": "Rapport RP-62162-FR, §4.2.2 ; alimentation gravitaire des fontaines documentée.",
+      "manuscript_chapters": [
+        "manuscript/02b-menasteggio.md"
       ]
     }
   ],

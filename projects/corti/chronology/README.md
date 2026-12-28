@@ -34,7 +34,7 @@ review:
 
 # Chronologie historique de Corte
 
-Sélection de 84 repères : événements historiques et jalons de la recherche archéologique. Les périodes antérieures à 1419 sont abordées dans le chapitre « Corte avant Corte » ; les dates de fouilles et publications ci-dessous ne sont pas celles de l’occupation des sites.
+Sélection de 88 repères : événements historiques et jalons de la recherche archéologique. Les périodes antérieures à 1419 sont abordées dans le chapitre « Corte avant Corte » ; les dates de fouilles et publications ci-dessous ne sont pas celles de l’occupation des sites.
 
 Les synthèses institutionnelles ou historiques permettent de situer les grands événements. Une notice documentaire de Corti d'Eri permet de repérer une photographie ou un texte, sans établir à elle seule chaque détail de sa légende. La date d'un document ne doit pas être confondue avec celle de l'événement qu'il représente. Les dates au jour près sont conservées seulement lorsqu'elles figurent dans la source citée.
 
@@ -160,3 +160,12 @@ La date d’une protection n’est pas celle de la construction. Ces jalons comp
 | 2020-09 | Projet d’acquisition publique de lots du couvent | [Collectivité de Corse — rapport CP 2020/254](https://www.isula.corsica/assemblea/docs/RapportCP/RAPPORT-254-CP.pdf) |
 | 2025 | Réactivation contemporaine du nom U Pertitellu | [U Pertitellu — projet contemporain](https://pertitellu.baronsmariani.org/), [Enquête historique Partitellu et Partitone](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/notice_candidature_senatoriales_2026_medias.md) |
 | 2026-09-21 | Inscription du domaine de Minesteggio au titre des monuments historiques | [Arrêté R20-2026-09-21-00003 du 21 septembre 2026 — Minesteggio](https://politique.pappers.fr/commune/document/3c1b99a6fc76eb7aedbe9f3597d44e92) |
+
+### L’eau des fontaines
+
+| Date | Repère | Sources |
+|---|---|---|
+| 1769 | Début de la construction de la fontaine des Quatre Canons | [Musée de la Corse — La fontaine des quatre canons à Corti (1769–1778)](https://www.museudiacorsica.corsica/fr/collections/la-fontaine-des-quatre-canons-a-corti-1769-1778/) |
+| 1778 | Achèvement de la fontaine des Quatre Canons | [Musée de la Corse — La fontaine des quatre canons à Corti (1769–1778)](https://www.museudiacorsica.corsica/fr/collections/la-fontaine-des-quatre-canons-a-corti-1769-1778/) |
+| 2001 | Aménagement communal et début de l’étude hydrogéologique rapportés | [Corse Net Infos — Les fontaines historiques de Corte, un héritage en péril (2024)](https://www.corsenetinfos.corsica/Les-fontaines-historiques-de-Corte-un-heritage-en-peril_a79939.html) |
+| 2012-10-22 | Jaugeage de Minesteghju par le BRGM | [BRGM RP-62162-FR, §4.2.2, jaugeage du 22 octobre 2012](https://infoterre.brgm.fr/rapports/RP-62162-FR.pdf#page=23) |

@@ -178,3 +178,7 @@ Le couvent des Capucins, U Casinu et le siège historique de La Sincère Amitié
 ## Minesteja et Minesteghju — deux repères distincts
 
 Le [lieu-dit Minesteja (point 40)](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-minesteja-lieu-dit) et la [source Minesteghju (point 41)](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-source-minesteghju) figurent dans OpenStreetMap. Le premier objet indique une provenance cadastrale DGFiP, mise à jour 2016 ; la source cartographique originale reste à retrouver. Le second repère diffère de la localisation du captage donnée par le dossier de septembre. Voir l’[enquête toponymique](https://corti.acorsica.org/ressources/minesteggio-toponymie.html). Données OSM : ODbL 1.0, © contributeurs OpenStreetMap.
+
+## Minesteghju : de la source aux fontaines
+
+Le [point 41](https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-source-minesteghju) est désormais positionné d’après Hub’Eau, à 3,6 m du point OSM. Le [dossier historique de l’eau](https://corti.acorsica.org/ressources/minesteghju-eau.html) relie la source aux fontaines de Panate et des Quatre Canons et à l’histoire des usages collectifs et agricoles. Quatre nouveaux événements complètent la chronologie. Aucun tracé de canal n’a été inventé.

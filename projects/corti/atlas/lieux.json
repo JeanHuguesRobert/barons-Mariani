@@ -258,10 +258,16 @@
       "status": "documentary-seed",
       "sources": [
         "cortideri:873",
-        "osm:way:666347488"
+        "osm:way:666347488",
+        "minesteghju-eau",
+        "minesteggio-hydro",
+        "musee-quatre-canons",
+        "fontaines-corte-2024"
       ],
       "events": [],
-      "manuscript_chapters": [],
+      "manuscript_chapters": [
+        "manuscript/02b-menasteggio.md"
+      ],
       "geometry_provenance": {
         "source": "osm:way:666347488",
         "reference": "way/666347488",
@@ -270,7 +276,18 @@
         "precision": "mapped-object",
         "coordinate_method": "Overpass out center (bounding box center)",
         "license": "ODbL-1.0"
-      }
+      },
+      "note": "Fontaine du cours Paoli alimentée par Minesteghju selon le reportage de 2024. Le dossier hydro-toponymique relève son rôle dans la mémoire du quartier et l’ancien réseau de distribution.",
+      "related_links": [
+        {
+          "label": "Minesteghju — histoire de l’eau des fontaines",
+          "url": "https://corti.acorsica.org/ressources/minesteghju-eau.html"
+        },
+        {
+          "label": "Source de Minesteghju — atlas",
+          "url": "https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-source-minesteghju"
+        }
+      ]
     },
     {
       "id": "corti:place:place-paoli",
@@ -466,10 +483,19 @@
       "sources": [
         "cortideri:3820",
         "cortideri:9419",
-        "osm:node:9901703521"
+        "osm:node:9901703521",
+        "minesteghju-eau",
+        "minesteggio-hydro",
+        "musee-quatre-canons",
+        "fontaines-corte-2024"
       ],
-      "events": [],
-      "manuscript_chapters": [],
+      "events": [
+        "corti:event:quatre-canons-1769",
+        "corti:event:quatre-canons-1778"
+      ],
+      "manuscript_chapters": [
+        "manuscript/02b-menasteggio.md"
+      ],
       "geometry_provenance": {
         "source": "osm:node:9901703521",
         "reference": "node/9901703521",
@@ -478,7 +504,18 @@
         "precision": "mapped-object",
         "coordinate_method": "OSM node",
         "license": "ODbL-1.0"
-      }
+      },
+      "note": "Édifiée de 1769 à 1778 pour la garnison, la fontaine devient un équipement partagé avec la population. Le Musée de la Corse documente les conflits d’usage et les prises d’irrigation des jardins le long du canal.",
+      "related_links": [
+        {
+          "label": "Minesteghju — histoire de l’eau des fontaines",
+          "url": "https://corti.acorsica.org/ressources/minesteghju-eau.html"
+        },
+        {
+          "label": "Source de Minesteghju — atlas",
+          "url": "https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-source-minesteghju"
+        }
+      ]
     },
     {
       "id": "corti:place:place-d-arme",
@@ -1432,7 +1469,8 @@
         "minesteggio-arrete-2026",
         "terrier-geoplateforme",
         "minesteggio-toponymie",
-        "minesteggio-hydro"
+        "minesteggio-hydro",
+        "minesteghju-eau"
       ],
       "events": [
         "corti:event:minesteggio-terrier",
@@ -1458,6 +1496,10 @@
         {
           "label": "Enquête sur les graphies de Minesteggio",
           "url": "https://corti.acorsica.org/ressources/minesteggio-toponymie.html"
+        },
+        {
+          "label": "Minesteghju — histoire de l’eau des fontaines",
+          "url": "https://corti.acorsica.org/ressources/minesteghju-eau.html"
         }
       ]
     },
@@ -1629,25 +1671,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.1505544,
-          42.3185828
+          9.15054391506342,
+          42.3185510142963
         ]
       },
       "geometry_provenance": {
-        "source": "osm:node:13323794164",
-        "reference": "node/13323794164",
+        "source": "hubeau-minesteghju",
+        "reference": "BSS002NAQG / 11106X0027/SOURCE",
         "observed_at": "2026-12-28",
-        "role": "Point de source cartographié dans OSM ; identité exacte avec le captage officiel à contrôler",
+        "role": "Coordonnées de la station officielle Hub’Eau (CRS84) ; point OSM à 3,6 m",
         "precision": "mapped-object",
-        "coordinate_method": "OSM node",
-        "license": "ODbL-1.0"
+        "coordinate_method": "Hub’Eau API niveaux_nappes/stations"
       },
       "sources": [
         "osm:node:13323794164",
         "minesteggio-toponymie",
-        "minesteggio-hydro"
+        "minesteggio-hydro",
+        "minesteghju-eau",
+        "hubeau-minesteghju",
+        "brgm-minesteghju-2012",
+        "fontaines-corte-2024"
       ],
-      "events": [],
+      "events": [
+        "corti:event:quatre-canons-1778",
+        "corti:event:minesteghju-etude-2001",
+        "corti:event:minesteghju-jaugeage-2012"
+      ],
       "manuscript_chapters": [
         "manuscript/02b-menasteggio.md"
       ],
@@ -1655,9 +1704,21 @@
         {
           "label": "Enquête sur les graphies du toponyme",
           "url": "https://corti.acorsica.org/ressources/minesteggio-toponymie.html"
+        },
+        {
+          "label": "Minesteghju — histoire de l’eau des fontaines",
+          "url": "https://corti.acorsica.org/ressources/minesteghju-eau.html"
+        },
+        {
+          "label": "Fontaine des Quatre Canons — atlas",
+          "url": "https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-fontaine-quatre-canons"
+        },
+        {
+          "label": "Fontaine de Panate — atlas",
+          "url": "https://corti.acorsica.org/ressources/atlas.html#atlas-corti-place-fontaine-panate"
         }
       ],
-      "note": "OpenStreetMap identifie une source captée alimentant les fontaines de Panate et des Quatre Canons. Environ 372 m au sud de la maison. Le point OSM diffère d’environ 438 m du repère donné dans le dossier hydro-toponymique de septembre (42°19′21″ N, 9°9′0″ E) ; le rapprochement avec le captage officiel reste à vérifier. Le descriptif OSM désigne le captage public ; ne pas assimiler ce point à la source privée du domaine."
+      "note": "La source de Minesteghju, sur la rive droite de l’Orta, alimente historiquement les fontaines de Corte par gravité. Station officielle BSS002NAQG (11106X0027/SOURCE), altitude 450 m ; coordonnées Hub’Eau vérifiées le 28/12/2026, à 3,6 m du point OSM. Le registre indique 6 637 mesures entre le 01/02/2008 et le 16/12/2026. La presse rapporte des débits de 80–100 l/s et de 15–20 l/s distribués aux fontaines en étiage. Le rapport BRGM de 2012 documente l’alimentation gravitaire et les difficultés d’évaluation du débit. Voir le dossier historique ; distinguer la ressource publique de celle du domaine privé."
     }
   ],
   "rule": "References locate topics in source documents. Published geometry is a sourced point of reference, not a surveyed location, historical boundary, protection perimeter or assertion of public access. OpenStreetMap-derived coordinates and object references retain ODbL 1.0 attribution and license; they describe contemporary cartographic reference points, not historical attestations.",
