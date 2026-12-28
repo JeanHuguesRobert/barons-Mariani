@@ -172,6 +172,16 @@ Série primaire de statut d’occupation 2012–2023. Chiffres 1999 et 2007 repr
 - [Insee — Dossier communal](https://www.insee.fr/fr/statistiques/2011101?geo=COM-2B096), LOG T9 : ancienneté dans le logement en 2023, distincte de l’ancienneté dans la commune.
 - [Insee — Définition de l’ancienneté d’emménagement](https://www.insee.fr/fr/metadonnees/definition/c1830).
 
+## Locations touristiques et double marché cortenais (28 décembre 2026)
+
+- [AUE — Meublés de tourisme à Corte : état des lieux, 16 décembre 2026](https://aue.corsica/actualites/meubles-de-tourisme-a-corte-letat-des-lieux/).
+- [Agence du tourisme de la Corse — Cahiers du tourisme 10, 2022, p. 20–21](https://www.atc.corsica/wp-content/uploads/telechargements/cahier-du-tourisme-numero-10.pdf#page=11).
+- [Brunstein, Casamatta et Giannoni — Using machine learning to estimate the heterogeneous impact of Airbnb on house prices: Evidence from Corsica, Journal of Housing Economics, mars 2025](https://www.sciencedirect.com/science/article/pii/S1051137725000038).
+- [Corse Net Infos — Création de l’Observatoire territorial du logement étudiant, 25 avril 2024](https://www.corsenetinfos.corsica/A-Corte-un-observatoire-territorial-du-logement-etudiant-un-outil-pour-repondre-aux-problemes-de-places_a77675.html).
+- [AirDNA — Offre locative de Corte, page commerciale évolutive](https://www.airdna.co/vacation-rental-data/app/fr/corsica/corte/supply).
+
+ATC : tableau communal p. 21 contrôlé sur la page du PDF. AUE : synthèse du 16 décembre, rapport intégral à obtenir. Ne pas raccorder offres actives et biens réservés ni interpréter les chiffres AirDNA changeants comme une série annuelle. Article scientifique : période 2014–2019, élasticité estimée dans le groupe isolant Corte, non mesure causale du dépeuplement.
+
 ## Extrait consulté : tome I, édition FeniXX
 
 [Extrait PDF de 37 pages, ISBN numérique 9782307352044](https://excerpts.numilog.com/books/9782307352044.pdf), vérifié le 9 décembre 2026. Original de 1989, ISBN 2-86523-025-2 ; exemplaire numérisé issu des collections de la BnF selon la notice de fin d'extrait.

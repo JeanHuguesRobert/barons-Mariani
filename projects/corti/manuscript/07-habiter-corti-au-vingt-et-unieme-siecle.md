@@ -5,7 +5,7 @@ affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 ai_assisted_by: ["ChatGPT GPT-6.2"]
 date: "2026-12-28"
 last_modified_at: "2026-12-28"
-version: "0.7"
+version: "0.8"
 status: working-paper
 document_role: source
 document_kind: manuscript-chapter
@@ -51,6 +51,11 @@ provenance:
     - "https://www.annuaire-mairie.fr/statistique-corte.html"
     - "https://www.map-france.com/Corte-20250/housing-Corte.html"
     - "https://www.insee.fr/fr/metadonnees/definition/c1068"
+    - "https://aue.corsica/actualites/meubles-de-tourisme-a-corte-letat-des-lieux/"
+    - "https://www.atc.corsica/wp-content/uploads/telechargements/cahier-du-tourisme-numero-10.pdf#page=11"
+    - "https://www.sciencedirect.com/science/article/pii/S1051137725000038"
+    - "https://www.corsenetinfos.corsica/A-Corte-un-observatoire-territorial-du-logement-etudiant-un-outil-pour-repondre-aux-problemes-de-places_a77675.html"
+    - "https://www.airdna.co/vacation-rental-data/app/fr/corsica/corte/supply"
 review:
   status: unreviewed
   reviewed_by: []
@@ -256,6 +261,20 @@ Le tableau POP T6 (lieu de résidence un an auparavant) nuance l’idée d’une
 
 Pour établir une diminution absolue du noyau de résidents durables, il faut disposer de séries comparables d’ancienneté de résidence dans la commune, idéalement par âge et sur dix ans ou davantage, ou suivre des cohortes de résidents. L’évolution de leur part relative et celle de leur nombre absolu doivent être distinguées. L’objectif est de mesurer la capacité de Corte à retenir ceux qu’elle accueille et à renouveler les générations qui y vivent durablement, et non d’opposer les habitants selon leur origine ou leur statut d’occupation.
 
+### Un double marché : étudiants et touristes
+
+À la demande de Jean Hugues Noël Robert, examinons le rôle des plateformes Airbnb, Vrbo/Abritel et autres intermédiaires dans la transformation du peuplement. Le Cahier du tourisme n° 10 de l’Agence du tourisme de la Corse (2022, p. 20–21) relève 382 offres actives à Corte en 2019 et 370 en 2021, soit −3 %. En 2021, 79 % des offres sont des appartements, principalement de petite capacité : la typologie correspond au parc recherché par les étudiants.
+
+Une étude de Daniel Brunstein, Georges Casamatta et Sauveur Giannoni, publiée en mars 2025 dans le Journal of Housing Economics, analyse les transactions immobilières et les annonces Airbnb de 2014 à 2019. Elle identifie Corte comme un marché particulier, associant la location étudiante en période universitaire et la location touristique estivale. Dans le groupe de quartiers statistiques isolant Corte, le modèle estime une élasticité des prix immobiliers à l’offre Airbnb de 0,196 : une hausse de 1 % des annonces correspond à un effet estimé d’environ 0,196 % sur les prix de vente, toutes choses égales dans le modèle. Ce résultat porte sur la période étudiée, non sur la variation effectivement observée depuis 2021.
+
+Une étude commandée par la commune à l’AUE a été présentée au conseil municipal le 30 novembre 2026. La synthèse publiée le 16 décembre indique un peu plus de 300 biens réservés au moins une fois en 2025 (5,4 % du parc immobilier), environ 1,8 million d’euros de chiffre d’affaires, un tarif moyen de 80 euros par jour et une durée moyenne de séjour de 3,75 nuits. Le marché se concentre en juillet et août et la croissance de l’offre n’est plus rapide en 2025. Les 58 % de propriétaires fonciers localisés à Corte et les 86 % localisés en Corse, chiffres portant sur l’ensemble du parc selon l’AUE, apportent un premier éclairage sur l’ancrage des propriétaires, mais ne donnent pas la répartition des logements touristiques selon le domicile des bailleurs.
+
+Les 382 et 370 offres actives de l’ATC ne sont pas strictement comparables aux biens effectivement réservés de l’AUE. Ces repères n’établissent pas une augmentation récente massive du nombre de meublés. La page commerciale AirDNA, dont le résultat indexé de septembre 2026 mentionnait 367 annonces et la version ouverte du 22 décembre 67, ne constitue pas une série homogène vérifiée : il faut obtenir les données mensuelles et leurs définitions avant de tirer une conclusion de cet écart.
+
+Le modèle économique de la double location peut favoriser les baux de durée universitaire et les logements meublés, au détriment de la stabilité annuelle, même sans conversion permanente en hébergement touristique. La cérémonie de création de l’OTLE en avril 2024 a documenté les difficultés du logement étudiant et l’interférence des calendriers touristique et universitaire. Le même appartement peut être une résidence principale au recensement de janvier et un meublé de tourisme en été. Il ne faut donc ni ajouter mécaniquement les logements touristiques aux résidences secondaires ni assimiler les touristes à la population municipale.
+
+L’hypothèse est ainsi étayée pour le fonctionnement du marché et les prix immobiliers, mais pas encore quantifiée pour le recul du nombre de résidents durables. Le rapport intégral de l’AUE, dont seule la synthèse publique a été consultée, est une priorité documentaire : rechercher la série 2016–2025 par quartier, le nombre de logements exclusivement touristiques, ceux à double usage, les calendriers de réservation et la répartition par type de propriétaire. Le croisement avec l’OTLE, le parc de logements familiaux et les données de taxe de séjour permettrait de mesurer les substitutions effectives plutôt que les seuls stocks d’annonces.
+
 ## Les nouveaux lieux du savoir
 
 Les campus Mariani et Grimaldi, les équipements de recherche et les lieux d’enseignement de la citadelle constituent aujourd’hui une géographie universitaire au sein de la ville. Le Palazzu Naziunale accueille la présidence de l’université : le siège historique des institutions paoliennes conserve ainsi un usage institutionnel. Le bâtiment Desanti, ouvert en 2016, rassemble notamment la bibliothèque universitaire ; le bâtiment Docteur Edmond Simeoni est inauguré en 2019. Un centre d’examen ouvre en 2024, et la caserne Padoue accueille le SILEX après sa rénovation en 2025.
@@ -298,3 +317,8 @@ L’histoire récente ne saurait être écrite depuis les seules statistiques. E
 - [Annuaire-Mairie — Statistiques historiques de Corte, reprise des RP1999 et RP2007](https://www.annuaire-mairie.fr/statistique-corte.html).
 - [Map-France — Logement à Corte, reprise du RP2007](https://www.map-france.com/Corte-20250/housing-Corte.html).
 - [Insee — Définition du statut d’occupation du logement](https://www.insee.fr/fr/metadonnees/definition/c1068).
+- [AUE — Meublés de tourisme à Corte : état des lieux, 16 décembre 2026](https://aue.corsica/actualites/meubles-de-tourisme-a-corte-letat-des-lieux/).
+- [Agence du tourisme de la Corse — Cahiers du tourisme 10, 2022, p. 20–21](https://www.atc.corsica/wp-content/uploads/telechargements/cahier-du-tourisme-numero-10.pdf#page=11).
+- [Brunstein, Casamatta et Giannoni — Using machine learning to estimate the heterogeneous impact of Airbnb on house prices: Evidence from Corsica, Journal of Housing Economics, mars 2025](https://www.sciencedirect.com/science/article/pii/S1051137725000038).
+- [Corse Net Infos — Création de l’Observatoire territorial du logement étudiant, 25 avril 2024](https://www.corsenetinfos.corsica/A-Corte-un-observatoire-territorial-du-logement-etudiant-un-outil-pour-repondre-aux-problemes-de-places_a77675.html).
+- [AirDNA — Offre locative de Corte, page commerciale évolutive](https://www.airdna.co/vacation-rental-data/app/fr/corsica/corte/supply).
