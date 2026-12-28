@@ -10,3 +10,6 @@ resources:
   - id: quatre-jours
     route: /ressources/quatre-jours.html
     source: projects/2038/magazine/2026-12-20-quatre-jours-en-ville.md
+  - id: perspectives-2026-12-28
+    route: /ressources/perspectives-2026-12-28.html
+    source: projects/2038/magazine/2026-12-28-perspectives.md

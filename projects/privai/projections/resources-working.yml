@@ -80,3 +80,6 @@ resources:
   - id: presomption-opacite-fautive
     route: /ressources/presomption-opacite-fautive.html
     source: research/presomption_opacite_fautive.md
+  - id: perspectives-2026-12-28
+    route: /ressources/perspectives-2026-12-28.html
+    source: projects/privai/magazine/2026-12-28-perspectives.md

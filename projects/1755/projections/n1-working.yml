@@ -3,7 +3,7 @@ projection_id: n1-working
 project: "1755"
 status: working
 frozen: false
-updated: "2026-12-25"
+updated: "2026-12-28"
 edition_identity: projections/edition-identity.json
 source_scope: corpus-public
 chapters:
@@ -13,6 +13,8 @@ chapters:
   - projects/1755/manuscript/n1/03-le-droit-ecrit-transformateur-et-la-separation-des-pouvoirs.md
   - projects/1755/manuscript/n1/04-la-reception-transnationale-boswell-rousseau-et-lamerique.md
   - projects/1755/manuscript/n1/05-epilogue-lheritage-et-les-possibles-contemporains.md
+magazine:
+  - projects/1755/magazine/2026-12-28-perspectives.md
 date: "2026-10-04"
 target_surface: "projects/1755/site/"
 language: fr

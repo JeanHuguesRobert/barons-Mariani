@@ -3,7 +3,7 @@ status: working
 frozen: false
 editorial_edit: true
 edition_identity: projections/edition-identity.json
-updated: '2026-12-25'
+updated: '2026-12-28'
 chapters:
 - manuscript/n1/00-qui-restera-souverain.md
 - manuscript/n1/01-mauvais-scenario-science-fiction.md
@@ -26,5 +26,6 @@ magazine:
 - magazine/2026-12-16-exil-et-confiance-capacitaire.md
 - magazine/2026-12-16-observatoire-liberte-cognitive.md
 - magazine/2026-12-25-transparence-procedurale.md
+- magazine/2026-12-28-perspectives.md
 annexes:
 - sources/README.md

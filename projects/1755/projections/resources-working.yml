@@ -46,6 +46,9 @@ resources:
   - id: n1-05-epilogue-lheritage-et-les-possibles-contemporains
     route: /ressources/n1-05-epilogue-lheritage-et-les-possibles-contemporains.html
     source: projects/1755/manuscript/n1/05-epilogue-lheritage-et-les-possibles-contemporains.md
+  - id: perspectives-2026-12-28
+    route: /ressources/perspectives-2026-12-28.html
+    source: projects/1755/magazine/2026-12-28-perspectives.md
 # Explicit dispositions for the first bounded text pilot, not exhaustive
 # Corpus reconciliation or an authorization to publish.
 dispositions:
