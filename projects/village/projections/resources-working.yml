@@ -10,3 +10,6 @@ resources:
   - id: homeostasie-habitat
     route: /ressources/homeostasie-habitat.html
     source: research/homeostasie_habitat.md
+  - id: perspectives-2026-12-29
+    route: /ressources/perspectives-2026-12-29.html
+    source: projects/village/magazine/2026-12-29-perspectives.md

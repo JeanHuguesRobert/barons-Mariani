@@ -20,6 +20,9 @@ resources:
   - id: electeur-synthetique
     route: /ressources/electeur-synthetique.html
     source: projects/privai/magazine/2026-10-04-illusion-electeur-synthetique.md
+  - id: perspectives-2026-12-29
+    route: /ressources/perspectives-2026-12-29.html
+    source: projects/institut/magazine/2026-12-29-perspectives.md
 dispositions:
   - schema: cogentia.delta-disposition/v0
     id: anciennes-transcriptions

@@ -3,7 +3,7 @@ id: n1-working
 status: working
 frozen: false
 title: "Sur les bords de l'Orta — numéro 1 en préparation"
-updated: "2026-11-16"
+updated: "2026-12-29"
 chapters:
   - manuscript/n1/00-une-vallee-a-lire.md
   - manuscript/n1/01-eau-memoire-et-paysages.md
@@ -11,5 +11,6 @@ chapters:
   - manuscript/n1/03-une-vallee-de-possibles.md
 magazine:
   - magazine/2026-11-16-un-livre-vivant-pour-lorta.md
+  - magazine/2026-12-29-perspectives.md
 annexes:
   - annexes/sources-et-questions-ouvertes.md

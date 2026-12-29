@@ -7,3 +7,6 @@ resources:
   - id: appel-contribution
     route: /ressources/appel-contribution.html
     source: projects/suicide-corse/manuscript/appel-a-contribution.md
+  - id: perspectives-2026-12-29
+    route: /ressources/perspectives-2026-12-29.html
+    source: projects/suicide-corse/manuscript/magazine-n4/2026-12-29-perspectives.md

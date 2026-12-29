@@ -7,3 +7,6 @@ resources:
   - id: pourquoi-orta
     route: /ressources/pourquoi-orta.html
     source: projects/orta/magazine/2026-11-16-un-livre-vivant-pour-lorta.md
+  - id: perspectives-2026-12-29
+    route: /ressources/perspectives-2026-12-29.html
+    source: projects/orta/magazine/2026-12-29-perspectives.md

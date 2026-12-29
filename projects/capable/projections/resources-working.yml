@@ -29,3 +29,6 @@ resources:
   - id: opacite-inexcusable
     route: /ressources/opacite-inexcusable.html
     source: projects/capable/doctrine/presomption-opacite-fautive.md
+  - id: perspectives-2026-12-29
+    route: /ressources/perspectives-2026-12-29.html
+    source: projects/capable/magazine/2026-12-29-perspectives.md
