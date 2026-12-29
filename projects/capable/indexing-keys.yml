@@ -1,0 +1,13 @@
+schema: living-book.index-key-policy/v0
+book: capable
+visibility: public
+add:
+  - id: effectivite
+    label: Effectivité
+    forms: [effectivité]
+  - id: capable-test
+    label: Capable Test
+    forms: [Capable Test]
+  - id: campagne-reel
+    label: Campagne du Réel
+    forms: [Campagne du Réel]

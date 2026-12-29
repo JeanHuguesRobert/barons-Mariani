@@ -1,0 +1,10 @@
+schema: living-book.index-key-policy/v0
+book: privai
+visibility: public
+add:
+  - id: liberte-cognitive
+    label: Liberté cognitive
+    forms: [liberté cognitive, libertés cognitives]
+  - id: personnes-morales-augmentees
+    label: Personnes morales augmentées
+    forms: [personne morale augmentée, personnes morales augmentées]
