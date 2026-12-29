@@ -440,7 +440,7 @@ A mask is not necessarily a lie. It may be the condition of appearing safely and
 
 A cloak is a certified mask: a controlled mode of visibility that hides what need not be exposed while preserving coherence, mandate, and responsibility.
 
-KYS, understood as Know Your Self or Know Your Signature, is not merely identity verification. It is contextual certification:
+KYS, understood as Know Your Self, is not merely identity verification. It is contextual certification:
 
 - is this persona stable?
 - is it coherent with a source?

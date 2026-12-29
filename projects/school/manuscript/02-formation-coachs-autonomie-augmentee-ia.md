@@ -20,7 +20,7 @@ Sa posture est celle d'un **accoucheur de souveraineté pratique** :
 - **Faire tiers et désamorcer l'anxiété technique :** Face à la complexité intimidante des démarches administratives ou des technologies énergétiques, le coach démythifie l'obstacle et redonne confiance dans l'intelligence manuelle et collective.
 - **S'effacer :** Le succès d'un coaching se mesure au moment où l'habitant n'a plus besoin du coach pour faire fonctionner ou réparer son habitat.
 
-## 2. Le diagnostic KYS (Know Your System)
+## 2. Le diagnostic KYS (Know Your Self)
 
 Avant toute intervention, le coach initie une démarche de diagnostic inspirée de la discipline KYS :
 

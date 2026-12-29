@@ -34,5 +34,5 @@ Alors que les systèmes techniques et administratifs deviennent de plus en plus 
 ## 2. Un programme à trois piliers
 
 1. **L'autonomie matérielle :** Maîtriser l'énergie en courant continu 48V, l'eau, le chauffage doux et les modes dégradés de l'habitat.
-2. **L'autonomie cognitive :** S'approprier la démarche KYS (Know Your System) et utiliser l'intelligence artificielle comme bouclier d'analyse sans abdication du discernement.
+2. **L'autonomie cognitive :** S'approprier la démarche KYS (Know Your Self) et utiliser l'intelligence artificielle comme bouclier d'analyse sans abdication du discernement.
 3. **L'autonomie civique :** Mettre en œuvre le Capable Test et bâtir des institutions communes polycentriques transparentes.

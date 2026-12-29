@@ -24,7 +24,7 @@ BLOC 1 : HOMÉOSTASIE DE L'HABITAT & RÉSEAUX DC-NATIVE
 - Conception des modes dégradés de survie en cas d'effondrement des réseaux centraux.
 
 BLOC 2 : AUTONOMIE COGNITIVE & INSTRUMENTS AGENTIQUES
-- Démarche KYS (Know Your System) : cartographier ses propres flux et dépendances.
+- Démarche KYS (Know Your Self) : cartographier ses propres flux et dépendances.
 - Configuration et déploiement d'assistants d'IA personnels locaux et souverains.
 - Audit adverse des systèmes d'information, des contrats d'assurance et des factures d'énergie.
 - Frontières éthiques Anti-Demos : assistance au calcul vs refus de la substitution humaine.

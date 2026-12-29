@@ -38,7 +38,7 @@ L'utilisateur souhaite bénéficier de l'assistance de l'IA pour négocier un co
 Une transmission excessive de contexte peut exposer des informations intimes et permettre des usages secondaires non souhaités. Ce risque doit être évalué au regard des données effectivement transmises et des conditions de traitement.
 
 ### 4. Outil / Contre-pouvoir mobilisé
-Le protocole **KYS (Know Your Source / Know Your System)** :
+Le protocole **KYS (Know Your Self)** :
 - La personne ne transmet jamais sa mémoire brute. Elle génère une **projection cognitive spécialisée**, bornée par une finalité unique (*purpose-specific*).
 - La projection est strictement temporaire, compartimentée et révocable.
 - Le Cogentigram structurel transmet des modes de raisonnement abstraits sans divulguer les données épisodiques privées.
