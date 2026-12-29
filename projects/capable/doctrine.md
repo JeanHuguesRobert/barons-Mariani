@@ -3,7 +3,7 @@ title: "Capable — Carte doctrinale"
 author: "Jean Hugues Noël Robert"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: "2026-09-26"
-last_modified_at: '2026-12-14'
+last_modified_at: '2026-12-29'
 status: "working-paper"
 language: "fr"
 license: "CC BY-SA 4.0"
@@ -65,6 +65,32 @@ Il s'agit d'une **proposition doctrinale contemporaine et d'une hypothèse insti
 ## Effectivité et crise de représentation — articulation du 12 décembre 2026
 
 La clarification du 16 novembre sur le changement des règles trouve un prolongement dans l'étude des écarts entre engagements publics et résultats. Le [Pacte Républicain d'Effectivité](doctrine/pacte-republicain-effectivite.md#effectivité-confiance-et-représentation--clarification-du-12-décembre-2026) documente l'hypothèse reliant ces écarts à la désillusion, à la défiance et au dégagisme, sans présumer une causalité unique. La [Démocratie capable](../../research/democratie_capable.md) distingue sanction, décision et correction ; la [Responsabilité d'effectivité](../../research/responsabilite_effectivite.md) examine la continuité du réexamen malgré les alternances. Le DALO et l'accessibilité fournissent des cas d'étude ; la confiance demeure une variable empirique distincte. L'article unique proposé le 12 novembre est inchangé.
+
+## Pluralisme Démocratique — clarification du Principal, 29 décembre 2026
+
+Jean Hugues Noël Robert distingue trois niveaux de son engagement :
+
+- **Le Petit Parti**, nom national de l'initiative dont U Pertitellu est le
+  nom cortenais, joue désormais selon les règles ordinaires des partis
+  politiques. Sa petite taille lui donne par nature vocation à se trouver
+  dans l'opposition, sauf rares cas ; le Principal indique que l'histoire
+  locale d'U Pertitellu confirme cette orientation.
+- **Le Mouvement Capable** intervient à l'échelle du Pluralisme Démocratique.
+  Il est transpartisan : sa finalité est de mettre gratuitement des outils
+  de propagande électorale à disposition de tous les candidats. Le Petit
+  Parti en est le premier utilisateur, sans privilège particulier.
+- **L'Association C.O.R.S.I.C.A.** : le Principal distingue totalement ses
+  engagements associatifs en qualité de président de ses engagements
+  politiques au sens électoral.
+
+Cette distinction est celle des finalités et des rôles déclarés par le
+Principal. L'antériorité d'usage du Petit Parti ne doit pas devenir un
+privilège dans les services communs. L'hébergement ou l'utilisation d'un
+même logiciel ne constitue pas un transfert d'autorité entre ces rôles.
+
+Traduction technique : voir la
+[matrice de parité Survey/Inseme](https://github.com/JeanHuguesRobert/inseme/blob/main/apps/platform/docs/LEPP_SURVEY_TO_INSEME_PARITY.md),
+notamment l'hébergement initial des incarnations civiques chez John.
 
 ## Fonction
 
