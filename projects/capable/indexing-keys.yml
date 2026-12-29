@@ -11,3 +11,6 @@ add:
   - id: campagne-reel
     label: Campagne du Réel
     forms: [Campagne du Réel]
+dismiss:
+  - label: A Conceptual Framework
+    reason: "Intitulé générique sans valeur d’entrée autonome dans ce Livre ; ne désigne pas le nom d’un concept."

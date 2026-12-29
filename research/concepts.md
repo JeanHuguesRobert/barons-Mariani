@@ -984,6 +984,49 @@ A conceptual representation technique acting as half a joke and half a cultural 
 **Related concepts:** Exploration rationnelle du Possible ; Test du Réel ; Double Lecture ; Livres Vivants ; Casa Mariani ; FractaCognition.
 
 ---
+
+---
+
+## Livre Vivant
+
+**Names:**
+- Livre Vivant
+- Livres Vivants
+- Living Book
+- Living Books
+
+**Type:** editorial system
+**Scope:** Global
+**Status:** Defined
+
+**Short definition:**
+Un système éditorial relié à un Corpus vivant, à ses lecteurs et au Réel, qui en produit des expressions lisibles et éventuellement figées, organise leur interrogation et permet aux traces imputables de transformer ses projections futures. Il ne se limite ni au texte ni au support imprimé.
+
+**Reference documents:**
+- [Livre Vivant](livre_vivant.md)
+
+---
+
+## Agent Mandaté
+
+**Names:**
+- Agent Mandaté
+- Agents Mandatés
+- Mandated Agent
+- Mandated Agents
+
+**Type:** delegated software agent
+**Scope:** Global
+**Status:** Defined
+
+**Short definition:**
+Un agent logiciel disposant d'une autonomie opérationnelle dans les limites d'un mandat explicite, traçable et révocable émanant d'un Principal. L'autonomie porte sur l'action ; le mandat fonde l'autorité. Cas logiciel du Handler Mandaté.
+
+**Reference documents:**
+- [Souveraineté, délégation et Agents Mandatés](souverainete_delegation_agents_mandates.md)
+
+---
+
 <!-- BEGIN_AUTO: backlinks -->
 ### Backlinks
 
