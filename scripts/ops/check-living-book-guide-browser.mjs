@@ -121,6 +121,10 @@ try{
   await wait("document.getElementById('log').children.length===2");
   assert.equal(await evaluate("document.querySelector('#log .guide-sources a')?.hostname"),"github.com",
     "Real browser must expose public source links");
+  assert(await evaluate("document.getElementById('agent-prompt').value.includes('/livres-vivants/capable/index')"),"Prompt is automatically prepared with the actual situated index");
+  await evaluate("document.getElementById('question').value='QUESTION NON ENVOYEE';document.getElementById('compose-agent').click()");
+  assert(await evaluate("document.getElementById('agent-prompt').value.includes('QUESTION NON ENVOYEE')"));
+  assert.equal(await evaluate("window.__guideTestCalls.length"),1,"Draft composition does not call the Guide");
   assert.equal(await evaluate("window.__guideTestCalls[0].profile"),"capable");
   assert.equal(await evaluate("window.__guideTestCalls[0].history.length"),0);
   assert.equal(await evaluate("localStorage.getItem('capable-guide-conversation')"),null);

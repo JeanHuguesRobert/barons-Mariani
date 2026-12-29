@@ -26,3 +26,9 @@
 - Une loi ne vaut que par ses effets réels vécus.
 - Le silence administratif ne prouve jamais l'inexistence d'un fait (règle R1).
 - Le Capable Test refuse tout score global automatique réducteur.
+
+## Exploration documentaire
+- Corpus situé : https://corpus.fractavolta.com/livres-vivants/capable
+- Index analytique : https://corpus.fractavolta.com/livres-vivants/capable/index
+- Navigation pour agents : https://corpus.fractavolta.com/livres-vivants/capable/llms.txt
+- Recherche : https://corpus.fractavolta.com/livres-vivants/capable/search?q=
