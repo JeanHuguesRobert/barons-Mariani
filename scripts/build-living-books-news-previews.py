@@ -309,7 +309,7 @@ def render_capable(paths, cfg):
         "</nav>"
     )
     parts = [
-        "<header><p><a href='https://capable.acorsica.org/'>Accueil du Livre Vivant</a></p><h1>Capable — Le Livre Vivant</h1>"
+        "<header><p><a href='https://capable.acorsica.org/'>Accueil du Livre Vivant</a> · <a href='https://corpus.fractavolta.com/livres-vivants/capable/index'>Index analytique</a> · <a href='https://corpus.fractavolta.com/livres-vivants/capable'>Corpus situé</a></p><h1>Capable — Le Livre Vivant</h1>"
         "<p class='lead'>Liberté, Égalité, Fraternité. Pour de vrai.</p>"
         "<p>Comment rendre les droits et les libertés réellement accessibles ? "
         "Ce Livre examine ce que les personnes et les territoires peuvent faire, "

@@ -48,7 +48,8 @@ def working_layer(repo, revision):
         "candidate-formats.json": files["capable-formats.json"],
         "en-preparation.html": owner.localize_site_page(page).encode(),
         "cases.html": cases.encode(), "magazine.html": magazine.encode(),
-        "annexes.html": annexes.encode(), **guide, **homepage}
+        "annexes.html": annexes.encode(), **guide, **homepage,
+        "llms.txt": owner.git_blob(repo, revision, "projects/capable/site/llms.txt")}
     config=json.loads(owner.git_blob(repo,revision,"projects/capable/site/homepage.json"))
     for name in config.get("managed_navigation_pages",[]):
         if not re.fullmatch(r"[a-z0-9-]+\.html",name) or name in ("book.html","n1.html","candidate.html","index.html"):
