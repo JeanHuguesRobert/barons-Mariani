@@ -1,8 +1,8 @@
 {
   "schema": "living-books.working-formats/v1",
   "status": "en-preparation-non-gele",
-  "source_sha256": "e895781ac8704eaee2d301b8d0820dc3639fd90a651c9d6e595b8375a3b5ce82",
-  "inputs": 60,
+  "source_sha256": "890749ce81a2ceb82d98f3561ef30d311d2b8e420a784d7fc90f2f61197d5194",
+  "inputs": 61,
   "edition_identity": {
     "schema": "living-book.edition-identity/v1",
     "book_id": "capable",
@@ -13,16 +13,16 @@
     "registry_revision": 1,
     "canonical_url": "https://capable.acorsica.org"
   },
-  "html_sha256": "2fe23e38c00aced4d1ac943a7fca483bb9ab3eb9b8f90b9173480a978614dc30",
+  "html_sha256": "3654722d87bfb834110216f54d0d07d08361e9dea13f6596b45a9bfa2e4fda52",
   "renderer_sha256": "2e75cca75dd0f3affd77fbc303d924623165eb73d0317409b3928b635ac7f9eb",
   "pdf": {
     "path": "capable.pdf",
-    "sha256": "5b54c20f63f90896a62472a1ce1b1268340acb27b67a2e776b13dcaa412b7bb8",
-    "bytes": 2056525
+    "sha256": "682bdc60f139904ac144c09e4bfde6b0e9882b7efe2e23afdd9bd818859a2c02",
+    "bytes": 2064054
   },
   "epub": {
     "path": "capable.epub",
-    "sha256": "7e5f1ffa9d8f7179c9ba276368cc006c4e2819e9122801d4f7221349036ed1f8",
-    "bytes": 166872
+    "sha256": "01c245df7892ad6d3c52236a079554f54ee08344d6991871c2149a8effa6dbb5",
+    "bytes": 167421
   }
 }

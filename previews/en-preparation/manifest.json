@@ -5,7 +5,7 @@
     {
       "id": "capable",
       "page": "capable.html",
-      "source_sha256": "e895781ac8704eaee2d301b8d0820dc3639fd90a651c9d6e595b8375a3b5ce82",
+      "source_sha256": "890749ce81a2ceb82d98f3561ef30d311d2b8e420a784d7fc90f2f61197d5194",
       "inputs": [
         {
           "path": "projects/capable/manuscript/00-ouverture.md",
@@ -138,6 +138,10 @@
         {
           "path": "projects/capable/magazine/historique/2026-10-05-lancement-du-mouvement-capable.md",
           "sha256": "643c1c6469dfff89eadd051bf2ed382560750074d6cab9d8c066f1a9d593c3a6"
+        },
+        {
+          "path": "projects/capable/magazine/2026-12-29-perspectives.md",
+          "sha256": "c827e5e4249e7a90ed6c6cef38d4dc43a15993e6e9b0f6f6a3a752bf4a9988bc"
         },
         {
           "path": "projects/capable/cases/README.md",
