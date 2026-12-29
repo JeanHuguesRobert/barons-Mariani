@@ -60,7 +60,10 @@
         "magazine.html",
         "annexes.html",
         "contribuer.html",
-        "mentions.html"
+        "mentions.html",
+        "guide.html",
+        "guide.js",
+        "styles.css"
       ]
     },
     "school": {

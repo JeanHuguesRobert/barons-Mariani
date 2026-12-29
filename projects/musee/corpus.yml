@@ -21,6 +21,7 @@ architecture:
   editions: projects/musee/editions/index.md
   projections: projects/musee/projections/
   site: projects/musee/site/
+  guide_profile: projects/musee/guide-profile.yml
   deploy: projects/musee/deploy/README.md
 sources:
   - id: musee-sources

@@ -31,3 +31,6 @@ footer{border-top:1px solid var(--line);background:white;color:var(--muted);font
 footer .inner{max-width:980px;margin:auto}
 .skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:white;padding:.6rem}
 @media(max-width:650px){main{margin:2rem auto 3rem}.top{align-items:flex-start;display:block}nav{margin-top:1rem}.lead{font-size:1.08rem}}
+
+/* Guide — existing shared browser client, Museum visual identity. */
+fieldset{border:1px solid var(--line);margin:1rem 0;padding:1rem}fieldset label{display:block}main form,main .card{margin:1rem 0}main textarea,main input[type=text]{display:block;width:100%;font:inherit;padding:.5rem;border:1px solid var(--line);border-radius:4px}main button{font:inherit;font-size:.9rem;padding:.45rem .8rem;margin:.25rem .25rem .25rem 0;border:1px solid var(--accent);border-radius:4px;background:var(--surface);color:var(--accent);cursor:pointer}main button:disabled{opacity:.55;cursor:default}.log{overflow-wrap:anywhere}.log p{white-space:pre-wrap}
