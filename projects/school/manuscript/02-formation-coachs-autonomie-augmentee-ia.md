@@ -1,4 +1,5 @@
 ---
+visibility: public
 title: "Former des coachs d'autonomie augmentée par IA"
 subtitle: "Partie II — Posture, diagnostic systémique KYS et amplification cognitive"
 author: "Jean Hugues Noël Robert, baron Mariani"

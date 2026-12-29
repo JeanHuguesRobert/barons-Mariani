@@ -1,4 +1,5 @@
 ---
+visibility: public
 title: "Curriculum modulaire et terrains pilotes d'expérimentation"
 subtitle: "Partie III — Architecture des modules d'apprentissage et validation sur le Réel"
 author: "Jean Hugues Noël Robert, baron Mariani"

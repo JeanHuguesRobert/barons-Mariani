@@ -3,20 +3,80 @@ id: preview-working
 book_id: school
 status: working
 frozen: false
-generated_at: '2026-10-04T18:12:36.092Z'
+generated_at: '2026-12-29T20:48:55.681Z'
 formats:
   html:
     path: projections/preview.html
-    sha256: 3d5c0d8269614f739d96fafb47fb92f60dda2c41257b7b483efe115b3f6965b5
-    size: 15500
+    sha256: a3bcf133600bd31b9ee5a74d018bc3d7b7b28705297a0f923442a0580778eea7
+    size: 48564
   pdf:
     path: projections/preview.pdf
-    sha256: 2826d8675e2904181f813f40b85236dbbf18679589c9004f4eb1d5f2bae963a1
-    size: 20105
+    sha256: bdd65d93ea2c6cf7367c95dea64e45bbd176d5bfa3f60eebd499c7b855568d9e
+    size: 32299
   epub:
     path: projections/preview.epub
-    sha256: 0712bffeafb5988d8191685ddf8b39884658c863507be336fb4ca7f2dd885718
-    size: 9570
+    sha256: dc5be2b9198ba6afaeae32972c1d1e5a85e23b19420329877e24dee297955690
+    size: 12531
+source_selection:
+  path: ../../../../../../home/ubuntu/barons-Mariani/projects/school/projections/reader-working.yml
+  sha256: 2bdd0c0606099b18ee0b540aad30f4227d1b0b7cbfca583917b614cea91f2c04
+sources:
+  - path: manuscript/01-doctrine-autonomie-de-capacite.md
+    part: Livre
+    sha256: 3cb5708203ac26ab9520039b9d492edffa477abc9d70a9b5e761b6336a85a03a
+  - path: manuscript/02-formation-coachs-autonomie-augmentee-ia.md
+    part: Livre
+    sha256: 7a11ba529ef6c41c13353d6fa606884cd1c798f5b9addf9011138a9d77ba465c
+  - path: manuscript/03-curriculum-et-terrains-pilotes.md
+    part: Livre
+    sha256: 0d3dcd3884e79f97a490d4aedcb0745379692d5f73b5dc0b02a0d28af6f1b5ef
+tract_model:
+  schema: living-book.tract-model/v1
+  book_id: school
+  model_id: school:contribution
+  mission:
+    kind: contribute-to-living-book
+    book_id: school
+    text: >-
+      Contribuer à ce Livre Vivant, afin d’enrichir, de corriger ou de prolonger
+      les connaissances qu’il transmet.
+  title: Mariani School of Autonomy
+  description: >
+    Livre Vivant consacré à la Mariani School of Autonomy (École Mariani de
+    l'Autonomie) et à la grammaire générative de l'Autonomie de Capacité.
+    Pédagogie de terrain, formation des coachs d'autonomie augmentée par IA,
+    homéostasie de l'habitat, et émancipation cognitive des personnes et
+    territoires.
+  contribution_url: https://school.acorsica.org/contribuer.html
+  canonical_url: https://school.acorsica.org/
+  state: model-not-singularized
+  edition_identity: null
+  cartouche:
+    width_mm: 100
+    height_mm: 45
+    qr_kind: generic-contribution
+    original_code: null
+    handwritten_code: null
+  model_sha256: 28a75822ccda0d3d40369643cb930c8ab8a27a45ce2dfc86a55fda530cb1db07
+  files:
+    tract.html:
+      sha256: 107e00021d3bc463eee600984173b43376ccb46d242372b4d94f5432cccd042b
+      size: 33466
+    tract.pdf:
+      sha256: 12fedb53ea8028ae929f562498f10746699723302f5a824c3f4c424b78237aba
+      size: 12899
+    tract-qr.svg:
+      sha256: cef59d7fcf8f8c9ad6dd902ce732b3436592eb692e81da13d75b8c97c47a7e70
+      size: 23436
+    index.html:
+      sha256: 2133177abc79226b1f6b96cd647560fce7d6a9b76906422210edfea1666b3791
+      size: 3001
+    biographie.html:
+      sha256: 67dd329690f5ca6b7cdda29c236fc35f078c641c1bec75b7ed932699064e6d3c
+      size: 2347
+    biographie.json:
+      sha256: 3d411ba68fc3447c9ab9df483e5f2812cec834976cea160a3160eea7f965ed36
+      size: 1555
 rule: >-
   This projection is a working preview in preparation. It does not constitute a
   frozen edition.

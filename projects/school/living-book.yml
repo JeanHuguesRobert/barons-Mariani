@@ -34,3 +34,6 @@ extensions:
   - cases
   - people-registry
   - living-book-press
+
+projection:
+  selection: projections/reader-working.yml

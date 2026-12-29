@@ -1,0 +1,8 @@
+schema: living-book.selection/v0
+status: working
+frozen: false
+updated: '2026-12-29'
+chapters:
+- manuscript/01-doctrine-autonomie-de-capacite.md
+- manuscript/02-formation-coachs-autonomie-augmentee-ia.md
+- manuscript/03-curriculum-et-terrains-pilotes.md

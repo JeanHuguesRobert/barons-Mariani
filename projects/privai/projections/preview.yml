@@ -3,20 +3,138 @@ id: preview-working
 book_id: privai
 status: working
 frozen: false
-generated_at: '2026-10-05T11:01:20.338Z'
+generated_at: '2026-12-29T20:48:55.451Z'
 formats:
   html:
     path: projections/preview.html
-    sha256: 5e1847d0f537488eae815d0f2e097bc7665ba22d22608f1de8513d06ee4e6741
-    size: 135306
+    sha256: cb92160916552421815a45e1036e5e4e315bd95fcf4390bd253b5a3fa54b8e57
+    size: 225335
   pdf:
     path: projections/preview.pdf
-    sha256: dda75038587255c1cfd5c40f8aa22bda3cd5865ead331ed4205ae3de4fe8ba30
-    size: 213007
+    sha256: d403ecb61f918cd98f01d89e028f059c35976e0fad5c26f2ab691289d3e803e2
+    size: 299561
   epub:
     path: projections/preview.epub
-    sha256: 32447ab5b33d9769fdde6d9b0204bad0022d08bf6cdfcb297e69c93b4f8bf3f1
-    size: 62019
+    sha256: ac28d1d869dd88fcae8c47f8e068d1698b21b5a14348b32b135c2765172e9dfe
+    size: 89311
+source_selection:
+  path: ../../../../../../home/ubuntu/barons-Mariani/projects/privai/projections/reader-working.yml
+  sha256: 4b0d663a405a29a4096f78d1a86b698e39dbd457fa1c39263570c524a863ad62
+sources:
+  - path: manuscript/n1/00-qui-restera-souverain.md
+    part: Livre
+    sha256: 507e9c0b06754169db35a44cb8b55c5268de888a42c197f2f568ee4f276fac8c
+  - path: manuscript/n1/01-mauvais-scenario-science-fiction.md
+    part: Livre
+    sha256: dae800208dfb782ba1476a5ad9a9fcabd6a676c8a902a0982aea107e43075e83
+  - path: manuscript/n1/02-asymetrie-est-deja-la.md
+    part: Livre
+    sha256: 6dfc585ccdad0aa151b935ed6246658115a88fbacf543faeb3a660404d42a321
+  - path: manuscript/n1/03-personne-morale-augmentee.md
+    part: Livre
+    sha256: 4e81a096b1085c6a8063201a8e2e07e55833b1cf1034d630f07ace8ad9c521ab
+  - path: manuscript/n1/04-liberte-formelle-capacite-reelle.md
+    part: Livre
+    sha256: 7b34b1780e0607918ecba3d070c2bd11de1b6acbb2ba97c5c0ed715fcf221ea3
+  - path: manuscript/n1/05-pathologie-du-secret.md
+    part: Livre
+    sha256: 4c0d7dc7cae8ba69466b810068c3e46786eecb680ea65470986d481ee17369ec
+  - path: manuscript/n2/05b-theorie-informationnelle-liberte-pouvoir.md
+    part: Livre
+    sha256: 1f9d9fe761f770cfe805d5f795d3dab5b721af04e1f49f2d1abf332a2d9c65f6
+  - path: manuscript/n1/06-prouver-face-a-une-machine-institutionnelle.md
+    part: Livre
+    sha256: 7a0000b846b13b8e4c265fe746affec4ccfcfc2ac9ccf7b6dc61e91529326ba9
+  - path: manuscript/n1/07-jumeau-numerique-souverain.md
+    part: Livre
+    sha256: a8d58298d36d6a2633f2e1084bd5736b86c84a114bbb70702d11ba6493cb863b
+  - path: manuscript/n1/07b-patrimoine-cognitif-personnel.md
+    part: Livre
+    sha256: 17472a7856c43244c9ef5711d901cb629e8fae457aaf88a4fb482380f7ff0c21
+  - path: manuscript/n1/08-kys-qui-a-le-droit-de-me-representer.md
+    part: Livre
+    sha256: df4117f38b567fe293ef44b5976d109f14dba3b2b1e6ad499cfe10d3efdc0ec2
+  - path: manuscript/n1/09-democratic-humans-in-the-loop.md
+    part: Livre
+    sha256: 0d8c0df35c0fe18b7af0e8bfd37f1ba8f08788a39c0813e278b8085d0efb518b
+  - path: manuscript/n1/10-infrastructure-est-ai-safety.md
+    part: Livre
+    sha256: af8018435ee798f9feb99cacaa50aa9010af10aa9f7f5228c6249a912f4f077b
+  - path: manuscript/n1/11-individus-capables-ensemble.md
+    part: Livre
+    sha256: 5c2debd7e776e7e09b6299e33316764c5c955025cee3545ee3211d8b23530c2e
+  - path: manuscript/n1/12-privai-comme-reality-test.md
+    part: Livre
+    sha256: dad1204b10cb3001e77e402b9b187cf858114aa7ec3c23aa62ac3367232a3340
+  - path: magazine/2026-12-16-consolider-le-livre.md
+    part: Magazine
+    sha256: 7f3afce08999bc21ab89b7aa74601824a4e1f45f070aebb8c3e9e24f0b6477ea
+  - path: magazine/2026-12-16-du-droit-aux-certifications.md
+    part: Magazine
+    sha256: efc59bc438d82199a0ff395a3d6fcc9764f203629dff22f789713d8c45d7059c
+  - path: magazine/2026-12-16-exil-et-confiance-capacitaire.md
+    part: Magazine
+    sha256: 0f97636e6883eb1d415514d28e42875e805f7c7de452fb134e6319a944ce2e60
+  - path: magazine/2026-12-16-observatoire-liberte-cognitive.md
+    part: Magazine
+    sha256: 2eb0bd5086c4c874a64b38e6837b2dd81e2eeba731d27d249df5a28231966a4a
+  - path: magazine/2026-12-25-transparence-procedurale.md
+    part: Magazine
+    sha256: b9cd08089c4782d3399f2e83034f54f2e90a0da0a917015c8ea687f72a08a383
+  - path: magazine/2026-12-28-perspectives.md
+    part: Magazine
+    sha256: d7365fd48701fc6aa051bf4b194c43d4b77ec6d45785ce4c4ac77be5676ff67c
+  - path: sources/README.md
+    part: Annexes
+    sha256: 84b1e24496c1b046614f559d1f881e016da9bb07641b7a63a3c4d9fcd33f150e
+tract_model:
+  schema: living-book.tract-model/v1
+  book_id: privai
+  model_id: privai:contribution
+  mission:
+    kind: contribute-to-living-book
+    book_id: privai
+    text: >-
+      Contribuer à ce Livre Vivant, afin d’enrichir, de corriger ou de prolonger
+      les connaissances qu’il transmet.
+  title: PrivAI — L'illusion de l'électeur synthétique et la souveraineté humaine
+  description: >
+    Livre Vivant exposant la doctrine Anti-Demos et la Democratic AI Safety :
+    défense de la souveraineté humaine contre les personnes morales augmentées
+    par l'IA, refus de l'électeur synthétique et de la capture algorithmique des
+    corps délibérants, et protocoles d'audit de systèmes cognitifs (KYS).
+  contribution_url: https://privai.acorsica.org/contribuer.html
+  canonical_url: https://privai.acorsica.org/
+  state: model-not-singularized
+  edition_identity:
+    edition_id: 2d196b7a-aa18-426f-9b46-e55a19917177
+    code: 362-XJX-DT4
+  cartouche:
+    width_mm: 100
+    height_mm: 45
+    qr_kind: generic-contribution
+    original_code: null
+    handwritten_code: null
+  model_sha256: c7028d08e0c3b994e24b9182eb35dc9e84bf3fb7deef583425afc7e0e9d06eb4
+  files:
+    tract.html:
+      sha256: 29ac015efb7bc3272e5b5716f4c38caf443e09ede4263f8e67bd4aca611ea795
+      size: 33254
+    tract.pdf:
+      sha256: 7f0ec1518003a140641a0df33e11b7cef47036998ab2ed1c47db5fc493c93e41
+      size: 12853
+    tract-qr.svg:
+      sha256: 17cf3c69131f1d7e587987fcb3fd58c58ddb77b0daf5abb8770f40fde3225366
+      size: 23143
+    index.html:
+      sha256: c430e8ef5a4a11bd502f762aeed40c4eff7366177a8d058d3881fa90260d3838
+      size: 3119
+    biographie.html:
+      sha256: e92508158cac75d207c74d60ca121173737e8608a1c73ea643737c8e24e76f81
+      size: 2465
+    biographie.json:
+      sha256: 74719f5bb73983bc7fd1693f709ec3d5ba7de9680fe2e8e4e27cdd2cf063f5f5
+      size: 1555
 rule: >-
   This projection is a working preview in preparation. It does not constitute a
   frozen edition.

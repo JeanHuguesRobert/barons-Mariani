@@ -1,4 +1,5 @@
 ---
+visibility: public
 title: "L'Autonomie de Capacité : doctrine, genèse et grammaire générative"
 subtitle: "Partie I — Du statut juridique formel aux capacités réelles d'action et d'émancipation"
 author: "Jean Hugues Noël Robert, baron Mariani"

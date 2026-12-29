@@ -66,13 +66,15 @@
     "school": {
       "origin_slug": "school",
       "canonical_host": "school.acorsica.org",
+      "working_projection": true,
+      "legacy_working_revision": "be8b57f71066fbbb083c0889b50021cedd5dcf1b",
       "managed_site_files": [
         "magazine.html",
         "index.html",
         "annexes.html",
-        "contribuer.html"
-      ],
-      "legacy_preview": true
+        "contribuer.html",
+        "projections/preview.html"
+      ]
     },
     "commons": {
       "origin_slug": "commons",
