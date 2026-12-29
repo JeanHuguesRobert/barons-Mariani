@@ -1426,6 +1426,9 @@ resources:
   - id: gaffori-enquete-2026-11-18
     route: /ressources/gaffori-enquete-2026-11-18.html
     source: projects/1755/sources/gaffori-descendance-enquete-2026-11-18.md
+  - id: perspectives-2026-12-29
+    route: /ressources/perspectives-2026-12-29.html
+    source: projects/rise-and-fall/magazine/2026-12-29-perspectives.md
 # Explicit dispositions for the first bounded text pilot, not exhaustive
 # Corpus reconciliation or an authorization to publish.
 dispositions:

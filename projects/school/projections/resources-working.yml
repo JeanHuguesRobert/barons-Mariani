@@ -5,3 +5,6 @@ resources:
   - id: minesteggio-la-gaude
     route: /ressources/minesteggio-la-gaude.html
     source: research/mariani_school_sites_minesteggio_la_gaude.md
+  - id: perspectives-2026-12-29
+    route: /ressources/perspectives-2026-12-29.html
+    source: projects/school/magazine/2026-12-29-perspectives.md

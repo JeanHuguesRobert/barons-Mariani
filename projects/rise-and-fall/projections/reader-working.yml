@@ -2,7 +2,7 @@
   "schema": "living-book.selection/v0",
   "status": "working",
   "frozen": false,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "source_scope": "corpus-public",
   "chapters": [
     "projects/rise-and-fall/manuscript/book/00-ouverture.md",
@@ -15,5 +15,8 @@
     "projects/rise-and-fall/manuscript/book/07-chronologie-et-bifurcations.md",
     "projects/rise-and-fall/manuscript/book/08-questions-ouvertes.md",
     "projects/rise-and-fall/manuscript/book/09-les-casabianca.md"
+  ],
+  "magazine": [
+    "projects/rise-and-fall/magazine/2026-12-29-perspectives.md"
   ]
 }

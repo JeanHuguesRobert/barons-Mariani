@@ -41,6 +41,7 @@
         "/ressources/gaffory-annuaire.html"
       ],
       "managed_site_files": [
+        "revolutions-lumineuses.html",
         "index.html",
         "contribuer.html"
       ]
@@ -66,6 +67,7 @@
       "origin_slug": "school",
       "canonical_host": "school.acorsica.org",
       "managed_site_files": [
+        "magazine.html",
         "index.html",
         "annexes.html",
         "contribuer.html"

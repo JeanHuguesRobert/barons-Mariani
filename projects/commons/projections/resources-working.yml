@@ -59,3 +59,6 @@ resources:
   - id: case-10-canaux-et-consorzi-eau-corse
     route: /ressources/case-10-canaux-et-consorzi-eau-corse.html
     source: projects/commons/cases/case-10-canaux-et-consorzi-eau-corse.md
+  - id: perspectives-2026-12-29
+    route: /ressources/perspectives-2026-12-29.html
+    source: projects/commons/magazine/2026-12-29-perspectives.md
