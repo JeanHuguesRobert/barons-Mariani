@@ -8,3 +8,6 @@ add:
   - id: personnes-morales-augmentees
     label: Personnes morales augmentées
     forms: [personne morale augmentée, personnes morales augmentées]
+dismiss:
+  - label: son propre
+    reason: Fragment grammatical sans autonomie comme entrée d’index de PrivAI.
