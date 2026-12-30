@@ -20,6 +20,16 @@ ai_assisted_by:
 publication:
   destination: Les Carnets du baron Mariani
   platform: substack
+  tags:
+    - ia
+    - ai safety
+    - autonomie
+    - cogentia
+    - jumeau numérique
+    - privai
+    - souveraineté
+    - transparence
+    - éthique
   author_reviewed: false
   published: false
 provenance:
