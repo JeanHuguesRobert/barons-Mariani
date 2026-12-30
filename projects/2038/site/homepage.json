@@ -42,6 +42,20 @@
   },
   "focus_panels": [
     {
+      "id": "plateforme-civique",
+      "eyebrow": "Participation citoyenne · En développement",
+      "title": "Le Petit Parti à l’échelle de la Corse",
+      "text": "Corsica2038 est l’incarnation corse du Petit Parti, aux côtés du Petit Parti à l’échelle nationale et d’U Pertitellu à Corte. Ces trois instances utilisent la même plateforme citoyenne générique Inseme, avec leurs identités, données et décisions propres. Ici, le Livre Vivant est déjà accessible ; l’interface citoyenne (inscription, propositions, consultations, Wiki collaboratif et missions) reste en développement. La priorité actuelle est donnée à l’ouverture progressive des instances nationale et cortenaise. Vous pouvez dès maintenant lire le Livre, explorer ses sources et contribuer à son enquête.",
+      "action": {
+        "label": "Le Petit Parti · France",
+        "href": "https://lepp.baronsmariani.org/"
+      },
+      "source": {
+        "label": "U Pertitellu · Corte",
+        "href": "https://pertitellu.baronsmariani.org/"
+      }
+    },
+    {
       "id": "edition-1",
       "eyebrow": "N° 1 · 25 décembre 2026",
       "title": "Une Corse capable",
