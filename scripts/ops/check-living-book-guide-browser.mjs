@@ -8,7 +8,8 @@ import net from "node:net";
 import {spawn} from "node:child_process";
 
 import {fileURLToPath} from "node:url";
-const root=process.env.GUIDE_REPO_ROOT || path.resolve(path.dirname(fileURLToPath(import.meta.url)),"../..");
+const root=process.env.GUIDE_REPO_ROOT || fs.realpathSync(path.resolve(path.dirname(fileURLToPath(import.meta.url)),"../.."));
+const cogentiaRoot=process.env.GUIDE_FACTORY_ROOT || path.resolve(root,"../cogentia");
 const dir=fs.mkdtempSync(path.join(os.tmpdir(),"guide-cdp-"));
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 async function freePort(){
@@ -18,9 +19,9 @@ async function freePort(){
 const port=await freePort();
 const server=http.createServer((req,res)=>{
   const url=new URL(req.url,"http://localhost");
-  const m=/^\/(capable|privai|musee)\/([a-z0-9-]+\.(html|js|css))$/.exec(url.pathname);
+  const m=/^\/(capable|privai|musee|school|cogentia)\/([a-z0-9-]+\.(html|js|css))$/.exec(url.pathname);
   if(!m){res.writeHead(404);return res.end("Not found")}
-  const file=path.join(root,"projects",m[1],"site",m[2]);
+  const file=path.join(m[1]==="cogentia"?cogentiaRoot:root,"projects",m[1],"site",m[2]);
   if(!fs.existsSync(file)){res.writeHead(404);return res.end("Missing")}
   const mime=m[3]==="html"?"text/html; charset=utf-8":m[3]==="js"?"text/javascript; charset=utf-8":"text/css";
   res.writeHead(200,{"Content-Type":mime,"Cache-Control":"no-store"});
@@ -165,12 +166,27 @@ try{
   assert.equal(await evaluate("window.__guideTestCalls.length"),0,"Museum personal agent works independently of Guide");
   await evaluate("document.getElementById('agent-prompt').value='';window.fetch=async()=>{throw Error('offline')};document.querySelector('#ask button[type=submit]').click()");
   await wait("document.getElementById('agent-prompt').value.includes('/livres-vivants/musee/index') && document.getElementById('guide-status').textContent.includes('interrompue')");
+  for(const book of ["school","cogentia"]){
+    await visit(book);
+    await evaluate("document.getElementById('question').value='QUESTION NON ENVOYEE';document.getElementById('compose-agent').click()");
+    assert(await evaluate("document.getElementById('agent-prompt').value.includes('/livres-vivants/"+book+"/index')"));
+    assert.equal(await evaluate("window.__guideTestCalls.length"),0);
+    await evaluate("document.querySelector('#ask button[type=submit]').click()");
+    await wait("document.getElementById('log').children.length===2");
+    assert(await evaluate("document.getElementById('agent-prompt').value.includes('/livres-vivants/"+book+"/index')"));
+    await evaluate("document.getElementById('question').value='PANNE';document.getElementById('agent-prompt').value='';window.fetch=async()=>{throw Error('offline')};document.querySelector('#ask button[type=submit]').click()");
+    await wait("document.getElementById('agent-prompt').value.includes('/livres-vivants/"+book+"/index') && document.getElementById('guide-status').textContent.includes('interrompue')");
+    await cdp("Page.navigate",{url:"http://127.0.0.1:"+port+"/"+book+"/assistants.html"});
+    await wait("document.readyState==='complete' && !!document.getElementById('copy-prompt')");
+    assert(await evaluate("document.getElementById('prompt').value.includes('/livres-vivants/"+book+"/index')"));
+    console.log("INDEPENDENT_AGENT_PATH_PASS",book);
+  }
   await cdp("Emulation.setDeviceMetricsOverride",{width:1280,height:800,deviceScaleFactor:1,mobile:false});
   await visit("capable");
   const desktop=await evaluate("({innerWidth:innerWidth,bodyWidth:document.documentElement.scrollWidth,buttons:document.querySelectorAll('button').length})");
   assert(desktop.innerWidth>=1200);
   console.log("DESKTOP_RENDER_PASS",JSON.stringify(desktop));
-  console.log("LIVING_BOOK_GUIDE_REAL_CHROMIUM_PASS",JSON.stringify({mobile:3,desktop:1,profileIsolation:true,legacyMigration:true,localConsent:true,sessionPurge:true,agentConsent:true,cancel:true}));
+  console.log("LIVING_BOOK_GUIDE_REAL_CHROMIUM_PASS",JSON.stringify({mobile:5,desktop:1,profileIsolation:true,legacyMigration:true,localConsent:true,sessionPurge:true,agentConsent:true,cancel:true}));
 }finally{
   try{ws?.close()}catch{}
   // Terminate the whole Chrome process group, including renderer helpers.

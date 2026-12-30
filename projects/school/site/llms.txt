@@ -5,3 +5,9 @@
 - Canonical: https://school.acorsica.org/
 - Corpus: https://github.com/JeanHuguesRobert/barons-Mariani/tree/main/projects/school
 - License: CC BY-SA 4.0
+- Guide: https://school.acorsica.org/guide.html
+- Avec votre IA: https://school.acorsica.org/assistants.html
+- Corpus situé: https://corpus.fractavolta.com/livres-vivants/school
+- Index analytique: https://corpus.fractavolta.com/livres-vivants/school/index
+- Navigation: https://corpus.fractavolta.com/livres-vivants/school/llms.txt
+- Recherche: https://corpus.fractavolta.com/livres-vivants/school/search?q=

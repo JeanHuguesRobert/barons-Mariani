@@ -147,3 +147,15 @@ footer {
   color: var(--muted);
   background: #fff;
 }
+
+/* Interactive Guide and compact navigation. */
+header.site { flex-wrap: wrap; gap: .75rem; }
+header.site nav { display: flex; flex-wrap: wrap; gap: .5rem 1rem; }
+header.site nav a { margin-left: 0; }
+main textarea, main input[type=text] { display: block; width: 100%; box-sizing: border-box; max-width: 100%; font: inherit; padding: .5rem; }
+main button { font: inherit; margin: .25rem .25rem .25rem 0; padding: .4rem .7rem; cursor: pointer; }
+fieldset { border: 1px solid var(--border); min-width: 0; }
+fieldset label { display: block; }
+.log { overflow-wrap: anywhere; }
+.log p { white-space: pre-wrap; }
+@media (max-width: 760px) { header.site { padding: .75rem 1rem; } main { padding: 0 1rem; } }

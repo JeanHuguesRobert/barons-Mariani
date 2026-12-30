@@ -78,7 +78,16 @@
         "index.html",
         "annexes.html",
         "contribuer.html",
-        "projections/preview.html"
+        "projections/preview.html",
+        "guide.html",
+        "guide.js",
+        "assistants.html",
+        "homepage.css",
+        "homepage.json",
+        "llms.txt",
+        "sitemap.xml",
+        "styles.css",
+        "mentions.html"
       ]
     },
     "commons": {
