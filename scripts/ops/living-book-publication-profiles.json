@@ -63,7 +63,9 @@
         "mentions.html",
         "guide.html",
         "guide.js",
-        "styles.css"
+        "styles.css",
+        "assistants.html",
+        "llms.txt"
       ]
     },
     "school": {

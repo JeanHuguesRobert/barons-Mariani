@@ -1,0 +1,18 @@
+# Musée Mariani des Possibles — Livre Vivant
+
+> Un écomusée en construction à Minesteggio, Corte : expérimenter et transmettre les savoir-faire corses.
+
+## Surfaces principales
+- Accueil : https://museum.baronsmariani.org/
+- Livre : https://museum.baronsmariani.org/book.html
+- Journal : https://museum.baronsmariani.org/magazine.html
+- Ressources : https://museum.baronsmariani.org/ressources/index.html
+- Guide : https://museum.baronsmariani.org/guide.html
+- Avec votre IA : https://museum.baronsmariani.org/assistants.html
+- Participer : https://museum.baronsmariani.org/contribuer.html
+
+## Exploration documentaire
+- Corpus situé : https://corpus.fractavolta.com/livres-vivants/musee
+- Index analytique : https://corpus.fractavolta.com/livres-vivants/musee/index
+- Navigation pour agents : https://corpus.fractavolta.com/livres-vivants/musee/llms.txt
+- Recherche : https://corpus.fractavolta.com/livres-vivants/musee/search?q=

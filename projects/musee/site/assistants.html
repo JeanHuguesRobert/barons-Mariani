@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avec votre IA — Musée Mariani des Possibles</title>
+<meta name="description" content="Choisissez votre propre assistant et explorez les sources du Musée sans passer par le Guide.">
+<link rel="canonical" href="https://museum.baronsmariani.org/assistants.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Avec votre IA — Musée Mariani des Possibles">
+<meta property="og:description" content="Choisissez votre propre assistant et explorez les sources du Musée sans passer par le Guide.">
+<meta property="og:url" content="https://museum.baronsmariani.org/assistants.html">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body >
+<a class="skip" href="#contenu">Aller au contenu principal</a>
+<header><div class="top"><a class="brand" href="index.html">M · Musée Mariani des Possibles</a><nav aria-label="Navigation principale">
+<a href="book.html">Livre</a>
+<a href="magazine.html">Journal</a>
+<a href="contribuer.html">Participer</a>
+<a href="guide.html">Guide</a>
+<a href="assistants.html" aria-current="page">Avec votre IA</a>
+<a href="https://corpus.fractavolta.com/livres-vivants/musee">Corpus et index</a>
+</nav></div></header>
+<main id="contenu" >
+<section class="inner-page">
+ <p class="eyebrow">ASSISTANCE À LA LECTURE</p>
+ <h1>Explorer Musée Mariani des Possibles avec votre assistant</h1><p class="hero-lead">Choisissez votre propre assistant et explorez les sources du Musée sans passer par le Guide.</p>
+ <ol class="steps"><li>Choisissez l'assistant que vous utilisez habituellement.</li>
+ <li>Copiez ce contexte dans votre conversation.</li>
+ <li>Choisissez votre question, demandez des sources et faites-vous votre propre opinion.</li></ol>
+ <div class="provider-list"><a class="provider-link" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT<span aria-hidden="true"> ↗</span></a><a class="provider-link" href="https://claude.ai/" target="_blank" rel="noopener noreferrer">Claude<span aria-hidden="true"> ↗</span></a><a class="provider-link" href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">Gemini<span aria-hidden="true"> ↗</span></a><a class="provider-link" href="https://grok.com/" target="_blank" rel="noopener noreferrer">Grok<span aria-hidden="true"> ↗</span></a><a class="provider-link" href="#contexte">Autre assistant</a></div>
+ <div id="contexte" class="prompt-panel">
+ <label for="prompt">Contexte à transmettre à votre assistant</label>
+ <textarea id="prompt" rows="17" readonly>Je souhaite explorer le Musée Mariani des Possibles, le domaine de Minesteggio et les savoir-faire corses, avec mon propre assistant.
+
+Accueil : https://museum.baronsmariani.org/
+Livre : https://museum.baronsmariani.org/book.html
+Ressources documentaires : https://museum.baronsmariani.org/ressources/index.html
+Corpus situé : https://corpus.fractavolta.com/livres-vivants/musee
+Index analytique : https://corpus.fractavolta.com/livres-vivants/musee/index
+Navigation pour agents : https://corpus.fractavolta.com/livres-vivants/musee/llms.txt
+Recherche : https://corpus.fractavolta.com/livres-vivants/musee/search?q= (ajoute les termes de recherche)
+
+Lis les sources accessibles ; si tu ne peux pas les consulter, demande-moi les extraits utiles. Cite les documents consultés. Distingue les expériences observées, les savoir-faire documentés, les projets et les hypothèses. Propose-moi trois parcours : découvrir Minesteggio et son histoire, explorer un atelier ou un Possible, ou envisager une contribution. Je choisis mes questions et les suites à leur donner.</textarea>
+ <button type="button" class="action-primary copy-button" id="copy-prompt">Copier le contexte</button>
+ <span id="copy-status" role="status" aria-live="polite"></span>
+ <p class="prompt-help">Le texte peut aussi être sélectionné et copié manuellement. Aucun dialogue n'est transmis par ce site.</p>
+ </div>
+ <p class="reading-link">Vous préférez un dialogue sur place ? <a href="guide.html">Ouvrir le Guide de Musée Mariani des Possibles</a>. Ou <a href="index.html">retourner à l'accueil</a>.</p>
+</section>
+<script>
+(() => {
+  const button = document.getElementById('copy-prompt');
+  const box = document.getElementById('prompt');
+  const status = document.getElementById('copy-status');
+  button.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(box.value);
+      status.textContent = 'Contexte copié. Vous pouvez le coller dans votre assistant.';
+    } catch (_) {
+      box.focus(); box.select();
+      status.textContent = 'Texte sélectionné : copiez-le avec Ctrl+C (ou le menu du navigateur).';
+    }
+  });
+})();
+</script>
+</main>
+<footer><div class="inner">
+<p>Musée Mariani des Possibles · Institut Mariani / C.O.R.S.I.C.A.</p>
+<p><a href="mentions.html">Mentions éditoriales</a> · <a href="https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/musee/README.md">Sources du projet</a></p>
+</div>  <p><a href="https://corpus.fractavolta.com/">Notre Corpus vivant</a></p>
+</footer>
+</body>
+</html>

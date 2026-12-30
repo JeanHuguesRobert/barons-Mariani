@@ -18,7 +18,7 @@ async function freePort(){
 const port=await freePort();
 const server=http.createServer((req,res)=>{
   const url=new URL(req.url,"http://localhost");
-  const m=/^\/(capable|privai)\/([a-z0-9-]+\.(html|js|css))$/.exec(url.pathname);
+  const m=/^\/(capable|privai|musee)\/([a-z0-9-]+\.(html|js|css))$/.exec(url.pathname);
   if(!m){res.writeHead(404);return res.end("Not found")}
   const file=path.join(root,"projects",m[1],"site",m[2]);
   if(!fs.existsSync(file)){res.writeHead(404);return res.end("Missing")}
@@ -159,12 +159,18 @@ try{
   assert.equal(await evaluate("localStorage.getItem('privai-guide-opt-in')"),null);
   assert(await evaluate("!!localStorage.getItem('capable-guide-conversation')"),"PrivAI purge must not erase Capable");
   console.log("MOBILE_INTERACTION_PASS",JSON.stringify({book:"privai",requests:4,migration:true,consent:true,erase:true,cancel:true}));
+  await visit("musee");
+  await evaluate("document.getElementById('question').value='Question sur Minesteggio';document.getElementById('compose-agent').click()");
+  assert(await evaluate("document.getElementById('agent-prompt').value.includes('/livres-vivants/musee/index')"));
+  assert.equal(await evaluate("window.__guideTestCalls.length"),0,"Museum personal agent works independently of Guide");
+  await evaluate("document.getElementById('agent-prompt').value='';window.fetch=async()=>{throw Error('offline')};document.querySelector('#ask button[type=submit]').click()");
+  await wait("document.getElementById('agent-prompt').value.includes('/livres-vivants/musee/index') && document.getElementById('guide-status').textContent.includes('interrompue')");
   await cdp("Emulation.setDeviceMetricsOverride",{width:1280,height:800,deviceScaleFactor:1,mobile:false});
   await visit("capable");
   const desktop=await evaluate("({innerWidth:innerWidth,bodyWidth:document.documentElement.scrollWidth,buttons:document.querySelectorAll('button').length})");
   assert(desktop.innerWidth>=1200);
   console.log("DESKTOP_RENDER_PASS",JSON.stringify(desktop));
-  console.log("LIVING_BOOK_GUIDE_REAL_CHROMIUM_PASS",JSON.stringify({mobile:2,desktop:1,profileIsolation:true,legacyMigration:true,localConsent:true,sessionPurge:true,agentConsent:true,cancel:true}));
+  console.log("LIVING_BOOK_GUIDE_REAL_CHROMIUM_PASS",JSON.stringify({mobile:3,desktop:1,profileIsolation:true,legacyMigration:true,localConsent:true,sessionPurge:true,agentConsent:true,cancel:true}));
 }finally{
   try{ws?.close()}catch{}
   // Terminate the whole Chrome process group, including renderer helpers.
