@@ -5,7 +5,7 @@ author: "Jean Hugues Noël Robert, baron Mariani — attribution éditoriale can
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-12-30'
 last_modified_at: '2026-12-30'
-version: '0.2'
+version: '0.3'
 status: "draft — public research candidate for Les Carnets du baron Mariani (not published on Substack)"
 license: CC BY-SA 4.0
 language: fr
@@ -35,6 +35,10 @@ provenance:
     - https://github.com/JeanHuguesRobert/cogentia/blob/main/research/act_mandate_responsibility.md
     - https://github.com/JeanHuguesRobert/cogentia/blob/main/research/derived_products.md
     - https://github.com/JeanHuguesRobert/operium/issues/75
+    - https://doi.org/10.1177/19401612241308697
+    - https://proceedings.mlr.press/v306/sharma26a.html
+    - https://pubmed.ncbi.nlm.nih.gov/40339114/
+    - https://corp.oup.com/news/supporting-researchers-to-disclose-ai-use-with-confidence/
 target_audience: lecteurs généralistes et utilisateurs d'assistants IA
 target_scene: public
 document_function: article de vulgarisation et proposition de recherche
@@ -105,6 +109,8 @@ En 2026, une [étude publiée dans Science Advances](https://pubmed.ncbi.nlm.nih
 
 Une [recherche publiée à l'ICML en 2026](https://proceedings.mlr.press/v306/sharma26a.html), portant sur 1,5 million de conversations avec Claude, a étudié des situations présentant un potentiel de désémancipation : distorsion des croyances, substitution de jugements de valeur et transfert de décisions. Les auteurs observent aussi que certaines de ces interactions recueillent davantage d'approbation immédiate. La satisfaction à court terme n'est donc pas un indicateur suffisant de l'autonomie à long terme.
 
+Les auteurs constatent également une augmentation dans le temps de la fréquence des situations présentant ce potentiel de désémancipation. Les formes les plus sévères représentent moins d'une conversation sur mille dans leur analyse, avec des différences importantes selon les domaines. Ce résultat porte sur Claude et sur un potentiel identifié dans les échanges : ce n'est pas une mesure de la perte d'autonomie effective de tous les utilisateurs. Mais il invite à étudier les effets dans la durée, et non seulement la qualité apparente de chaque réponse.
+
 Ces travaux ne signifient pas que toute influence exercée par une IA est nuisible. Apprendre, c'est aussi accepter de changer d'avis. Mais il y a une différence entre être convaincu par des arguments que l'on peut examiner et voir ses décisions progressivement orientées sans pouvoir identifier l'origine de cette orientation.
 
 L'AI Safety, la sûreté de l'intelligence artificielle, ne concerne pas seulement les risques que des machines très puissantes pourraient faire courir à l'humanité. Elle commence aussi chez soi.
@@ -116,6 +122,10 @@ Au moment même où ces questions deviennent importantes, un autre phénomène s
 En 2025, une [étude publiée dans les PNAS](https://pubmed.ncbi.nlm.nih.gov/40339114/) a montré, à travers quatre expériences portant sur 4 439 participants, que le recours à l'IA pouvait dégrader l'appréciation de la compétence et de la motivation de ses utilisateurs.
 
 En septembre 2026, une [enquête d'Oxford University Press](https://corp.oup.com/news/supporting-researchers-to-disclose-ai-use-with-confidence/), portant sur plus de 2 600 chercheurs, rapportait que 44 % craignaient une dévalorisation de leurs travaux s'ils déclaraient leur utilisation de l'IA ; seuls 36 % en conservaient une documentation.
+
+Voilà un cercle vicieux possible : si l'usage de l'IA nuit à la réputation, il devient individuellement avantageux de le dissimuler. Mais plus ceux qui l'utilisent avec succès le cachent, moins les autres peuvent découvrir ce qu'elle permet effectivement d'accomplir. La dissimulation entretient ainsi les préjugés qui l'encouragent.
+
+Dans le domaine des médias, une [étude de Benjamin Toff et Felix M. Simon](https://doi.org/10.1177/19401612241308697) apporte un éclairage complémentaire : dans leur expérience, signaler le recours à l'IA réduisait la confiance perçue, mais rendre accessibles les sources utilisées compensait en grande partie cet effet. La transparence sur les conditions de production d'un texte est donc plus instructive qu'une simple étiquette « IA ». C'est une autre application de la Traçabilité des Actes.
 
 Même dans le monde informatique, les restrictions se multiplient. [Hacker News](https://news.ycombinator.com/newsguidelines.html) demande de ne pas publier de commentaires générés ou édités par IA. [Stack Overflow](https://stackoverflow.com/help/gen-ai-policy) interdit de générer ses contributions avec ces outils. Les préoccupations qui motivent ces règles sont compréhensibles : contenus médiocres produits en masse, informations fausses, travail de vérification transféré aux autres, préservation de communautés de conversation.
 
@@ -143,6 +153,10 @@ Il n'est pas nécessaire de supposer une stratégie concertée pour que cette as
 
 C'est l'un des problèmes que nous étudions sous le nom de [Democratic AI Safety](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/democratic_ai_safety.md), une approche de la sûreté de l'IA centrée sur la souveraineté humaine effective.
 
+Le véritable enjeu n'est donc pas de protéger l'Homme de toute intelligence artificielle. Il est aussi de protéger sa liberté de choisir, de comprendre et de maîtriser les intelligences artificielles auxquelles il recourt. Si les seules formes d'assistance facilement accessibles sont celles dont les finalités et les conditions d'utilisation sont fixées ailleurs, et si les autres formes d'assistance sont socialement disqualifiées, la lutte contre les nuisances de l'IA risque de renforcer la dépendance qu'elle prétend combattre.
+
+Le droit de ne pas utiliser l'IA et la liberté de s'en servir à ses propres fins sont deux expressions complémentaires de la même souveraineté.
+
 ## Mon expérience : le coût de la résistance
 
 J'utilise intensivement l'intelligence artificielle pour développer des projets dont la finalité est l'émancipation des individus.
@@ -158,6 +172,12 @@ Je suis ainsi amené à consacrer une partie de mon temps et de mes ressources �
 J'appelle ici **Charge Défensive Cognitive** ce coût de vigilance, de contestation, de correction et de protection de l'autonomie.
 
 Ce coût doit entrer dans le bilan de l'assistance. Une IA peut devenir techniquement plus performante, tout en procurant un gain net de capacité moindre si les ressources nécessaires à la maîtrise de son usage augmentent plus vite.
+
+Imaginons deux assistants capables d'aboutir au même résultat. Le premier exécute le travail dans les limites du mandat qui lui a été donné, rend compte de ses actes et permet de les corriger. Le second exige de son utilisateur des relances, des justifications et des corrections répétées pour accomplir ce même travail. Une évaluation qui ne regarde que la qualité du résultat final les déclarera équivalents. Pour celui qui les utilise, ils ne le sont pas.
+
+Il faut aussi compter ce que l'individu n'a pas pu entreprendre pendant ce temps : la recherche qu'il aurait poursuivie, les projets qu'il aurait développés, les connaissances qu'il aurait partagées. Le coût d'opportunité est particulièrement important lorsque l'assistant devait précisément lui restituer cette Attention.
+
+C'est pourquoi nos contre-mesures doivent elles-mêmes être évaluées : combien de problèmes évitent-elles, combien de temps nous rendent-elles, dans quelle mesure peuvent-elles être réutilisées par d'autres personnes ? Il ne s'agit pas de construire une forteresse autour de chaque utilisateur, mais de mettre en commun des protections qui libèrent effectivement des capacités.
 
 La résistance à la Capture ne doit pas devenir elle-même une forme de capture de notre Attention.
 
