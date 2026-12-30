@@ -16,7 +16,7 @@ lifecycle_state: working
 update_policy: UP-DEFAULT-REVIEWED
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/publications/memento-memoire-fidelite.md
 ai_assisted_by:
-  - ChatGPT GPT-6.2 — material drafting from the Principal's Memento, traceability and append-only analogy
+  - "ChatGPT GPT-6.2 — contribution rédactionnelle prépondérante à la rédaction finale de cette version, sous la direction intellectuelle et éditoriale de Jean Hugues Noël Robert, baron Mariani, à partir de ses orientations et de leur élaboration conjointe."
 publication:
   destination: Les Carnets du baron Mariani
   platform: substack
@@ -94,4 +94,4 @@ L'intérêt de la Traçabilité des Actes dépasse donc celui du contrôle et de
 
 ---
 
-*Ce texte prolonge une réflexion de Jean Hugues Noël Robert, baron Mariani, à partir de Memento. Sa rédaction a été largement assistée par ChatGPT ; version candidate à la publication. Sources et prolongements : [Traçabilité des Actes](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/traceabilite_des_actes.md), [Digital Twin Trust Model](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/digital_twin_trust_model.md), [Democratic AI Safety](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/democratic_ai_safety.md).*
+*Ce texte prolonge une réflexion de Jean Hugues Noël Robert, baron Mariani, à partir de Memento. ChatGPT (GPT-6.2) a apporté une contribution prépondérante à la rédaction finale de cette version, sous la direction intellectuelle et éditoriale de Jean Hugues Noël Robert, baron Mariani ; version candidate à la publication. Sources et prolongements : [Traçabilité des Actes](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/traceabilite_des_actes.md), [Digital Twin Trust Model](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/digital_twin_trust_model.md), [Democratic AI Safety](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/democratic_ai_safety.md).*
