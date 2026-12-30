@@ -4,9 +4,9 @@ subtitle: Mandat, imputabilité et contrôle des actes engageants dans les régi
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-05-27'
-last_modified_at: '2026-12-27'
+last_modified_at: '2026-12-30'
 status: working-paper — operational research version validated after reviewer critique
-version: 0.15.3-research
+version: 0.15.4-research
 license: CC BY-SA 4.0
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/traceabilite_des_actes.md
 ai_assisted_by:
@@ -44,6 +44,7 @@ version_history:
   - 'v0.15.1-research — micro-amendment: reviewer role clarified, no v0.16-research needed before publication'
   - 'v0.15.2-research — trace négative reliée à la doctrine de parcimonie causale et d’escalade des hypothèses de Triangulation du Réel (§4.1).'
   - v0.15.3-research — corollaire de la traçabilité des non-actes décidés (§3.1 ter).
+  - 'v0.15.4-research — extension attribuée : Mémoire, append-only, fidélité du Jumeau et AI Safety (§3.1 quater). Non soumise à une nouvelle revue externe.'
 last_stamped_at: 2026-06-01T00:00:00.000Z
 document_role: source
 document_kind: research-paper
@@ -185,6 +186,24 @@ L’interprétation causale d’une trace négative relève de la doctrine de **
 Une restriction produite par l’interprétation du mandataire lui est imputable sur le plan décisionnel tant que son caractère obligatoire n’a pas été établi. Cette imputation ne préjuge ni d’une faute ni de la responsabilité juridique finale, notamment lorsque le mandataire est un système algorithmique dépourvu de personnalité juridique.
 
 La trace conserve proportionnellement à l’enjeu la demande, le mandat applicable, l’auteur de la décision, son motif, les éléments observables, les conséquences connues et les possibilités de réexamen. Il ne s’agit pas de journaliser toute inaction, mais de rendre contestables et corrigibles les décisions significatives de ne pas agir, au même titre que les décisions d’agir. Ce corollaire s’applique aux mandataires humains, institutionnels et algorithmiques.
+
+### 3.1 quater. Traçabilité, Mémoire et fidélité
+
+*Extension de recherche du 30 décembre 2026 : rapprochement proposé par le Principal entre Memento, les agents IA, la Traçabilité des Actes et le mode append-only ; articulation et rédaction matérielle assistées par ChatGPT GPT-6.2. Les mécanismes de qualification ci-dessous sont des propositions à éprouver, non une nouvelle norme de mandat.*
+
+La Traçabilité n'est pas seulement une garantie offerte à celui qui délègue. Elle est aussi un **instrument cognitif pour celui qui agit**. Un agent dont le contexte est discontinu doit reconstruire sa situation à partir de traces : ses observations, décisions, engagements, actions et conséquences. S'il ne dispose que d'un résumé courant, il peut prendre une interprétation passée pour un fait, une proposition agentique pour une décision du Principal, ou une contrainte du fournisseur pour une règle du Mandat.
+
+Dans *Memento* (Christopher Nolan, 2000), Leonard Shelby, atteint d'amnésie antérograde, dépend de photographies, notes et tatouages. Il peut aussi orienter son futur lui-même en choisissant ce qu'il conserve et ce qu'il efface. L'analogie éclaire une vulnérabilité des agents à mémoire externalisée : une erreur initiale, même involontaire, peut devenir une prémisse durable et se renforcer lors des reprises successives. Il ne s'agit pas d'assimiler l'inférence d'un LLM à la conscience humaine.
+
+Le mode **append-only** distingue l'Histoire des traces de l'état courant des connaissances : ajouter une rectification, une réfutation, une révocation ou une nouvelle décision liée à l'inscription antérieure plutôt que la remplacer silencieusement. La projection courante reste révisable. L'ancien Mandat ne demeure pas applicable parce que sa trace subsiste ; une décision authentiquement modifiée par son Principal doit pouvoir prévaloir. Une histoire traçable permet de distinguer évolution légitime et dérive non mandatée.
+
+Pour être utile, la trace des actes significatifs relie les sources et le contexte matériellement déterminant, l'énonciateur et le producteur, le Mandat applicable, la justification explicite, l'effet observé et les rectifications. Elle n'exige ni conservation de toute conversation ni accès à un raisonnement interne du modèle. Append-only n'assure pas à lui seul la véracité, l'exhaustivité ou la résistance à une réécriture du stockage ; provenance vérifiable, contrôle du Principal, intégrité, accès proportionné et politiques légitimes de conservation demeurent nécessaires.
+
+Quatre fonctions se complètent : **éthique** (imputabilité), **opérationnelle** (observation et réparation), **épistémique** (critique de ses propres connaissances), **identitaire** (continuité et reconstruction du Soi). Cette dernière relève de KYS — *Know Your Self* — et, pour le Jumeau Numérique, de sa fidélité au Principal : savoir ce que celui-ci a effectivement décidé, ne pas s'attribuer son autorité, et demeurer capable de reconnaître ses propres erreurs.
+
+**AI Safety personnelle.** La fidélité n'est pas une simple ressemblance statistique ni une obéissance à la dernière phrase mémorisée : elle demande une continuité vérifiable des finalités et décisions légitimes, avec aptitude à les corriger et à intégrer leur évolution. La Traçabilité contribue ainsi à l'alignement dans la durée et à l'Anti-Capture, notamment face à la [dérive normative cumulative](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/act_mandate_responsibility.md#insidious-directional-normative-drift-and-the-cost-of-vigilance-principal-observation-2026-12-29).
+
+Épreuve proposée : faire reprendre une tâche par un autre agent ou modèle à partir des traces conservées ; introduire en environnement de test une interprétation erronée d'un Mandat, puis une correction authentifiée. Comparer à une reprise fondée sur le seul résumé courant : attribution correcte, détection de divergence, capacité à reconstruire et rectifier, reprise effective, coût humain net. Les résultats restent à mesurer. Voir [Digital Twin Trust Model](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/digital_twin_trust_model.md) et [Democratic AI Safety](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/democratic_ai_safety.md).
 
 ### 3.2 Imputabilité
 

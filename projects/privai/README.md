@@ -4,7 +4,7 @@ description: 'Point d''entrée du Livre Vivant PrivAI : AI Safety, souveraineté
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-10-04'
-last_modified_at: '2026-12-17'
+last_modified_at: '2026-12-30'
 version: '0.1'
 status: working-paper
 license: CC BY-SA 4.0
@@ -94,6 +94,8 @@ PrivAI couvre notamment :
 - infrastructures de calcul, données et modèles ;
 - DHITL — Democratic Humans in the Loop ;
 - articulation entre individus, communs et institutions.
+
+La Traçabilité des Actes a également une fonction propre à l'AI Safety personnelle : permettre à un Jumeau Numérique de reconstruire et de critiquer sa mémoire à travers ses exécutions successives, de distinguer les décisions du Principal des interprétations de l'agent et de corriger les dérives cumulatives. Cette piste, éclairée par *Memento* et le mode append-only, est développée dans le [texte canonique sur la Traçabilité](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/traceabilite_des_actes.md#31-quater-traçabilité-mémoire-et-fidélité), le [modèle de confiance](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/digital_twin_trust_model.md) et le [chapitre 7 du Livre Vivant](manuscript/n1/07-jumeau-numerique-souverain.md#7-memento--la-fidélité-dans-la-durée), dans la préparation du n°2.
 
 ## Élargissement doctrinal — 9 décembre 2026
 

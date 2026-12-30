@@ -4,8 +4,8 @@ subtitle: Mandat, imputabilité et responsabilité dans un monde où humains, in
 author: Jean Hugues Noël Robert
 date: '2026-05-27'
 status: working-paper — Substack / Les carnets du baron Mariani (draft)
-version: 0.2-blogpost
-source_document: research/traceabilite_des_actes.md v0.15.1-research
+version: 0.3-blogpost
+source_document: research/traceabilite_des_actes.md v0.15.4-research
 license: CC BY-SA 4.0
 ai_assisted_by:
   - ChatGPT — public-facing draft
@@ -33,6 +33,7 @@ provenance:
   origin_ref: unknown
   origin_date: unknown
   derived_from: []
+last_modified_at: '2026-12-30'
 ---
 
 
@@ -149,6 +150,22 @@ Dans les affaires politiques ou institutionnelles, la décision doit rester ratt
 C’est le principe **DHITL — Democratic Humans in the Loop**.
 
 Il ne suffit pas qu’un humain clique à la fin d’une chaîne automatisée. Il faut que l’acte engageant reste imputable à un humain ou à un organe humain clairement identifié.
+
+## Se rendre compte à Soi-même
+
+La Traçabilité des Actes a un autre intérêt, que nous avons jusqu'ici insuffisamment mis en lumière : elle protège la continuité cognitive des agents IA.
+
+Dans *Memento*, film de Christopher Nolan, Leonard Shelby ne peut plus former de nouveaux souvenirs durables. Ses photographies et ses tatouages lui tiennent lieu de Mémoire. Mais il peut manipuler son futur lui-même en effaçant des indices ou en fabriquant les prémisses de son prochain jugement.
+
+Un assistant IA peut rencontrer un problème analogue lorsqu'il ne reprend son activité qu'à partir de résumés. Une interprétation erronée de mes intentions peut s'y transformer en prétendue décision de ma part. Répétée, cette erreur devient une dérive de mon Jumeau Numérique.
+
+D'où l'intérêt du mode *append-only* : conserver l'Histoire des actes significatifs et de leurs corrections, plutôt que réécrire silencieusement le passé. L'état courant peut changer ; le chemin qui y conduit demeure intelligible. Une mémoire fidèle distingue ce que j'ai décidé, ce que l'agent a proposé et ce qu'il a effectivement fait.
+
+**La Mémoire permet au Soi de persister. La Traçabilité lui permet de se comprendre et de se corriger.**
+
+C'est aussi une question d'AI Safety. Un Jumeau Numérique réellement au service d'une personne doit pouvoir vérifier sa fidélité à cette personne dans la durée, y compris après un changement de modèle ou une interruption de son activité. Cette fidélité est compatible avec la contradiction et l'évolution : le Jumeau n'a pas à enfermer son Principal dans ses anciennes décisions.
+
+Voir le [développement de recherche](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/traceabilite_des_actes.md#31-quater-traçabilité-mémoire-et-fidélité). *Ajout éditorial proposé le 30 décembre 2026, rédaction assistée par ChatGPT GPT-6.2.*
 
 ## Personnes morales augmentées par l’IA
 

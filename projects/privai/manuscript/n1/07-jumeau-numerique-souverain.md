@@ -1,5 +1,5 @@
 ---
-last_modified_at: "2026-12-21"
+last_modified_at: "2026-12-30"
 title: "PrivAI n°1 — Chapitre 7 : Le jumeau numérique souverain"
 subtitle: "Mémoire et continuité au service de la personne, non à sa place"
 author: "Jean Hugues Noël Robert, baron Mariani"
@@ -16,8 +16,13 @@ visibility: "public"
 lifecycle_state: "working"
 ai_assisted_by:
 - "Antigravity (Gemini 3.8 Flash High) — drafting assistance, 2026-10-04, 2026-10-05"
+- "ChatGPT GPT-6.2 — développement sur la fidélité historique, à la demande du Principal, 2026-12-30"
+update_policy: UP-DEFAULT-REVIEWED
+review:
+  status: unreviewed
+  reviewed_by: []
 provenance:
-  origin_type: "corpus-derivation"
+  origin_type: "repository"
   origin_repository: "JeanHuguesRobert/barons-Mariani"
   origin_ref: "projects/privai/cases/case-01-migration-tested-twin.md"
   origin_date: "2026-10-04"
@@ -129,3 +134,15 @@ Le plus insidieux des pièges tendus par l'industrie de l'IA commerciale est la 
 - **Le devoir d'objection préalable :** Si le mandant humain s'apprête à signer un accord désavantageux ou à céder à une pulsion procédurale destructrice, le jumeau a le devoir constitutionnel de dresser la liste des risques matériels et des précédents défavorables avant toute validation.
 - **La mémoire contradictoire :** Le jumeau conserve la trace des doutes et des hypothèses alternatives que l'humain serait tenté d'oublier rétrospectivement pour rationaliser une erreur.
 - **La distance critique :** Le jumeau ne simule pas une affection feinte ; il agit comme un greffier rigoureux, loyal et lucide, garantissant la cohérence temporelle de la personne face aux tempêtes de l'actualité et aux pressions de l'environnement institutionnel.
+
+## 7. Memento : la fidélité dans la durée
+
+Dans *Memento* (Christopher Nolan, 2000), un homme privé de la possibilité de former de nouveaux souvenirs durables dépend des traces qu'il laisse à son futur lui-même. En choisissant les indices qu'il conserve, il peut orienter ses jugements futurs. Une intelligence artificielle dont les exécutions se succèdent dans des contextes différents rencontre un problème analogue : la mémoire documentaire dont elle hérite peut déjà contenir ses propres erreurs.
+
+Le Jumeau Numérique peut ainsi être fidèle à une synthèse erronée plutôt qu'à son Principal. Une simple confusion entre une décision humaine et une interprétation agentique peut se transmettre, puis s'amplifier. La fidélité de style ne suffit pas à assurer la fidélité des finalités.
+
+La [Traçabilité des Actes](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/traceabilite_des_actes.md#31-quater-traçabilité-mémoire-et-fidélité) prend ici une valeur épistémique et identitaire. Dans un historique *append-only* gouverné, les décisions significatives, leurs sources, les effets constatés et les corrections restent reliés. On peut réviser la représentation courante sans falsifier silencieusement l'Histoire ; une décision ancienne révoquée demeure un fait historique, non un ordre toujours applicable.
+
+Ce dispositif sert une AI Safety personnelle : permettre à la personne de reprendre la main, contester le portrait qu'un agent fait d'elle, transmettre son Patrimoine Cognitif Personnel et changer de modèle sans perdre l'origine de ses décisions. La fidélité consiste à servir un Principal vivant, capable de changer d'avis, non à le figer. La conservation doit rester sous son contrôle, selon les régimes de visibilité et de rétention légitimes.
+
+Une piste d'épreuve de fidélité historique est proposée dans le [modèle de confiance des Jumeaux Numériques](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/digital_twin_trust_model.md). Il s'agit d'une extension de recherche à qualifier, et non d'une certification du Jumeau actuel.

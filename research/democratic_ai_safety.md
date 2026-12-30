@@ -4,11 +4,11 @@ description: Why AI Safety must protect human sovereignty against AI-augmented l
 layout: default
 nav_order: 7
 version: draft-0.5
-last_modified_at: '2026-12-18'
+last_modified_at: '2026-12-30'
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani — C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 license: CC BY-SA 4.0
-status: working-paper — thesis kernel, open to falsifiable objections and revisions
+status: working-paper — thesis kernel (open to falsifiable objections and revisions)
 x-method: Second Method compatible draft
 canonical_url: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/democratic_ai_safety.md
 last_stamped_at: 2026-06-01T00:00:00.000Z
@@ -656,6 +656,20 @@ Candidate Reality Tests: blinded repeated comparison of matched queries across p
 The Principal identifies a tension between demanding safeguards of artificial agents and not applying analogous safeguards to human delegates. The [security model of representative democracy](security_model_representative_democracy.md#11-pourquoi-lia-change-la-situation) already formulates the underlying symmetry. Auditability, contestability, revocation and prevention of privilege escalation should be compared by function and delegated power, not by treating human and artificial agents as legally identical. Human oversight must itself remain accountable to the legitimate humans concerned.
 
 The [Procedural Stabilizer](debord_stabilisateur_procedural.md#51-la-procédure-au-service-de-léthique) translates ethical commitments into inspectable mechanisms. Their adoption is a separate collective-action problem: those who can authorize oversight may lose discretionary power by doing so. Common constraints can sometimes protect participants reciprocally; institutional symmetry and actual access to remedies must be tested rather than asserted. See [game theory](theorie_des_jeux_corpus.md#111-coopération-réitérée-réparation-et-échelles). This is a research bridge between AI Safety, PrivAI and Kudocracy; it does not change mandates, voting rights or constitutional commitments.
+
+---
+
+### 12.6 Personal AI Safety: fidelity through historical traceability
+
+*Research extension, 30 December 2026 — Principal's Memento/append-only analogy and request to connect traceability, AI Safety and twin fidelity; material drafting by ChatGPT GPT-6.2.*
+
+A long-lived personal agent can be aligned in a given interaction yet progressively drift across sessions. A memory summary may silently turn an agent interpretation into an apparent human decision, or erase the provenance of a provider constraint. When later executions inherit that summary, the error may persist without an intentionally deceptive actor. This creates a personal-scale safety problem alongside the institutional sovereignty problem developed in this paper.
+
+Christopher Nolan's *Memento* (2000) illustrates the structural problem of reliance on external records: a person who cannot reliably form new durable memories may be steered by the records available to his later self, including records that he has selectively altered. The analogy concerns continuity and evidence, not the equivalence of human and machine consciousness.
+
+[Traceability of Acts](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/traceabilite_des_actes.md#31-quater-traçabilité-mémoire-et-fidélité) therefore has a cognitive as well as an accountability function. A governed append-only history of significant acts and corrections, with source attribution, effective mandates and observed effects, enables reconstruction, challenge and repair; current memory views can remain compact and revisable. The Principal must retain practical access, correction and exit, including across providers. History is evidence, not continuing authority, and retention is governed rather than indiscriminate.
+
+This is a candidate contribution to **longitudinal personal alignment**: fidelity to the living Principal's authentic decisions and evolving purposes, not mere consistency with a previous summary or a frozen profile. It complements model-level safety and independent controls; it does not guarantee alignment on its own. See [Digital Twin Trust Model](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/digital_twin_trust_model.md) and the [documented normative drift research](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/act_mandate_responsibility.md). A cold-resumption comparison against summary-only memory, using known decision provenance and deliberate test distortions, can test fidelity, correction and human supervision cost. This is a research extension, not a new institutional requirement or a claim of deployed assurance.
 
 ---
 
