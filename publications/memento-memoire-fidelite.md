@@ -5,7 +5,7 @@ author: "Jean Hugues Noël Robert, baron Mariani — attribution éditoriale can
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 date: '2026-12-30'
 last_modified_at: '2026-12-30'
-version: '0.3'
+version: '0.4'
 status: "draft — public research candidate for Les Carnets du baron Mariani (not published on Substack)"
 license: CC BY-SA 4.0
 language: fr
@@ -222,6 +222,21 @@ Nous n'avons pas à choisir entre une intelligence artificielle qui nous domine 
 
 ---
 
-*Direction intellectuelle et éditoriale : Jean Hugues Noël Robert, baron Mariani. Élaboration conceptuelle conjointe ; recherche documentaire et contribution prépondérante à la rédaction finale de cette version : ChatGPT (GPT-6.2). Cette coopération est une composante explicite de notre démarche. Version candidate à la publication.*
+*Direction intellectuelle et éditoriale : Jean Hugues Noël Robert, baron Mariani. Élaboration conceptuelle conjointe ; recherche documentaire et contribution prépondérante à la rédaction finale de cette version : ChatGPT (GPT-6.2). Cette coopération est une composante explicite de notre démarche.*
 
-*Pour approfondir : [Traçabilité des Actes](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/traceabilite_des_actes.md), [Cogentia](https://github.com/JeanHuguesRobert/cogentia/blob/main/COGENTIA.md), [Digital Twin Trust Model](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/digital_twin_trust_model.md), [Democratic AI Safety](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/democratic_ai_safety.md), [Transparence Positive de l'Assistance](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/derived_products.md#disclosure-positive-public-communication--principal-clarification-2026-12-30).*
+## Annexe — Quelques repères pour aller plus loin
+
+Ces notions sont développées dans nos travaux publics. Voici de quoi les découvrir sans avoir à connaître au préalable notre vocabulaire.
+
+- **[Autonomie de Capacité](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/autonomia/grammaire_autonomie_de_capacite.md)** : la liberté réelle d'accomplir quelque chose, et non seulement le droit théorique de le faire. Pouvoir écrire, comprendre, se défendre ou coopérer compte autant que d'y être autorisé.
+- **[Patrimoine Cognitif Personnel](https://github.com/acorsica/privai/blob/main/research/patrimoine_cognitif_personnel.md)** : l'ensemble des connaissances, expériences documentées, méthodes et travaux accumulés par une personne, dont elle doit pouvoir conserver la maîtrise et l'usage, y compris en changeant d'assistant.
+- **[Corpus vivant](https://github.com/JeanHuguesRobert/cogentia/blob/main/COGENTIA.md)** : une mémoire documentaire organisée, évolutive et versionnée, partagée selon les droits de chacun. Elle permet de retrouver les sources d'une connaissance au lieu de dépendre d'un résumé opaque.
+- **[Traçabilité des Actes](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/traceabilite_des_actes.md)** et *append-only* : conserver l'histoire des actes significatifs et de leurs corrections, sans confondre une ancienne décision avec celle qui s'applique aujourd'hui. Comme dans un journal de bord, on peut corriger une erreur sans faire disparaître son existence passée.
+- **[Paquets Cognitifs](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/cognitive_packets.md)** : des unités transmissibles de travail intellectuel. Un paquet peut réunir une question, des sources, les décisions prises, les résultats obtenus et le travail restant. Imaginez un dossier de passation qui permet à un autre agent ou à une autre personne de poursuivre une recherche là où elle a été interrompue.
+- **[Continuité Cognitive](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/cognitive_packet_switching.md)** : la possibilité de reprendre et de transmettre une activité intellectuelle malgré les interruptions et les changements d'assistants. Les Paquets Cognitifs sont l'un des moyens de la réaliser.
+- **[Jumeau Numérique personnel](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/digital_twin_trust_model.md)** : un assistant qui s'appuie sur une représentation évolutive de la personne qu'il sert, ses connaissances, ses intentions et ses décisions. Cette personne, appelée Principal, conserve sa souveraineté.
+- **[Mandat](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/act_mandate_responsibility.md)** : le domaine d'initiative qu'une personne confie à son agent, avec ses finalités et ses limites. Il distingue le pouvoir technique de faire quelque chose de l'autorité de le faire pour autrui.
+- **[Liberté instrumentale et Anti-Capture](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/principal_instrumental_freedom.md)** : pouvoir choisir ses instruments, les remplacer et conserver ses capacités en quittant un fournisseur ; éviter qu'un moyen d'assistance ne devienne un moyen de dépendance.
+- **[Democratic AI Safety](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/democratic_ai_safety.md)** : étudier la sûreté de l'IA aussi du point de vue de la souveraineté des personnes et des déséquilibres de pouvoir entre individus et grandes organisations.
+- **[Transparence Positive de l'Assistance](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/derived_products.md#disclosure-positive-public-communication--principal-clarification-2026-12-30)** : rendre visibles les contributions réelles de l'IA, non pour s'en excuser, mais pour permettre à chacun de comprendre et de reproduire les bénéfices de cette coopération.
+- **[Communs](https://commons.acorsica.org/)** : des ressources que des personnes peuvent partager, entretenir et gouverner ensemble. Ici, il s'agit notamment de connaissances, logiciels et méthodes accessibles à tous.
