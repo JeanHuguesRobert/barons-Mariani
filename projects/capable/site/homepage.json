@@ -190,6 +190,16 @@
   },
   "focus_panels": [
     {
+      "id": "soutiens",
+      "eyebrow": "RELATIONS INSTITUTIONNELLES",
+      "title": "Utilisation des outils et soutiens déclarés",
+      "text": "Les outils Capable sont développés par l'association C.O.R.S.I.C.A. Le Petit Parti les utilise, sans exclusivité. Utiliser les outils ne constitue pas en soi une déclaration de soutien au Mouvement Capable. Les déclarations publiques de soutien sont présentées avec leur auteur, leur date, leur portée et leur source. Aucune déclaration n'est encore inscrite dans ce registre.",
+      "source": {
+        "label": "Positionnement et sources",
+        "href": "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/README.md#outils-utilisation-et-soutiens-déclarés"
+      }
+    },
+    {
       "id": "pacte",
       "eyebrow": "LE PACTE RÉPUBLICAIN D’EFFECTIVITÉ",
       "title": "Liberté, Égalité, Fraternité. Pour de vrai.",

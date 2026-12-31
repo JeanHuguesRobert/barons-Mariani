@@ -138,6 +138,23 @@ Capable est la couche civique et politique transversale. Elle peut être projet�
 
 Le Petit Parti — historiquement issu du **Pertitellu** de Corte — constitue une expérience politique locale et un objet patrimonial distinct, **non la couche partisane obligatoire de Capable**. L’expression « parti des petits » est entendue de manière relationnelle : les *petits* sont ceux dont la capacité effective est faible relativement au pouvoir exercé sur eux.
 
+## Outils, utilisation et soutiens déclarés
+
+Clarification de Jean Hugues Noël Robert, 31 décembre 2026 : les outils
+Capable sont développés par l'association C.O.R.S.I.C.A. Le Petit Parti
+en est un utilisateur, sans exclusivité ; d'autres partis et collectifs
+peuvent les utiliser sans affiliation à ce parti. Le site national du
+Petit Parti peut renvoyer vers le Livre Vivant Capable, qui conserve son
+identité éditoriale propre.
+
+Le site du Mouvement Capable présente séparément les soutiens publics
+déclarés. L'utilisation d'un outil, la contribution à un commun et le
+soutien au mouvement sont des relations distinctes. Une déclaration de
+soutien est présentée avec son auteur ou organisation, sa date, sa portée
+et sa source publique ; un soutien au mouvement n'est pas assimilé à un
+soutien électoral personnel. Le registre ne transforme pas une intention,
+un contact ou un soutien envisagé en déclaration acquise.
+
 ## Horizon : #Suvranu
 
 ➡️ [Souveraineté, délégation et Agents Mandatés](../../research/souverainete_delegation_agents_mandates.md)
