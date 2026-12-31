@@ -2,7 +2,7 @@ schema: living-book.selection/v0
 status: working
 frozen: false
 editorial_edit: true
-updated: '2026-12-28'
+updated: '2026-12-31'
 chapters:
 - manuscript/01-ouverture.md
 - manuscript/02-territoire-nom-emblemes.md
@@ -27,4 +27,6 @@ annexes:
 magazine:
 - magazine/2026-12-12-ecrivons-ensemble.md
 - magazine/2026-12-28-enquetes-ouvertes.md
+- magazine/2026-12-28-enquete-reseau-romain.md
+- magazine/2026-12-31-de-benson-a-lear.md
 edition_identity: projections/edition-identity.json

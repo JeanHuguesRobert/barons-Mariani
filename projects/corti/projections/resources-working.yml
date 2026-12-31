@@ -52,3 +52,9 @@ resources:
 - id: magazine-enquete-reseau-romain
   route: /ressources/magazine-enquete-reseau-romain.html
   source: projects/corti/magazine/2026-12-28-enquete-reseau-romain.md
+- id: benson-1823
+  route: /ressources/benson-1823.html
+  source: projects/corti/research/voyageurs-benson-1823.md
+- id: de-benson-a-lear-2026-12-31
+  route: /ressources/de-benson-a-lear-2026-12-31.html
+  source: projects/corti/magazine/2026-12-31-de-benson-a-lear.md

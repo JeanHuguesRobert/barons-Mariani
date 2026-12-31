@@ -276,3 +276,5 @@ Chaque notice de document doit conserver son auteur, son titre, sa date (ou inte
 - [CPIE — Corti d'Eri](https://www.cpie-centrecorse.fr/cpie/presentation/%7BId%7D/%7BName%7D?ID=217606) et [Corse Net Infos — coopération CortiNUM, décembre 2023](https://www.corsenetinfos.corsica/Corti-d-Eri--pour-remonter-le-temps_a75403.html) : fonds photographique et archives orales, pistes de coopération.
 
 - [Edward Lear, *Journal of a Landscape Painter in Corsica*, 1870](https://archive.org/details/journaloflandsca00lear), pp. 164–173 : séjour à Corte du 19 au 21 mai 1868, fêtes du duc de Padoue et paysage urbain ; [notice M3C](https://m3c.universita.corsica/s/co/item/1421).
+
+- [Robert Benson, *Sketches of Corsica*, 1825](https://archive.org/details/dli.granth.36158), pp. 27–33 : voyage de novembre 1823, pont, maisons, hôtel et visite familiale. [Dossier Benson](https://corti.acorsica.org/ressources/benson-1823.html).

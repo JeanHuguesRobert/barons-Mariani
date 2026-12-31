@@ -1,6 +1,6 @@
 {
   "schema": "corti.chronology/v1",
-  "date": "2026-12-28",
+  "date": "2026-12-31",
   "status": "working",
   "sources": {
     "musee-citadelle": {
@@ -1046,6 +1046,11 @@
       "url": "https://archive.org/details/journaloflandsca00lear",
       "kind": "historical-reference",
       "label": "Edward Lear — Journal of a Landscape Painter in Corsica (1870), pp. 164–173"
+    },
+    "benson-corte-1823": {
+      "url": "https://archive.org/details/dli.granth.36158",
+      "kind": "historical-reference",
+      "label": "Robert Benson — Sketches of Corsica (1825), pp. 27–33"
     }
   },
   "events": [
@@ -3142,6 +3147,29 @@
         22
       ],
       "note": "Article du jeudi 21 mai 2015 évoquant le dimanche précédent et la renaissance de la tradition. Nature du programme et date de la cessation antérieure à établir.",
+      "manuscript_chapters": [
+        "manuscript/05-une-ville-au-quotidien.md"
+      ]
+    },
+    {
+      "id": "corti:event:benson-corte-1823",
+      "start": "1823-11-07",
+      "end": "1823-11-09",
+      "precision": "day",
+      "label": "Robert Benson séjourne à Corte et rend visite au baron Mariani",
+      "evidence": "historical-reference",
+      "sources": [
+        "benson-corte-1823"
+      ],
+      "places": [
+        "corti:place:maison-gaffori",
+        "corti:place:hotel-pochon",
+        "corti:place:maison-baron-mariani-1823"
+      ],
+      "plan_chapters": [
+        23
+      ],
+      "note": "Arrivée le soir précédant le 8 novembre selon le récit ; visite du 9 novembre, nouveau-né de la nuit de l’arrivée. Maison Arrighi, hôtel Pochon et maison Mariani évoqués ; localisations exactes et identité du nouveau-né à vérifier.",
       "manuscript_chapters": [
         "manuscript/05-une-ville-au-quotidien.md"
       ]

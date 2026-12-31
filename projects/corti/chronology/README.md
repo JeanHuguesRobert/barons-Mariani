@@ -34,7 +34,7 @@ review:
 
 # Chronologie historique de Corte
 
-Sélection de 96 repères : événements historiques et jalons de la recherche archéologique. Les périodes antérieures à 1419 sont abordées dans le chapitre « Corte avant Corte » ; les dates de fouilles et publications ci-dessous ne sont pas celles de l’occupation des sites.
+Sélection de 97 repères : événements historiques et jalons de la recherche archéologique. Les périodes antérieures à 1419 sont abordées dans le chapitre « Corte avant Corte » ; les dates de fouilles et publications ci-dessous ne sont pas celles de l’occupation des sites.
 
 Les synthèses institutionnelles ou historiques permettent de situer les grands événements. Une notice documentaire de Corti d'Eri permet de repérer une photographie ou un texte, sans établir à elle seule chaque détail de sa légende. La date d'un document ne doit pas être confondue avec celle de l'événement qu'il représente. Les dates au jour près sont conservées seulement lorsqu'elles figurent dans la source citée.
 
@@ -186,6 +186,7 @@ La date d’une protection n’est pas celle de la construction. Ces jalons comp
 
 | Date | Repère | Source |
 |---|---|---|
+| 1823-11-07–09 | Robert Benson séjourne à Corte, décrit le pont de la Restonica et rend visite aux Mariani | [Benson, 1825, pp. 27–33](https://archive.org/details/dli.granth.36158) |
 | 1868-05-19–21 | Edward Lear séjourne à Corte et décrit les fêtes du duc de Padoue (lien avec la Saint-Pascal non établi) | [Lear, 1870, pp. 164–173](https://archive.org/details/journaloflandsca00lear) |
 | 2015-05-17 | Reprise de la Saint-Pascal lors de l’inauguration de la place Paoli rénovée | [Corse-Matin repris le 21 mai 2015](https://www.corsicainfurmazione.org/77973/corse-inauguration-de-la-place-paoli-a-corte/2015/) |
 

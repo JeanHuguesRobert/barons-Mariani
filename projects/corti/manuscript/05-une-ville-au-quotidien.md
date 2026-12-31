@@ -55,6 +55,10 @@ Pour chaque image, rechercher l'auteur, la date, le lieu et la provenance permet
 
 Une histoire du quotidien ne remplace pas l'histoire politique. Elle la complète en faisant apparaître ce que les décisions, les infrastructures et les événements changent dans la vie concrète.
 
+## Corte en novembre 1823
+
+Robert Benson décrit une arrivée par un pont à deux arches de la Restonica, un passage à l’hôtel Pochon et l’accueil dans la demeure Arrighi. Il évoque les maisons Mariani et Gaffori, puis sa visite à la baronne Mariani et à son nouveau-né le 9 novembre. Sa vue gravée de la ville est prise près du pont, selon son propre récit. Les emplacements précis des demeures et de l’hôtel restent à vérifier. [Benson, 1825, pp. 27–33](https://archive.org/details/dli.granth.36158).
+
 ## Une promenade à Corte en 1868
 
 Le journal d'Edward Lear permet de suivre le quotidien de la ville à la veille du chemin de fer. Les 19 et 20 mai 1868, il dessine près des ponts et dans une châtaigneraie située au-delà du confluent des deux rivières, où des bancs bordent une promenade ombragée. Près de la Restonica, les passages répétés de mulets chargés de bois l'obligent à se déplacer pour continuer son dessin. Le 21 mai, il prend un café à 25 centimes et aperçoit un cerf apprivoisé sur la place Paoli. Son auberge est tenue par Pietro Giovanni Andrei et ses deux filles. Le voyageur situe également la statue du duc de Padoue, toute neuve, sur une petite place le long de l'avenue arborée qui mène vers Bastia. ([Lear, 1870, pp. 164–173](https://archive.org/details/journaloflandsca00lear).)

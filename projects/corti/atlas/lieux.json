@@ -1,7 +1,7 @@
 {
   "schema": "corti.atlas-place-seeds/v1",
   "status": "working",
-  "date": "2026-12-28",
+  "date": "2026-12-31",
   "places": [
     {
       "id": "corti:place:citadelle",
@@ -923,10 +923,12 @@
       "sources": [
         "office-tourisme-patrimoine",
         "gaffori-monument",
-        "lear-corte-1868"
+        "lear-corte-1868",
+        "benson-corte-1823"
       ],
       "events": [
-        "corti:event:lear-corte-1868"
+        "corti:event:lear-corte-1868",
+        "corti:event:benson-corte-1823"
       ],
       "manuscript_chapters": [
         "manuscript/03b-de-theodore-a-paoli.md",
@@ -2202,6 +2204,40 @@
         "coordinate_method": "Centre de boîte englobante Overpass",
         "license": "ODbL-1.0"
       }
+    },
+    {
+      "id": "corti:place:hotel-pochon",
+      "name": "Hôtel Pochon (attesté en 1823)",
+      "type": "édifice historique",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "benson-corte-1823"
+      ],
+      "events": [
+        "corti:event:benson-corte-1823"
+      ],
+      "manuscript_chapters": [
+        "manuscript/05-une-ville-au-quotidien.md"
+      ],
+      "note": "Benson, pp. 28–29 : arrivée à l’hôtel avant l’accueil dans la demeure Arrighi. Adresse et continuité commerciale à retrouver."
+    },
+    {
+      "id": "corti:place:maison-baron-mariani-1823",
+      "name": "Maison du baron Mariani (attestée en 1823)",
+      "type": "édifice historique",
+      "geometry": null,
+      "status": "documentary-seed",
+      "sources": [
+        "benson-corte-1823"
+      ],
+      "events": [
+        "corti:event:benson-corte-1823"
+      ],
+      "manuscript_chapters": [
+        "manuscript/05-une-ville-au-quotidien.md"
+      ],
+      "note": "Benson, pp. 30 et 33 : demeure mentionnée et visite familiale. Localisation, identité cadastrale et relation avec Minesteggio à établir."
     }
   ],
   "rule": "References locate topics in source documents. Published geometry is a sourced point of reference, not a surveyed location, historical boundary, protection perimeter or assertion of public access. OpenStreetMap-derived coordinates and object references retain ODbL 1.0 attribution and license; they describe contemporary cartographic reference points, not historical attestations.",
