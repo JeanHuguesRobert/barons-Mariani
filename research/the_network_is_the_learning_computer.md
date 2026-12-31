@@ -2,12 +2,14 @@
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250
   Corte, Corsica, France
 ai_assisted_by:
+- ChatGPT GPT-6.2 — drafting and integration of the Principal's 2026-12-31 distributed Compute clarification
 - GPT-5.6 Sol — redaction, corpus integration, living state-of-the-art
   investigation
 - Grok 4.5 (xAI) — decorrelated external review of v0.3
 author: Jean Hugues Noël Robert, baron Mariani
 canonical_url: "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/the_network_is_the_learning_computer.md"
 changelog:
+- v0.14 (2026-12-31) — distinguishes distributed Compute from serverless/FaaS placement; relates FractaFunction to the Compute Fabric and preserves the architecture despite the move to Fracta2.
 - v0.13 (2026-12-04) — distinguishes Judgment and Compute Fabrics, identifies provider surfaces and portable deployment placement.
 - v0.12 (2026-12-03) — clarifies the Principal’s two-phase programmability and cognitive economy principle; relates MultiMCP, COP and CPS.
 - v0.11 (2026-11-26) — records the Principal's retrospective testimony and organizational mimesis hypothesis; connects network programmability, human augmentation and DHITL.
@@ -71,7 +73,7 @@ description: An independent-research working paper proposing Cognitive
 document_kind: research-paper
 document_role: source
 language: en
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-31'
 last_stamped_at: unknown
 license: CC BY-SA 4.0
 lifecycle_state: working
@@ -140,7 +142,7 @@ tags:
 - independent-research
 title: The Network is the Learning Computer
 update_policy: UP-ARCHAEOLOGY-LIVING
-version: "0.13"
+version: "0.14"
 visibility: public
 ---
 
@@ -275,6 +277,8 @@ The Principal's current formulation is **The Programmable Network is the Learnin
 The Judgment Fabric includes model APIs (OpenAI, Anthropic, Gemini and other providers), Cloudflare Workers AI, local inference, assistants such as ChatGPT and Claude reached through authorized hosted browsers (BYX / Browser Workers), coding agents via CLI/ACP/MCP, cooperating digital twins, and human expertise or arbitration. Distinguish the model, agent, session, access surface and actual execution locality. A hosted browser is a mediation surface, not proof of API-equivalent semantics or available quota; use only authorized access and provider-supported workflows. Neither a model output nor a browser-mediated result supplies authority to act.
 
 For the Compute Fabric, the preferred Super Agile laboratory is Fracta2 (resident development and rapid Reality Tests); GitHub Actions supplies intermittent validation capacity; Cloudflare is the preferred distributed infrastructure to investigate (Workers, Durable Objects, Workflows, Queues, R2 and Tunnel); Netlify remains a substitutable deployment target. This is a placement direction, not a decision to migrate production or a claim that Cloudflare implements every Netlify or Linux capability. Preserve portable programs, typed results and storage identities across providers. Separate source publication, candidate validation and activation of production; retain documentary publication as a distinct effect.
+
+**Distributed Compute and serverless (Principal clarification, 2026-12-31).** Moving ordinary publication from Netlify to Fracta2 changes our current placement, not the architectural objective. The Compute Fabric is broader than Function as a Service (FaaS): it includes resident runtimes, on-demand functions, intermittent CI capacity, opportunistically available personal devices and cooperating nodes. Serverless is an execution and provisioning model, not a guarantee of geographic distribution or a requirement that every operation use an external cloud. The application supplies a program and its inputs; eligible infrastructure supplies execution according to the capability contract. Prefer resident Fracta2 today under Super Agile and Lean Mode, while preserving the option to attract distributed compute when useful. The existing [FractaFunction runtime](https://github.com/JeanHuguesRobert/operium/tree/main/runtimes/serverless) demonstrates one portable HTTP-function contract using Web Request/Response with host-specific adapters; it runs on Fracta2 and retains the possibility of other qualified substrates. General Compute also includes non-HTTP programs and persistent workers. Do not equate portability with automatic deployment or migration, or introduce a second scheduler or protocol. Placement remains governed by Magistral, COP and CPS and the actual cost, locality and availability of resources.
 
 Select Judgment and Compute providers by actual competence, availability, marginal cost and quotas, data locality and confidentiality, independence of judgments, resumability and effective mandate. Prefer available authorized resources and avoid unnecessary cognitive mobilizations; do not treat free quotas or subscriptions as interchangeable, unlimited or permission to bypass provider controls. Evaluate the net value of cooperation, including human attention and verified outcomes. A returned result is evidence for assimilation and, when needed, renewed Judgment, not automatic acceptance.
 
