@@ -48,7 +48,7 @@ Plus encore, Benson indique d'où est prise sa vue de Corte : près du pont de l
 
 ## Une autre avancée : relier mémoire et territoire
 
-En parallèle, le chantier [Territoire vivant et Olé Olé](https://github.com/JeanHuguesRobert/inseme/issues/206) a établi un mécanisme de liaison entre les lieux de l'atlas de Corti et les lieux représentés dans Olé Olé, afin de rapprocher mémoire historique et observations contemporaines. Cinq correspondances explicites ont été établies ; les autres points géoréférencés disposent d'identifiants dérivés. Le contrôle de synchronisation du 31 décembre a cependant relevé un écart : la convergence de la projection doit être rétablie et vérifiée.
+En parallèle, le chantier [Territoire vivant et Olé Olé](https://github.com/JeanHuguesRobert/inseme/issues/206) a établi un mécanisme de liaison entre les lieux de l'atlas de Corti et les lieux représentés dans Olé Olé, afin de rapprocher mémoire historique et observations contemporaines. Cinq correspondances explicites ont été établies ; les autres points géoréférencés disposent d'identifiants dérivés. Le contrôle de synchronisation du 31 décembre a révélé un écart de formatage entre le générateur et les fichiers versionnés. Le [correctif](https://github.com/JeanHuguesRobert/inseme/commit/047d187d280a52dbdb2c6054b95be1a9bffe4cb1) rétablit la convergence déterministe dans le dépôt : 49 lieux reliés, cinq correspondances explicites et 44 identifiants dérivés. Les deux nouveaux lieux non localisés restent sans point. La nouvelle version publique d’Olé Olé n’a pas encore été vérifiée.
 
 ## Ce qui reste ouvert et nos prochaines priorités
 
