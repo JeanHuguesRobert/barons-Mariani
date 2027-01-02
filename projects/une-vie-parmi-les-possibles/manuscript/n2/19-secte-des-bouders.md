@@ -42,7 +42,7 @@ Le lecteur qui voudrait rétablir la négation complète dans cette devise est l
 
 ## Le côté boudique
 
-Un montage photographique intitulé « Annversaire de Jean Hugues », relayé sur Google Buzz en février 2010, situe explicitement la fête de ses quarante ans au 15 juillet 2006 à Minesteggio. Les photographies de cette fête sont toujours conservées dans son fonds Google Photos, indique-t-il en janvier 2027 ; leur examen permettra de restituer plus précisément l'événement.
+Un [montage photographique intitulé « Annversaire de Jean Hugues »](https://www.youtube.com/watch?v=GjOQoXMD5Ug), publié le 15 mai 2008 puis relayé sur Google Buzz en février 2010, situe explicitement la fête de ses quarante ans au 15 juillet 2006 à Minesteggio. Les photographies de cette fête sont toujours conservées dans son fonds Google Photos, indique-t-il en janvier 2027 ; leur examen permettra de restituer plus précisément l'événement. L'[album Flickr de l'anniversaire](https://www.flickr.com/photos/jeanhuguesrobert/albums/72157602490952281/), encore accessible en janvier 2027, contient 261 photographies publiques ; deux des clichés référencés par le wiki ont déjà été localisés par leur titre.
 
 Le 13 septembre 2006, Jean Hugues invite ses amis à rejoindre le groupe photographique Flickr Minesteggio 2006. Il leur annonce qu'ils sont intégrés d'office à la Secte des Bouders, millésime 2006. Les réponses reprennent la plaisanterie du grand gourou : elle faisait déjà partie des souvenirs de l'été.
 

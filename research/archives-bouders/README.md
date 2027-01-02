@@ -62,9 +62,20 @@ Les empreintes HTML concernent le contenu reçu via le replay brut id_ avec les 
 - [Tumblr, 21 novembre 2015](https://virteal.tumblr.com/post/133637772499) : reprise du thème et retour de NostraYanug ; [capture de 2016](https://web.archive.org/web/20160623201227/http://virteal.tumblr.com/post/133637772499).
 - [Fragment RSS original du billet de 2015](./tumblr-2015-11-21.rss-item.xml), extrait sans transformation des octets de https://virteal.tumblr.com/rss le 2 janvier 2027. SHA-256 `ff036a32f43cb6df475e251e5fb82c8de7036fb9a39f362a51886581b71158a1`. Le fragment est un élément XML item, pas le flux RSS complet.
 
+## Flickr et YouTube : le fonds de l'anniversaire retrouvé
+
+Le 2 janvier 2027, la page [YouTube Annversaire de Jean Hugues](https://www.youtube.com/watch?v=GjOQoXMD5Ug) est lue dans le navigateur du Principal : publication le 15 mai 2008, durée 5:49, 423 vues affichées. Sa description indique le 15 juillet 2006 à Minesteggio et révèle l'adresse exacte de [l'album Flickr Anniversaire Jean-Hugues](https://www.flickr.com/photos/jeanhuguesrobert/albums/72157602490952281/). L'album répond HTTP 200 et affiche 261 photos publiques, 79 vues, au jour du relevé. Les trois pages HTML donnent des fenêtres partielles de 25 modèles photographiques chacune ; il ne s'agit pas d'un inventaire exhaustif. La page 3 identifie précisément les deux titres PICT0312 et PICT0319 déjà cités par le wiki. Les fichiers ci-dessous sont les versions publiques Flickr de taille b, conservées sans transformation (pas les originaux haute résolution). Leur correspondance visuelle avec les légendes du wiki reste à examiner.
+
+| Fichier conservé | Fiche Flickr | Octets | SHA-256 |
+| --- | --- | ---: | --- |
+| [PICT0312-flickr.jpg](./PICT0312-flickr.jpg) | [Flickr 1615261549](https://www.flickr.com/photos/jeanhuguesrobert/1615261549/) | 122472 | `8b91c388db65428e516cb86c3663fcdcea7d0e6cf4efddb70d9e15dd6364def1` |
+| [PICT0319-flickr.jpg](./PICT0319-flickr.jpg) | [Flickr 1616181142](https://www.flickr.com/photos/jeanhuguesrobert/1616181142/) | 122612 | `51e9c949486427a870fe7691575dc40a91aca2328209a717add2c70ddf3040b5` |
+
+PICT0123 n'est pas apparu dans les trois fenêtres HTML initiales ; rechercher dans l'album complet. La page Google Photos du Principal affiche par ailleurs un album « Anniversaire Jean-Hugues » (263 éléments), mais aucun pixel de ce fonds n'a été lu.
+
 ## Pistes encore ouvertes
 
-- Trois photographies Picasa des adeptes, grands maîtres et cérémonie (PICT0123.JPG, PICT0312.JPG, PICT0319.JPG) : aucune capture CDX aux URL exactes du wiki et aucun résultat Dropbox par ces trois noms de fichier lors du lot du 2 janvier ; poursuivre sur d'autres fonds personnels.
+- PICT0123.JPG : rechercher dans l'album Flickr complet et Google Photos ; PICT0312 et PICT0319 retrouvés par leur titre dans Flickr, versions publiques préservées, correspondance visuelle à examiner.
 - Ning : galerie du 16 septembre 2007 lue, vide à cette date ; capture du 6 octobre à vérifier si utile.
 - Tabblo : exploiter les 63 identifiants d'images et la piste Casa Pancrazi ; trois recherches par préfixe sans résultat, refus de connexion sur les 17 suivantes. Ne pas conclure à l'absence de captures pour ces 17 images.
 - Les fichiers sur simpliwiki.com capturés en 2016 sous les noms m6.jpg, einstein.jpg, napoleon.jpg étaient des réponses HTML de parking, pas les œuvres originales.
