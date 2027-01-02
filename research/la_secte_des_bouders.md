@@ -150,7 +150,7 @@ La [capture MetaWiki du 10 juin 2007](https://web.archive.org/web/20070610064515
 
 La [liste des membres Ning du 16 septembre 2007](https://web.archive.org/web/20070916192253/http://bouders.ning.com/profiles/friend/list), effectivement lue, affiche « Membres (1) » et le seul nom de Jean Hugues Robert. Il s'agit de l'effectif affiché sur ce réseau à cette date, et non d'un recensement des personnes associées à la satire. La [page d'accueil du 2 octobre 2007](https://web.archive.org/web/20071002221734/http://bouders.ning.com/) confirme le slogan, le badge et la présentation du réseau.
 
-Les captures JPEG des deux montages, en 2007 et 2008, sont identiques octet pour octet ; les réponses de 2016 sur simpliwiki.com sont en revanche des pages de parking HTML, malgré leur type MIME JPEG. Les liens, tailles, empreintes et états d'examen sont consignés dans [le dossier d'archives](./archives-bouders/README.md). L'image Napoléon a été localisée dans l'index mais reste à récupérer ; d'autres ressources et les photos Ning restent à examiner.
+Les captures JPEG des deux montages, en 2007 et 2008, sont identiques octet pour octet ; les réponses de 2016 sur simpliwiki.com sont en revanche des pages de parking HTML, malgré leur type MIME JPEG. Les liens, tailles, empreintes et états d'examen sont consignés dans [le dossier d'archives](./archives-bouders/README.md). Les fichiers Einstein et Napoléon ainsi que le bandeau Web Bouders, le YanUg 64 pixels, la signature graphique et la photographie Flickr référencée dans YourtesMongoles ont ensuite été récupérés dans leurs captures d'octobre 2007 ; voir le manifeste. Les trois photographies Picasa des adeptes et de la cérémonie restent à retrouver.
 
 ## Netlog en 2007, Tumblr en 2015 : la Secte au-delà de son wiki
 

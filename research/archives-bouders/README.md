@@ -9,6 +9,20 @@ Récupération du 2 janvier 2027, à partir de la Wayback Machine. Les dates des
 
 Les captures du 12 novembre 2008 à 10:33:18 et 10:33:04 UTC respectivement donnent les mêmes empreintes.
 
+## Second lot iconographique (2 janvier 2027)
+
+Les six fichiers ci-dessous ont été retrouvés par leur ancienne URL et téléchargés, empreintes vérifiées. Les cinq premiers étaient référencés dans la page MetaWiki de juin 2007 ; la photographie Flickr était référencée par YourtesMongoles. Leur contenu visuel reste à examiner. Les dates sont celles des captures.
+
+| Fichier conservé | Capture d'origine | Octets | SHA-256 |
+| --- | --- | ---: | --- |
+| [einstein.jpg](./einstein.jpg) | [20071015181125 UTC](https://web.archive.org/web/20071015181125/http://virteal.googlepages.com/einstein.jpg) | 20728 | `ce70ba7d33fd94cd2184339d19573d2a2cf5fb3000f114ea83074760d7e02d32` |
+| [napoleon.jpg](./napoleon.jpg) | [20071015181144 UTC](https://web.archive.org/web/20071015181144/http://virteal.googlepages.com/napoleon.jpg) | 44069 | `4fdea279ef392a537cfc7033f7beb32bad16a387276bbe5ec7f5e5ec410b17e5` |
+| [webbouders.png](./webbouders.png) | [20071015181204 UTC](https://web.archive.org/web/20071015181204/http://virteal.googlepages.com/webbouders.png) | 300 | `7ecd91cd841bdc423d334bfeadbf3ac9b9b924392c7b2bdd207e06bc03235f75` |
+| [yanug64.png](./yanug64.png) | [20071015181000 UTC](https://web.archive.org/web/20071015181000/http://virteal.googlepages.com/yanug64.png) | 3090 | `c5de9fb1762dd853fdfe25a0fecbb7c612ff4e5c24d0c5adb99c278474147ac7` |
+| [JeanHuguesRobert.png](./JeanHuguesRobert.png) | [20071015181154 UTC](https://web.archive.org/web/20071015181154/http://virteal.googlepages.com/JeanHuguesRobert.png) | 2969 | `c634b14c27cd00668623f78023e528d53ad7166717549dc503b2d1527162d0ab` |
+| [yourtes-flickr-224549861.jpg](./yourtes-flickr-224549861.jpg) | [20071020040419 UTC](https://web.archive.org/web/20071020040419/http://static.flickr.com/87/224549861_dcc724d554.jpg) | 74934 | `f89cdc6c21b2e12b660855b14b59372217164db24288ebc6133413a1558868aa` |
+
+
 ## Pages effectivement lues
 
 - [MetaWiki, 10 juin 2007](https://web.archive.org/web/20070610064515/http://virtreal.metawiki.com/SecteDesBouders) — 10122 octets HTML ; SHA-256 `956d68331223dc1aff897544e9a971811b292d32a16ae2f880a8a475474c04f1`.
@@ -28,8 +42,7 @@ Les empreintes HTML concernent le contenu reçu via le replay brut id_ avec les 
 
 ## Pistes encore ouvertes
 
-- [Napoléon, capture indexée le 15 octobre 2007](https://web.archive.org/web/20071015181144/http://virteal.googlepages.com/napoleon.jpg), JPEG pas encore récupéré.
-- Einstein : relancer l'index sur virteal.googlepages.com/einstein.jpg.
+- Trois photographies Picasa des adeptes, grands maîtres et cérémonie (PICT0123.JPG, PICT0312.JPG, PICT0319.JPG) : aucune capture CDX aux URL exactes du wiki ; rechercher les fichiers originaux dans les archives personnelles.
 - Ning : captures de la galerie photo indexées le 16 septembre et le 6 octobre 2007, accès échoué lors du lot.
 - Les fichiers sur simpliwiki.com capturés en 2016 sous les noms m6.jpg, einstein.jpg, napoleon.jpg étaient des réponses HTML de parking, pas les œuvres originales.
 

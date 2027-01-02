@@ -64,7 +64,7 @@ Voilà une nuance essentielle : la première formule exprime un désaccord ; la 
 
 Le YanUg, un yin-yang incliné traversé d'un sourire, constitue le symbole totémique. La mythologie fait de Casimir un précurseur et d'Halloween une transmission déformée des rites anciens. L'adhésion se fait automatiquement par contagion : il suffit d'être exposé au message. La formalité du niveau 1,5 consiste à s'inscrire publiquement sur Ning.
 
-L'humour passe aussi par le détournement des médias. Le prétendu article de Corse Matinale, daté du 15 juillet 2006, est un faux satirique, ainsi que l'auteur le confirme en janvier 2027. Le fichier graphique et celui référencé comme M6 ont été retrouvés dans les archives de Google Pages.
+L'humour passe aussi par le détournement des médias. Le prétendu article de Corse Matinale, daté du 15 juillet 2006, est un faux satirique, ainsi que l'auteur le confirme en janvier 2027. Le fichier graphique et celui référencé comme M6 ont été retrouvés dans les archives de Google Pages, de même que les images référencées sous les noms Einstein et Napoléon. Le récit attribuait à ces deux figures des anticipations de la Secte : des éléments supplémentaires de sa mythologie burlesque.
 
 Le texte évoque également le film Network de Sidney Lumet et annonce en 2008, dans ce même registre satirique, un projet pour les présidentielles de 2012 : « Le Parti Boudeur, le parti du bonheur. »
 
