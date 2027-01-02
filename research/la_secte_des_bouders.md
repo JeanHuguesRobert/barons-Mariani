@@ -70,7 +70,7 @@ Les Bouders avaient donc une méthode, ou du moins le commencement d'une méthod
 3. Ne pas prendre le simple fait d'être plusieurs pour une preuve d'avoir raison.
 4. Chercher ensuite ce qu'il est possible de changer, plutôt que se contenter de cultiver son indignation.
 
-Cette liste est une **reconstruction éditoriale** à partir du courrier, non un règlement retrouvé de la Secte. On ignore d'ailleurs si les Bouders disposaient d'un règlement. C'eût été un motif supplémentaire de mécontentement.
+Cette liste est une **reconstruction éditoriale** à partir du courrier, non un règlement retrouvé de la Secte. La page satirique retrouvée le 2 janvier 2027 expose par ailleurs des rites et niveaux d'adhésion, distincts de cette reconstruction philosophique.
 
 Encore faut-il distinguer le **signal d'insatisfaction** du **diagnostic** : être mécontent peut indiquer qu'une question mérite examen, mais ne prouve pas que l'on ait identifié correctement la cause du problème, ni que la solution imaginée soit juste. Le droit de bouder n'est pas un certificat d'infaillibilité — ce qui aurait d'ailleurs fourni un excellent nouveau motif de bouder.
 
@@ -82,7 +82,7 @@ Mais **bouder** et **râler** ne se confondent pas tout à fait. Le boudeur peut
 
 L'affaire se déroulait dans l'univers de **VirtReal**, appellation envisagée avant que son auteur ne préfère **Virteal**, contraction de *Virtual* et *Real*, associée à la formule *Almost Real*. Les deux graphies apparaissent dans les adresses conservées : `virtreal.metawiki.com` en mars 2007, puis `virteal.com` dans un courrier de décembre. La date exacte du changement n'est pas établie.
 
-L'emblème **YanUg**, visage solaire apparenté graphiquement au yin-yang, est lui aussi documenté dès 2007. Il appartient au même environnement historique, même si les archives disponibles ne suffisent pas à déterminer sa place exacte dans chaque page des Bouders.
+L'emblème **YanUg**, visage solaire apparenté graphiquement au yin-yang, est lui aussi documenté dès 2007. Il appartient au même environnement historique, et la page retrouvée le décrit explicitement comme symbole totémique.
 
 Le post-scriptum de la lettre du 4 décembre 2007 reprend l'adage **« la réalité dépasse la fiction »** et évoque, en référence à Philip K. Dick, la coexistence de réalités subjectives et d'une réalité consensuelle.
 
@@ -90,13 +90,20 @@ Il est tentant, en 2026, d'y voir le germe des recherches sur **FractaReality** 
 
 En 2007, nous pouvons documenter des questions. La doctrine élaborée ultérieurement est autre chose.
 
-## Le grand silence des archives
+## Les archives du wiki retrouvées (2 janvier 2027)
 
-Le site `metawiki.com` a fermé. Les pages originelles de la Secte ne sont pas, à ce stade, disponibles en corpus complet. Restent quelques courriels, des noms de domaines, des notifications de réseaux sociaux et un slogan assez court pour avoir traversé près de vingt ans sans dommage apparent.
+La restauration de SimpliWiki de juillet 2026 est documentée dans le [README](https://github.com/virteal/SimpliWiki/blob/master/README.md) et le [journal revival4.txt](https://github.com/virteal/SimpliWiki/blob/master/revival4.txt). La consultation des dépôts Git restaurés n'avait pas livré la page recherchée. La sauvegarde Dropbox d'origine contient cependant le sous-wiki Virteal :
 
-Cette pénurie d'archives incite à la modestie. Nous ne connaissons ni le nombre fiable des membres, ni les activités exactes, ni une date assurée de fondation ou de disparition. Le présent texte ne leur invente donc ni cérémonies, ni hiérarchie secrète, ni concile général des mécontents.
+- `SimpliWiki/virteal/wiki/virteal.dir/SecteDesBouders` : 4 860 octets, dernière modification interne du 22 décembre 2010.
+- `SimpliWiki/virteal/wiki/virteal.dir/CopySecteDesBouders` : 23 675 octets, cinq états horodatés du 24 septembre au 16 octobre 2010.
+- Les deux mêmes textes existent dans `SimpliWiki/virteal/Backup20110303/virteal/`. Les textes extraits de chaque paire sont identiques.
+- `SimpliWiki/virteal/webbouders.png` : image inspectée, petit bandeau orange et gris-vert « WEB BOUDERS », 300 octets ; date client du 15 février 2011.
 
-À défaut de certitudes, les Bouders peuvent toujours faire valoir un droit imprescriptible : **ne pas être contents de l'état des archives**.
+La page de l'auteur situe la genèse à la mi-2006 : averti que ses projets d'accueil sous yourtes à Corte pourraient être perçus comme une secte, il décide de « combattre l'absurde par l'absurde ». Une version de septembre 2010 précise le contexte du bouddhisme, du yoga et du tai-chi. Le récit présente le Bouding (bouder intensément), les deux mantras, le geste de Zorro au niveau 2, le YanUg comme totem, l'Orange Casimir et la légende d'Halloween comme déformation des rites. Il invente une adhésion par contagion et prévoit l'inscription publique au niveau 1,5 sur Ning. Il évoque aussi le film Network de Sidney Lumet et le projet 2008 d'un « Parti Boudeur, le parti du bonheur » en vue de 2012.
+
+Les chiffres revendiqués (environ 600 membres début 2008, objectif de 20 000 l'été suivant) appartiennent au texte satirique ; aucun recensement indépendant n'a été retrouvé. Les liens vers photos et montages de presse constituent des pistes documentaires, non des preuves de couverture médiatique.
+
+Cette découverte corrige la conclusion antérieure sur l'absence de la page : elle est conservée, avec ses états successifs. Le fonds complet du sous-wiki reste à inventorier.
 
 ## Épilogue provisoire : une plainte qui ouvre des possibles
 
