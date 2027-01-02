@@ -20,6 +20,12 @@ Les captures du 12 novembre 2008 à 10:33:18 et 10:33:04 UTC respectivement donn
 
 Les empreintes HTML concernent le contenu reçu via le replay brut id_ avec les URL originales de l'index CDX (port :80 pour les quatre pages hachées). Les pages HTML ne sont pas recopiées ici.
 
+## Netlog et Tumblr
+
+- [Netlog, 25 mars 2007](https://web.archive.org/web/20160429164724/http://fr.netlog.com/JeanHuguesRobert/blog/blogid=423203) : texte de la Secte, capture du 29 avril 2016 effectivement lue.
+- [Tumblr, 21 novembre 2015](https://virteal.tumblr.com/post/133637772499) : reprise du thème et retour de NostraYanug ; [capture de 2016](https://web.archive.org/web/20160623201227/http://virteal.tumblr.com/post/133637772499).
+- [Fragment RSS original du billet de 2015](./tumblr-2015-11-21.rss-item.xml), extrait sans transformation des octets de https://virteal.tumblr.com/rss le 2 janvier 2027. SHA-256 `ff036a32f43cb6df475e251e5fb82c8de7036fb9a39f362a51886581b71158a1`. Le fragment est un élément XML item, pas le flux RSS complet.
+
 ## Pistes encore ouvertes
 
 - [Napoléon, capture indexée le 15 octobre 2007](https://web.archive.org/web/20071015181144/http://virteal.googlepages.com/napoleon.jpg), JPEG pas encore récupéré.

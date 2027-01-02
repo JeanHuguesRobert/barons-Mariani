@@ -59,6 +59,7 @@ Les dates ci-dessous donnent des repères pour relier les épisodes du récit. L
 | Décembre 2010 | Jean Vincent réalise une version paramétrable de YanUg autour de SimpliWiki. |
 | 2011 | Expression du « voyage immobile » dans les archives. |
 | 2014 | Diffusion publique de Kudocracy et rencontres sur la démocratie liquide. |
+| 21 novembre 2015 | Retour de la Secte des Bouders dans un billet Tumblr signé « Le Grand Boudeur NostraYanug », renvoyant au billet Netlog du 25 mars 2007. |
 | 2016–2018 | Suvranu, initiatives démocratiques corses et affirmation du nom Institut Mariani. |
 | 21 mai 2017 | Une animation Web de YanUg est attestée. |
 | Depuis 2021 | Développement d'Inox, puis expériences de coordination assistée par IA à partir de 2022. |

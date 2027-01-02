@@ -54,6 +54,8 @@ Le 20 mars 2007, depuis Minesteggio, il diffuse un message intitulé « On boude
 
 Le 18 mai, un message de bienvenue du réseau Ning Bouders Secta le présente par une formule qui tient presque du koan : « Quand bouder devient une méditation, l'énergie négative devient positive. » Voilà une méthode de transformation de soi qui commence par ne pas se contraindre à sourire.
 
+Le 25 mars 2007, un billet publié sur Netlog décrit également la Secte, ses mantras et son totem. La plaisanterie quitte ainsi sa page wiki pour circuler sur plusieurs réseaux.
+
 ## Le Bouding, ou la sagesse des mécontents
 
 Le texte d'origine décrit le Bouding comme une forme de méditation consistant à bouder intensément. Les membres répètent leur mantra avec une gestuelle appropriée. Les adeptes de niveau 2 ajoutent, en traçant un Z de Zorro : « Mais c'est pas grave. Mais c'est pas grave ».
@@ -87,6 +89,14 @@ Deux jours plus tard, une notification de Netlog annonce que le clan Bouders est
 En mars 2009, Jean Hugues annonce un festival « Tradition, Art, Rire et Modernité ». La journée des Bouders doit être la fête de famille et d'amis du dimanche 21 juin ; le rendez-vous figure encore dans le calendrier de l'époque. Les archives retrouvées attestent sa préparation, pas encore son déroulement.
 
 À l'automne, le réseau social semble avoir moins de succès. Le 27 novembre 2009, Ning notifie sa mise hors ligne pour inactivité et annonce sa suppression le 18 décembre, à défaut de réactivation. Le nom des Bouders réapparaît néanmoins dans une notification Facebook en mars 2010. La page wiki est rééditée à plusieurs reprises durant l'automne 2010.
+
+## Le retour du Grand Boudeur, en 2015
+
+Le 21 novembre 2015, Jean Hugues publie sur son microblog Tumblr un billet intitulé « Secte des Bouders », qui renvoie explicitement au texte de Netlog du 25 mars 2007. Le YanUg sort de sa cave pour livrer un message d'espoir et une lecture des bouleversements du monde : l'élévation du niveau d'éducation, amplifiée par Internet, remettrait en question les pouvoirs traditionnels.
+
+La satire devient le véhicule d'une analyse politique et d'anticipations à cinq-dix ans, puis vingt-trente ans. Le texte se termine par le mantra des Bouders et la signature « Le Grand Boudeur NostraYanug ». La figure créée en 2006 demeure donc disponible neuf ans plus tard, même après l'inactivité de son réseau social.
+
+[Billet original](https://virteal.tumblr.com/post/133637772499) · [Capture de 2016](https://web.archive.org/web/20160623201227/http://virteal.tumblr.com/post/133637772499).
 
 ## Ce qui reste à raconter
 

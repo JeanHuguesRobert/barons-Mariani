@@ -152,6 +152,14 @@ La [liste des membres Ning du 16 septembre 2007](https://web.archive.org/web/200
 
 Les captures JPEG des deux montages, en 2007 et 2008, sont identiques octet pour octet ; les réponses de 2016 sur simpliwiki.com sont en revanche des pages de parking HTML, malgré leur type MIME JPEG. Les liens, tailles, empreintes et états d'examen sont consignés dans [le dossier d'archives](./archives-bouders/README.md). L'image Napoléon a été localisée dans l'index mais reste à récupérer ; d'autres ressources et les photos Ning restent à examiner.
 
+## Netlog en 2007, Tumblr en 2015 : la Secte au-delà de son wiki
+
+Le [billet Netlog du 25 mars 2007 à 13 h 42](https://web.archive.org/web/20160429164724/http://fr.netlog.com/JeanHuguesRobert/blog/blogid=423203), retrouvé et lu le 2 janvier 2027, décrit déjà les rites, les deux mantras, le YanUg, le geste de Zorro et l'Orange Casimir. Il renvoie vers le wiki MetaWiki.
+
+Le [billet Tumblr du 21 novembre 2015](https://virteal.tumblr.com/post/133637772499), intitulé « Secte des Bouders », renvoie explicitement à ce billet Netlog. Il annonce le retour du YanUg, lui prête une analyse politique et sociale de l'élévation du niveau d'éducation amplifiée par Internet et de la remise en question de l'autorité traditionnelle. Il formule des anticipations à cinq-dix ans et vingt-trente ans, reprend le mantra et est signé « Le Grand Boudeur NostraYanug ». Ces analyses et prévisions sont celles de l'auteur en 2015, non des conclusions historiques validées. Le texte a été lu dans le RSS actuel et recoupé avec la [capture du 23 juin 2016](https://web.archive.org/web/20160623201227/http://virteal.tumblr.com/post/133637772499). Le fragment RSS original est conservé dans [les archives de la Secte](./archives-bouders/tumblr-2015-11-21.rss-item.xml).
+
+La persistance documentée du nom et de sa figure satirique s'étend donc de 2006 à 2015, sans établir une activité continue du groupe. Le microblog Tumblr constitue un fonds transversal pour Mémoires et les autres recherches ; voir [son dossier de repérage](./virteal_tumblr_archive.md).
+
 ## Épilogue provisoire : une plainte qui ouvre des possibles
 
 Il y a une manière de se plaindre qui consiste à fermer la conversation. Et une autre, bien plus féconde, qui consiste à refuser de tenir l'ordre existant pour nécessaire.
