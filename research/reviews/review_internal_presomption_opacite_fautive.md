@@ -35,7 +35,7 @@ review:
 
 ## Déclaration de décorrélation
 
-M�me exécuteur ChatGPT que le rédacteur, ayant connaissance de tout l'échange, des sources et des résultats. Corrélation forte ; aucune indépendance revendiquée. Le contrôle applique les contrats [Reviewer](https://github.com/JeanHuguesRobert/cogentia/blob/031f1e54b1dcddf4745c2cff8363331cf5ba132e/prompts/reviewer.md) et [Redactor](https://github.com/JeanHuguesRobert/cogentia/blob/031f1e54b1dcddf4745c2cff8363331cf5ba132e/prompts/redactor.md), version 0.5 du Redactor, sans simuler un second agent. Le frontmatter de l'article reste `unreviewed`. Périmètre : texte, sources et tests des deux dépôts aux révisions indiquées, documentation METR, textes juridiques et références académiques citées, scan ciblé OCDS. Pas d'audit financier ni de reproduction par un tiers.
+Même exécuteur ChatGPT que le rédacteur, ayant connaissance de tout l'échange, des sources et des résultats. Corrélation forte ; aucune indépendance revendiquée. Le contrôle applique les contrats [Reviewer](https://github.com/JeanHuguesRobert/cogentia/blob/031f1e54b1dcddf4745c2cff8363331cf5ba132e/prompts/reviewer.md) et [Redactor](https://github.com/JeanHuguesRobert/cogentia/blob/031f1e54b1dcddf4745c2cff8363331cf5ba132e/prompts/redactor.md), version 0.5 du Redactor, sans simuler un second agent. Le frontmatter de l'article reste `unreviewed`. Périmètre : texte, sources et tests des deux dépôts aux révisions indiquées, documentation METR, textes juridiques et références académiques citées, scan ciblé OCDS. Pas d'audit financier ni de reproduction par un tiers.
 
 Le risque de corrélation principal est de confondre l'élégance des primitives, leur réussite sur le terrain de l'auteur et la facilité de déploiement dans une institution existante.
 
