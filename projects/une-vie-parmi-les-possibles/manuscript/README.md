@@ -47,6 +47,7 @@ Le récit part de l'héritage et du parcours, présente les convictions et les p
 - [Les machines de la jeunesse](n1/09-premieres-machines.md)
 - [Des fils plutôt qu’un destin](n1/01-fils-du-parcours.md)
 - [Virtual, almost Real, Virteal](n1/10-virteal.md)
+- [La Secte des Bouders](n2/19-secte-des-bouders.md)
 
 ### III — Ce que j’ai vécu
 

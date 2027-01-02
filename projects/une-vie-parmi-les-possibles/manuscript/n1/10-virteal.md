@@ -47,15 +47,7 @@ Le nom Virteal associe le virtuel et le réel. Après avoir envisagé VirtReal, 
 
 ## La Secte des Bouders
 
-« On est pas content, on est pas content. »
-
-La devise de la Secte des Bouders, conservée avec son orthographe d'origine, donne le ton d'une expérience de sociabilité numérique apparue en 2007. Son nom provocateur ne désigne pas une religion : les traces retrouvées évoquent une page wiki, puis des groupes sur des réseaux sociaux, ainsi qu'une manière ironique de parler du mécontentement.
-
-Le 20 mars 2007, un message intitulé « On boude » mêle des nouvelles de Corse, de la neige, de Minesteggio, des yourtes et des visites estivales à une invitation à découvrir la page des Bouders. Le 18 mai, la présentation du réseau évoque la transformation de l'énergie négative en énergie positive par la méditation. On découvre ainsi, derrière les projets sérieux de l'informaticien, le goût d'une sociabilité où une plaisanterie peut devenir une expérience collective.
-
-Derrière la plaisanterie apparaît une question sérieuse. Pourquoi se résigner à une situation que l'on trouve absurde ? Il faut pouvoir exprimer son désaccord, distinguer ce que l'on peut changer de ce qui échappe à notre action, puis chercher une autre manière de faire. Être mécontent ne suffit évidemment pas à avoir raison. Cela peut cependant être le début d'une enquête.
-
-L'histoire de ces Bouders ne se réduit pas à une doctrine. Elle appartient aussi à une époque d'invention sur Internet, où quelques pages, un nom amusant et des images pouvaient faire naître une forme de sociabilité dont les contours restaient libres.
+Dès novembre 2006, les archives attestent l'existence de cette expérience satirique et de sa page wiki. Elle est désormais racontée dans un [chapitre autonome de Mémoires](../n2/19-secte-des-bouders.md), à partir de nouvelles pièces retrouvées et du témoignage du sujet.
 
 ## Internet comme lieu d'enquête
 

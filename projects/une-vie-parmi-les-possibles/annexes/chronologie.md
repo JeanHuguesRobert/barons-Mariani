@@ -47,7 +47,9 @@ Les dates ci-dessous donnent des repères pour relier les épisodes du récit. L
 | 1998–2001 | Odisei puis 8x8, téléphonie par Internet. |
 | 2 juin 2006 | Constitution de D2Lab au Luxembourg, avec quatre autres fondateurs. |
 | 2006–2009 | Archives des premiers accueils documentés de scouts et de voyageurs à Minesteggio. |
-| 2007 | Virteal, YanUg, créations graphiques et audiovisuelles. |
+| 14 novembre 2006 | Première trace retrouvée de la Secte des Bouders et de sa page wiki ; projet satirique élaboré depuis environ 2006. |
+| 2007 | Virteal, YanUg, créations graphiques et audiovisuelles ; réseau Bouders Secta. |
+| Mai 2009 | Orange Casimir, couleur officielle des Bouders ; groupe Netlog. |
 | Décembre 2010 | Jean Vincent réalise une version paramétrable de YanUg autour de SimpliWiki. |
 | 2011 | Expression du « voyage immobile » dans les archives. |
 | 2014 | Diffusion publique de Kudocracy et rencontres sur la démocratie liquide. |

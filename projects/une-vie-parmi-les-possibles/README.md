@@ -48,7 +48,7 @@ Le 24 décembre 2026, Jean Hugues Noël Robert caractérise cette entreprise com
 
 **I — Ce que j’ai reçu** — [Ce que l’on reçoit](manuscript/n1/04-heritages.md)
 
-**II — Ce que j’ai découvert** — [Les machines de la jeunesse](manuscript/n1/09-premieres-machines.md) · [Des fils plutôt qu’un destin](manuscript/n1/01-fils-du-parcours.md) · [Virtual, almost Real, Virteal](manuscript/n1/10-virteal.md)
+**II — Ce que j’ai découvert** — [Les machines de la jeunesse](manuscript/n1/09-premieres-machines.md) · [Des fils plutôt qu’un destin](manuscript/n1/01-fils-du-parcours.md) · [Virtual, almost Real, Virteal](manuscript/n1/10-virteal.md) · [La Secte des Bouders](manuscript/n2/19-secte-des-bouders.md)
 
 **III — Ce que j’ai vécu** — [Le voyage immobile](manuscript/n1/11-voyage-immobile.md) · [Un âne nommé Rossignol](manuscript/n1/16-rossignol.md) · [Apprendre à décider ensemble](manuscript/n1/12-democratie.md) · [Reconnaître ce que nous nous donnons](manuscript/n1/17-kudos.md) · [Les bifurcations d’une vie](manuscript/n1/08-bifurcations.md) · [Perdre et retrouver des capacités](manuscript/n1/13-reconstruire.md)
 

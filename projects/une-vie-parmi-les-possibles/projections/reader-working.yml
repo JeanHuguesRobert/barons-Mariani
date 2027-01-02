@@ -3,13 +3,14 @@ id: reader-working
 status: working
 frozen: false
 title: Mémoires — numéro 2 en préparation
-updated: '2026-12-28'
+updated: '2027-01-02'
 chapters:
 - manuscript/n1/00-ouverture.md
 - manuscript/n1/04-heritages.md
 - manuscript/n1/09-premieres-machines.md
 - manuscript/n1/01-fils-du-parcours.md
 - manuscript/n1/10-virteal.md
+- manuscript/n2/19-secte-des-bouders.md
 - manuscript/n1/11-voyage-immobile.md
 - manuscript/n1/16-rossignol.md
 - manuscript/n1/12-democratie.md

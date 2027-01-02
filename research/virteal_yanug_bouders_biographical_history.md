@@ -1,7 +1,8 @@
 ---
-title: "Virteal, YanUg et La Secte des Bouders — jalons biographiques (2007–2026)"
+title: "Virteal, YanUg et La Secte des Bouders — jalons biographiques (2006–2026)"
 author: "Jean Hugues Noël Robert, baron Mariani"
 date: "2026-10-30"
+last_modified_at: "2027-01-02"
 status: "working-note — biographical research"
 language: fr
 document_role: source
@@ -27,11 +28,15 @@ Document de travail destiné à enrichir la biographie intellectuelle et technol
 
 ## Chronologie étayée
 
+- **Vers 2006** — Genèse de la Secte satirique, élaborée durant plusieurs années selon le témoignage de l'auteur du 2 janvier 2027.
+- **14 novembre 2006** — Dans une conversation MSN sauvegardée dans le courriel « backup MSN » du 21 octobre 2008, l'auteur évoque son côté « boudique » et donne l'adresse `http://virtreal.metawiki.com/SecteDesBouders`. Archive consultée le 2 janvier 2027 : première trace retrouvée du nom et de sa page.
+
 - **20 mars 2007** — Message personnel « On boude », transmis de nouveau par courriel le 31 mars. Il évoque la vie à Minesteggio (Corse), les yourtes, des visites estivales, et renvoie vers la page `http://virtreal.metawiki.com/SecteDesBouders`. La graphie **virtreal** doit être transcrite telle qu'archivée ; selon le témoignage de l'auteur (30 octobre 2026), elle correspond à une étape de consolidation de la dénomination, lors de laquelle il hésitait entre **VirtReal** et **Virteal**, avant de choisir **Virteal**.
   Source primaire privée : courriel Gmail « Fwd: On boude », daté 31 mars 2007, reproduisant le message du 20 mars 2007 ; lien d'archive : https://mail.google.com/mail/u/0/#all/111a907fd1136ebd (lien privé, non destiné à être publié comme preuve accessible).
 - **30 mars 2007** — Selon [Generative Graphic Design Lineage](./generative_graphic_design_lineage.md), un accusé CopyrightDepot documente le nom `YanUg Ying Yang Face` ; **30 mai 2007**, un courriel documente une version SVG `yanug2.svg`. Ces références sont des jalons documentaires, non une conclusion juridique sur les droits.
 - **18 mai 2007** — Courriel de bienvenue à « Bouders Secta », réseau social Ning (`bouders.ning.com`), sous la formule « Quand bouder devient une méditation, l'énergie négative devient positive ». Source primaire privée : Gmail, « Bienvenue sur Bouders Secta », 18 mai 2007.
 - **4 décembre 2007** — Dans une lettre à Sandrine, Jean Hugues Robert mentionne `http://virteal.com/SecteDesBouders`, précise « bouders (sans u) », et cite comme slogan « On est pas content, on est pas content. ». Il explique la protestation comme premier geste de lucidité face à la confusion, à l'acceptation passive et à l'esprit grégaire ; distingue ce sur quoi il est possible d'agir de ce qui doit être accepté. Il évoque son installation corse, la contemplation du jardin et, en post-scriptum, « la réalité dépasse la fiction », la pluralité des réalités subjectives et une réalité consensuelle en référence à Philip K. Dick. **Ce sont des positions exprimées à cette date, pas une preuve d'une doctrine continue ou identique jusqu'en 2026.** Source primaire privée : Gmail, « Re: », 4 décembre 2007.
+- **4 mai 2009** — Dans un courrier de l'auteur, mention de l'« Orange Casimir » comme couleur officielle de la Secte. Archive consultée le 2 janvier 2027.
 - **6 mai 2009** — Notification Netlog : « Ton clan Bouders est maintenant devenu un groupe ». Elle atteste la présence du nom sur une autre plateforme ; elle ne suffit pas à établir sa composition, son audience ou l'activité exacte du groupe. Source primaire privée : Gmail, 6 mai 2009.
 - **2010** — Selon [Generative Graphic Design Lineage](./generative_graphic_design_lineage.md), échanges proposant de reconstruire YanUg avec des primitives vectorielles et de l'animer.
 - **2026** — Selon le témoignage rétrospectif de l'auteur, Virteal (« Virtual » + « Real », avec la formule **Almost Real**) a constitué une identité utilisée pendant une longue période, au moins jusqu'en 2009 et en réalité antérieurement ; YanUg était son emblème. Le projet FractaVolta adopte en 2026 une nouvelle appellation et une nouvelle identité visuelle, **Jana**. En octobre 2026 l'auteur envisage de réutiliser YanUg pour le Mouvement Capable ; voir [Cognitive Packet #155](https://github.com/JeanHuguesRobert/barons-Mariani/issues/155).

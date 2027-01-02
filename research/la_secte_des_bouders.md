@@ -3,6 +3,7 @@ title: "La Secte des Bouders — On est pas content, on est pas content"
 subtitle: "Petite histoire, imparfaitement conservée, d'une protestation presque organisée"
 author: "Jean Hugues Noël Robert, baron Mariani"
 date: "2026-10-30"
+last_modified_at: "2027-01-02"
 language: fr
 license: CC BY-SA 4.0
 status: "récit documentaire et ironique — version de travail"
@@ -36,6 +37,10 @@ Le lecteur grammaticalement sourcilleux voudra certainement remplacer « On est 
 
 Le nom lui-même réclamait quelques précautions : **Bouders, « sans u »**, disait son promoteur dans ce courrier. La Secte était donc assez libre pour protester contre tout, sauf, peut-être, contre l'orthographe de son propre nom.
 
+## Les premiers jalons retrouvés en 2006
+
+Le 2 janvier 2027, Jean Hugues Noël Robert situe de mémoire le début de l'élaboration de sa secte satirique vers 2006, sur plusieurs années. Une sauvegarde de conversations MSN envoyée par courriel le 21 octobre 2008 contient, le 14 novembre 2006 à 20 h 12–13, une allusion de l'auteur à son côté « boudique » et l'adresse `http://virtreal.metawiki.com/SecteDesBouders`. Il s'agit de la plus ancienne trace retrouvée lors de cette enquête.
+
 ## Une secte qui ne demandait pas qu'on la croie
 
 Le mot *secte* était manifestement provocateur. Il ne constitue pas à lui seul une indication sur la nature réelle du groupe, sur ses règles ou ses membres. Les pièces retrouvées montrent en revanche une expérience de sociabilité numérique et un esprit d'ironie dont il serait dommage de faire un dossier d'instruction.
@@ -47,6 +52,8 @@ Il n'est pas inutile de remarquer qu'entre la neige, les yourtes et une secte de
 Le **18 mai 2007**, un courriel automatique de Ning accueillait un membre du réseau **Bouders Secta**. Sa présentation annonçait : « Quand bouder devient une méditation, l'énergie négative devient positive. »
 
 L'idée était presque dangereuse pour les fabricants de méthodes de bien-être : il suffirait donc de bouder correctement pour accomplir une transmutation spirituelle, sans retraite hors de prix ni diplôme de maître zen.
+
+Le **4 mai 2009**, un courrier de l'auteur indique que l'« Orange Casimir » est devenu la couleur officielle de la Secte.
 
 Le **6 mai 2009**, une notification de Netlog indiquait que le « clan Bouders » était devenu un groupe. L'histoire ne dit pas si cette promotion fut unanimement saluée, ce qui, pour des Bouders, aurait sans doute été suspect.
 
@@ -109,9 +116,11 @@ Et, éventuellement, se demander pourquoi.
 
 **Sources primaires privées consultées** (références descriptives ; les courriels ne sont pas publiés dans ce document) :
 
+- 14 novembre 2006, conversation MSN conservée dans « backup MSN » (21 octobre 2008) : « boudique », URL wiki ; vérifié le 2 janvier 2027.
 - 20 mars 2007, « On boude », message recopié dans un transfert du 31 mars 2007 : Minesteggio, yourtes, `virtreal.metawiki.com/SecteDesBouders`.
 - 18 mai 2007, « Bienvenue sur Bouders Secta », notification Ning : `bouders.ning.com` et formule sur la méditation.
 - 4 décembre 2007, « Re: », correspondance : `virteal.com/SecteDesBouders`, précision « sans u », devise, réflexion sur le désaccord, la liberté de jugement, la réalité et la fiction.
+- 4 mai 2009, courrier « Re: Re : Scoutisme, Corse, Corte, Minesteggio, Yourtes, PlusDurable » : Orange Casimir.
 - 6 mai 2009, notification Netlog : transformation du « clan Bouders » en « groupe ».
 
 **Sources complémentaires du Corpus :**
