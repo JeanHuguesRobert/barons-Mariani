@@ -45,11 +45,16 @@ Les six fichiers ci-dessous ont été retrouvés par leur ancienne URL et télé
 - [Ning, membres, 16 septembre 2007](https://web.archive.org/web/20070916192253/http://bouders.ning.com/profiles/friend/list) — 15508 octets ; SHA-256 `5cb34c810b65785a7d182d503d7063283ba19a1361c0f58f45ad7f9681219bb8`.
 - [Ning, accueil, 2 octobre 2007](https://web.archive.org/web/20071002221734/http://bouders.ning.com/).
 
+- [Ning, profil de l'auteur](https://web.archive.org/web/20070916053815/http://bouders.ning.com/profile/JeanHuguesRobert), [galerie](https://web.archive.org/web/20070916053545/http://bouders.ning.com/photo), [badges et widgets](https://web.archive.org/web/20070916192109/http://bouders.ning.com/main/embeddable/list), 16 septembre 2007 : pages effectivement lues. Le profil contient les préceptes complets, la galerie affiche qu'aucune photo n'a été ajoutée ; le profil ne comporte alors ni amis ni commentaires. Des badges et widgets incorporables dans les blogs et pages MySpace sont proposés. Ces constats complètent la liste d'un membre à cette date.
+- [ExtremeCentre, 30 mai 2007](https://web.archive.org/web/20070530004628/http://virtreal.metawiki.com/ExtremeCentre) : état daté du 13 mai 2007, lancement déclaré le 23 avril, lien explicite vers la Secte et vers le sondage Vizu et la vidéo Dailymotion.
+- [YourtesMongoles, 19 septembre 2007](https://web.archive.org/web/20070919013025/http://virteal.com/YourtesMongoles) : texte daté du 13 mars 2007 consacré à l'économie de moyens des yourtes, renvoi au campement BouddhaInCorsica.
+- [Album Tabblo Yourtes](https://web.archive.org/web/20080409114532/http://www.tabblo.com/studio/stories/shared/14954/q3ugd61x8zkmlrt), capture du 9 avril 2008, 126626 octets, SHA-256 `adb6ded7dad485b527a8d4f2577d36d66d7ce9ef2ec1aceeacfc26c91cca8acc`. 63 identifiants JPEG distincts extraits et préservés dans [l'index](./tabblo-yourtes-index.json) ; le HTML renvoie à un album « Nuits d'été, 2006, Casa Pancrazi ». Aucune photo Tabblo effectivement récupérée ; ne pas assimiler l'inventaire à la récupération.
+
 Les empreintes HTML concernent le contenu reçu via le replay brut id_ avec les URL originales de l'index CDX (port :80 pour les quatre pages hachées). Les pages HTML ne sont pas recopiées ici.
 
 ## Diffusion contemporaine : Influenceurs.net
 
-[Capture du 17 octobre 2007](https://web.archive.org/web/20071017002344/http://influenceurs.net/news/la-secte-des-bouders) : fiche « La Secte des Bouders », proposée par JeanHuguesRobert le dimanche 25 mars 2007 à 18 h 36, numéro 1437, mots-clés Wikis et Humour. Le compteur affiché lors de la capture indique 735 lectures, zéro commentaire et huit notes (moyenne 2,9/5). Ce sont des métriques affichées par ce site, non un recensement de membres. La fiche fournit du HTML pour afficher le YanUg et une recommandation sur d'autres sites. La page MetaWiki capturée en juin 2007 contient déjà un lien vers cette fiche. Le classement général et le chiffre 50 mentionnés dans une note antérieure n'ont pas été vérifiés et ne sont pas retenus.
+[Capture du 17 octobre 2007](https://web.archive.org/web/20071017002344/http://influenceurs.net/news/la-secte-des-bouders) : fiche « La Secte des Bouders », proposée par JeanHuguesRobert le dimanche 25 mars 2007 à 18 h 36, numéro 1437, mots-clés Wikis et Humour. Le compteur affiché lors de la capture indique 735 lectures, zéro commentaire et huit notes (moyenne 2,9/5). Ce sont des métriques affichées par ce site, non un recensement de membres. La fiche fournit du HTML pour afficher le YanUg et une recommandation sur d'autres sites. La page MetaWiki capturée en juin 2007 contient déjà un lien vers cette fiche. Le classement général « Top des recommandations » a ensuite été lu dans deux captures : [2 octobre 2007](https://web.archive.org/web/20071002032408/http://influenceurs.net/lists/links/clicks_articles.shtml), 13 clics ; [7 mars 2009](https://web.archive.org/web/20090307055823/http://influenceurs.net/lists/links/clicks_articles.shtml), 26 clics. L'en-tête définit explicitement la mesure comme le nombre total de clics sur chaque recommandation. Le 2 janvier 2027, un résultat indexé par un moteur de recherche sur la page courante affiche 50, mais l'ouverture directe échoue ; conserver cette observation comme indice non recoupé, non comme mesure confirmée au même niveau que les deux captures lues.
 
 ## Netlog et Tumblr
 
@@ -60,7 +65,8 @@ Les empreintes HTML concernent le contenu reçu via le replay brut id_ avec les 
 ## Pistes encore ouvertes
 
 - Trois photographies Picasa des adeptes, grands maîtres et cérémonie (PICT0123.JPG, PICT0312.JPG, PICT0319.JPG) : aucune capture CDX aux URL exactes du wiki et aucun résultat Dropbox par ces trois noms de fichier lors du lot du 2 janvier ; poursuivre sur d'autres fonds personnels.
-- Ning : captures de la galerie photo indexées le 16 septembre et le 6 octobre 2007, accès échoué lors du lot.
+- Ning : galerie du 16 septembre 2007 lue, vide à cette date ; capture du 6 octobre à vérifier si utile.
+- Tabblo : exploiter les 63 identifiants d'images et la piste Casa Pancrazi ; trois recherches par préfixe sans résultat, refus de connexion sur les 17 suivantes. Ne pas conclure à l'absence de captures pour ces 17 images.
 - Les fichiers sur simpliwiki.com capturés en 2016 sous les noms m6.jpg, einstein.jpg, napoleon.jpg étaient des réponses HTML de parking, pas les œuvres originales.
 
 Voir [le dossier historique](../la_secte_des_bouders.md) pour l'exploitation narrative.
