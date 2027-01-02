@@ -54,7 +54,7 @@ Le 20 mars 2007, depuis Minesteggio, il diffuse un message intitulé « On boude
 
 Le 18 mai, un message de bienvenue du réseau Ning Bouders Secta le présente par une formule qui tient presque du koan : « Quand bouder devient une méditation, l'énergie négative devient positive. » Voilà une méthode de transformation de soi qui commence par ne pas se contraindre à sourire.
 
-Le 25 mars 2007, un billet publié sur Netlog décrit également la Secte, ses mantras et son totem. La plaisanterie quitte ainsi sa page wiki pour circuler sur plusieurs réseaux.
+Le 25 mars 2007, un billet publié sur Netlog décrit également la Secte, ses mantras et son totem. Le même jour, Jean Hugues propose une fiche sur Influenceurs.net, qui affiche 735 lectures et huit évaluations dans sa capture du 17 octobre suivant. Le site fournit un code HTML pour recommander la Secte sur son propre blog. La plaisanterie quitte ainsi sa page wiki pour circuler sur plusieurs réseaux.
 
 ## Le Bouding, ou la sagesse des mécontents
 
@@ -64,7 +64,9 @@ Voilà une nuance essentielle : la première formule exprime un désaccord ; la 
 
 Le YanUg, un yin-yang incliné traversé d'un sourire, constitue le symbole totémique. La mythologie fait de Casimir un précurseur et d'Halloween une transmission déformée des rites anciens. L'adhésion se fait automatiquement par contagion : il suffit d'être exposé au message. La formalité du niveau 1,5 consiste à s'inscrire publiquement sur Ning.
 
-L'humour passe aussi par le détournement des médias. Le prétendu article de Corse Matinale, daté du 15 juillet 2006, est un faux satirique, ainsi que l'auteur le confirme en janvier 2027. Le fichier graphique et celui référencé comme M6 ont été retrouvés dans les archives de Google Pages, de même que les images référencées sous les noms Einstein et Napoléon. Le récit attribuait à ces deux figures des anticipations de la Secte : des éléments supplémentaires de sa mythologie burlesque.
+L'humour passe aussi par le détournement des médias. Le prétendu article de Corse Matinale, intitulé « Le retour des Bouders », est un faux satirique, ainsi que l'auteur le confirme en janvier 2027. Il porte la date « Samedi 15 juillet 2007 », tandis que le wiki indique 2006, année où le 15 juillet était effectivement un samedi. Le faux journal annonce un grand retour au Château Mariani.
+
+Le détournement de M6 affiche « La corse boude, encore. » ; celui d'Einstein inscrit les deux mantras sur un tableau noir ; celui de Napoléon met en scène un pouvoir inquiet qui cherche à élucider la mystérieuse congrégation. Ces quatre images ont été retrouvées dans les archives de Google Pages, et sont [conservées dans le dossier documentaire](https://github.com/JeanHuguesRobert/barons-Mariani/tree/main/research/archives-bouders). La fiction se dote ainsi de ses propres médias et de son histoire imaginaire.
 
 Le texte évoque également le film Network de Sidney Lumet et annonce en 2008, dans ce même registre satirique, un projet pour les présidentielles de 2012 : « Le Parti Boudeur, le parti du bonheur. »
 

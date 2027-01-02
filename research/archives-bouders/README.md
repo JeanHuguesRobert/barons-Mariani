@@ -1,6 +1,6 @@
 # Archives de la Secte des Bouders
 
-Récupération du 2 janvier 2027, à partir de la Wayback Machine. Les dates des captures ne sont pas les dates de création des œuvres. Les deux JPEG sont conservés sans transformation ; leur contenu n'a pas été visualisé lors de ce lot. Le caractère factice du prétendu article de Corse Matinale est attesté par l'auteur le 2 janvier 2027.
+Récupération du 2 janvier 2027, à partir de la Wayback Machine. Les dates des captures ne sont pas les dates de création des œuvres. Les images sont conservées sans transformation. Les huit fichiers graphiques ont été effectivement visualisés le 2 janvier 2027 après leur récupération. Le caractère factice du prétendu article de Corse Matinale est attesté par l'auteur le 2 janvier 2027.
 
 | Fichier conservé | Capture d'origine | Octets | SHA-256 |
 | --- | --- | ---: | --- |
@@ -11,7 +11,7 @@ Les captures du 12 novembre 2008 à 10:33:18 et 10:33:04 UTC respectivement donn
 
 ## Second lot iconographique (2 janvier 2027)
 
-Les six fichiers ci-dessous ont été retrouvés par leur ancienne URL et téléchargés, empreintes vérifiées. Les cinq premiers étaient référencés dans la page MetaWiki de juin 2007 ; la photographie Flickr était référencée par YourtesMongoles. Leur contenu visuel reste à examiner. Les dates sont celles des captures.
+Les six fichiers ci-dessous ont été retrouvés par leur ancienne URL et téléchargés, empreintes vérifiées. Les cinq premiers étaient référencés dans la page MetaWiki de juin 2007 ; la photographie Flickr était référencée par YourtesMongoles. Les dates sont celles des captures.
 
 | Fichier conservé | Capture d'origine | Octets | SHA-256 |
 | --- | --- | ---: | --- |
@@ -22,6 +22,19 @@ Les six fichiers ci-dessous ont été retrouvés par leur ancienne URL et télé
 | [JeanHuguesRobert.png](./JeanHuguesRobert.png) | [20071015181154 UTC](https://web.archive.org/web/20071015181154/http://virteal.googlepages.com/JeanHuguesRobert.png) | 2969 | `c634b14c27cd00668623f78023e528d53ad7166717549dc503b2d1527162d0ab` |
 | [yourtes-flickr-224549861.jpg](./yourtes-flickr-224549861.jpg) | [20071020040419 UTC](https://web.archive.org/web/20071020040419/http://static.flickr.com/87/224549861_dcc724d554.jpg) | 74934 | `f89cdc6c21b2e12b660855b14b59372217164db24288ebc6133413a1558868aa` |
 
+
+## Examen visuel des documents originaux
+
+| Pièce | Constat |
+| --- | --- |
+| Corse Matinale, 370 × 600 | Faux journal en niveaux de gris, titre « Le retour des Bouders », annonce du grand retour au Château Mariani. Date imprimée « Samedi 15 juillet 2007 » ; le wiki de juin 2007 indique pourtant le 15 juillet 2006. Le 15 juillet 2007 était un dimanche, celui de 2006 un samedi. Le faux contient donc une discordance de date, à ne pas corriger dans l'original. |
+| M6, 450 × 340 | Détournement télévisuel avec bandeau « La corse boude, encore. » et annonce de la réapparition de la Secte à Corté chez le Baron Mariani ; marque imageGenerator.net visible. |
+| Einstein, 500 × 375 | Photomontage du tableau noir avec les deux mantras, le second partiellement masqué par la main ; marque hetemeel.com. |
+| Napoléon, 480 × 399 | Détournement d'une scène peinte, bulles présentant une congrégation mystérieuse et des espions chargés de l'élucider ; le mantra est la seule information rapportée ; marque imageGenerator.net. |
+| Web Bouders, 80 × 15 | Petit badge orange et gris-vert « WEB BOUDERS ». |
+| YanUg, 64 × 64 | Yin-yang incliné et souriant, orange et blanc. |
+| JeanHuguesRobert, 256 × 48 | Signature typographique noire « JeanHuguesRobert ». |
+| Flickr, 500 × 155 | Panorama verdoyant avec des yourtes claires et une demeure sur la droite ; la page YourtesMongoles l'attribue au campement de Minesteggio. |
 
 ## Pages effectivement lues
 
@@ -34,6 +47,10 @@ Les six fichiers ci-dessous ont été retrouvés par leur ancienne URL et télé
 
 Les empreintes HTML concernent le contenu reçu via le replay brut id_ avec les URL originales de l'index CDX (port :80 pour les quatre pages hachées). Les pages HTML ne sont pas recopiées ici.
 
+## Diffusion contemporaine : Influenceurs.net
+
+[Capture du 17 octobre 2007](https://web.archive.org/web/20071017002344/http://influenceurs.net/news/la-secte-des-bouders) : fiche « La Secte des Bouders », proposée par JeanHuguesRobert le dimanche 25 mars 2007 à 18 h 36, numéro 1437, mots-clés Wikis et Humour. Le compteur affiché lors de la capture indique 735 lectures, zéro commentaire et huit notes (moyenne 2,9/5). Ce sont des métriques affichées par ce site, non un recensement de membres. La fiche fournit du HTML pour afficher le YanUg et une recommandation sur d'autres sites. La page MetaWiki capturée en juin 2007 contient déjà un lien vers cette fiche. Le classement général et le chiffre 50 mentionnés dans une note antérieure n'ont pas été vérifiés et ne sont pas retenus.
+
 ## Netlog et Tumblr
 
 - [Netlog, 25 mars 2007](https://web.archive.org/web/20160429164724/http://fr.netlog.com/JeanHuguesRobert/blog/blogid=423203) : texte de la Secte, capture du 29 avril 2016 effectivement lue.
@@ -42,7 +59,7 @@ Les empreintes HTML concernent le contenu reçu via le replay brut id_ avec les 
 
 ## Pistes encore ouvertes
 
-- Trois photographies Picasa des adeptes, grands maîtres et cérémonie (PICT0123.JPG, PICT0312.JPG, PICT0319.JPG) : aucune capture CDX aux URL exactes du wiki ; rechercher les fichiers originaux dans les archives personnelles.
+- Trois photographies Picasa des adeptes, grands maîtres et cérémonie (PICT0123.JPG, PICT0312.JPG, PICT0319.JPG) : aucune capture CDX aux URL exactes du wiki et aucun résultat Dropbox par ces trois noms de fichier lors du lot du 2 janvier ; poursuivre sur d'autres fonds personnels.
 - Ning : captures de la galerie photo indexées le 16 septembre et le 6 octobre 2007, accès échoué lors du lot.
 - Les fichiers sur simpliwiki.com capturés en 2016 sous les noms m6.jpg, einstein.jpg, napoleon.jpg étaient des réponses HTML de parking, pas les œuvres originales.
 
