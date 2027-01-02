@@ -39,11 +39,15 @@ Le nom lui-même réclamait quelques précautions : **Bouders, « sans u »**, d
 
 ## Les premiers jalons retrouvés en 2006
 
-Le 2 janvier 2027, Jean Hugues Noël Robert situe de mémoire le début de l'élaboration de sa secte satirique vers 2006, sur plusieurs années. Une sauvegarde de conversations MSN envoyée par courriel le 21 octobre 2008 contient, le 14 novembre 2006 à 20 h 12–13, une allusion de l'auteur à son côté « boudique » et l'adresse `http://virtreal.metawiki.com/SecteDesBouders`. Il s'agit de la plus ancienne trace retrouvée lors de cette enquête.
+Le 2 janvier 2027, Jean Hugues Noël Robert situe de mémoire le début de l'élaboration de sa secte satirique vers 2006, sur plusieurs années. Une sauvegarde de conversations MSN envoyée par courriel le 21 octobre 2008 contient, le 14 novembre 2006 à 20 h 12–13, une allusion de l'auteur à son côté « boudique » et l'adresse `http://virtreal.metawiki.com/SecteDesBouders`. Une enquête complémentaire du 2 janvier 2027 a retrouvé des invitations Flickr du 13 septembre et un message « Bouders » du 3 novembre 2006 : la première attestation contemporaine du nom remonte donc au moins à septembre, celle de la page wiki au moins au 3 novembre.
 
 ## Une secte qui ne demandait pas qu'on la croie
 
 Le mot *secte* était manifestement provocateur. Il ne constitue pas à lui seul une indication sur la nature réelle du groupe, sur ses règles ou ses membres. Les pièces retrouvées montrent en revanche une expérience de sociabilité numérique et un esprit d'ironie dont il serait dommage de faire un dossier d'instruction.
+
+Le **13 septembre 2006**, des invitations Flickr au groupe photographique Minesteggio 2006 déclarent les destinataires intégrés d'office à la Secte, « millésime 2006 ». Des réponses conservées reprennent le registre du gourou et évoquent leur séjour estival. La satire circulait donc parmi les visiteurs du campement, avant la création du réseau Ning.
+
+Le **28 février 2007**, le blog personnel annonce que la Secte dispose désormais de son propre site, bouders.ning.com.
 
 Le **20 mars 2007**, Jean Hugues Robert envoyait un message intitulé « On boude ». Il y parlait de la Corse, de neige, de Minesteggio, de yourtes et de visites estivales, et renvoyait ses correspondants vers une page intitulée `SecteDesBouders`, alors hébergée sur `virtreal.metawiki.com`.
 
@@ -56,6 +60,8 @@ L'idée était presque dangereuse pour les fabricants de méthodes de bien-être
 Le **4 mai 2009**, un courrier de l'auteur indique que l'« Orange Casimir » est devenu la couleur officielle de la Secte.
 
 Le **6 mai 2009**, une notification de Netlog indiquait que le « clan Bouders » était devenu un groupe. L'histoire ne dit pas si cette promotion fut unanimement saluée, ce qui, pour des Bouders, aurait sans doute été suspect.
+
+Une journée Bouders, annoncée le 22 mars 2009 comme fête de famille et d'amis dans le cadre d'un festival « Tradition, Art, Rire et Modernité », est inscrite au calendrier le 21 juin 2009. Le 27 novembre 2009, Ning informe le créateur que son réseau a été mis hors ligne après une période d'inactivité et annonce sa suppression le 18 décembre, sauf réactivation. La tenue de la fête et la suppression définitive du réseau ne sont pas établies par ces pièces.
 
 De la **page wiki** au **réseau Ning**, puis au **groupe Netlog**, on voit au moins plusieurs tentatives de donner une forme collective et numérique au mécontentement. Ces traces ne permettent toutefois ni de compter les participants, ni de mesurer leurs échanges, ni de conclure à une activité continue entre 2007 et 2009. La Secte disposait de lieux où se retrouver ; nous ignorons combien s'y retrouvaient effectivement.
 
@@ -82,7 +88,7 @@ Mais **bouder** et **râler** ne se confondent pas tout à fait. Le boudeur peut
 
 L'affaire se déroulait dans l'univers de **VirtReal**, appellation envisagée avant que son auteur ne préfère **Virteal**, contraction de *Virtual* et *Real*, associée à la formule *Almost Real*. Les deux graphies apparaissent dans les adresses conservées : `virtreal.metawiki.com` en mars 2007, puis `virteal.com` dans un courrier de décembre. La date exacte du changement n'est pas établie.
 
-L'emblème **YanUg**, visage solaire apparenté graphiquement au yin-yang, est lui aussi documenté dès 2007. Il appartient au même environnement historique, et la page retrouvée le décrit explicitement comme symbole totémique.
+L'emblème **YanUg**, visage solaire apparenté graphiquement au yin-yang, est décrit dans la page YanUg comme créé en mai 2006 ; l'entrée de blog du 11 décembre 2006 rapporte l'ajout d'une animation des Yanugs proportionnelle à leur mécontentement. Il appartient au même environnement historique, et la page retrouvée le décrit explicitement comme symbole totémique.
 
 Le post-scriptum de la lettre du 4 décembre 2007 reprend l'adage **« la réalité dépasse la fiction »** et évoque, en référence à Philip K. Dick, la coexistence de réalités subjectives et d'une réalité consensuelle.
 
@@ -103,7 +109,38 @@ La page de l'auteur situe la genèse à la mi-2006 : averti que ses projets d'ac
 
 Les chiffres revendiqués (environ 600 membres début 2008, objectif de 20 000 l'été suivant) appartiennent au texte satirique ; aucun recensement indépendant n'a été retrouvé. Les liens vers photos et montages de presse constituent des pistes documentaires, non des preuves de couverture médiatique.
 
-Cette découverte corrige la conclusion antérieure sur l'absence de la page : elle est conservée, avec ses états successifs. Le fonds complet du sous-wiki reste à inventorier.
+Cette découverte corrige la conclusion antérieure sur l'absence de la page : elle est conservée, avec ses états successifs. Le premier niveau du sous-wiki Virteal a été inventorié (427 entrées, cinq pages de résultats, sans pagination résiduelle) le 2 janvier 2027. Les sous-répertoires n'ont pas tous été explorés.
+
+## Dossier de base pour le récit — recoupements du 2 janvier 2027
+
+Les pages ci-dessous proviennent du répertoire Dropbox `SimpliWiki/virteal/wiki/virteal.dir/`. Les dates internes des billets sont distinctes des dates de migration dans SimpliWiki (2010 et après). Le premier niveau du répertoire comprend les pages de contenu, leurs copies historiques et des sous-wikis ; il ne constitue pas un inventaire de toutes les archives.
+
+| Pièce | Donnée exploitable pour le récit | Statut |
+| --- | --- | --- |
+| YourtesMongoles | Campement installé mi-2006, cadeau pour les quarante ans de l'auteur : six yourtes, disposées en cercle autour du feu, de 15 à 35 m². Références Flickr, Tabblo, Picasa. | Récit de l'auteur conservé dans le wiki. |
+| SecteDesBouders / CopySecteDesBouders | Origine satirique, Bouding, deux mantras, degrés, YanUg, Orange Casimir, projet politique, trois photos et quatre allusions médiatiques. | Texte historique satirique ; les images et les nombres de membres ne sont pas tous corroborés. |
+| BlogJeanHuguesRobert2006 | 11 décembre 2006 : « J'ai ajouté l'animation des Yanugs. Plus ils sont mécontents, plus ils sont agités. » | Entrée de blog datée, conservée dans un état migré en 2010. |
+| YanUg | Création située en mai 2006 ; domaine yan-ug.com le 30 mars 2007 ; variantes II le 22 mai et III le 11 décembre 2007. L'auteur raconte les influences de la lecture de Dessiner grâce au cerveau droit, d'une chatte bicolore et de la perception d'une figure dans le yin-yang. | Récit de l'auteur ; les datations précèdent les attestations externes de 2007. |
+| BlogJeanHuguesRobert | 28 février 2007 : « La SecteDesBouders a son site à elle maintenant. http://bouders.ning.com ». | Entrée de blog datée ; concorde avec le courrier du même jour. |
+| SoyonsZen | Principes de communication : bonne humeur, bénéfice du doute, vérifier avant de s'emporter, expliciter l'ironie. | Texte voisin, mentionné par le blog le 13 février 2007 ; pas un règlement des Bouders. |
+| LesAmisDeMinesteggio | Projet d'association regroupant campement BuddhaInCorsica, camps scouts, résidence d'artistes et événements culturels. | Projet présenté dans le wiki, contexte du lieu, non preuve de réalisation de chaque activité. |
+| ExtremeCentre | Sous-titre « La branche politique de la Secte des Bouders » ; page indiquant un lancement le 23 avril 2007, billets de 2007 à 2010, invitations à bouder et sondage en ligne. | Récit de l'auteur, à rapprocher des vidéos de 2007 déjà conservées. |
+| PicturesJeanHuguesRobert | Références à des portraits en ligne de 2006 et 2007. | Pistes iconographiques ; fichiers externes non récupérés. |
+
+**Recoupements par correspondances et notifications, conservés dans Gmail** (dates, objets et identifiants de messages pour la recherche dans les archives personnelles ; pas de publication de la correspondance intégrale) :
+
+| Date | Objet / identifiant Gmail | Apport |
+| --- | --- | --- |
+| 13 septembre 2006 | RE: [Flickr] Jean-Hugues Robert has invited you to join Minesteggio 2006 — 10da6f019a8b7879, 10da887eefe443b1 ; réponses suivantes 10daaae97e992a22, 10dc32a28b26d054 | Plusieurs invitations conservées dans les réponses ; adhésion humoristique d'office, écho chez les visiteurs, premier jalon contemporain du nom. |
+| 3 novembre 2006 | Bouders — 10eae585ec0654c7 | URL exacte de la page VirtReal/MetaWiki, antérieure à l'échange MSN du 14 novembre. |
+| 19–28 février 2007 | Re: super! — 111084d08971ef2b | Un correspondant déclare adhérer ; l'auteur évoque un site dédié, annoncé le même jour dans le blog. |
+| 20–21 mars 2007 | On boude et réponses — 11170e544ab36c38, 111739c3dae9323a, 111733c6583433f2, 11171c0d001ce71f | Réactions amusées et souvenirs de l'été ; appropriation de la plaisanterie par des correspondants. |
+| 22 mars 2009 | Re: FW: Dimanche au Musée d'Orsay, puis à la brocante — 12030376ad01e07b | Annonce de la journée Bouders dans le festival Tradition, Art, Rire et Modernité. |
+| 19–21 juin 2009 | Reminder Bouders / Daily Agenda — 121f908109eca835, 12200c185f0711a0 | Date programmée de la fête : dimanche 21 juin ; sa tenue effective reste à documenter. |
+| 27 novembre 2009 | Your Ning Network will be removed on December 18th — 12537314a2c6cb03 | Mise hors ligne déjà effectuée pour inactivité ; suppression annoncée mais non confirmée. |
+| 18 mars 2010 | Notification de commentaire Facebook — 1277379fd09902ce | Réapparition du nom dans un commentaire ; publication d'origine non retrouvée. |
+
+**Images et diffusion.** Le répertoire `SimpliWiki/virteal/images/` (71 entrées) contient une seconde référence à webbouders.png et de nombreuses variantes de YanUg. Les recherches Dropbox par nom de corsematin.jpg et m6.jpg n'ont pas livré ces fichiers ; les références restent dans le manifeste. La page YourtesMongoles pointe notamment sur `static.flickr.com/87/224549861_dcc724d554.jpg` ; l'image n'a pas été récupérée lors de ce lot. Le classement public [Influenceurs.net](https://influenceurs.net/lists/links/clicks_articles.shtml) comporte une entrée « La Secte des Bouders » (50 affiché dans le classement, pas un nombre d'adhérents).
 
 ## Épilogue provisoire : une plainte qui ouvre des possibles
 

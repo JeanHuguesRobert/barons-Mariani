@@ -37,7 +37,7 @@ En octobre 2007, Jean Hugues Robert propose de rendre réutilisables les créati
 
 ## Un soleil qui sourit
 
-Parallèlement apparaît YanUg, un visage solaire inspiré du yin-yang. Son nom est documenté en mars 2007 ; une représentation vectorielle figure dans les archives de mai. L'emblème devient expressif : un même visage peut sourire, s'étonner ou manifester son désaccord. Il ne représente pas uniquement une identité fixe, mais une famille de formes possibles.
+Parallèlement apparaît YanUg, un visage solaire inspiré du yin-yang. La page historique YanUg situe sa création en mai 2006 et le blog du 11 décembre 2006 décrit déjà son animation. Son nom est documenté par une autre trace en mars 2007 ; une représentation vectorielle figure dans les archives de mai. L'emblème devient expressif : un même visage peut sourire, s'étonner ou manifester son désaccord. Il ne représente pas uniquement une identité fixe, mais une famille de formes possibles.
 
 En décembre 2010, au cours d'une discussion autour de SimpliWiki, Jean Vincent propose de reconstruire le visage à l'aide de quelques figures géométriques. Il en réalise une version dont les paramètres peuvent être modifiés dans le programme. En 2017, Jean Hugues Robert évoque encore une animation du YanUg sur le Web. Le petit soleil a ainsi poursuivi son existence sous des formes successives, grâce aussi au travail d'un autre.
 
@@ -47,7 +47,7 @@ Le nom Virteal associe le virtuel et le réel. Après avoir envisagé VirtReal, 
 
 ## La Secte des Bouders
 
-Dès novembre 2006, les archives attestent l'existence de cette expérience satirique et de sa page wiki. Elle est désormais racontée dans un [chapitre autonome de Mémoires](../n2/19-secte-des-bouders.md), à partir de nouvelles pièces retrouvées et du témoignage du sujet.
+Dès septembre 2006, les archives attestent l'existence de cette expérience satirique ; sa page wiki est attestée dès novembre. Elle est désormais racontée dans un [chapitre autonome de Mémoires](../n2/19-secte-des-bouders.md), à partir de nouvelles pièces retrouvées et du témoignage du sujet.
 
 ## Internet comme lieu d'enquête
 

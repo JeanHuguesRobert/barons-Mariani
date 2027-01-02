@@ -5,7 +5,7 @@ affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, C
 license: "CC BY-SA 4.0"
 language: "en"
 date: "2026-08-13"
-last_modified_at: "2026-08-13"
+last_modified_at: "2027-01-02"
 status: "working-paper"
 canonical_url: "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/generative_graphic_design_lineage.md"
 last_stamped_at: unknown
@@ -80,7 +80,7 @@ A compact working formula is:
 
 **YanUg** is a smiling, sun-like symbol derived visually from a yin-yang structure.
 
-The currently recovered historical material establishes that YanUg existed at least by early 2007.
+The recovered wiki archive extends the earlier chronology to 2006. In the archived page `YanUg`, the author dates the creation to May 2006 and explains the visual perception of a face in the yin-yang. The dated entry in `BlogJeanHuguesRobert2006` for 11 December 2006 reports: « J'ai ajouté l'animation des Yanugs. Plus ils sont mécontents, plus ils sont agités. » Thus an animated emotional representation predates the 2007 SVG and the later 2010 parametric reconstruction. These are historical author records, preserved in the migrated wiki; the original implementation has not yet been recovered. See the [archival source register](./la_secte_des_bouders.md#dossier-de-base-pour-le-récit--recoupements-du-2-janvier-2027).
 
 ### 2.1 Copyright trace — March 2007
 
@@ -670,7 +670,13 @@ And, in the vocabulary of the possibilist doctrine:
 The currently evidenced sequence is approximately:
 
 ```text
-≤ 2007-03
+2006-05 (author's historical account)
+YanUg conceived
+        ↓
+2006-12-11 (dated blog entry)
+animation reflects degree of discontent
+        ↓
+2007-03
 YanUg exists as "YanUg Ying Yang Face"
         ↓
 2007-05

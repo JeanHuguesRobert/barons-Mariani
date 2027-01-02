@@ -34,17 +34,25 @@ Vers 2006, Jean Hugues Noël Robert, baron Mariani, entreprend d'élaborer une s
 
 La page historique retrouvée dans les archives de SimpliWiki précise la circonstance : au début de 2006, il envisage d'installer des yourtes à Corte, notamment pour accueillir des personnes intéressées par le bouddhisme, le yoga ou le tai-chi. On l'avertit que cela pourrait passer pour une secte. Au milieu de l'année, il décide alors de « combattre l'absurde par l'absurde ». Autant prendre les devants.
 
+Les six yourtes traditionnelles, installées à la mi-2006, étaient son cadeau pour ses quarante ans. Dans la page YourtesMongoles, il décrit leur disposition en cercle autour du feu. La Secte avait ainsi un lieu bien réel avant d'avoir son réseau social.
+
 Il existe des mouvements qui exigent de leurs adhérents une profession de foi. Celui-ci semblait plutôt inviter à une profession de mauvaise humeur. Deux fois plutôt qu'une : une fois, c'est une humeur ; deux fois, c'est presque un programme.
 
 Le lecteur qui voudrait rétablir la négation complète dans cette devise est libre de ne pas être content. La formule est conservée dans sa graphie d'origine, comme le nom Bouders, sans u après le d, et non Boudeurs.
 
 ## Le côté boudique
 
-Une sauvegarde de conversations MSN, effectuée en octobre 2008, a permis de retrouver une trace datée du 14 novembre 2006. Jean Hugues y évoque son côté « boudique » et renvoie à la page SecteDesBouders, sur le wiki VirtReal. La bouderie et le bouddhisme se rencontrent ainsi, au moins par le jeu des mots.
+Le 13 septembre 2006, Jean Hugues invite ses amis à rejoindre le groupe photographique Flickr Minesteggio 2006. Il leur annonce qu'ils sont intégrés d'office à la Secte des Bouders, millésime 2006. Les réponses reprennent la plaisanterie du grand gourou : elle faisait déjà partie des souvenirs de l'été.
+
+Le 3 novembre, un message intitulé « Bouders » contient l'adresse de sa page wiki. Une sauvegarde de conversations MSN, effectuée en octobre 2008, conserve également un échange du 14 novembre 2006. Jean Hugues y évoque son côté « boudique » et renvoie à la page SecteDesBouders, sur le wiki VirtReal. La bouderie et le bouddhisme se rencontrent ainsi, au moins par le jeu des mots.
+
+Le 11 décembre 2006, le blog annonce l'animation des Yanugs : « Plus ils sont mécontents, plus ils sont agités. » Le visage de la Secte devient un instrument d'expression des émotions.
+
+Le 28 février 2007, le blog indique que la Secte possède désormais son propre site sur Ning, après qu'un correspondant a déclaré y adhérer.
 
 Le 20 mars 2007, depuis Minesteggio, il diffuse un message intitulé « On boude ». Il y est question de la neige en Corse, des yourtes, de l'été à venir et des nouvelles de la Secte. Les réponses conservées montrent que la plaisanterie faisait rire et suscitait des interprétations. La Secte entrait dans les conversations.
 
-Le 18 mai, un réseau Ning appelé Bouders Secta se présente par une formule qui tient presque du koan : « Quand bouder devient une méditation, l'énergie négative devient positive. » Voilà une méthode de transformation de soi qui commence par ne pas se contraindre à sourire.
+Le 18 mai, un message de bienvenue du réseau Ning Bouders Secta le présente par une formule qui tient presque du koan : « Quand bouder devient une méditation, l'énergie négative devient positive. » Voilà une méthode de transformation de soi qui commence par ne pas se contraindre à sourire.
 
 ## Le Bouding, ou la sagesse des mécontents
 
@@ -64,13 +72,19 @@ Il distingue ensuite ce sur quoi il est possible d'agir de ce qui échappe à no
 
 Cette lecture ne fait pas du Bouders un homme qui aurait toujours raison, mais quelqu'un qui se donne le droit de ne pas être d'accord. La question suivante reste ouverte : que peut-on faire de ce désaccord ?
 
-La même année, les vidéos d'Extrême Centre examinent le vote contestataire à l'élection présidentielle. Les deux expériences éclairent, sur des registres différents, l'intérêt que Jean Hugues porte alors à l'expression du mécontentement et à l'indépendance du jugement.
+La même année, les vidéos d'Extrême Centre examinent le vote contestataire à l'élection présidentielle. La page ExtremeCentre retrouvée dans le wiki se présente expressément comme « La branche politique de la Secte des Bouders » et situe son lancement au 23 avril 2007. Ce lien n'est donc pas une simple reconstruction rétrospective. Le jeu et l'enquête politique se rejoignaient dans les textes de cette époque.
 
 ## Une couleur officielle
 
 Le 4 mai 2009, une correspondance de Jean Hugues mentionne que l'Orange Casimir est devenu la couleur officielle de la Secte. Un choix assez peu compatible avec l'image conventionnelle d'une assemblée de mécontents.
 
 Deux jours plus tard, une notification de Netlog annonce que le clan Bouders est devenu un groupe. Du wiki à Ning puis à Netlog, la Secte a donc connu plusieurs lieux d'existence numérique. La page SecteDesBouders et cinq de ses états précédents (septembre-octobre 2010) ont été retrouvés dans le sous-wiki Virteal de la sauvegarde Dropbox. Un petit bandeau « WEB BOUDERS » y est également conservé. Le récit mentionne environ 600 membres au début de 2008 et un objectif de 20 000 durant l'été ; ces chiffres ne sont pas corroborés par un recensement.
+
+## La journée des Bouders
+
+En mars 2009, Jean Hugues annonce un festival « Tradition, Art, Rire et Modernité ». La journée des Bouders doit être la fête de famille et d'amis du dimanche 21 juin ; le rendez-vous figure encore dans le calendrier de l'époque. Les archives retrouvées attestent sa préparation, pas encore son déroulement.
+
+À l'automne, le réseau social semble avoir moins de succès. Le 27 novembre 2009, Ning notifie sa mise hors ligne pour inactivité et annonce sa suppression le 18 décembre, à défaut de réactivation. Le nom des Bouders réapparaît néanmoins dans une notification Facebook en mars 2010. La page wiki est rééditée à plusieurs reprises durant l'automne 2010.
 
 ## Ce qui reste à raconter
 
@@ -84,6 +98,6 @@ La récupération de cette page illustre la possibilité de retrouver, vingt ans
 
 ---
 
-Sources : [essai historique sur la Secte](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/la_secte_des_bouders.md) et [chronologie Virteal, YanUg et Bouders](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/virteal_yanug_bouders_biographical_history.md). Les traces de 2006 et de mai 2009 proviennent des archives personnelles de Jean Hugues Robert, examinées le 2 janvier 2027 ; le témoignage du même jour a été complété par la lecture de SecteDesBouders et de CopySecteDesBouders (états horodatés de 2010), retrouvés dans la sauvegarde du sous-wiki Virteal. Les chemins exacts sont consignés dans l'essai historique.
+Sources : [essai historique sur la Secte](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/la_secte_des_bouders.md) et [chronologie Virteal, YanUg et Bouders](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/virteal_yanug_bouders_biographical_history.md). Les traces de 2006 et de mai 2009 proviennent des archives personnelles de Jean Hugues Robert, examinées le 2 janvier 2027 ; le témoignage du même jour a été complété par la lecture de SecteDesBouders et de CopySecteDesBouders (états horodatés de 2010), retrouvés dans la sauvegarde du sous-wiki Virteal. Les pages connexes YourtesMongoles, YanUg, BlogJeanHuguesRobert2006, BlogJeanHuguesRobert et ExtremeCentre ainsi que les correspondances Flickr et Ning ont aussi été examinées. Les chemins et références exacts sont consignés dans le dossier de base de l'essai historique.
 
 *Proposition éditoriale rédigée par ChatGPT sous la direction de Jean Hugues Noël Robert, à partir de son témoignage et des archives examinées. Les interprétations et formulations humoristiques appartiennent à cette rédaction et restent ouvertes à sa revue.*

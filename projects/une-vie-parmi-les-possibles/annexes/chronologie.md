@@ -48,9 +48,14 @@ Les dates ci-dessous donnent des repères pour relier les épisodes du récit. L
 | 2 juin 2006 | Constitution de D2Lab au Luxembourg, avec quatre autres fondateurs. |
 | 2006–2009 | Archives des premiers accueils documentés de scouts et de voyageurs à Minesteggio. |
 | Mi-2006 | Genèse satirique de la Secte des Bouders, en réaction aux remarques sur le projet de yourtes à Corte, selon sa page historique conservée. |
-| 14 novembre 2006 | Trace contemporaine retrouvée de la Secte des Bouders et de sa page wiki (conversation MSN). |
+| 13 septembre 2006 | Invitations Flickr Minesteggio 2006 : première trace contemporaine retrouvée de la Secte des Bouders. |
+| 3 et 14 novembre 2006 | Courriel puis conversation MSN attestant sa page wiki. |
+| 11 décembre 2006 | Animation des Yanugs suivant leur mécontentement, annoncée dans le blog. |
+| 28 février 2007 | Site Ning de la Secte annoncé dans le blog. |
 | 2007 | Virteal, YanUg, créations graphiques et audiovisuelles ; réseau Bouders Secta. |
 | Mai 2009 | Orange Casimir, couleur officielle des Bouders ; groupe Netlog. |
+| 21 juin 2009 | Journée Bouders programmée dans le festival Tradition, Art, Rire et Modernité. |
+| 27 novembre 2009 | Mise hors ligne du réseau Ning pour inactivité et suppression annoncée. |
 | Décembre 2010 | Jean Vincent réalise une version paramétrable de YanUg autour de SimpliWiki. |
 | 2011 | Expression du « voyage immobile » dans les archives. |
 | 2014 | Diffusion publique de Kudocracy et rencontres sur la démocratie liquide. |
