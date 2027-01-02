@@ -42,6 +42,8 @@ Le lecteur qui voudrait rétablir la négation complète dans cette devise est l
 
 ## Le côté boudique
 
+Un montage photographique intitulé « Annversaire de Jean Hugues », relayé sur Google Buzz en février 2010, situe explicitement la fête de ses quarante ans au 15 juillet 2006 à Minesteggio. Les photographies de cette fête sont toujours conservées dans son fonds Google Photos, indique-t-il en janvier 2027 ; leur examen permettra de restituer plus précisément l'événement.
+
 Le 13 septembre 2006, Jean Hugues invite ses amis à rejoindre le groupe photographique Flickr Minesteggio 2006. Il leur annonce qu'ils sont intégrés d'office à la Secte des Bouders, millésime 2006. Les réponses reprennent la plaisanterie du grand gourou : elle faisait déjà partie des souvenirs de l'été.
 
 Le 3 novembre, un message intitulé « Bouders » contient l'adresse de sa page wiki. Une sauvegarde de conversations MSN, effectuée en octobre 2008, conserve également un échange du 14 novembre 2006. Jean Hugues y évoque son côté « boudique » et renvoie à la page SecteDesBouders, sur le wiki VirtReal. La bouderie et le bouddhisme se rencontrent ainsi, au moins par le jeu des mots.
