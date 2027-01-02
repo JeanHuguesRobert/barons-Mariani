@@ -34,7 +34,7 @@ Vers 2006, Jean Hugues Noël Robert, baron Mariani, entreprend d'élaborer une s
 
 La page historique retrouvée dans les archives de SimpliWiki précise la circonstance : au début de 2006, il envisage d'installer des yourtes à Corte, notamment pour accueillir des personnes intéressées par le bouddhisme, le yoga ou le tai-chi. On l'avertit que cela pourrait passer pour une secte. Au milieu de l'année, il décide alors de « combattre l'absurde par l'absurde ». Autant prendre les devants.
 
-Les six yourtes traditionnelles, installées à la mi-2006, étaient son cadeau pour ses quarante ans. Dans la page YourtesMongoles, il décrit leur disposition en cercle autour du feu. La Secte avait ainsi un lieu bien réel avant d'avoir son réseau social.
+Les six yourtes traditionnelles, installées à la mi-2006, étaient son cadeau pour ses quarante ans. Dans la page YourtesMongoles, il décrit leur disposition en cercle autour du feu. La Secte avait ainsi un lieu bien réel avant d'avoir son réseau social. Dans la page conservée par la Wayback Machine en juin 2007, Jean Hugues ajoute : « Mes enfants en rient encore. »
 
 Il existe des mouvements qui exigent de leurs adhérents une profession de foi. Celui-ci semblait plutôt inviter à une profession de mauvaise humeur. Deux fois plutôt qu'une : une fois, c'est une humeur ; deux fois, c'est presque un programme.
 
@@ -62,6 +62,8 @@ Voilà une nuance essentielle : la première formule exprime un désaccord ; la 
 
 Le YanUg, un yin-yang incliné traversé d'un sourire, constitue le symbole totémique. La mythologie fait de Casimir un précurseur et d'Halloween une transmission déformée des rites anciens. L'adhésion se fait automatiquement par contagion : il suffit d'être exposé au message. La formalité du niveau 1,5 consiste à s'inscrire publiquement sur Ning.
 
+L'humour passe aussi par le détournement des médias. Le prétendu article de Corse Matinale, daté du 15 juillet 2006, est un faux satirique, ainsi que l'auteur le confirme en janvier 2027. Le fichier graphique et celui référencé comme M6 ont été retrouvés dans les archives de Google Pages.
+
 Le texte évoque également le film Network de Sidney Lumet et annonce en 2008, dans ce même registre satirique, un projet pour les présidentielles de 2012 : « Le Parti Boudeur, le parti du bonheur. »
 
 ## Le droit de ne pas être content
@@ -78,7 +80,7 @@ La même année, les vidéos d'Extrême Centre examinent le vote contestataire �
 
 Le 4 mai 2009, une correspondance de Jean Hugues mentionne que l'Orange Casimir est devenu la couleur officielle de la Secte. Un choix assez peu compatible avec l'image conventionnelle d'une assemblée de mécontents.
 
-Deux jours plus tard, une notification de Netlog annonce que le clan Bouders est devenu un groupe. Du wiki à Ning puis à Netlog, la Secte a donc connu plusieurs lieux d'existence numérique. La page SecteDesBouders et cinq de ses états précédents (septembre-octobre 2010) ont été retrouvés dans le sous-wiki Virteal de la sauvegarde Dropbox. Un petit bandeau « WEB BOUDERS » y est également conservé. Le récit mentionne environ 600 membres au début de 2008 et un objectif de 20 000 durant l'été ; ces chiffres ne sont pas corroborés par un recensement.
+Deux jours plus tard, une notification de Netlog annonce que le clan Bouders est devenu un groupe. Du wiki à Ning puis à Netlog, la Secte a donc connu plusieurs lieux d'existence numérique. La page SecteDesBouders et cinq de ses états précédents (septembre-octobre 2010) ont été retrouvés dans le sous-wiki Virteal de la sauvegarde Dropbox. Un petit bandeau « WEB BOUDERS » y est également conservé. Une capture de juin 2007 annonce environ 400 adeptes, et le récit tardif environ 600 au début de 2008. Or la liste des membres du réseau Ning, capturée le 16 septembre 2007, affiche un unique inscrit : Jean Hugues Robert. Les chiffres de la mythologie et les inscriptions au réseau ne décrivent manifestement pas la même chose.
 
 ## La journée des Bouders
 
@@ -98,6 +100,6 @@ La récupération de cette page illustre la possibilité de retrouver, vingt ans
 
 ---
 
-Sources : [essai historique sur la Secte](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/la_secte_des_bouders.md) et [chronologie Virteal, YanUg et Bouders](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/virteal_yanug_bouders_biographical_history.md). Les traces de 2006 et de mai 2009 proviennent des archives personnelles de Jean Hugues Robert, examinées le 2 janvier 2027 ; le témoignage du même jour a été complété par la lecture de SecteDesBouders et de CopySecteDesBouders (états horodatés de 2010), retrouvés dans la sauvegarde du sous-wiki Virteal. Les pages connexes YourtesMongoles, YanUg, BlogJeanHuguesRobert2006, BlogJeanHuguesRobert et ExtremeCentre ainsi que les correspondances Flickr et Ning ont aussi été examinées. Les chemins et références exacts sont consignés dans le dossier de base de l'essai historique.
+Sources : [essai historique sur la Secte](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/la_secte_des_bouders.md) et [chronologie Virteal, YanUg et Bouders](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/virteal_yanug_bouders_biographical_history.md). Les traces de 2006 et de mai 2009 proviennent des archives personnelles de Jean Hugues Robert, examinées le 2 janvier 2027 ; le témoignage du même jour a été complété par la lecture de SecteDesBouders et de CopySecteDesBouders (états horodatés de 2010), retrouvés dans la sauvegarde du sous-wiki Virteal. Les pages connexes YourtesMongoles, YanUg, BlogJeanHuguesRobert2006, BlogJeanHuguesRobert et ExtremeCentre ainsi que les correspondances Flickr et Ning ont aussi été examinées. Les chemins et références exacts sont consignés dans le dossier de base de l'essai historique. Les captures historiques MetaWiki et Ning, ainsi que les deux JPEG retrouvés, sont référencés dans le [dossier d'archives de la Secte](https://github.com/JeanHuguesRobert/barons-Mariani/tree/main/research/archives-bouders).
 
 *Proposition éditoriale rédigée par ChatGPT sous la direction de Jean Hugues Noël Robert, à partir de son témoignage et des archives examinées. Les interprétations et formulations humoristiques appartiennent à cette rédaction et restent ouvertes à sa revue.*
